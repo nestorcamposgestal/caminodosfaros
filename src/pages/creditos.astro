@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import Portadilla from '../components/Portadilla.astro';
+import Foto from '../components/Foto.astro';
+import { todasLasFotos } from '../lib/fotos';
+const fotos = todasLasFotos();
+---
+<Base titulo="Créditos y licencias" descripcion="Autoría y licencia de las fotografías, la cartografía, las tipografías y los datos de esta web.">
+  <Portadilla titulo="Créditos y licencias" perfil={5}><p>Esta web está hecha con material que otras personas decidieron compartir. Aquí están todas.</p></Portadilla>
+  <div class="caja prosa textos">
+    <h2>El camino y sus autores</h2><p>O Camiño dos Faros lo abrieron y difundieron Os Trasnos. Los datos de las etapas se han contrastado con su <a href="https://www.caminodosfaros.com/">web oficial</a>, que es la referencia. Los textos, los dibujos y la marca de esta propuesta son nuevos y no reproducen los suyos.</p>
+    <h2>Traza, relieve y mapa</h2><ul><li>Traza de las etapas: © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, licencia ODbL 1.0.</li><li>Altitudes: MDT05, CC-BY 4.0 <a href="https://www.scne.es/">scne.es</a>.</li></ul>
+    <h2>Tipografías</h2><p>Germania One, de John Vargas Beltrán, y Atkinson Hyperlegible Next, del Braille Institute. Ambas con licencia SIL Open Font.</p>
+    <h2>Fotografías</h2><p>Se muestran recortadas y reducidas respecto al original.</p>
+  </div>
+  <ul class="caja lista-limpia fotos">{fotos.map((f) => <li id={f.id}><div class="m"><Foto id={f.id} decorativa sizes="8rem" anchos={[240]} /></div><p>{f.alt}<br /><a href={f.origen} rel="noopener">© {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</p></li>)}</ul>
+</Base>
+<style>.textos { padding-top: 1.5rem; max-width: var(--ancho); } .textos > :global(*) { max-width: var(--lectura); } .fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr)); gap: 1rem 2rem; margin-top: 1.5rem; } li { display: grid; grid-template-columns: 7rem 1fr; gap: 0.9rem; } .fotos .m { height: 5rem; } .fotos p { margin: 0; font-size: 0.92rem; line-height: 1.4; overflow-wrap: anywhere; }</style>

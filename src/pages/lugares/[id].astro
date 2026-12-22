@@ -1,0 +1,58 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Foto from '../../components/Foto.astro';
+import Sello from '../../components/Sello.astro';
+import Icono from '../../components/Icono.astro';
+import Fuentes from '../../components/Fuentes.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import { foto } from '../../lib/fotos';
+import { ruta, num, TIPOS } from '../../lib/web';
+export async function getStaticPaths() { return (await getCollection('lugares')).map((l) => ({ params: { id: l.id }, props: { l } })); }
+const { l } = Astro.props; const d = l.data, f = d.faro;
+const { Content } = await render(l);
+const cerca = (await getCollection('lugares')).filter((x) => x.id !== l.id && (d.tipo === 'faro' ? x.data.tipo === 'faro' : x.data.etapa === d.etapa && x.data.tipo !== 'faro')).slice(0, 3);
+const historias = (await getCollection('historias')).filter((h) => h.data.lugar?.id === l.id);
+const extra = [`${l.id}-2`, `${l.id}-3`].filter((x) => foto(x));
+---
+<Base titulo={d.nombre} descripcion={d.resumen}>
+  <div class="hero"><Foto id={d.foto} tipo={d.tipo} sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito /></div>
+  <div class="caja cabeza"><div class="placa fondo-lima">
+    <p class="que"><Icono tipo={d.tipo} />{TIPOS[d.tipo].uno} · {d.concello} · <a href={ruta(`/etapas/${d.etapa}`)}>Etapa {d.etapa}</a></p>
+    <h1>{d.nombre}</h1>
+  </div></div>
+  <div class="caja cuerpo">
+    <div><p class="entradilla">{d.resumen}</p><div class="prosa"><Content /></div>
+      {extra.length > 0 && <div class="fotos">{extra.map((x) => <Foto id={x} credito sizes="(min-width: 60rem) 24rem, 100vw" />)}</div>}
+      {historias.map((h) => <a class="historia fondo-mar" href={ruta(`/historias/${h.id}`)}><b>{h.data.titulo}</b><span>{h.data.entradilla}</span></a>)}
+      <Fuentes fuentes={d.fuentes} oficial={d.urlOficial} />
+    </div>
+    {f && <aside>
+      <Sello id={l.id} nombre={d.nombre} pie={`Desde ${f.anio}`} destellos={f.destellos} periodo={f.periodo} />
+      <dl>
+        <div><dt>Encendido</dt><dd>{f.anio}</dd></div>
+        {f.autor && <div><dt>Proyecto</dt><dd>{f.autor}</dd></div>}
+        {f.alturaTorre && <div><dt>Torre</dt><dd>{num(f.alturaTorre, 0)} m</dd></div>}
+        {f.planoFocal && <div><dt>Luz sobre el mar</dt><dd>{num(f.planoFocal, 0)} m</dd></div>}
+        {f.alcanceMillas && <div><dt>Alcance</dt><dd>{num(f.alcanceMillas, 0)} millas</dd></div>}
+        {f.caracteristica && <div><dt>Señal</dt><dd>{f.caracteristica}</dd></div>}
+      </dl>
+      {f.destellos && f.periodo && <p class="nota">La linterna del sello parpadea como la de verdad: {f.destellos.join(' + ')} {f.destellos.reduce((a, b) => a + b, 0) === 1 ? 'destello' : 'destellos'} cada {num(f.periodo, f.periodo % 1 ? 1 : 0)} segundos.</p>}
+    </aside>}
+  </div>
+  {cerca.length > 0 && <section class="caja seccion"><h2>{d.tipo === 'faro' ? 'Otras luces' : 'En la misma etapa'}</h2><div class="rejilla">{cerca.map((x) => <Tarjeta id={x.id} {...x.data} />)}</div></section>}
+</Base>
+<style>
+  .hero { height: clamp(18rem, 48vw, 40rem); } .hero :global(figcaption) { top: 0; bottom: auto; }
+  .placa { position: relative; margin-top: clamp(-7rem, -9vw, -3.5rem); padding: clamp(1.2rem, 3vw, 2.4rem) clamp(1.2rem, 4vw, 3rem) clamp(1.5rem, 3vw, 2.6rem); width: fit-content; max-width: 100%; clip-path: var(--talla); }
+  .que { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; font-weight: 650; margin: 0 0 0.6rem; } .que a { color: inherit; } .que :global(svg) { width: 1.6rem; height: 1.6rem; }
+  h1 { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.4rem); }
+  .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: clamp(2rem, 6vw, 5.5rem); padding-top: 2.4rem; align-items: start; } .cuerpo:not(:has(aside)) { grid-template-columns: minmax(0, 1fr); }
+  .prosa { margin-top: 1.6rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
+  dl { margin: 1.8rem 0 0; } dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 2px solid var(--piedra); } dt { font-weight: 650; } dd { margin: 0; text-align: right; }
+  .nota { margin-top: 1rem; font-size: 0.96rem; }
+  .fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.8rem; margin-top: 2.2rem; } .fotos :global(.foto) { height: 17rem; }
+  .historia { display: block; padding: 1.4rem 1.6rem 1.6rem; margin-top: 2rem; max-width: var(--lectura); text-decoration: none; clip-path: var(--talla); } .historia b { display: block; font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.4rem; } .historia span { color: #fff; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 1.8rem; }
+  @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } aside { max-width: 21rem; } }
+</style>

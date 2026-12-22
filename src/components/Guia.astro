@@ -1,0 +1,26 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Portadilla from './Portadilla.astro';
+import Foto from './Foto.astro';
+import Fuentes from './Fuentes.astro';
+import { foto } from '../lib/fotos';
+interface Props { seccion: string; titulo: string; fondo: 'lima' | 'toxo' | 'mar' | 'tinta'; perfil: number; intro: string; descripcion: string }
+const { seccion, titulo, fondo, perfil, intro, descripcion } = Astro.props;
+const piezas = await Promise.all((await getCollection('guia')).filter((g) => g.data.seccion === seccion).sort((a, b) => a.data.orden - b.data.orden).map(async (g) => ({ id: g.id, d: g.data, C: (await render(g)).Content })));
+---
+<Base titulo={titulo} descripcion={descripcion}>
+  <Portadilla titulo={titulo} fondo={fondo} perfil={perfil}><p>{intro}</p></Portadilla>
+  <div class="caja guia">
+    <nav aria-label="En esta página"><ol class="lista-limpia">{piezas.map((p) => <li><a href={`#${p.id}`}>{p.d.titulo}</a></li>)}</ol></nav>
+    <div>{piezas.map(({ id, d, C }, i) => (
+      <section id={id} class:list={{ primera: seccion === 'preparar' && i === 0 }}><h2>{d.titulo}</h2><p class="entradilla">{d.resumen}</p>{foto(d.foto) && <div class="marco"><Foto id={d.foto} credito sizes="(min-width: 60rem) 46rem, 100vw" /></div>}<div class="prosa"><C /></div><Fuentes fuentes={d.fuentes} oficial={d.urlOficial} /></section>
+    ))}</div>
+  </div>
+</Base>
+<style>
+  .guia { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-top: 2rem; align-items: start; } nav { position: sticky; top: 6.2rem; } nav a { display: block; padding: 0.5rem 0 0.5rem 0.9rem; border-left: 0.35rem solid var(--lima); color: var(--tinta); text-decoration: none; font-weight: 600; line-height: 1.3; } nav a:hover { border-color: var(--percebe); color: var(--percebe); }
+  section + section { margin-top: var(--aire); } .entradilla { margin: 0.8rem 0 1.4rem; } .marco { height: clamp(15rem, 32vw, 25rem); clip-path: var(--talla); margin-bottom: 1.8rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
+  .primera { background: var(--toxo-palido); padding: clamp(1.3rem, 4vw, 2.8rem); }
+  @media (max-width: 60rem) { .guia { grid-template-columns: minmax(0, 1fr); } nav { position: static; } nav ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.4rem; } }
+</style>

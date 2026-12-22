@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Portadilla from '../../components/Portadilla.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import Icono from '../../components/Icono.astro';
+import { TIPOS } from '../../lib/web';
+const todos = (await getCollection('lugares')).sort((a, b) => a.data.etapa - b.data.etapa || a.data.nombre.localeCompare(b.data.nombre, 'es'));
+const grupos = Object.keys(TIPOS).filter((t) => t !== 'faro').map((t) => ({ t, de: todos.filter((l) => l.data.tipo === t) })).filter((g) => g.de.length);
+---
+<Base titulo="Lugares" descripcion="Playas, acantilados, miradores, rocas, ríos, aves, puertos, aldeas y arqueología a lo largo de O Camiño dos Faros.">
+  <Portadilla titulo="Un paisaje en cada paso" fondo="toxo" perfil={7}><p>Esto no es solo ir de un faro al siguiente. Entre medias hay playas sin carretera, bosques de ribera, castros y mares de piedra.</p></Portadilla>
+  <nav class="indice" aria-label="Tipos de lugar"><ul class="caja lista-limpia">{grupos.map((g) => <li><a href={`#${g.t}`}><Icono tipo={g.t} />{TIPOS[g.t].varios}</a></li>)}</ul></nav>
+  {grupos.map((g) => (
+    <section id={g.t} class="caja grupo"><h2>{TIPOS[g.t].varios}</h2><p class="entradilla">{TIPOS[g.t].lema}.</p><div class="rejilla">{g.de.map((l) => <Tarjeta id={l.id} {...l.data} />)}</div></section>
+  ))}
+</Base>
+<style>
+  .indice { padding: 1rem 0 0; } .indice ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+  .indice a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.9rem; padding: 0.3rem 0.95rem 0.35rem 0.7rem; background: var(--espuma); color: var(--tinta); text-decoration: none; font-weight: 650; }
+  .indice a:hover { background: var(--lima); } .indice :global(svg) { width: 1.5rem; height: 1.5rem; color: var(--mar-hondo); }
+  .grupo { padding-top: var(--aire); } .grupo .entradilla { margin: 0.6rem 0 0; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 1.8rem; }
+</style>

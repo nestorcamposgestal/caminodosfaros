@@ -1,0 +1,51 @@
+---
+import Marca from './Marca.astro';
+import { ruta } from '../lib/web';
+const menu = [
+  ['Etapas', '/etapas/', 'Las ocho, kilómetro a kilómetro'],
+  ['Mapa 3D', '/mapa/', 'Sobrevuela la costa'],
+  ['Faros', '/faros/', 'Ocho luces con historia'],
+  ['Lugares', '/lugares/', 'Playas, cantiles, castros y puertos'],
+  ['Historias', '/historias/', 'Naufragios, leyendas y gente'],
+  ['Preparar', '/preparar/', 'Lo que hay que saber antes'],
+  ['Naturaleza', '/naturaleza/', 'Por dónde pisas'],
+  ['Os Trasnos', '/os-trasnos/', 'Quién abrió el camino'],
+];
+const aqui = Astro.url.pathname;
+const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
+---
+<header class="cabecera">
+  <div class="caja barra">
+    <a href={ruta('/')} class="inicio" aria-label="O Camiño dos Faros, portada"><Marca /></a>
+    <nav aria-label="Principal" class="ancha">
+      <ul class="lista-limpia">{menu.map(([t, r]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}>{t}</a></li>)}</ul>
+    </nav>
+    <button type="button" class="abrir" aria-expanded="false" aria-controls="menu-movil"><span>Menú</span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M2 5q10-3 20 0-10 2.500-20 0zM2 12q10-3 20 0-10 2.500-20 0zM2 19q10-3 20 0-10 2.500-20 0z" fill="currentColor" /></svg></button>
+  </div>
+  <nav id="menu-movil" aria-label="Menú" hidden>
+    <ul class="lista-limpia caja">{menu.map(([t, r, d]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}><b>{t}</b><span>{d}</span></a></li>)}</ul>
+  </nav>
+</header>
+<style>
+  .cabecera { position: sticky; top: 0; z-index: 50; background: var(--lima); }
+  .cabecera::after { content: ''; position: absolute; inset: calc(100% - 1px) 0 auto; height: 7px; background: var(--lima); clip-path: polygon(0 0, 100% 0, 100% 60%, 91% 20%, 78% 75%, 66% 30%, 52% 90%, 41% 35%, 27% 80%, 14% 25%, 0 70%); pointer-events: none; }
+  .barra { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.4rem; }
+  .inicio { display: flex; align-items: center; line-height: 1; color: var(--tinta); text-decoration: none; font-size: clamp(1.4rem, 1.1rem + 1.1vw, 2rem); }
+  .ancha ul { display: flex; gap: 0.2rem; }
+  .ancha a { display: block; padding: 0.55em 0.62em; color: var(--tinta); font-weight: 650; font-size: 1rem; text-decoration: none; position: relative; white-space: nowrap; }
+  .ancha a::after { content: ''; position: absolute; inset: auto 0.5em 0.28em; height: 5px; background: var(--tinta); clip-path: polygon(0 50%, 50% 0, 100% 40%, 50% 100%); scale: 0 1; transform-origin: left; transition: scale 0.2s; }
+  .ancha a:hover::after, .ancha a[aria-current]::after { scale: 1; }
+  .abrir { display: none; align-items: center; gap: 0.5em; min-height: 3rem; background: none; border: 0; font: 400 1.25rem/1 var(--rotulo); cursor: pointer; padding: 0 0.2rem; }
+  #menu-movil { background: var(--tinta); max-height: calc(100dvh - 4.4rem); overflow: auto; }
+  #menu-movil a { display: grid; padding: 0.7rem 0; color: #fff; text-decoration: none; border-bottom: 2px solid rgb(180 203 50 / 0.35); line-height: 1.25; }
+  #menu-movil li:last-child a { border: 0; }
+  #menu-movil b { font: 400 1.6rem/1.15 var(--rotulo); color: var(--lima); }
+  #menu-movil a[aria-current] b { color: var(--toxo); }
+  @media (max-width: 68rem) { .ancha { display: none; } .abrir { display: inline-flex; } }
+</style>
+<script>
+  const b = document.querySelector<HTMLButtonElement>('.abrir')!, m = document.getElementById('menu-movil')!;
+  const poner = (v: boolean) => { m.hidden = !v; b.setAttribute('aria-expanded', String(v)); b.querySelector('span')!.textContent = v ? 'Cerrar' : 'Menú'; };
+  b.addEventListener('click', () => poner(m.hidden));
+  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !m.hidden) { poner(false); b.focus(); } });
+</script>

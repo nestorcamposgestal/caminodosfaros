@@ -1,0 +1,97 @@
+@import '@fontsource/germania-one/400.css';
+@import '@fontsource-variable/atkinson-hyperlegible-next/index.css';
+
+/* Tokens de marca. La guía completa está en /marca/. */
+:root {
+  --lima: #b4cb32;
+  --lima-honda: #8da31c;
+  --lima-texto: #5a6a10;
+  --lima-palida: #dfe9a8;
+  --tinta: #0f2b2c;
+  --tinta-suave: #37504f;
+  --mar: #0a7c93;
+  --mar-hondo: #07495a;
+  --mar-palido: #cfe6ea;
+  --toxo: #ffc61a;
+  --toxo-palido: #ffedb3;
+  --percebe: #c93a22;
+  --espuma: #ffffff;
+  --granito: #f3f6ec;
+  --piedra: #d5dccb;
+
+  --rotulo: 'Germania One', 'Trebuchet MS', sans-serif;
+  --texto: 'Atkinson Hyperlegible Next Variable', 'Atkinson Hyperlegible Next', system-ui, sans-serif;
+
+  --t-0: clamp(1.02rem, 0.98rem + 0.2vw, 1.13rem);
+  --t-1: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);
+  --t-2: clamp(1.6rem, 1.4rem + 1vw, 2.2rem);
+  --t-3: clamp(2.1rem, 1.6rem + 2.3vw, 3.5rem);
+  --t-4: clamp(2.9rem, 1.9rem + 5vw, 6.2rem);
+
+  --ancho: 76rem;
+  --lectura: 40rem;
+  --borde: clamp(1.1rem, 4vw, 3rem);
+  --aire: clamp(3.2rem, 7vw, 6.5rem);
+
+  /* Canto irregular de taco de madera, para fotos y paneles. */
+  --talla: polygon(0.4% 1.2%, 18% 0%, 43% 0.9%, 71% 0.1%, 99.4% 1%, 100% 34%, 99.3% 68%, 99.8% 98.9%, 78% 100%, 49% 99.1%, 22% 100%, 0.5% 98.8%, 0% 61%, 0.7% 29%);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--granito); color: var(--tinta); font: 400 var(--t-0)/1.62 var(--texto); overflow-x: clip; }
+img, svg, video { max-width: 100%; height: auto; }
+img { display: block; }
+h1, h2, h3, h4 { font-family: var(--rotulo); font-weight: 400; line-height: 1.02; margin: 0; text-wrap: balance; }
+h1 { font-size: var(--t-4); line-height: 0.94; }
+h2 { font-size: var(--t-3); }
+h3 { font-size: var(--t-2); }
+h4 { font-size: var(--t-1); }
+p { margin: 0 0 1em; text-wrap: pretty; }
+a { color: var(--mar-hondo); text-decoration-thickness: 0.09em; text-underline-offset: 0.17em; }
+a:hover { color: var(--percebe); }
+ul, ol { padding-left: 1.2em; }
+strong { font-weight: 700; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--percebe); outline-offset: 3px; border-radius: 2px; }
+::selection { background: var(--toxo); color: var(--tinta); }
+
+.caja { width: min(100% - 2 * var(--borde), var(--ancho)); margin-inline: auto; }
+.seccion { padding-block: var(--aire); }
+.entradilla { font-size: var(--t-1); line-height: 1.42; max-width: 38rem; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.talla { clip-path: var(--talla); }
+.lista-limpia { list-style: none; margin: 0; padding: 0; }
+
+.boton { display: inline-flex; align-items: center; gap: 0.6em; min-height: 3rem; padding: 0.6em 1.25em; background: var(--tinta); color: var(--espuma); font: 400 1.2rem/1.1 var(--rotulo); letter-spacing: 0.01em; text-decoration: none; border: 0; cursor: pointer; clip-path: polygon(1% 6%, 34% 0, 70% 5%, 99% 1%, 100% 52%, 98.8% 96%, 61% 100%, 28% 95%, 0.6% 100%, 0 48%); transition: background-color 0.18s; }
+.boton:hover { background: var(--percebe); color: var(--espuma); }
+.boton:focus-visible { outline: none; background: var(--percebe); text-decoration: underline; }
+.boton.lima { background: var(--lima); color: var(--tinta); }
+.boton.toxo { background: var(--toxo); color: var(--tinta); }
+.boton.lima:hover, .boton.toxo:hover { background: var(--espuma); color: var(--tinta); }
+
+.fondo-lima { background: var(--lima); }
+.fondo-mar { background: var(--mar-hondo); color: var(--espuma); }
+.fondo-tinta { background: var(--tinta); color: var(--espuma); }
+.fondo-toxo { background: var(--toxo); }
+.fondo-espuma { background: var(--espuma); }
+:is(.fondo-mar, .fondo-tinta) a:not(.boton) { color: var(--lima); }
+:is(.fondo-mar, .fondo-tinta) a:not(.boton):hover { color: var(--toxo); }
+
+/* Texto corrido de las fichas */
+.prosa { max-width: var(--lectura); }
+.prosa > * + * { margin-top: 1em; }
+.prosa h2 { font-size: var(--t-2); margin-top: 1.7em; }
+.prosa h3 { font-size: var(--t-1); margin-top: 1.5em; }
+.prosa > p:first-child { font-size: var(--t-1); line-height: 1.45; }
+.prosa blockquote { margin: 1.6em 0; padding: 0.2em 0 0.2em 1.2em; border-left: 0.5rem solid var(--lima); font-size: var(--t-1); line-height: 1.4; }
+.prosa li::marker { color: var(--lima-texto); font-weight: 700; }
+.prosa li + li { margin-top: 0.4em; }
+.prosa table { border-collapse: collapse; width: 100%; font-size: 0.96em; }
+.prosa th, .prosa td { text-align: left; vertical-align: top; padding: 0.55em 0.8em 0.55em 0; border-bottom: 2px solid var(--piedra); }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+@media print { .cabecera, .pie, .boton { display: none; } body { background: #fff; } }

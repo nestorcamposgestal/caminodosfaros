@@ -1,0 +1,10 @@
+---
+import { emblema } from '../ilustracion/logo.mjs';
+interface Props { texto?: boolean; tinta?: string; luz?: string }
+const { texto = true, tinta = 'currentColor', luz = '#fff' } = Astro.props;
+---
+<span class="marca"><svg viewBox="0 -4 106 98" aria-hidden="true" set:html={emblema(tinta, luz)} />{texto && <span>O Camiño dos Faros</span>}</span>
+<style>
+  .marca { display: inline-flex; align-items: center; gap: 0.32em; font: 400 1em/1 var(--rotulo); white-space: nowrap; }
+  svg { width: 1.45em; height: auto; flex: none; overflow: visible; }
+</style>

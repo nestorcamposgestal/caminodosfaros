@@ -1,0 +1,6 @@
+---
+interface Props { fuentes: { titulo: string; url: string }[]; oficial?: string }
+const { fuentes, oficial } = Astro.props;
+---
+{(fuentes.length > 0 || oficial) && <div class="fuentes"><h2>Para saber más</h2><ul>{oficial && <li><a href={oficial} rel="noopener">Esta página en la web oficial de O Camiño dos Faros</a></li>}{fuentes.map((f) => <li><a href={f.url} rel="noopener">{f.titulo}</a></li>)}</ul></div>}
+<style>.fuentes { margin-top: 2.4rem; max-width: var(--lectura); font-size: 0.98rem; } h2 { font-size: var(--t-1); } ul { margin: 0.6rem 0 0; } a { overflow-wrap: anywhere; }</style>

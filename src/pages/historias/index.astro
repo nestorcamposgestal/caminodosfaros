@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Portadilla from '../../components/Portadilla.astro';
+import Foto from '../../components/Foto.astro';
+import { ruta } from '../../lib/web';
+const h = (await getCollection('historias')).sort((a, b) => a.data.orden - b.data.orden);
+---
+<Base titulo="Historias" descripcion="Naufragios, leyendas, oficios y personas de la Costa da Morte, contados a pie de sendero.">
+  <Portadilla titulo="Historias de la costa" fondo="tinta" perfil={3}><p>Naufragios, santas en barcas de piedra, un alemán que levantó un museo entre las rocas y mujeres que hacen encaje como quien respira. Todo queda a pie de sendero.</p></Portadilla>
+  <div class="caja lista">{h.map(({ id, data: d }) => <article><a href={ruta(`/historias/${id}`)}><div class="marco"><Foto id={d.foto} tipo="puerto" decorativa sizes="(min-width: 60rem) 38rem, 100vw" /></div><p class="ep">{d.epoca} · Etapa {d.etapa}</p><h2>{d.titulo}</h2><p>{d.entradilla}</p></a></article>)}</div>
+</Base>
+<style>
+  .lista { display: grid; grid-template-columns: repeat(6, 1fr); gap: 3rem 1.8rem; padding-top: 2.2rem; } article { grid-column: span 2; } article:nth-child(5n + 1), article:nth-child(5n + 2) { grid-column: span 3; }
+  a { color: inherit; text-decoration: none; display: block; } a:hover h2 { color: var(--percebe); } .marco { height: 15rem; clip-path: var(--talla); } article:nth-child(5n + 1) .marco, article:nth-child(5n + 2) .marco { height: 21rem; }
+  .ep { font-weight: 650; color: var(--lima-texto); margin: 0.9rem 0 0.2rem; font-size: 0.95rem; } h2 { font-size: var(--t-2); margin-bottom: 0.5rem; } p { margin: 0; }
+  @media (max-width: 60rem) { article:nth-child(n) { grid-column: span 3; } article:nth-child(n) .marco { height: 14rem; } } @media (max-width: 40rem) { article:nth-child(n) { grid-column: 1 / -1; } }
+</style>

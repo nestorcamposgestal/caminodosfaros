@@ -1,0 +1,39 @@
+---
+import '../styles/global.css';
+import Cabecera from '../components/Cabecera.astro';
+import Pie from '../components/Pie.astro';
+interface Props { titulo?: string; descripcion: string; imagen?: string }
+const { titulo, descripcion, imagen } = Astro.props;
+const t = titulo ? `${titulo} · O Camiño dos Faros` : 'O Camiño dos Faros · Un paisaje en cada paso';
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const og = new URL(imagen ?? `${base}/og.png`, Astro.site);
+// Mientras sea una propuesta sin el visto bueno de los autores, no se indexa. PUBLIC_INDEXAR=1 lo activa.
+const indexar = import.meta.env.PUBLIC_INDEXAR === '1';
+---
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{t}</title>
+    <meta name="description" content={descripcion} />
+    {!indexar && <meta name="robots" content="noindex" />}
+    <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
+    <meta name="theme-color" content="#b4cb32" />
+    <meta property="og:title" content={t} /><meta property="og:description" content={descripcion} />
+    <meta property="og:image" content={og} /><meta property="og:type" content="website" /><meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="cabeza" />
+  </head>
+  <body>
+    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <Cabecera />
+    <main id="contenido"><slot /></main>
+    <Pie />
+  </body>
+</html>
+<style>
+  .salto { position: absolute; left: 1rem; top: -5rem; z-index: 60; background: var(--tinta); color: #fff; padding: 0.7em 1em; }
+  .salto:focus { top: 0.6rem; }
+</style>

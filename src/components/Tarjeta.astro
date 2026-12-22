@@ -1,0 +1,22 @@
+---
+import Foto from './Foto.astro';
+import Icono from './Icono.astro';
+import { ruta, TIPOS } from '../lib/web';
+interface Props { id: string; nombre: string; tipo: string; etapa: number; resumen: string; foto?: string; nivel?: 'h3' | 'h4' }
+const { id, nombre, tipo, etapa, resumen, foto, nivel: H = 'h3' } = Astro.props;
+---
+<article class="tarjeta"><a href={ruta(`/lugares/${id}`)}>
+  <div class="marco"><Foto id={foto} tipo={tipo} decorativa sizes="(min-width: 60rem) 24rem, 90vw" anchos={[400, 800]} /></div>
+  <p class="que"><Icono tipo={tipo} />{TIPOS[tipo].uno} · Etapa {etapa}</p>
+  <H>{nombre}</H>
+  <p>{resumen}</p>
+</a></article>
+<style>
+  a { display: block; color: inherit; text-decoration: none; }
+  .marco { height: 13.5rem; clip-path: var(--talla); }
+  .marco :global(img) { transition: scale 0.5s; } a:hover .marco :global(img) { scale: 1.05; }
+  .que { display: flex; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0.25rem; font-weight: 650; font-size: 0.94rem; color: var(--lima-texto); }
+  .que :global(svg) { width: 1.35rem; height: 1.35rem; }
+  h3, h4 { font-size: var(--t-1); } a:hover :is(h3, h4) { color: var(--percebe); }
+  p:last-child { margin: 0.35rem 0 0; font-size: 0.98rem; line-height: 1.5; }
+</style>

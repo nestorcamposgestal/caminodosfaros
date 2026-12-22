@@ -1,0 +1,29 @@
+---
+import { sello } from '../ilustracion/faros.mjs';
+interface Props { id: string; nombre?: string; pie?: string; anillo?: boolean; destellos?: number[]; periodo?: number; class?: string }
+const { id, nombre = '', pie = '', anillo = true, destellos, periodo, class: c } = Astro.props;
+const svg = sello(id, { nombre, pie, anillo });
+// La linterna parpadea con el ritmo real de cada faro: grupos de destellos dentro de su periodo.
+let css = '';
+if (destellos?.length && periodo) {
+  const paso = Math.min(1.6, (periodo * 0.55) / destellos.reduce((a, b) => a + b, 0));
+  let t = 0.4;
+  const k: string[] = ['0%{opacity:.18}'];
+  destellos.forEach((n, g) => {
+    if (g) t += paso * 1.6;
+    for (let i = 0; i < n; i++, t += paso) {
+      const q = (x: number) => `${((x / periodo) * 100).toFixed(2)}%`;
+      k.push(`${q(t)}{opacity:.18}${q(t + 0.12)}{opacity:1}${q(t + 0.42)}{opacity:1}${q(t + 0.75)}{opacity:.18}`);
+    }
+  });
+  k.push('100%{opacity:.18}');
+  css = `@keyframes luz-${id}{${k.join('')}}.luz-${id} .luz,.luz-${id} .rayos{animation:luz-${id} ${periodo}s linear infinite}.luz-${id} .rayos{animation-name:rayo-${id}}@keyframes rayo-${id}{${k.join('').replaceAll('opacity:.18', 'opacity:.45')}}`;
+}
+---
+<div class:list={['sello-caja', css && `luz-${id}`, c]} role={nombre ? 'img' : undefined} aria-label={nombre ? `Sello de ${nombre}` : undefined} aria-hidden={nombre ? undefined : 'true'} set:html={svg} />
+{css && <style is:inline set:html={css} />}
+<style is:global>
+  .sello-caja svg { display: block; width: 100%; height: auto; }
+  .sello-t { font: 400 29px var(--rotulo); fill: #fff; letter-spacing: 1.2px; }
+  .sello-p { font-size: 21px; }
+</style>

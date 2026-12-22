@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import { trasno } from '../ilustracion/trasno.mjs';
+import { ruta } from '../lib/web';
+---
+<Base titulo="Te has salido del sendero" descripcion="Esta página no existe."><section class="fondo-lima"><div class="caja s"><svg viewBox="0 -4 206 300" aria-hidden="true" set:html={trasno()} /><div><h1>Te has salido del sendero</h1><p class="entradilla">Por aquí no hay flechas verdes. Vuelve a la última que viste y sigue desde ahí.</p><p><a class="boton" href={ruta('/')}>Volver a la portada</a></p></div></div></section></Base>
+<style>.s { display: grid; grid-template-columns: 16rem 1fr; gap: 3rem; align-items: center; padding-block: var(--aire); } svg { width: 100%; } .entradilla { margin: 1.2rem 0 1.6rem; } @media (max-width: 48rem) { .s { grid-template-columns: 1fr; } svg { max-width: 11rem; } }</style>

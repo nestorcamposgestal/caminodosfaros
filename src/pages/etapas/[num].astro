@@ -1,0 +1,93 @@
+---
+import { getCollection, render, getEntries } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Foto from '../../components/Foto.astro';
+import Icono from '../../components/Icono.astro';
+import Sello from '../../components/Sello.astro';
+import Tarjeta from '../../components/Tarjeta.astro';
+import KmAKm from '../../components/KmAKm.astro';
+import Mapa3D from '../../components/Mapa3D.astro';
+import { perfiles, area } from '../../lib/perfiles';
+import { ruta, num, horas, DIFICULTAD } from '../../lib/web';
+export async function getStaticPaths() {
+  const e = (await getCollection('etapas')).sort((a, b) => a.data.num - b.data.num);
+  return e.map((etapa, i) => ({ params: { num: String(etapa.data.num) }, props: { etapa, antes: e[i - 1]?.data, luego: e[i + 1]?.data } }));
+}
+const { etapa, antes, luego } = Astro.props;
+const d = etapa.data, p = perfiles[d.num];
+const { Content } = await render(etapa);
+const faros = (await getEntries(d.faros)).filter(Boolean);
+const lugares = (await getCollection('lugares')).filter((l) => l.data.etapa === d.num && l.data.tipo !== 'faro').sort((a, b) => Number(b.data.destacado) - Number(a.data.destacado));
+const historias = (await getCollection('historias')).filter((h) => h.data.etapa === d.num);
+const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', luz: 'Luz', ambiental: 'Espacio protegido', agua: 'Agua y comida' };
+---
+<Base titulo={`Etapa ${d.num}: ${d.inicio}–${d.fin}`} descripcion={d.resumen}>
+  <header class="hero">
+    <Foto id={d.foto} tipo="mirador" sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito />
+    <svg class="perfil" viewBox="0 0 1600 170" preserveAspectRatio="none" aria-hidden="true"><path d={area(p, 1600, 170, Math.max(150, p.max * 1.08), 14)} fill="var(--lima)" /></svg>
+  </header>
+  <section class="fondo-lima titulo">
+    <div class="caja">
+      <span class="n" aria-hidden="true">{d.num}</span>
+      <div>
+        <h1><span class="oculto">Etapa {d.num}: </span>{d.inicio} <i aria-label="a">→</i> {d.fin}</h1>
+        <p class="entradilla">{d.lema}</p>
+      </div>
+      <dl>
+        <div><dt>Distancia</dt><dd>{num(d.km)} km</dd></div>
+        <div><dt>A ritmo trasno</dt><dd>{horas(d.horasTotal)}</dd><dd class="menor">{horas(d.horasMarcha)} andando</dd></div>
+        <div><dt>Subida y bajada</dt><dd>+{p.sube} m</dd><dd class="menor">−{p.baja} m</dd></div>
+        <div><dt>Dificultad</dt><dd>{DIFICULTAD[d.dificultad]}</dd><dd class="menor">{d.dificultad} de 3</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="mapa" id="mapa"><Mapa3D etapa={d.num} /></section>
+
+  <div class="caja seccion cuerpo">
+    <div class="prosa"><p>{d.resumen}</p><Content /></div>
+    <aside>
+      {d.avisos.length > 0 && <div class="avisos fondo-toxo"><h2>Ojo con esto</h2><ul class="lista-limpia">{d.avisos.map((a) => <li><Icono tipo={a.tipo} /><p><b>{NOMBRE[a.tipo]}.</b> {a.texto}</p></li>)}</ul></div>}
+      {d.division && <p class="nota"><b>¿Demasiado para un día?</b> Pártela en {d.division}.</p>}
+      <p class="nota"><b>Llévala en el móvil.</b> <a href={`${ruta('/datos')}etapa-${d.num}.gpx`} download>Descargar el track GPX</a>. Traza de OpenStreetMap; compárala con las <a href={d.urlOficial} rel="noopener">notas oficiales de la etapa</a>.</p>
+      {faros.map((f) => <a class="faro" href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre} pie={`Etapa ${d.num}`} destellos={f.data.faro?.destellos} periodo={f.data.faro?.periodo} /></a>)}
+    </aside>
+  </div>
+
+  <section class="fondo-espuma"><div class="caja seccion"><h2>Kilómetro a kilómetro</h2><p class="entradilla sub">Flecha verde al empezar cada tramo, punto verde en cada paso. Como en el sendero.</p><KmAKm etapa={d} /></div></section>
+
+  {lugares.length > 0 && <section class="caja seccion"><h2>Lo que vas a ver</h2><div class="rejilla">{lugares.map((l) => <Tarjeta id={l.id} {...l.data} />)}</div></section>}
+
+  {historias.length > 0 && <section class="fondo-mar"><div class="caja seccion"><h2>Lo que pasó aquí</h2><ul class="hist lista-limpia">{historias.map((h) => <li><a href={ruta(`/historias/${h.id}`)}><h3>{h.data.titulo}</h3></a><p>{h.data.entradilla}</p></li>)}</ul></div></section>}
+
+  <nav class="caja saltos" aria-label="Otras etapas">
+    {antes ? <a href={ruta(`/etapas/${antes.num}`)}><small>Etapa {antes.num}</small>{antes.inicio} → {antes.fin}</a> : <a href={ruta('/etapas/')}><small>Volver</small>Las ocho etapas</a>}
+    {luego ? <a class="sig" href={ruta(`/etapas/${luego.num}`)}><small>Etapa {luego.num}</small>{luego.inicio} → {luego.fin}</a> : <a class="sig" href={ruta('/lugares/faro-fisterra/')}><small>Fin de la tierra</small>Faro de Fisterra</a>}
+  </nav>
+</Base>
+<style>
+  .hero { position: relative; height: clamp(20rem, 46vw, 38rem); }
+  .perfil { position: absolute; inset: auto 0 -1px; width: 100%; height: clamp(5rem, 12vw, 11rem); }
+  .hero :global(figcaption) { top: 0; bottom: auto; }
+  .titulo { padding-block: 0.6rem 2rem; }
+  .titulo .caja { display: grid; grid-template-columns: auto 1fr; gap: 0.5rem 2rem; align-items: start; }
+  .n { font: 400 clamp(6rem, 15vw, 13rem)/0.78 var(--rotulo); }
+  h1 { font-size: clamp(2.4rem, 1.6rem + 4vw, 5rem); } i { font-style: normal; font-family: var(--texto); font-size: 0.8em; }
+  .titulo .entradilla { margin: 0.7rem 0 0; }
+  dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 1rem 2rem; margin: 1.2rem 0 0; padding-top: 1.1rem; border-top: 0.3rem solid var(--tinta); }
+  dt { font-weight: 650; font-size: 0.95rem; } dd { margin: 0; font: 400 var(--t-2)/1.1 var(--rotulo); } .menor { font: 500 0.98rem/1.4 var(--texto); }
+  .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: clamp(2rem, 6vw, 5.5rem); align-items: start; }
+  .avisos { padding: 1.5rem 1.5rem 1.7rem; clip-path: var(--talla); } .avisos h2 { font-size: var(--t-2); margin-bottom: 0.9rem; }
+  .avisos li { display: grid; grid-template-columns: 1.9rem 1fr; gap: 0.7rem; } .avisos li + li { margin-top: 0.9rem; }
+  .avisos p { margin: 0; font-size: 1rem; line-height: 1.45; } .avisos :global(svg) { width: 1.9rem; height: 1.9rem; color: var(--percebe); }
+  .nota { margin: 1.3rem 0 0; padding-left: 1rem; border-left: 0.4rem solid var(--lima); line-height: 1.5; }
+  .faro { display: block; width: 15rem; margin: 2rem auto 0; }
+  .sub { margin: 0.8rem 0 2.4rem; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 2rem; }
+  .hist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem 3rem; margin-top: 1.8rem; } .hist h3 { font-size: var(--t-1); margin-bottom: 0.5rem; } .hist p { margin: 0; }
+  .saltos { display: flex; justify-content: space-between; gap: 1.5rem; padding-top: var(--aire); }
+  .saltos a { font: 400 var(--t-1)/1.15 var(--rotulo); text-decoration: none; color: var(--tinta); } .saltos a:hover { color: var(--percebe); } .sig { text-align: right; }
+  .saltos small { display: block; font: 650 0.95rem/1.4 var(--texto); color: var(--lima-texto); }
+  @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } aside { order: -1; } .faro { display: none; } }
+  @media (max-width: 44rem) { dl { grid-template-columns: 1fr 1fr; } .titulo .caja { column-gap: 1rem; } }
+</style>

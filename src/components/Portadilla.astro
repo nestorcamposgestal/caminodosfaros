@@ -1,0 +1,15 @@
+---
+// Cabecera de sección: plancha de color con el perfil de una etapa como canto inferior.
+import { perfiles, area } from '../lib/perfiles';
+interface Props { titulo: string; fondo?: 'lima' | 'toxo' | 'mar' | 'tinta'; perfil?: number }
+const { titulo, fondo = 'lima', perfil = 1 } = Astro.props;
+---
+<header class:list={['portadilla', `fondo-${fondo}`]}>
+  <div class="caja"><h1>{titulo}</h1><div class="entradilla"><slot /></div></div>
+  {perfiles[perfil] && <svg viewBox="0 0 1600 110" preserveAspectRatio="none" aria-hidden="true"><path d={area(perfiles[perfil], 1600, 110, Math.max(140, perfiles[perfil].max * 1.1), 6)} fill="var(--granito)" /></svg>}
+</header>
+<style>
+  .portadilla { padding-top: clamp(2.6rem, 6vw, 5rem); overflow: hidden; }
+  .entradilla { margin-top: 1.1rem; }
+  svg { display: block; width: 100%; height: clamp(4rem, 9vw, 8.5rem); margin-top: clamp(0.5rem, 2vw, 1.5rem); margin-bottom: -1px; }
+</style>

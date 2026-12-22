@@ -1,0 +1,25 @@
+---
+import { Image } from 'astro:assets';
+import { foto } from '../lib/fotos';
+import Icono from './Icono.astro';
+interface Props { id?: string; tipo?: string; sizes?: string; prioridad?: boolean; credito?: boolean; class?: string; decorativa?: boolean; anchos?: number[] }
+const { id, tipo = 'faro', sizes = '(min-width: 60rem) 33vw, 100vw', prioridad = false, credito = false, class: c, decorativa = false, anchos = [480, 800, 1200] } = Astro.props;
+const f = foto(id);
+const w = f ? [...new Set(anchos.map((a) => Math.min(a, f.src.width)))] : [];
+---
+<figure class:list={['foto', c, { vacia: !f }]}>
+  {f ? (
+    <Image src={f.src} alt={decorativa ? '' : f.alt} widths={w} sizes={sizes} quality={72} loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : 'auto'} style={`object-position:${f.foco ?? '50% 50%'}`} />
+  ) : (
+    <Icono tipo={tipo} />
+  )}
+  {f && credito && <figcaption><a href={f.origen} rel="noopener">© {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</figcaption>}
+</figure>
+<style>
+  .foto { margin: 0; position: relative; overflow: hidden; background: var(--mar); height: 100%; }
+  .foto :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .vacia { display: grid; place-items: center; color: var(--lima); background: var(--mar-hondo); min-height: 10rem; }
+  .vacia :global(svg) { width: 38%; height: auto; max-width: 9rem; }
+  figcaption { position: absolute; right: 0; bottom: 0; background: rgb(15 43 44 / 0.86); color: #fff; font-size: 0.8rem; line-height: 1.3; padding: 0.35em 0.8em 0.45em; }
+  figcaption a { color: inherit; }
+</style>

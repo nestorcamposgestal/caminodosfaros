@@ -1,0 +1,43 @@
+---
+import Marca from './Marca.astro';
+import { perfiles, area } from '../lib/perfiles';
+import { ruta } from '../lib/web';
+const orden = Object.keys(perfiles);
+const total = orden.reduce((a, k) => a + perfiles[k].km, 0);
+let x = 0;
+const cortes = orden.map((k) => { const w = (perfiles[k].km / total) * 1600, d = area(perfiles[k], w, 90, 330, 10), o = { d, x }; x += w; return o; });
+---
+<footer class="pie">
+  <svg class="costa" viewBox="0 0 1600 90" preserveAspectRatio="none" aria-hidden="true">{cortes.map((c) => <path d={c.d} transform={`translate(${c.x.toFixed(1)} 0)`} fill="var(--tinta)" stroke="var(--tinta)" />)}</svg>
+  <div class="fondo-tinta">
+    <div class="caja rejilla">
+      <div>
+        <p class="grande"><Marca luz="#ffc61a" /></p>
+        <p>Ruta costera a pie de Malpica a Fisterra. La abrieron unos amigos en 2012 y la han caminado miles de personas desde entonces.</p>
+      </div>
+      <nav aria-label="Pie">
+        <ul class="lista-limpia">
+          <li><a href={ruta('/preparar/')}>Preparar el camino</a></li>
+          <li><a href={ruta('/os-trasnos/')}>Historia del proyecto</a></li>
+          <li><a href={ruta('/marca/')}>Guía visual</a></li>
+          <li><a href={ruta('/creditos/')}>Créditos y licencias</a></li>
+          <li><a href="https://www.caminodosfaros.com/" rel="noopener">Web oficial de O Camiño dos Faros</a></li>
+        </ul>
+      </nav>
+      <div class="ojo">
+        <p><strong>Ruta no homologada.</strong> Nadie se hace cargo oficialmente de su limpieza, su señalización ni su seguridad. Mira la mar, el parte y las mareas antes de salir. Emergencias: <a href="tel:112">112</a>.</p>
+        <p>Propuesta de rediseño independiente. No es la web oficial ni habla en nombre de sus autores.</p>
+      </div>
+    </div>
+  </div>
+</footer>
+<style>
+  .pie { margin-top: var(--aire); }
+  .costa { display: block; width: 100%; height: clamp(3.5rem, 7vw, 6.5rem); margin-bottom: -1px; }
+  .rejilla { display: grid; gap: 2rem 3.5rem; padding-block: 2.5rem 3.5rem; grid-template-columns: 1.1fr 0.9fr 1.2fr; }
+  .grande { font-size: clamp(1.6rem, 2.4vw, 2.1rem); color: var(--lima); }
+  li + li { margin-top: 0.45rem; }
+  .ojo { border-left: 0.5rem solid var(--toxo); padding-left: 1.2rem; }
+  p:last-child { margin: 0; }
+  @media (max-width: 56rem) { .rejilla { grid-template-columns: 1fr; } }
+</style>
