@@ -13,11 +13,14 @@ Germania One solo en títulos y números grandes.
 | Qué | Dónde |
 | --- | --- |
 | Colores, letra, espacios, radios, botones y etiquetas | `src/styles/global.css` (`:root`) |
-| Trazo de gubia, mar, roca, torres | `src/ilustracion/gubia.mjs` |
-| Los ocho faros y sus sellos | `src/ilustracion/faros.mjs` |
+| Trazo de gubia, mar, rayos, olas | `src/ilustracion/gubia.mjs` |
+| Los ocho faros, sus sellos y la roca | `src/ilustracion/faros.mjs` |
 | El trasno | `src/ilustracion/trasno.mjs` |
 | Panorama de portada (apaisado y vertical) | `src/ilustracion/panorama.mjs` |
 | Emblema | `src/ilustracion/logo.mjs` |
 | Iconos | `src/components/Icono.astro` |
+
+**Faros:** cada uno sale de fotografías del edificio real. Antes de tocar uno, abre su foto y respeta lo que
+lo distingue (la lista está en `/marca/`). Las tintas minerales (`ocre`, `gris`…) son solo para los dibujos.
 
 La mascota oficial, Traski, no se usa ni se imita: pertenece a sus autores. El trasno de esta web es otro.

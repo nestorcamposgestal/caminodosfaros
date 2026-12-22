@@ -5,6 +5,8 @@ export const ruta = (r = '/') => {
   const limpio = `/${camino.replace(/^\/|\/$/g, '')}/`.replace('//', '/');
   return `${base}${limpio}${ancla ? `#${ancla}` : ''}`;
 };
+/** Fichero servido tal cual, con el prefijo del despliegue. */
+export const fichero = (r: string) => `${base}/${r.replace(/^\//, '')}`;
 export const num = (n: number, dec = 1) => n.toLocaleString('es-ES', { minimumFractionDigits: dec, maximumFractionDigits: dec });
 export const horas = (h: number) => {
   const m = Math.round((h % 1) * 60);
@@ -24,3 +26,5 @@ export const TIPOS: Record<string, { uno: string; varios: string; lema: string }
   aldea: { uno: 'Aldea', varios: 'Aldeas', lema: 'Hórreos, huertas y algún perro que avisa' },
   arqueologia: { uno: 'Arqueología', varios: 'Arqueología', lema: 'Otros pasaron antes, hace cinco mil años' },
 };
+/** Los ocho faros en orden de marcha, de Malpica a Fisterra. */
+export const ORDEN_FAROS = ['faro-sisargas', 'faro-punta-nariga', 'faro-roncudo', 'faro-laxe', 'faro-vilan', 'faro-muxia', 'faro-tourinan', 'faro-fisterra'];

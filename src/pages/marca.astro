@@ -7,7 +7,6 @@ import Icono from '../components/Icono.astro';
 import Foto from '../components/Foto.astro';
 import { emblema } from '../ilustracion/logo.mjs';
 import { trasno } from '../ilustracion/trasno.mjs';
-import { panorama } from '../ilustracion/panorama.mjs';
 const colores = [
   ['Lima trasno', '#B4CB32', 'tinta', 'El color de la casa. Planchas grandes: cabecera, títulos, rótulos.', 8],
   ['Tinta de noite', '#0F2B2C', 'espuma', 'Texto, roca y noche. Sustituye al negro puro.', 5],
@@ -26,6 +25,17 @@ const herencia = [
   ['Flechas y puntos verdes', 'Son la señal del sendero y ahora también la de la web: ordenan cada etapa kilómetro a kilómetro.'],
   ['«Un paisaje en cada paso»', 'Se queda tal cual. No hay lema mejor.'],
 ];
+const faros = [
+  ['faro-sisargas', 'Illas Sisargas', 'Casa larga de cubierta plana, torre octogonal de piedra en dos cuerpos y cúpula plateada, en lo alto de la isla.'],
+  ['faro-punta-nariga', 'Punta Nariga', 'La proa de granito, el bloque de cornisa volada, el fuste cilíndrico y el disco bajo la linterna.'],
+  ['faro-roncudo', 'O Roncudo', 'Cilindro blanco de zócalo pardo, la rampa hasta la puerta y las cruces blancas de los percebeiros.'],
+  ['faro-laxe', 'Faro de Laxe', 'Cilindro grueso y alicatado en plena ladera, cornisa ocre, placas solares y mástil. No tiene casa.'],
+  ['faro-vilan', 'Cabo Vilán', 'Peñón anaranjado, torre octogonal de granito, el túnel blanco de la escalera y el edificio de dos plantas.'],
+  ['faro-muxia', 'Faro de Muxía', 'Torre baja en dos cuerpos, cada uno con su cornisa y su barandilla, y óxido chorreando. Vilán, al fondo.'],
+  ['faro-tourinan', 'Cabo Touriñán', 'Torre blanca de doble balcón al lado de la casa vieja, que conserva su linterna en el tejado.'],
+  ['faro-fisterra', 'Cabo Fisterra', 'Torre octogonal de granito con cornisa encalada, la casa pegada y el muro de piedra con las juntas blancas.'],
+];
+import { fichero } from '../lib/web';
 ---
 <Base titulo="Guía visual" descripcion="La marca de O Camiño dos Faros: grabado popular, tinta plana y luz de faro. Emblema, color, letra, ilustración, fotografía y voz.">
   <Portadilla titulo="Guía visual" perfil={6}><p>Dibujo tallado, marco limpio. El carácter lo ponen la ilustración, el color y la letra; todo lo que los rodea es nítido, amplio y actual.</p></Portadilla>
@@ -64,13 +74,14 @@ const herencia = [
     <ul class="reglas"><li>Tres radios: ficha pequeña, ficha y panel. Lo que va dentro lleva un radio menor que lo que lo contiene.</li><li>Botones y etiquetas, en píldora y con la letra de texto en negrita.</li><li>Las bandas de color no tocan el borde de la ventana; la cabecera y la portada, sí.</li><li>Sin sombras, degradados ni cristal translúcido. La separación la da el color.</li></ul>
   </section>
 
-  <section class="fondo-mar banda"><div class="caja seccion"><h2>Los ocho sellos</h2><p class="entradilla sub">Cada faro con su silueta real. Funcionan como índice de etapas, como pegatina y como cuño de pasaporte.</p>
-    <div class="sellos">{[['faro-sisargas', 'Illas Sisargas'], ['faro-punta-nariga', 'Punta Nariga'], ['faro-roncudo', 'O Roncudo'], ['faro-laxe', 'Faro de Laxe'], ['faro-vilan', 'Cabo Vilán'], ['faro-muxia', 'Faro de Muxía'], ['faro-tourinan', 'Cabo Touriñán'], ['faro-fisterra', 'Cabo Fisterra']].map(([id, n]) => <Sello id={id} nombre={n} pie="Costa da Morte" />)}</div></div></section>
+  <section class="fondo-mar banda"><div class="caja seccion"><h2>Los ocho faros</h2><p class="entradilla sub">Cada uno se dibuja desde fotografías del edificio, no desde un faro genérico. Si se tapa el rótulo, tiene que reconocerse igual.</p>
+    <ul class="sellos lista-limpia">{faros.map(([id, n, t]) => <li><Sello id={id} nombre={n} pie="Costa da Morte" /><p>{t}</p></li>)}</ul>
+    <div class="minerales"><ul class="lista-limpia" aria-hidden="true"><li style="background:#E2B172"></li><li style="background:#B06A35"></li><li style="background:#C9CEC0"></li><li style="background:#B9BFAE"></li></ul><p><b>Tintas minerales.</b> Ocre y gris para granito, teja y óxido. Solo existen dentro de los dibujos; la interfaz no las usa.</p></div></div></section>
 
-  <section class="ilu"><div class="lam" set:html={panorama('ancho')} /></section>
+  <section class="ilu"><div class="lam"><img src={fichero('ilustracion/costa-ancha.svg')} width="1600" height="900" loading="lazy" alt="Lámina de portada: el trasno en el cantil y los ocho faros enfrente." /></div></section>
   <section class="caja seccion dos">
     <div class="fondo-lima m"><svg viewBox="0 -4 206 300" aria-hidden="true" set:html={trasno()} /></div>
-    <div><h2>Ilustración</h2><div class="prosa"><p>Tinta plana, sombra maciza a un lado y cortes de gubia que entran y salen finos. La luz viene siempre de una linterna: del faro o del farol.</p><p>El trasno aparece cuando la web habla de tú a tú: la portada, los consejos o una página que no existe. No ilustra naufragios ni avisos de peligro.</p></div>
+    <div><h2>Ilustración</h2><div class="prosa"><p>Tinta plana, contorno firme, sombra a la derecha y cortes de gubia que entran y salen finos. La luz viene siempre de una linterna: del faro o del farol.</p><p>El trasno aparece cuando la web habla de tú a tú: la portada, los consejos o una página que no existe. No ilustra naufragios ni avisos de peligro.</p></div>
       <h3>Iconos</h3><ul class="iconos lista-limpia">{iconos.map((i) => <li><Icono tipo={i} /></li>)}</ul></div>
   </section>
 
@@ -93,7 +104,7 @@ const herencia = [
   .f-ctrl { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; background: var(--espuma); border-radius: var(--panel); padding: 1.3rem 1.5rem; }
   .colores { display: flex; min-height: 21rem; margin-inline: clamp(0.5rem, 1.3vw, 1.4rem); border-radius: var(--r-l); overflow: hidden; } .colores div:last-child { box-shadow: inset 0 0 0 2px var(--piedra); } .colores div { flex-basis: 0; padding: 1.3rem 1rem 1.5rem; display: flex; flex-direction: column; min-width: 9.2rem; } .colores b { font: 400 1.45rem/1.1 var(--rotulo); } .colores code { font: 600 0.95rem var(--texto); } .colores p { margin: auto 0 0; font-size: 0.95rem; line-height: 1.35; } .nota { margin-top: 1rem; }
   .letras { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; } .letras h2 { grid-column: 1 / -1; } .g { font: 400 clamp(2.4rem, 5vw, 4.4rem)/0.98 var(--rotulo); } .a { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.35; }
-  .sellos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem; } .lam :global(svg) { width: 100%; height: clamp(18rem, 46vw, 42rem); display: block; }
+  .sellos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 2rem 1.6rem; } .sellos p { margin: 0.8rem 0 0; font-size: 1rem; line-height: 1.45; } .minerales { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 2.4rem; } .minerales ul { display: flex; border-radius: var(--r-s); overflow: hidden; } .minerales li { width: 3.4rem; height: 3.4rem; } .minerales p { margin: 0; max-width: 34rem; } .lam img { width: 100%; height: clamp(18rem, 46vw, 42rem); object-fit: cover; object-position: 50% 80%; }
   .dos { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; } .m { padding: 2rem 1rem 0; border-radius: var(--panel); overflow: hidden; } .m svg { display: block; width: min(80%, 19rem); margin-inline: auto; } .f { height: 24rem; border-radius: var(--panel); overflow: hidden; } h3 { margin: 1.8rem 0 0.8rem; font-size: var(--t-1); }
   .iconos { display: flex; flex-wrap: wrap; gap: 0.5rem; } .iconos li { background: var(--tinta); color: var(--lima); width: 3.4rem; height: 3.4rem; border-radius: var(--r-s); display: grid; place-items: center; } .iconos :global(svg) { width: 2.1rem; height: 2.1rem; }
   table { width: 100%; border-collapse: collapse; } th { text-align: left; font: 400 var(--t-1) var(--rotulo); } td, th { padding: 0.8rem 1.5rem 0.8rem 0; border-bottom: 3px solid var(--piedra); vertical-align: top; width: 50%; } td:last-child { text-decoration: line-through; text-decoration-color: var(--percebe); }
