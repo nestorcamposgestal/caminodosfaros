@@ -69,6 +69,7 @@ button { font: inherit; color: inherit; }
 /* Banda de color separada de los bordes de la ventana. */
 .banda { margin-inline: clamp(0.5rem, 1.3vw, 1.4rem); border-radius: var(--r-l); }
 .lista-limpia { list-style: none; margin: 0; padding: 0; }
+.caja.lista-limpia { margin-inline: auto; }
 
 .boton { display: inline-flex; align-items: center; justify-content: center; gap: 0.7em; min-height: 3.2rem; padding: 0.55em 1.4em; background: var(--tinta); color: var(--espuma); font: 700 1.05rem/1.15 var(--texto); text-decoration: none; border: 0; border-radius: 999px; cursor: pointer; transition: background-color 0.18s, color 0.18s; }
 a.boton::after { content: ''; flex: none; width: 1.05em; height: 1.05em; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 12h15M13 5.500l6.500 6.500-6.500 6.500'/%3E%3C/svg%3E") center / contain no-repeat; transition: translate 0.2s; }
