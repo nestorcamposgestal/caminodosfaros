@@ -62,7 +62,7 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
     <div class="caja seccion">
       <div class="cabeza"><h2>Cada faro habla a su ritmo</h2><p class="entradilla">De noche, un barco sabe qué faro mira contando destellos. Aquí las linternas parpadean con la cadencia real de cada uno.</p></div>
       <ul class="sellos lista-limpia">
-        {faros.map((f) => <li><a href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre.replace(/^Faro d[aeo]s? (Cabo|Punta|Illas)/, '$1')} pie={`Etapa ${f.data.etapa}`} destellos={f.data.faro?.destellos} periodo={f.data.faro?.periodo} /></a></li>)}
+        {faros.map((f) => <li><a href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre.replace(/^Faro d[aeo]s? (Cabo|Punta|Illas)/, '$1')} pie={`Etapa ${f.data.etapa}`} /></a></li>)}
       </ul>
     </div>
   </section>

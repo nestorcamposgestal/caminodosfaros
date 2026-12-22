@@ -48,13 +48,13 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
     <div class="prosa"><p>{d.resumen}</p><Content /></div>
     <aside>
       {d.avisos.length > 0 && <div class="avisos fondo-toxo"><h2>Ojo con esto</h2><ul class="lista-limpia">{d.avisos.map((a) => <li><Icono tipo={a.tipo} /><p><b>{NOMBRE[a.tipo]}.</b> {a.texto}</p></li>)}</ul></div>}
-      {d.division && <p class="nota"><b>¿Demasiado para un día?</b> Pártela en {d.division}.</p>}
+      {d.division && <p class="nota"><b>¿Demasiado para un día?</b> Pártela en {d.division.replace(/\.$/, '')}.</p>}
       <p class="nota"><b>Llévala en el móvil.</b> <a href={`${ruta('/datos')}etapa-${d.num}.gpx`} download>Descargar el track GPX</a>. Traza de OpenStreetMap; compárala con las <a href={d.urlOficial} rel="noopener">notas oficiales de la etapa</a>.</p>
-      {faros.map((f) => <a class="faro" href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre} pie={`Etapa ${d.num}`} destellos={f.data.faro?.destellos} periodo={f.data.faro?.periodo} /></a>)}
+      {faros.map((f) => <a class="faro" href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre} pie={`Etapa ${d.num}`} /></a>)}
     </aside>
   </div>
 
-  <section class="fondo-espuma"><div class="caja seccion"><h2>Kilómetro a kilómetro</h2><p class="entradilla sub">Flecha verde al empezar cada tramo, punto verde en cada paso. Como en el sendero.</p><KmAKm etapa={d} /></div></section>
+  <section class="fondo-espuma"><div class="caja seccion"><h2>Kilómetro a kilómetro</h2><p class="entradilla sub">Flecha verde al empezar cada tramo, punto verde en cada paso, gota azul donde hay fuente. Como en el sendero.</p><KmAKm etapa={d} /></div></section>
 
   {lugares.length > 0 && <section class="caja seccion"><h2>Lo que vas a ver</h2><div class="rejilla">{lugares.map((l) => <Tarjeta id={l.id} {...l.data} />)}</div></section>}
 

@@ -1,0 +1,10 @@
+{
+  "faro-sisargas": { "ms": [200, 2800, 200, 2800, 200, 8800], "frase": "Tres destellos blancos cada 15 segundos." },
+  "faro-punta-nariga": { "ms": [100, 2400, 100, 2400, 100, 7400, 100, 7400], "frase": "Tres destellos seguidos, una pausa y otro más, cada 20 segundos.", "aviso": "En diciembre de 2026 el Libro de Faros lo daba como apagado temporalmente." },
+  "faro-roncudo": { "ms": [1000, 5000], "frase": "Un destello blanco de un segundo cada 6." },
+  "faro-laxe": { "ms": [100, 2400, 100, 2400, 100, 2400, 100, 2400, 100, 9900], "frase": "Cinco destellos blancos cada 20 segundos." },
+  "faro-vilan": { "ms": [500, 3500, 500, 10500], "frase": "Dos destellos blancos cada 15 segundos." },
+  "faro-muxia": { "ms": [3000, 1000], "frase": "Al revés que los demás: luce fija y se apaga un segundo de cada cuatro." },
+  "faro-tourinan": { "ms": [200, 2200, 200, 6100, 200, 6100], "frase": "Dos destellos, una pausa y otro más, cada 15 segundos." },
+  "faro-fisterra": { "ms": [300, 4700], "frase": "Un destello blanco cada 5 segundos." }
+}

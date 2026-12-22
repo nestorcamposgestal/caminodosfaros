@@ -1,24 +1,24 @@
 ---
 import { sello } from '../ilustracion/faros.mjs';
-interface Props { id: string; nombre?: string; pie?: string; anillo?: boolean; destellos?: number[]; periodo?: number; class?: string }
-const { id, nombre = '', pie = '', anillo = true, destellos, periodo, class: c } = Astro.props;
+import luces from '../data/luces.json';
+interface Props { id: string; nombre?: string; pie?: string; anillo?: boolean; class?: string }
+const { id, nombre = '', pie = '', anillo = true, class: c } = Astro.props;
 const svg = sello(id, { nombre, pie, anillo });
-// La linterna parpadea con el ritmo real de cada faro: grupos de destellos dentro de su periodo.
-let css = '';
-if (destellos?.length && periodo) {
-  const paso = Math.min(1.6, (periodo * 0.55) / destellos.reduce((a, b) => a + b, 0));
-  let t = 0.4;
-  const k: string[] = ['0%{opacity:.18}'];
-  destellos.forEach((n, g) => {
-    if (g) t += paso * 1.6;
-    for (let i = 0; i < n; i++, t += paso) {
-      const q = (x: number) => `${((x / periodo) * 100).toFixed(2)}%`;
-      k.push(`${q(t)}{opacity:.18}${q(t + 0.12)}{opacity:1}${q(t + 0.42)}{opacity:1}${q(t + 0.75)}{opacity:.18}`);
-    }
+// Cadencia real de cada luz (Libro de Faros del IHM): luz, oscuridad, luz… en milisegundos.
+const ms = (luces as Record<string, { ms: number[] }>)[id]?.ms;
+const cuadros = (min: number) => {
+  const total = ms.reduce((a, b) => a + b, 0), k: string[] = [];
+  let t = 0;
+  const p = (x: number, o: number) => k.push(`${((Math.min(x, total) / total) * 100).toFixed(2)}%{opacity:${o}}`);
+  ms.forEach((d, i) => {
+    if (i % 2 === 0) { p(t, 1); p(t + d, 1); }
+    else { p(t + Math.min(380, d * 0.45), min); p(t + d - Math.min(90, d * 0.1), min); } // halo corto al apagarse
+    t += d;
   });
-  k.push('100%{opacity:.18}');
-  css = `@keyframes luz-${id}{${k.join('')}}.luz-${id} .luz,.luz-${id} .rayos{animation:luz-${id} ${periodo}s linear infinite}.luz-${id} .rayos{animation-name:rayo-${id}}@keyframes rayo-${id}{${k.join('').replaceAll('opacity:.18', 'opacity:.45')}}`;
-}
+  p(total, 1);
+  return k.join('');
+};
+const css = ms && `@keyframes luz-${id}{${cuadros(0.12)}}@keyframes rayo-${id}{${cuadros(0.4)}}.luz-${id} .luz{animation:luz-${id} ${ms.reduce((a, b) => a + b, 0)}ms linear infinite}.luz-${id} .rayos{animation:rayo-${id} ${ms.reduce((a, b) => a + b, 0)}ms linear infinite}`;
 ---
 <div class:list={['sello-caja', css && `luz-${id}`, c]} role={nombre ? 'img' : undefined} aria-label={nombre ? `Sello de ${nombre}` : undefined} aria-hidden={nombre ? undefined : 'true'} set:html={svg} />
 {css && <style is:inline set:html={css} />}

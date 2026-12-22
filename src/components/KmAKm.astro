@@ -16,12 +16,12 @@ const tramos = etapa.tramos.map((t, i) => {
   {tramos.map((t) => (
     <li class="tramo">
       <svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 14L21 13L20 4L37 21L21 37L21 28L4 27Z" fill="var(--lima)" /></svg>
-      <h3>{t.desde} <i aria-label="a">→</i> {t.hasta}</h3>
+      <div class="txt"><h3>{t.desde} <i aria-label="a">→</i> {t.hasta}</h3>
       <p class="datos"><span>{num(t.km)} km</span><span class={`d${t.dificultad}`}>{DIFICULTAD[t.dificultad]}</span>{t.peligro > 0 && <span class={`p${t.peligro}`}>{PELIGRO[t.peligro]}</span>}</p>
-      <p>{t.texto}</p>
+      <p>{t.texto}</p></div>
       <ol class="puntos lista-limpia">
         {t.puntos.map((p) => (
-          <li data-km={p.km}><span class="dist">{num(p.km)}</span><Icono tipo={p.tipo} />{p.lugar ? <a href={ruta(`/lugares/${p.lugar.id}`)}>{p.nombre}</a> : <span>{p.nombre}</span>}{p.agua && <span class="agua"><Icono tipo="agua" />Fuente</span>}</li>
+          <li data-km={p.km}><span class="dist">{num(p.km)}</span><Icono tipo={p.agua ? 'agua' : p.tipo} class={p.agua ? 'gota' : undefined} />{p.lugar ? <a href={ruta(`/lugares/${p.lugar.id}`)}>{p.nombre}</a> : <span>{p.nombre}</span>}{p.agua && <span class="oculto">, hay agua</span>}</li>
         ))}
       </ol>
     </li>
@@ -41,5 +41,13 @@ const tramos = etapa.tramos.map((t, i) => {
   .puntos li::before { content: ''; position: absolute; left: -2.72rem; width: 0.95rem; height: 0.95rem; border-radius: 50%; background: var(--lima); border: 0.18rem solid var(--tinta); }
   .puntos :global(svg) { width: 1.4rem; height: 1.4rem; flex: none; color: var(--mar-hondo); }
   .dist { width: 2.9rem; font-variant-numeric: tabular-nums; text-align: right; font-weight: 650; flex: none; }
-  .agua { display: inline-flex; align-items: center; gap: 0.25rem; background: var(--mar-palido); padding: 0.05em 0.6em 0.1em 0.35em; font-size: 0.9rem; font-weight: 650; }
+  .puntos :global(.gota) { color: var(--espuma); background: var(--mar); padding: 0.16rem; }
+  @media (min-width: 62rem) {
+    .tramo { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 7.5rem; padding-left: 0; }
+    .tramo::before { left: 28.12rem; }
+    .flecha { left: 27rem; }
+    .puntos { columns: 2; column-gap: 2rem; padding-top: 0.2rem; }
+    .puntos li { break-inside: avoid; }
+    .puntos li::before { left: 0; position: static; flex: none; order: -1; }
+  }
 </style>

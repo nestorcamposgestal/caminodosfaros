@@ -10,7 +10,7 @@ const faros = (await getCollection('lugares')).filter((l) => l.data.tipo === 'fa
   <Portadilla titulo="Ocho faros" fondo="mar" perfil={8}><p>El camino se llama así por algo. Antes del GPS, estas luces eran la diferencia entre llegar a puerto y no llegar, y cada una se distingue por cómo parpadea.</p></Portadilla>
   <ol class="caja lista-limpia lista">
     {faros.map(({ id, data: d }) => <li><a href={ruta(`/lugares/${id}`)}>
-      <Sello id={id} nombre={d.nombre} pie={`Etapa ${d.etapa}`} destellos={d.faro?.destellos} periodo={d.faro?.periodo} />
+      <Sello id={id} nombre={d.nombre} pie={`Etapa ${d.etapa}`} />
       <h2>{d.nombre}</h2><p>{d.resumen}</p>
       {d.faro && <p class="d"><b>{d.faro.anio}</b>{d.faro.alcanceMillas && <b>{num(d.faro.alcanceMillas, 0)} millas</b>}{d.faro.caracteristica && <b>{d.faro.caracteristica}</b>}</p>}
     </a></li>)}
