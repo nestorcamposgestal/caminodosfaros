@@ -19,7 +19,8 @@ const { Content } = await render(etapa);
 const faros = (await getEntries(d.faros)).filter(Boolean);
 const lugares = (await getCollection('lugares')).filter((l) => l.data.etapa === d.num && l.data.tipo !== 'faro').sort((a, b) => Number(b.data.destacado) - Number(a.data.destacado));
 const historias = (await getCollection('historias')).filter((h) => h.data.etapa === d.num);
-const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', luz: 'Luz', ambiental: 'Espacio protegido', agua: 'Agua y comida' };
+const desvios = d.avisos.some((a) => a.tipo === 'ambiental' && /Xunta/.test(a.texto));
+const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', luz: 'Luz', ambiental: 'Espacio protegido', agua: 'Agua y comida', carretera: 'Carretera' };
 ---
 <Base titulo={`Etapa ${d.num}: ${d.inicio}–${d.fin}`} descripcion={d.resumen}>
   <header class="hero">
@@ -39,6 +40,7 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
         <div><dt>Subida y bajada</dt><dd>+{p.sube} m</dd><dd class="menor">−{p.baja} m</dd></div>
         <div><dt>Dificultad</dt><dd>{DIFICULTAD[d.dificultad]}</dd><dd class="menor">{d.dificultad} de 3</dd></div>
       </dl>
+      <p class="estado"><Icono tipo="ambiental" /><span><b>Ruta no homologada.</b> Nadie responde oficialmente del sendero{desvios && ', y en esta etapa la Xunta ha pedido desvíos por zonas protegidas'}. <a href={ruta('/preparar/#seguridad-y-estado')}>Cómo está hoy</a></span></p>
     </div>
   </section>
 
@@ -76,6 +78,7 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
   .titulo .entradilla { margin: 0.7rem 0 0; }
   dl { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.6rem; margin: 1.4rem 0 0; } dl > div { background: color-mix(in srgb, var(--espuma) 42%, var(--lima)); border-radius: var(--ficha); padding: 0.9rem 1.15rem 1rem; } dl > div:first-child { background: var(--tinta); color: var(--espuma); }
   dt { font-weight: 650; font-size: 0.95rem; } dd { margin: 0; font: 400 var(--t-2)/1.1 var(--rotulo); } .menor { font: 500 0.98rem/1.4 var(--texto); }
+  .estado { grid-column: 1 / -1; display: flex; gap: 0.7rem; align-items: center; margin: 0.4rem 0 0; font-size: 1rem; line-height: 1.4; } .estado :global(svg) { flex: none; width: 1.6rem; height: 1.6rem; } .estado a { color: var(--tinta); font-weight: 700; }
   .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 23rem; gap: clamp(2rem, 6vw, 5.5rem); align-items: start; }
   .avisos { padding: 1.5rem 1.5rem 1.7rem; border-radius: var(--panel); overflow: hidden; } .avisos h2 { font-size: var(--t-2); margin-bottom: 0.9rem; }
   .avisos li { display: grid; grid-template-columns: 1.9rem 1fr; gap: 0.7rem; } .avisos li + li { margin-top: 0.9rem; }

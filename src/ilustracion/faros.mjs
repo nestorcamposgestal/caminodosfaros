@@ -370,3 +370,13 @@ export function islote(id, { x, y, k, talla = 0.6, agua = C.mar }) {
   for (let a = x0 - 22; a < x1 + 8; ) { const w = R(24, 54), h = R(9, 17); e += `M${n(a)} ${ya + 5}q${n(w / 2)} ${n(-h)} ${n(w)} 0q${n(-w / 2)} ${n(-h * 0.2)} ${n(-w)} 0Z`; s += corte(a - 6, ya + 15, a + w * 0.8, ya + 15, 3.4); a += w * 0.86; }
   return `<g class="faro" data-faro="${id}" transform="translate(${x} ${y}) scale(${k}) translate(${-F.centro} -300)"><clipPath id="${c}"><path d="M-200 -200H700V${ya}H-200Z"/></clipPath><g clip-path="url(#${c})">${suelo}${obra}</g>${p(e + s, C.espuma)}</g>`;
 }
+
+/** Escena apaisada de un faro (800 × 450), para cuando no hay foto libre. */
+export function escena(id) {
+  const F = FAROS[id];
+  seed(semilla(id));
+  const { roca: suelo, obra, foco } = conDetalle(0.8, () => F.pinta());
+  const k = F.escala * 1.24, y0 = 338 + F.sube * 1.3, agua = F.cielo === C.mar ? C.marO : C.mar;
+  const foc = [400 + (foco[0] - F.centro) * k, y0 + (foco[1] - 300) * k];
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" preserveAspectRatio="xMidYMid slice"><path d="M0 0H800V450H0Z" fill="${F.cielo}"/>${rayos(foc[0], foc[1], 40, 620, 52, F.rayo)}${mar(-40, 840, 300, 450, agua, C.espuma, 12)}<g transform="translate(400 ${n(y0)}) scale(${n(k * 100) / 100}) translate(${-F.centro} -300)">${suelo}${obra}</g><g transform="translate(0 58)">${orilla(-40, 840, 340, agua)}</g></svg>`;
+}

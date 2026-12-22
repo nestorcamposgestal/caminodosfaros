@@ -25,7 +25,7 @@ const etapas = defineCollection({
     faros: z.array(reference('lugares')).default([]),
     /** Dónde partirla en dos si se quiere hacer más ligera. */
     division: z.string().optional(),
-    avisos: z.array(z.object({ tipo: z.enum(['marea', 'acantilado', 'rio', 'luz', 'ambiental', 'agua']), texto: z.string() })).default([]),
+    avisos: z.array(z.object({ tipo: z.enum(['marea', 'acantilado', 'rio', 'luz', 'ambiental', 'agua', 'carretera']), texto: z.string() })).default([]),
     tramos: z.array(z.object({
       id: z.string(),
       desde: z.string(),

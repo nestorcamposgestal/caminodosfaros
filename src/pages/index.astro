@@ -33,7 +33,9 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
       <h2>El camino entero, de este a oeste</h2>
       <p class="entradilla">Dicen que es una ruta por la orilla. Y lo es, pero la orilla aquí sube y baja sin preguntar: unos cinco mil metros de subida en total. Va de menos a más, así que lo suyo es empezar por la primera y dejar que las piernas aprendan.</p>
     </div>
-    <div class="caja"><PerfilRuta /></div>
+    <div class="caja"><PerfilRuta />
+      <p class="estado"><Icono tipo="ambiental" /><span><b>Antes de elegir etapa:</b> la ruta no está homologada, nadie responde oficialmente de ella y hay desvíos pedidos por la Xunta en varias playas. <a href={ruta('/preparar/#seguridad-y-estado')}>Mira cómo está hoy</a></span></p>
+    </div>
   </section>
 
   {portada[0] && (
@@ -113,6 +115,7 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
   .camino { position: relative; z-index: 1; padding-block: calc(var(--aire) * 0.7) calc(var(--aire) * 0.8); margin-top: -3px; }
   .camino .entradilla { margin: 1.1rem 0 0; }
   .camino .caja + .caja { margin-top: 2.2rem; }
+  .estado { display: flex; gap: 0.8rem; align-items: center; margin: 1.6rem 0 0; padding: 0.9rem 1.2rem 1rem; background: color-mix(in srgb, var(--mar) 38%, var(--tinta)); border-radius: var(--ficha); line-height: 1.45; } .estado :global(svg) { flex: none; width: 1.8rem; height: 1.8rem; color: var(--toxo); }
   .vuelo { position: relative; }
   .vuelo > :global(.foto) { height: clamp(26rem, 50vw, 44rem); }
   .vuelo .caja { position: absolute; inset: 0; display: flex; align-items: center; pointer-events: none; }

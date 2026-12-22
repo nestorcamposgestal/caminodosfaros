@@ -2,14 +2,19 @@
 import { Image } from 'astro:assets';
 import { foto } from '../lib/fotos';
 import Icono from './Icono.astro';
+import { FAROS } from '../ilustracion/faros.mjs';
+import { fichero } from '../lib/web';
 interface Props { id?: string; tipo?: string; sizes?: string; prioridad?: boolean; credito?: boolean; class?: string; decorativa?: boolean; anchos?: number[] }
 const { id, tipo = 'faro', sizes = '(min-width: 60rem) 33vw, 100vw', prioridad = false, credito = false, class: c, decorativa = false, anchos = [480, 800, 1200] } = Astro.props;
 const f = foto(id);
+const dibujo = !f && id && id in FAROS;
 const w = f ? [...new Set(anchos.map((a) => Math.min(a, f.src.width)))] : [];
 ---
-<figure class:list={['foto', c, { vacia: !f }]}>
+<figure class:list={['foto', c, { vacia: !f && !dibujo }]}>
   {f ? (
     <Image src={f.src} alt={decorativa ? '' : f.alt} widths={w} sizes={sizes} quality={72} loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : 'auto'} style={`object-position:${f.foco ?? '50% 50%'}`} />
+  ) : dibujo ? (
+    <img src={fichero(`ilustracion/${id}-escena.svg`)} width="800" height="450" alt={decorativa ? '' : 'Ilustración del faro'} loading={prioridad ? 'eager' : 'lazy'} />
   ) : (
     <Icono tipo={tipo} />
   )}

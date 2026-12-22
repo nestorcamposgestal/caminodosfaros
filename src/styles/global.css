@@ -100,6 +100,7 @@ a.boton:hover::after { translate: 0.25em 0; }
 .prosa li::marker { color: var(--lima-texto); font-weight: 700; }
 .prosa li + li { margin-top: 0.4em; }
 .prosa table { border-collapse: collapse; width: 100%; font-size: 0.96em; }
+@media (max-width: 40rem) { .prosa table { display: block; overflow-x: auto; font-size: 0.93em; } .prosa th, .prosa td { min-width: 6.5rem; } }
 .prosa th, .prosa td { text-align: left; vertical-align: top; padding: 0.55em 0.8em 0.55em 0; border-bottom: 2px solid var(--piedra); }
 
 @view-transition { navigation: auto; }
