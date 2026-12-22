@@ -17,8 +17,8 @@ const grupos = Object.keys(TIPOS).filter((t) => t !== 'faro').map((t) => ({ t, d
 </Base>
 <style>
   .indice { padding: 1rem 0 0; } .indice ul { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-  .indice a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.9rem; padding: 0.3rem 0.95rem 0.35rem 0.7rem; background: var(--espuma); color: var(--tinta); text-decoration: none; font-weight: 650; }
+  .indice a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.9rem; padding: 0.3rem 0.95rem 0.35rem 0.7rem; border-radius: 999px; background: var(--espuma); color: var(--tinta); text-decoration: none; font-weight: 650; }
   .indice a:hover { background: var(--lima); } .indice :global(svg) { width: 1.5rem; height: 1.5rem; color: var(--mar-hondo); }
   .grupo { padding-top: var(--aire); } .grupo .entradilla { margin: 0.6rem 0 0; }
-  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 1.8rem; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin-top: 1.8rem; }
 </style>

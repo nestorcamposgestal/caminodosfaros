@@ -22,14 +22,14 @@ const COL = ['var(--lima)', 'var(--toxo)'];
   })}
 </ol>
 <style>
-  .perfil { display: flex; align-items: stretch; }
+  .perfil { display: flex; align-items: stretch; gap: 0.35rem; }
   li { flex: var(--w) 1 0; min-width: 0; }
   a { display: flex; flex-direction: column; height: 100%; color: var(--espuma) !important; text-decoration: none; }
   .monte { display: block; height: clamp(8rem, 15vw, 14rem); }
   svg { width: 100%; height: 100%; display: block; }
   path { fill: var(--c); transition: fill 0.2s; }
   a:hover path, a:focus-visible path { fill: var(--espuma); }
-  .n { font: 400 clamp(2.4rem, 4vw, 3.8rem)/1 var(--rotulo); color: var(--tinta); background: var(--c); padding: 0 0.22em 0.12em; margin-top: -1px; transition: background-color 0.2s; }
+  .n { font: 400 clamp(2.4rem, 4vw, 3.8rem)/1 var(--rotulo); color: var(--tinta); background: var(--c); padding: 0 0.22em 0.12em; margin-top: -1px; border-radius: 0 0 var(--r-s) 0.2rem; transition: background-color 0.2s; }
   a:hover .n, a:focus-visible .n { background: var(--espuma); }
   .t { padding: 0.8rem 0.6rem 0 0.7rem; display: block; line-height: 1.3; }
   b { display: block; font: 400 1.22rem/1.12 var(--rotulo); }
@@ -37,8 +37,8 @@ const COL = ['var(--lima)', 'var(--toxo)'];
   small { display: block; margin-top: 0.4rem; font-size: 0.92rem; }
   @media (max-width: 62rem) {
     .perfil { display: grid; gap: 0.5rem; }
-    a { display: grid; grid-template-columns: 4.2rem 1fr; background: color-mix(in srgb, var(--espuma) 9%, transparent); position: relative; overflow: hidden; min-height: 6rem; }
-    .n { grid-row: 1; display: grid; place-items: center; margin: 0; }
+    a { display: grid; grid-template-columns: 4.2rem 1fr; background: color-mix(in srgb, var(--espuma) 9%, transparent); position: relative; overflow: hidden; min-height: 6rem; border-radius: var(--ficha); }
+    .n { grid-row: 1; display: grid; place-items: center; margin: 0; border-radius: 0; }
     .monte { position: absolute; inset: auto 0 0 4.2rem; height: 62%; opacity: 0.3; }
     .t { padding: 0.8rem 1rem 0.9rem; position: relative; align-self: center; }
   }

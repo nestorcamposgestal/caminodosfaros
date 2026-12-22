@@ -19,8 +19,8 @@ const piezas = await Promise.all((await getCollection('guia')).filter((g) => g.d
   </div>
 </Base>
 <style>
-  .guia { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-top: 2rem; align-items: start; } nav { position: sticky; top: 6.2rem; } nav a { display: block; padding: 0.5rem 0 0.5rem 0.9rem; border-left: 0.35rem solid var(--lima); color: var(--tinta); text-decoration: none; font-weight: 600; line-height: 1.3; } nav a:hover { border-color: var(--percebe); color: var(--percebe); }
-  section + section { margin-top: var(--aire); } .entradilla { margin: 0.8rem 0 1.4rem; } .marco { height: clamp(15rem, 32vw, 25rem); clip-path: var(--talla); margin-bottom: 1.8rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
-  .primera { background: var(--toxo-palido); padding: clamp(1.3rem, 4vw, 2.8rem); }
-  @media (max-width: 60rem) { .guia { grid-template-columns: minmax(0, 1fr); } nav { position: static; } nav ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr)); gap: 0.4rem; } }
+  .guia { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-top: 2rem; align-items: start; } nav { position: sticky; top: 6.2rem; } nav a { display: block; padding: 0.5rem 0.95rem 0.55rem; border-radius: var(--r-s); color: var(--tinta); text-decoration: none; font-weight: 600; line-height: 1.3; } nav a:hover { background: var(--lima); color: var(--tinta); }
+  section + section { margin-top: var(--aire); } .entradilla { margin: 0.8rem 0 1.4rem; } .marco { height: clamp(15rem, 32vw, 25rem); border-radius: var(--panel); overflow: hidden; margin-bottom: 1.8rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
+  .primera { border-radius: var(--panel); background: var(--toxo-palido); padding: clamp(1.3rem, 4vw, 2.8rem); }
+  @media (max-width: 60rem) { .guia { grid-template-columns: minmax(0, 1fr); } nav { position: static; } nav ol { display: flex; flex-wrap: wrap; gap: 0.4rem; } nav a { background: var(--espuma); border-radius: 999px; } }
 </style>

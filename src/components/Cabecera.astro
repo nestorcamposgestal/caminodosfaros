@@ -20,7 +20,7 @@ const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
     <nav aria-label="Principal" class="ancha">
       <ul class="lista-limpia">{menu.map(([t, r]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}>{t}</a></li>)}</ul>
     </nav>
-    <button type="button" class="abrir" aria-expanded="false" aria-controls="menu-movil"><span>Menú</span><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M2 5q10-3 20 0-10 2.500-20 0zM2 12q10-3 20 0-10 2.500-20 0zM2 19q10-3 20 0-10 2.500-20 0z" fill="currentColor" /></svg></button>
+    <button type="button" class="abrir" aria-expanded="false" aria-controls="menu-movil"><span>Menú</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" /></svg></button>
   </div>
   <nav id="menu-movil" aria-label="Menú" hidden>
     <ul class="lista-limpia caja">{menu.map(([t, r, d]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}><b>{t}</b><span>{d}</span></a></li>)}</ul>
@@ -28,19 +28,19 @@ const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
 </header>
 <style>
   .cabecera { position: sticky; top: 0; z-index: 50; background: var(--lima); }
-  .cabecera::after { content: ''; position: absolute; inset: calc(100% - 1px) 0 auto; height: 7px; background: var(--lima); clip-path: polygon(0 0, 100% 0, 100% 60%, 91% 20%, 78% 75%, 66% 30%, 52% 90%, 41% 35%, 27% 80%, 14% 25%, 0 70%); pointer-events: none; }
   .barra { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.4rem; }
   .inicio { display: flex; align-items: center; line-height: 1; color: var(--tinta); text-decoration: none; font-size: clamp(1.4rem, 1.1rem + 1.1vw, 2rem); }
   .ancha ul { display: flex; gap: 0.2rem; }
-  .ancha a { display: block; padding: 0.55em 0.62em; color: var(--tinta); font-weight: 650; font-size: 1rem; text-decoration: none; position: relative; white-space: nowrap; }
-  .ancha a::after { content: ''; position: absolute; inset: auto 0.5em 0.28em; height: 5px; background: var(--tinta); clip-path: polygon(0 50%, 50% 0, 100% 40%, 50% 100%); scale: 0 1; transform-origin: left; transition: scale 0.2s; }
-  .ancha a:hover::after, .ancha a[aria-current]::after { scale: 1; }
-  .abrir { display: none; align-items: center; gap: 0.5em; min-height: 3rem; background: none; border: 0; font: 400 1.25rem/1 var(--rotulo); cursor: pointer; padding: 0 0.2rem; }
-  #menu-movil { background: var(--tinta); max-height: calc(100dvh - 4.4rem); overflow: auto; }
-  #menu-movil a { display: grid; padding: 0.7rem 0; color: #fff; text-decoration: none; border-bottom: 2px solid rgb(180 203 50 / 0.35); line-height: 1.25; }
-  #menu-movil li:last-child a { border: 0; }
-  #menu-movil b { font: 400 1.6rem/1.15 var(--rotulo); color: var(--lima); }
-  #menu-movil a[aria-current] b { color: var(--toxo); }
+  .ancha ul { background: color-mix(in srgb, var(--espuma) 34%, var(--lima)); border-radius: 999px; padding: 0.28rem; }
+  .ancha a { display: block; padding: 0.42em 0.85em 0.48em; border-radius: 999px; color: var(--tinta); font-weight: 650; font-size: 0.98rem; line-height: 1.3; text-decoration: none; white-space: nowrap; transition: background-color 0.15s; }
+  .ancha a:hover { background: var(--espuma); }
+  .ancha a[aria-current] { background: var(--tinta); color: var(--espuma); }
+  .abrir { display: none; align-items: center; gap: 0.5em; min-height: 2.8rem; background: var(--tinta); color: var(--espuma); border: 0; border-radius: 999px; font: 700 1rem/1 var(--texto); cursor: pointer; padding: 0 1.1rem; }
+  #menu-movil { background: var(--lima); max-height: calc(100dvh - 4.4rem); overflow: auto; padding-bottom: 1.2rem; }
+  #menu-movil ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
+  #menu-movil a { display: grid; align-content: space-between; gap: 0.6rem; min-height: 6.6rem; padding: 0.8rem 0.95rem 0.9rem; border-radius: var(--ficha); background: var(--tinta); color: var(--espuma); text-decoration: none; line-height: 1.3; font-size: 0.93rem; }
+  #menu-movil b { font: 400 1.5rem/1.05 var(--rotulo); color: var(--lima); }
+  #menu-movil a[aria-current] { background: var(--mar-hondo); }
   @media (max-width: 68rem) { .ancha { display: none; } .abrir { display: inline-flex; } }
 </style>
 <script>

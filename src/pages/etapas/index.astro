@@ -27,10 +27,10 @@ const etapas = (await getCollection('etapas')).sort((a, b) => a.data.num - b.dat
   .lista { display: grid; gap: clamp(2rem, 4vw, 3.4rem); padding-top: 2rem; }
   a { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(1rem, 3vw, 2.6rem); color: inherit; text-decoration: none; align-items: center; }
   li:nth-child(even) .marco { order: 2; } li:nth-child(even) a { grid-template-columns: 1.2fr 0.8fr; }
-  .marco { position: relative; height: 18rem; clip-path: var(--talla); } .marco svg { position: absolute; inset: auto 0 -1px; width: 100%; height: 5.6rem; }
+  .marco { position: relative; height: 18rem; border-radius: var(--panel); overflow: hidden; } .marco svg { position: absolute; inset: auto 0 -1px; width: 100%; height: 5.6rem; }
   .txt { display: grid; grid-template-columns: auto 1fr; gap: 1.1rem; } .n { font: 400 clamp(4rem, 9vw, 7.5rem)/0.8 var(--rotulo); color: var(--mar); min-width: 0.6em; }
   a:hover h2, a:hover .n { color: var(--percebe); } h2 { font-size: var(--t-2); } i { font-style: normal; font-family: var(--texto); font-size: 0.8em; }
-  .txt p { margin: 0.7rem 0 0; } .d { display: flex; flex-wrap: wrap; gap: 0.4rem; } .d b { background: var(--lima-palida); padding: 0.12em 0.7em 0.18em; font-weight: 650; } .d .x3 { background: var(--toxo); } .d .x2 { background: var(--toxo-palido); }
+  .txt p { margin: 0.7rem 0 0; } .d { display: flex; flex-wrap: wrap; gap: 0.4rem; } .d b { background: var(--lima-palida); border-radius: 999px; padding: 0.2em 0.85em 0.24em; font-weight: 650; } .d .x3 { background: var(--toxo); } .d .x2 { background: var(--toxo-palido); }
   .cierre { padding-top: 3rem; } .cierre a { display: inline; }
   @media (max-width: 52rem) { a, li:nth-child(even) a { grid-template-columns: 1fr; } li:nth-child(even) .marco { order: 0; } .marco { height: 14rem; } }
 </style>

@@ -39,7 +39,7 @@ Abreviaturas de fuente: **IHM** = Instituto Hidrográfico de la Marina, Libro de
 
 | Dato | Estado | Fuente |
 | --- | --- | --- |
-| Primera salida: 7 de diciembre de 2012, desde Malpica | Confirmado | [gl.wikipedia](https://gl.wikipedia.org/wiki/Camiño_dos_Faros), [elDiario.es](https://www.eldiario.es/viajes/ocho-etapas-frente-mar-camino-faros-ruta-recorre-costa-da-morte-acantilados-playas-salvajes_1_13252749.html) (solo el año) |
+| Primera salida: 7 de diciembre de 2012, desde Malpica | Año confirmado; el día, una fuente | [gl.wikipedia](https://gl.wikipedia.org/wiki/Camiño_dos_Faros), [elDiario.es](https://www.eldiario.es/viajes/ocho-etapas-frente-mar-camino-faros-ruta-recorre-costa-da-morte-acantilados-playas-salvajes_1_13252749.html) (solo el año) |
 | Cuántos eran: "cuatro amigos y dos perros" o "seis trasnos y dos perros" | **Sin confirmar** | Lo primero, [gl.wikipedia](https://gl.wikipedia.org/wiki/Camiño_dos_Faros); lo segundo, un folleto de la propia asociación (B) |
 | El primer recorrido completo terminó en enero de 2013 | Una fuente | [es.wikipedia](https://es.wikipedia.org/wiki/Camino_de_los_faros) |
 | La asociación nace el 21 de diciembre de 2013 | Una fuente (web oficial, B) | Cotejar con el informe de la web oficial |
@@ -232,9 +232,9 @@ Nariga, Laxe, Vilán, Touriñán y Fisterra: **confirmadas**.
 
 | Faro | Nº nacional / internacional | Coordenadas | Alcance en millas náuticas: IHM / AP / WP | Altura de torre (m) | Plano focal (m) AP e ibiblio | Elevación IHM (m) |
 | --- | --- | --- | --- | --- | --- | --- |
-| Illas Sisargas | 03730 / D1728 | 43.35990, -8.84456 | 23 / 23 / 22 | **Sin confirmar**: 16 IHM, 11 AP, 10 WP | 110 | 99 |
+| Illas Sisargas | 03730 / D1728 | 43.35990, -8.84456 | 23 / 23 / 22 | 11 AP (**sin confirmar**: 16 IHM, 10 WP) | 110 | 99 |
 | Punta Nariga | 03735 / D1729 | 43.32068, -8.91006 | 22 / 22 / 22 | 39 (gl.WP: 38) | 55 | 55 |
-| Punta Roncudo | 03750 / D1730 | 43.27493, -8.99051 | 10 / 10 / 13 | 11 (IHM: 27, probable errata) | 38 | 38 |
+| Punta Roncudo | 03750 / D1730 | 43.27493, -8.99051 | 10 / 10 / 13 | 11 (IHM: 27, que parece ser la cota del terreno: 27 + 11 = 38) | 38 | 38 |
 | Punta Laxe | 03760 / D1732 | 43.23215, -9.01123 | 20 / 22 / 23 | 11 | 66 | 55 |
 | Cabo Vilán | 03800 / D1736 | 43.16035, -9.21138 | 28 / 28 / 28 | 25 (gl.WP: 24) | 104 | 79 |
 | Punta da Barca | 03810 / D1737 | 43.11306, -9.21973 | 10 / 10 / 6 | 11 | 13 | 13 |
@@ -278,10 +278,10 @@ Otras luces pequeñas del recorrido, todas del IHM:
 | Faro | Año | Autor | Datos con historia |
 | --- | --- | --- | --- |
 | **Illas Sisargas** | 1853 (encendido el 29 de junio); luz actual desde 1915 | Celedonio de Uribe; reforma de Salvador López Miño | Vecinos de Malpica subieron las piedras a mano (AP). Hubo fareros por turnos hasta 2002. En 1922 siete marineros estuvieron a punto de morir llevando víveres. Se ve desde la etapa 1, no se pisa |
-| **Punta Nariga** | Edificio de 1995; en servicio en 1998 (WP: 1997) | César Portela | El más moderno de Galicia. Granito de Porriño en forma de proa, con *O Atlante*, escultura de Manolo Coia |
+| **Punta Nariga** | En servicio desde 1998 (WP: 1997; otra fuente fecha el edificio en 1995) | César Portela | El más moderno de Galicia. Granito de Porriño en forma de proa, con *O Atlante*, escultura de Manolo Coia |
 | **Punta Roncudo** | 1920 | Sin confirmar | El nombre viene del ronquido del mar. Las cruces blancas recuerdan a percebeiros muertos |
 | **Punta Laxe** | 1920; faro desde 1995 o 1996, antes baliza | Sin confirmar | Gemelo del Roncudo. Al lado, *A Espera*, de Iria Rodríguez: una mujer que aguarda a un marinero |
-| **Cabo Vilán** | Primitivo de 1854; actual encendido el 15 de enero de 1896 | Francisco Lizárraga y Adolfo Pequeño | **Primer faro eléctrico de España.** El viejo dejaba un ángulo ciego y el naufragio del *Serpent* aceleró el relevo. Un túnel de 150 peldaños une la vivienda y la torre. Hoy tiene centro de interpretación |
+| **Cabo Vilán** | Primitivo de 1854; actual encendido el 15 de enero de 1896 | **Sin confirmar**: se citan Francisco Lizárraga y Adolfo Pequeño, pero ibiblio los asigna al faro de 1854 | **Primer faro eléctrico de España.** El viejo dejaba un ángulo ciego y el naufragio del *Serpent* aceleró el relevo. Un túnel de 150 peldaños une la vivienda y la torre. Hoy tiene centro de interpretación |
 | **Punta da Barca** | 1926 (ibiblio: 1928; lista de gl.WP: 1898, errata probable) | Sin confirmar | Al pie del santuario, entre las piedras de la leyenda |
 | **Cabo Touriñán** | 15 de diciembre de 1898; torre actual de 1981 | Sin confirmar | En el cabo más occidental de la España peninsular. Conserva la torre vieja, sin uso |
 | **Cabo Fisterra** | 1853 | Félix Uhagón (solo fuentes turísticas: sin confirmar) | Final del Camiño. Su sirena de niebla es la *Vaca de Fisterra* (1888 o 1889). El antiguo Semáforo, de 1879, es hoy hotel |
@@ -352,9 +352,10 @@ de granito de Porriño partidas en dos, en homenaje a los voluntarios. Inaugurad
 Fuentes: [gl.wikipedia, Prestige](https://gl.wikipedia.org/wiki/Prestige),
 [gl.wikipedia, A Ferida](https://gl.wikipedia.org/wiki/A_Ferida).
 
-**De dónde viene "Costa da Morte".** Hay varias teorías y ninguna cerrada; la más repetida lo atribuye a la prensa
-británica tras los naufragios de finales del XIX ([gl.wikipedia](https://gl.wikipedia.org/wiki/Costa_da_Morte), que
-registra además 643 naufragios). **Sin confirmar**: contarlo como hipótesis.
+**De dónde viene "Costa da Morte".** Los primeros usos escritos son de prensa del siglo XIX, ligados a los naufragios,
+muchos de ellos británicos; otros autores señalan un libro de Annette Meakin de 1908. **Sin confirmar**: contarlo como
+hipótesis. La misma fuente cuenta 643 naufragios documentados en este tramo, de unos 1.370 en toda Galicia
+([gl.wikipedia](https://gl.wikipedia.org/wiki/Costa_da_Morte)).
 
 ### 5.2 Man de Camelle
 
@@ -386,7 +387,7 @@ Presentarlas siempre como leyenda.
 
 | Leyenda | Dónde | Qué cuenta | Fuente |
 | --- | --- | --- | --- |
-| **A Virxe da Barca** | Muxía | La Virgen llegó en una barca de piedra para animar al apóstol Santiago. Quedaron la barca (pedra de Abalar), la vela (Cadrís) y el timón (Temón). Abalar se movía solo para quien estaba libre de pecado; por debajo de Cadrís se pasa nueve veces contra los males de espalda | [gl.wikipedia](https://gl.wikipedia.org/wiki/Santuario_da_Virxe_da_Barca), [turismo.gal](https://www.turismo.gal/recurso/-/detalle/fi-co-000014/romaria-da-nosa-senora-da-barca) |
+| **A Virxe da Barca** | Muxía | La Virgen llegó en una barca de piedra para animar al apóstol Santiago. Quedaron la barca (pedra de Abalar), la vela (Cadrís) y el timón (Temón). Abalar se movía solo para quien estaba libre de pecado. Por debajo de Cadrís se pasa contra los males de espalda, nueve veces según la costumbre (B) | [gl.wikipedia](https://gl.wikipedia.org/wiki/Santuario_da_Virxe_da_Barca), [turismo.gal](https://www.turismo.gal/recurso/-/detalle/fi-co-000014/romaria-da-nosa-senora-da-barca) |
 | **Orcavella** | Monte do Facho, Fisterra | Vieja que mataba con la mirada, vivió 176 años y se enterró abrazada a un pastor bajo una losa rodeada de serpientes. Primera versión escrita: Julián Íñiguez de Medrano, *Silva curiosa*, 1583 | [gl.wikipedia](https://gl.wikipedia.org/wiki/Orcavella) |
 | **San Guillerme** | Monte do Facho | Ermita en ruinas con una cama de piedra a la que acudían parejas que querían tener hijos | [Gronze](https://www.gronze.com/articulos/misterios-san-guillerme-fisterra-23439) |
 | **Ara Solis** | Fisterra | Altar romano al sol. No hay restos que lo prueben | Tradición; **sin confirmar** como hecho |
@@ -405,8 +406,166 @@ faenando. Es un trabajo con licencia: nada de coger percebes por el camino.
 
 ### 5.7 Encaixe de Camariñas
 
-Encaje de bolillos hecho por las *palilleiras*. La leyenda habla de una náufraga italiana; la hipótesis histórica
-apunta a Flandes, y ninguna está probada. La Mostra do Encaixe existe desde 1991, en torno a Semana Santa.
+Encaje de bolillos hecho por las *palilleiras*. La leyenda habla de una náufraga italiana; otra
+hipótesis mira a los Países Bajos. Origen **sin confirmar**. La Mostra do Encaixe existe desde 1991, en torno a Semana Santa.
 Fuentes: [turismo.gal](https://www.turismo.gal/recurso/-/detalle/fi-co-000003/mostra-do-encaixe-de-palillos-de-camarinas),
 [Xunta](https://www.xunta.gal/es/notas-de-prensa/-/nova/023102/xunta-galicia-destaca-mostra-camarinas-como-referente-confluencia-tradicion-futuro) (B).
 
+---
+
+## 6. Naturaleza y normas de protección
+
+### 6.1 Espacios protegidos
+
+| Espacio | Código | Datos | Fuente |
+| --- | --- | --- | --- |
+| Zona especial de conservación Costa da Morte | ES1110005 | Declarada por el Decreto 37/2014. Acantilados, dunas blancas y grises, lagunas costeras, brezales y turberas. Superficie: hueco pendiente | [DOG, 31 de marzo de 2014](https://www.xunta.gal/dog/Publicados/2014/20140331/AnuncioCA02-270314-0001_es.html) |
+| Zona de protección para las aves Costa da Morte (Norte) | ES0000176 | En el mismo plan director | Igual |
+| Espacio marino de la Costa da Morte | ES0000497 | 3.162,83 km² | [MITECO](https://www.miteco.gob.es/va/biodiversidad/temas/biodiversidad-marina/espacios-marinos-protegidos/red-natura-2000-ambito-marino/red-natura-2000-declaracion-lugares-zepa.html) (B) |
+| Laguna y dunas de Traba | | Playa de 2.650 m, laguna separada del mar por la barra de dunas, observatorio de aves. El viento empuja la duna y la laguna se va reduciendo | [gl.wikipedia](https://gl.wikipedia.org/wiki/Praia_de_Traba) |
+
+Especies protegidas citadas en el plan para esta zona: nutria, delfín mular, marsopa, salamandra rabilarga, lagarto
+verdinegro, ciervo volante y *Omphalodes littoralis*, una pequeña flor de las dunas (DOG, enlace de arriba).
+
+### 6.2 Dos "Monte Branco"
+
+| | Monte Branco de Ponteceso | Monte Branco de Camariñas |
+| --- | --- | --- |
+| Etapa | 2 | 5 |
+| Qué es | Monte sobre las dunas de A Barra y el estuario do Anllóns | Duna rampante sobre la praia do Trece |
+
+Que sean "las dunas más altas de Europa" es una frase popular **sin confirmar**: no publicarla.
+
+### 6.3 Especies con historia
+
+**Camariña (*Corema album*).** Arbusto de duna, de hasta un metro, con frutos blancos o rosados comestibles. Los
+marineros los comían para calmar la sed y con las ramas se hacían escobas. Quedan pocas poblaciones gallegas: las
+principales, en O Trece y el entorno de Vilán y en las Cíes; la de O Trece es la mayor conocida. De ella podría venir
+el nombre de Camariñas.
+
+- Fuentes: [gl.wikipedia](https://gl.wikipedia.org/wiki/Corema_album),
+  [estudio en Dialnet](https://dialnet.unirioja.es/descarga/articulo/3003046.pdf) (B),
+  [ficha del hábitat 2260, IBADER](https://www.ibader.gal/Userfiles/0010-Manual-Habitats/fichasPDF/m2260.pdf) (B).
+- Categoría de amenaza: "en peligro crítico" es de 2004 y se refiere a España. La vigente en Galicia queda
+  **sin confirmar**. Basta con decir que es escasa y que no se arranca ni se pisa.
+
+**Píllara das dunas (*Charadrius alexandrinus*, chorlitejo patinegro).** Anida en la arena entre marzo y julio.
+
+- Censo gallego de 2024: 86 parejas en 25 playas
+  ([Xunta](https://www.xunta.gal/notas-de-prensa/-/nova/024805/plan-conservacion-xunta-logra-una-tendencia-positiva-pillara-las-dunas-galicia), B).
+- Playas del Camiño que aparecen en su plan de conservación: **Ponteceso (A Barra), Traba, Nemiña y O Rostro**. El plan
+  recomienda entrar por los extremos norte y sur en Traba y O Rostro, por el norte en Nemiña y por el sendero al pie
+  de Monte Branco en Ponteceso ([Decreto 9/2014](https://www.xunta.gal/dog/Publicados/2014/20140131/AnuncioCA02-270114-0002_es.html)).
+
+**Aves de paso.** El cabo Touriñán es punto de observación de aves marinas, sobre todo de septiembre a noviembre (B).
+
+### 6.4 Qué dicen las normas
+
+| Tema | Norma | Fuente |
+| --- | --- | --- |
+| Acampada y vivac | **Prohibidos** en la Red Natura gallega fuera de áreas habilitadas, y buena parte del Camiño está dentro | Decreto 37/2014, apartado de usos prohibidos |
+| Perros | **Nunca sueltos** en las playas de cría de la píllara del 15 de marzo al 15 de julio; atados, el dueño responde de que no molesten | Decreto 9/2014, artículo 10 |
+| Drones | Volar a menos de 1.000 m requiere autorización ambiental, además de la aeronáutica | Decreto 37/2014, "cualquier otro artefacto volador". Que incluya drones es interpretación nuestra |
+| Bicicletas | Solo por vías de libre tránsito: el Camiño por la costa es para ir a pie | Decreto 37/2014 |
+
+Otras playas pueden tener ordenanza municipal propia sobre perros: no se ha revisado.
+
+### 6.5 Mar y temporales
+
+La boya de Vilano-Sisargas registra con frecuencia olas de más de 5 m, con los máximos entre diciembre y febrero
+([AEMET](https://aemetblog.es/2020/12/27/el-naufragio-del-hms-serpent-en-la-costa-da-morte/)). Para la web, enlazar a
+tres consultas del día: aviso costero de AEMET, tabla de mareas y MeteoGalicia. No publicar horas de marea fijas.
+
+---
+
+## 7. Información práctica
+
+| Tema | Dato | Estado y fuente |
+| --- | --- | --- |
+| **Cuándo ir** | De abril a junio y septiembre. El verano también vale. De diciembre a febrero se dan los mayores temporales (AEMET) | Confirmado: [Cicerone](https://www.cicerone.co.uk/walking-the-camino-dos-faros), [Picuco](https://www.picuco.com/es-es/trips/travesias-expediciones/camino-faros-galicia/), elDiario.es |
+| **Llegar a Malpica** | Autobús desde A Coruña, cerca de una hora (Picuco). En octubre, un lector de Cicerone no encontró directo en fin de semana y cambió en Carballo | Horarios **sin confirmar**: enlazar a [bus.gal](https://www.bus.gal/gl) |
+| **Desde Santiago** | Autobús a Carballo y taxi a Malpica | Una fuente: lector de Cicerone (pagó 24 euros, fecha antigua; no publicar el precio) |
+| **Volver de Fisterra** | Autobús a Santiago (Picuco: 2 h 30) y a A Coruña (unas 3 h) | Una fuente. Hay servicios más rápidos |
+| **Estación de A Coruña** | Desde el 3 de noviembre de 2026 está en la avenida Sardiñeira | **Sin confirmar**: lo atribuye a ALSA el extracto del buscador, pero no aparece al abrir su [página de la estación](https://www.alsa.com/es/estaciones/estacion-a-coruna) |
+| **Dormir** | Pensiones, hoteles pequeños y casas rurales. Pocas plazas en Niñóns, Arou y Nemiña: reservar o pactar recogida en taxi. Los albergues empiezan en Muxía, donde se cruza el Camino de Santiago | Moon & Honey (B), Cicerone |
+| **Comer** | Muchas tiendas abren a las 9. Bares cerrados fuera de temporada y a menudo los lunes. Hay tramos largos sin nada | Lectores de Cicerone |
+| **Agua** | Salir con provisión para toda la etapa | vivecamino |
+| **Equipo** | Chubasquero y cortavientos, botas con agarre, bastones, traza descargada | Picuco |
+| **Emergencias** | 112 | |
+| **Autonomía** | Nadie mantiene ni vigila oficialmente la ruta | Ver sección 2 |
+
+**Museos y visitas**: los horarios encontrados de Dombate (10-14 y 16-20, o 9-21) y del Museo de Man no cuadran o vienen
+de páginas de terceros. Publicar el enlace o el teléfono, no el horario.
+
+---
+
+## 8. Referentes de diseño
+
+He leído la estructura y los textos de estas webs, abiertas el 22/12/2026. **No las he visto renderizadas**: lo que sigue
+valora cómo organizan la información, no su aspecto.
+
+| Web | Qué hace bien |
+| --- | --- |
+| [Rota Vicentina](https://rotavicentina.com/) (Portugal), la más parecida al Camiño | Separa desde la portada a quien visita y a quien vive allí. La [ficha del Trilho dos Pescadores](https://rotavicentina.com/trilho-dos-pescadores/) abre con lo que decide el viaje: 13 etapas, máximo 22,5 km al día, no apto con vértigo, prohibido acampar. Tiene mapa de avisos y botón para comunicar una incidencia |
+| [South West Coast Path](https://www.southwestcoastpath.org.uk/) (Inglaterra) | [Cambios de ruta](https://www.southwestcoastpath.org.uk/walk-coast-path/south-west-coast-path-national-trail/route-changes/) en una página propia, por zonas y con fecha; cuatro grados de dificultad, explicados; calculadora de distancias y pasaporte |
+| [West Highland Way](https://www.westhighlandway.org/) (Escocia) | Ocho etapas, como aquí, todas con la misma plantilla. Saluda en gaélico sin duplicar la web entera: buen modelo para el gallego |
+| [Nakasendo Way](https://www.nakasendoway.com/) (Japón) | La ruta como relato: historia, personajes, temas y glosario pesan tanto como el mapa. Es lo más cercano a la esencia de los trasnos |
+| [Kumano Kodo](https://www.tb-kumano.jp/en/kumano-kodo/) (Japón) | Mapas descargables, transporte, alojamiento y consejos junto a cada ruta, en siete idiomas |
+| [The Island Walk](https://theislandwalk.ca/) (Canadá) | Resume el viaje en una línea, "32 sections. 700 km. 1 journey", y enseña el reparto de firmes en porcentajes |
+| [HexaTrek](https://www.hexatrek.com/en) (Francia) | Une 47 senderos GR bajo una sola marca. Guía aparte para ir con perro, con lo que se puede y no se puede hacer |
+| [Wales Coast Path](https://www.walescoastpath.gov.uk/?lang=en) (Gales) | Desvíos temporales en la portada, bilingüe de verdad y con una selección de tramos accesibles |
+
+**Tres ideas para esta web**
+
+1. Una franja de avisos con fecha (marea, desvíos por la píllara, faro de Nariga apagado), como en South West Coast Path.
+2. Cada etapa abre con lo que decide el día: km, subida, dónde aprieta, última agua, qué depende de la marea.
+3. Un faro que late con su ritmo real como firma visual, algo que ninguna de las ocho menciona en sus textos.
+
+---
+
+## 9. Fotografías con licencia libre
+
+Lo lleva otro agente. Aquí no se ha investigado.
+
+---
+
+## 10. Discrepancias entre fuentes
+
+| Tema | Qué dice cada una | Qué usar |
+| --- | --- | --- |
+| Desnivel total | Unos 5.000 m la asociación; 4.504 el perfil del repositorio; 3.889 vivecamino | "Más de 4.500 m", o la cifra del repositorio con nota |
+| Desnivel de la etapa 3 | 217 vivecamino; 503 repositorio | 503 |
+| Km por etapa | Hasta 1,1 km de diferencia entre la guía y la edición 8 | Guía oficial |
+| Fundadores | 4 amigos o 6 trasnos; siempre 2 perros | Lo que diga la web oficial |
+| Víctimas del *Serpent* | 172 muertos de 175 a bordo ([turismo.gal](https://blog.turismo.gal/the-tragedy-of-the-serpent-and-its-legacy-in-camarinas/), gl.wikipedia); 173 de 176 (AEMET, [en.wikipedia](https://en.wikipedia.org/wiki/HMS_Serpent_(1887))) | "Solo tres se salvaron" |
+| Carga del *Cason* | Unas 1.100 t de químicos (Público); casi 10.000 t (gl.wikipedia) | No dar cifra |
+| Evacuados por el *Cason* | Unos 15.000 | "Miles de vecinos" |
+| Llegada de Man | 1961 (gl.wikipedia, El Independiente) o 1962 | 1961 |
+| Construcción de Dombate | 3800 a. C. o hacia 3000 a. C. | "Hace más de 5.000 años" |
+| Piedras de Muxía | gl.wikipedia: Abalar es la barca y Cadrís la vela. Otras lo invierten | gl.wikipedia, como "cuentan que" |
+| Altura de Sisargas | 16 (IHM), 11 (AP) o 10 m (WP) | 11, la única que cuadra con la elevación del IHM y el plano focal de la AP (99 + 11 = 110) |
+| Alcance de Laxe, Roncudo, Barca, Cee | Ver tabla 4.2 | IHM |
+| Plano focal | IHM y AP difieren en seis faros | AP |
+| Faro de Muxía | 1926 (AP), 1928 (ibiblio), 1898 (gl.wikipedia) | 1926 |
+| Faro de Nariga | 1995, 1997 o 1998 | "En servicio desde 1998" |
+| Laxe como faro | 1995 (AP) o 1996 (turismo.gal) | "1920", sin más |
+| *Vaca de Fisterra* | 1888 (blog turismo.gal, gl.wikipedia) o 1889 (Concello) | "Finales del XIX" |
+| Cabo más occidental | Touriñán, según casi todas; la ficha de turismo.gal lo pone detrás del cabo da Nave | Touriñán: sus coordenadas lo confirman frente a Fisterra |
+| Última puesta de sol | 24 mar-23 abr o 22 mar-25 abr | 24 mar-23 abr |
+| Etapa del Cemiterio dos Ingleses | Su artículo en gl.wikipedia dice etapa 4 | Etapa 5 |
+
+---
+
+## 11. Huecos pendientes
+
+1. **Trazado vigente**: qué desvíos de la Xunta aplica hoy la asociación. Afecta al mapa y al 3D.
+2. **Faro de Nariga apagado**: desde cuándo y hasta cuándo. Preguntar a la Autoridad Portuaria.
+3. **Plano focal** y alturas de Sisargas, Roncudo y Touriñán: la AP cortaba la conexión y la lista de luces
+   estadounidense (NGA) no respondía. Pedir la ficha técnica a la AP lo resolvería.
+4. **Autores** de Roncudo, Laxe, Barca, Touriñán y Cee; y del Vilán de 1896.
+5. **Horarios** de autobuses, de Dombate, del Museo de Man y del centro de Vilán.
+6. **Situación actual** de Cristina Fernández en el faro Vilán.
+7. **Categoría vigente** de la camariña en Galicia y superficie de la zona especial de conservación.
+8. **Ordenanzas municipales** sobre perros en playas.
+9. **Ara Solis**: solo hay tradición; falta una fuente académica.
+10. **Alojamientos y taxis**: sin directorio verificado. Mejor enlazar al de la asociación.

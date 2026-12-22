@@ -3,12 +3,16 @@
 La guía completa y viva está en la propia web, en `/marca/`, y usa los mismos componentes que el resto.
 Este documento dice dónde se cambia cada cosa.
 
-**Idea:** grabado, granito y luz. Si un elemento se podría tallar en madera, encaja; si necesita un
-degradado, una sombra difusa o un cristal translúcido, no.
+**Idea:** dibujo tallado, marco limpio. La ilustración tiene que poder tallarse en madera; la interfaz
+tiene que entenderse con una mano, al sol y con prisa. Sin sombras difusas, degradados ni cristal translúcido.
+
+**Formas:** esquinas amplias con la inferior izquierda casi recta (`--panel`, `--ficha`), botones y etiquetas
+en píldora (`.boton`, `.chip`) y bandas de color separadas del borde de la ventana (`.banda`).
+Germania One solo en títulos y números grandes.
 
 | Qué | Dónde |
 | --- | --- |
-| Colores, tamaños de letra, espacios y canto tallado | `src/styles/global.css` (`:root`) |
+| Colores, letra, espacios, radios, botones y etiquetas | `src/styles/global.css` (`:root`) |
 | Trazo de gubia, mar, roca, torres | `src/ilustracion/gubia.mjs` |
 | Los ocho faros y sus sellos | `src/ilustracion/faros.mjs` |
 | El trasno | `src/ilustracion/trasno.mjs` |

@@ -12,11 +12,14 @@ const { id, nombre, tipo, etapa, resumen, foto, nivel: H = 'h3' } = Astro.props;
   <p>{resumen}</p>
 </a></article>
 <style>
-  a { display: block; color: inherit; text-decoration: none; }
-  .marco { height: 13.5rem; clip-path: var(--talla); }
+  .tarjeta { height: 100%; }
+  a { display: flex; flex-direction: column; height: 100%; padding: 0.55rem 0.55rem 1.3rem; background: var(--espuma); border-radius: var(--panel); color: inherit; text-decoration: none; transition: background-color 0.2s; }
+  a:hover { background: var(--lima-palida); }
+  a > :not(.marco) { margin-inline: 0.85rem; }
+  .marco { height: 13rem; overflow: hidden; border-radius: calc(var(--r-l) - 0.55rem) calc(var(--r-l) - 0.55rem) var(--r-s) 0.2rem; }
   .marco :global(img) { transition: scale 0.5s; } a:hover .marco :global(img) { scale: 1.05; }
-  .que { display: flex; align-items: center; gap: 0.4rem; margin: 0.8rem 0 0.25rem; font-weight: 650; font-size: 0.94rem; color: var(--lima-texto); }
-  .que :global(svg) { width: 1.35rem; height: 1.35rem; }
-  h3, h4 { font-size: var(--t-1); } a:hover :is(h3, h4) { color: var(--percebe); }
-  p:last-child { margin: 0.35rem 0 0; font-size: 0.98rem; line-height: 1.5; }
+  .que { display: flex; align-items: center; gap: 0.4rem; margin-block: 0.95rem 0.3rem; font-weight: 650; font-size: 0.93rem; color: var(--lima-texto); }
+  .que :global(svg) { width: 1.3rem; height: 1.3rem; }
+  h3, h4 { font-size: var(--t-1); }
+  p:last-child { margin-block: 0.45rem 0; font-size: 0.98rem; line-height: 1.5; }
 </style>

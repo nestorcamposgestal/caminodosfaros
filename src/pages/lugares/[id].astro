@@ -46,15 +46,15 @@ const extra = [`${l.id}-2`, `${l.id}-3`].filter((x) => foto(x));
 </Base>
 <style>
   .hero { height: clamp(18rem, 48vw, 40rem); } .hero :global(figcaption) { top: 0; bottom: auto; }
-  .placa { position: relative; margin-top: clamp(-7rem, -9vw, -3.5rem); padding: clamp(1.2rem, 3vw, 2.4rem) clamp(1.2rem, 4vw, 3rem) clamp(1.5rem, 3vw, 2.6rem); width: fit-content; max-width: 100%; clip-path: var(--talla); }
+  .placa { position: relative; margin-top: clamp(-7rem, -9vw, -3.5rem); padding: clamp(1.2rem, 3vw, 2.4rem) clamp(1.2rem, 4vw, 3rem) clamp(1.5rem, 3vw, 2.6rem); width: fit-content; max-width: 100%; border-radius: var(--panel); overflow: hidden; }
   .que { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; font-weight: 650; margin: 0 0 0.6rem; } .que a { color: inherit; } .que :global(svg) { width: 1.6rem; height: 1.6rem; }
   h1 { font-size: clamp(2.6rem, 1.6rem + 4.4vw, 5.4rem); }
   .cuerpo { display: grid; grid-template-columns: minmax(0, 1fr) 21rem; gap: clamp(2rem, 6vw, 5.5rem); padding-top: 2.4rem; align-items: start; } .cuerpo:not(:has(aside)) { grid-template-columns: minmax(0, 1fr); }
   .prosa { margin-top: 1.6rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
-  dl { margin: 1.8rem 0 0; } dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 2px solid var(--piedra); } dt { font-weight: 650; } dd { margin: 0; text-align: right; }
+  dl { margin: 1.4rem 0 0; padding: 0.7rem 1.3rem 0.8rem; background: var(--espuma); border-radius: var(--ficha); } dl div:last-child { border: 0; } dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 2px solid var(--piedra); } dt { font-weight: 650; } dd { margin: 0; text-align: right; }
   .nota { margin-top: 1rem; font-size: 0.96rem; }
-  .fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.8rem; margin-top: 2.2rem; } .fotos :global(.foto) { height: 17rem; }
-  .historia { display: block; padding: 1.4rem 1.6rem 1.6rem; margin-top: 2rem; max-width: var(--lectura); text-decoration: none; clip-path: var(--talla); } .historia b { display: block; font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.4rem; } .historia span { color: #fff; }
-  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 2.4rem 1.6rem; margin-top: 1.8rem; }
+  .fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.8rem; margin-top: 2.2rem; } .fotos :global(.foto) { height: 17rem; border-radius: var(--ficha); }
+  .historia { display: block; padding: 1.4rem 1.6rem 1.6rem; margin-top: 2rem; max-width: var(--lectura); text-decoration: none; border-radius: var(--panel); overflow: hidden; } .historia b { display: block; font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.4rem; } .historia span { color: #fff; }
+  .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin-top: 1.8rem; }
   @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } aside { max-width: 21rem; } }
 </style>

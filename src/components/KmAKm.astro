@@ -32,16 +32,16 @@ const tramos = etapa.tramos.map((t, i) => {
   .tramo { position: relative; padding: 0 0 2.6rem 3.6rem; }
   .tramo::before { content: ''; position: absolute; left: 1.12rem; top: 1rem; bottom: -0.6rem; width: 0.42rem; background: var(--piedra); }
   .tramo:last-child::before { bottom: 2.6rem; }
-  .flecha { position: absolute; left: 0; top: -0.2rem; width: 2.7rem; background: var(--tinta); padding: 0.35rem; clip-path: var(--talla); rotate: 90deg; }
+  .flecha { position: absolute; left: 0; top: -0.2rem; width: 2.7rem; background: var(--tinta); padding: 0.5rem; border-radius: 50%; rotate: 90deg; }
   h3 { font-size: var(--t-1); padding-top: 0.35rem; } i { font-style: normal; font-family: var(--texto); }
   .datos { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0.6rem 0 0.7rem; }
-  .datos span { padding: 0.1em 0.65em 0.16em; background: var(--piedra); font-weight: 650; font-size: 0.94rem; }
+  .datos span { padding: 0.2em 0.8em 0.24em; border-radius: 999px; background: var(--piedra); font-weight: 650; font-size: 0.94rem; }
   .datos .d2, .datos .p1 { background: var(--toxo-palido); } .datos .d3, .datos .p2 { background: var(--toxo); } .datos .p3 { background: var(--percebe); color: #fff; }
   .puntos li { position: relative; display: flex; align-items: center; gap: 0.6rem; padding: 0.34rem 0; line-height: 1.3; }
   .puntos li::before { content: ''; position: absolute; left: -2.72rem; width: 0.95rem; height: 0.95rem; border-radius: 50%; background: var(--lima); border: 0.18rem solid var(--tinta); }
   .puntos :global(svg) { width: 1.4rem; height: 1.4rem; flex: none; color: var(--mar-hondo); }
   .dist { width: 2.9rem; font-variant-numeric: tabular-nums; text-align: right; font-weight: 650; flex: none; }
-  .puntos :global(.gota) { color: var(--espuma); background: var(--mar); padding: 0.16rem; }
+  .puntos :global(.gota) { color: var(--espuma); background: var(--mar); border-radius: 50%; padding: 0.2rem; }
   @media (min-width: 62rem) {
     .tramo { display: grid; grid-template-columns: minmax(0, 25rem) minmax(0, 1fr); gap: 7.5rem; padding-left: 0; }
     .tramo::before { left: 28.12rem; }

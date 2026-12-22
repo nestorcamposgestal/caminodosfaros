@@ -28,14 +28,14 @@ const herencia = [
 ];
 ---
 <Base titulo="Guía visual" descripcion="La marca de O Camiño dos Faros: grabado popular, tinta plana y luz de faro. Emblema, color, letra, ilustración, fotografía y voz.">
-  <Portadilla titulo="Guía visual" perfil={6}><p>Grabado, granito y luz. Una marca que parece tallada a gubia y estampada en la imprenta del pueblo, no exportada de una plantilla.</p></Portadilla>
+  <Portadilla titulo="Guía visual" perfil={6}><p>Dibujo tallado, marco limpio. El carácter lo ponen la ilustración, el color y la letra; todo lo que los rodea es nítido, amplio y actual.</p></Portadilla>
 
   <section class="caja seccion idea">
     <h2>La idea</h2>
-    <div class="prosa"><p>Galicia tiene una tradición gráfica propia: carteles, xilografías y sellos de tinta plana, figuras rotundas y pocas palabras. La nueva imagen bebe de ahí. Nada de fondos blancos con un icono fino en medio: planchas de color, texturas talladas, dibujos con carácter y un duende que se moja.</p><p>La regla para decidir es sencilla: si un elemento se podría tallar en madera, encaja. Si necesita un degradado, una sombra difusa o un cristal translúcido, no.</p></div>
+    <div class="prosa"><p>Galicia tiene una tradición gráfica propia: carteles, xilografías y sellos de tinta plana, figuras rotundas y pocas palabras. La nueva imagen bebe de ahí. Planchas de color, trazo de gubia y un duende que se moja.</p><p>Alrededor, lo contrario: recuadros limpios, esquinas amplias, botones claros y mucho orden. Ese contraste es lo que la hace moderna sin perder el acento. Dos reglas para decidir. Si es un dibujo, tiene que poder tallarse en madera. Si es interfaz, tiene que entenderse con una mano, al sol y con prisa.</p></div>
   </section>
 
-  <section class="fondo-espuma"><div class="caja seccion"><h2>Lo que viene de antes</h2>
+  <section class="fondo-espuma banda"><div class="caja seccion"><h2>Lo que viene de antes</h2>
     <dl class="herencia">{herencia.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></div></section>
 
   <section class="caja seccion"><h2>Emblema y rótulo</h2><p class="entradilla sub">Un petroglifo en espiral que termina siendo la luz de un faro.</p>
@@ -50,11 +50,21 @@ const herencia = [
   <p class="caja nota">El ancho de cada franja indica cuánto usarlo. Todas las parejas de texto y fondo de la web superan el contraste 4,5:1 de la norma WCAG AA.</p>
 
   <section class="caja seccion letras"><h2>Letra</h2>
-    <div><p class="g">De Malpica a Fisterra, 200 km</p><p><b>Germania One</b>, para rótulos, títulos y números grandes. Siempre en minúscula natural: en mayúsculas pierde la gracia y se lee peor.</p></div>
+    <div><p class="g">De Malpica a Fisterra, 200 km</p><p><b>Germania One</b>, para títulos y números grandes, nunca en botones ni etiquetas. Siempre en minúscula natural: en mayúsculas pierde la gracia y se lee peor.</p></div>
     <div><p class="a">Después de Beo toca descalzarse: el río se cruza por la desembocadura.</p><p><b>Atkinson Hyperlegible Next</b>, para todo lo demás. La diseñó el Braille Institute para distinguir bien cada letra, y aquí se lee con sol, sal y gotas en la pantalla.</p></div>
   </section>
 
-  <section class="fondo-mar"><div class="caja seccion"><h2>Los ocho sellos</h2><p class="entradilla sub">Cada faro con su silueta real. Funcionan como índice de etapas, como pegatina y como cuño de pasaporte.</p>
+  <section class="caja seccion"><h2>Formas</h2><p class="entradilla sub">Esquinas amplias y una casi recta, abajo a la izquierda: la proa, siempre hacia el oeste.</p>
+    <div class="formas">
+      <div class="f-panel fondo-toxo"><b>Panel</b><p>Avisos y bloques destacados. Color pleno, sin borde ni sombra.</p></div>
+      <div class="f-foto"><Foto id="faro-vilan" tipo="faro" decorativa sizes="(min-width: 60rem) 30vw, 100vw" /><span>Foto</span></div>
+      <div class="f-fichas"><div><small>Distancia</small><b>21,3 km</b></div><div><small>A ritmo trasno</small><b>8 h 15 min</b></div><div><small>Subida</small><b>+538 m</b></div></div>
+      <div class="f-ctrl"><span class="boton">Acción principal</span><span class="boton lima">Secundaria</span><span class="chip">3,9 km</span><span class="chip" style="background:var(--toxo)">Cuidado</span><span class="chip" style="background:var(--percebe);color:#fff">Mucho cuidado</span></div>
+    </div>
+    <ul class="reglas"><li>Tres radios: ficha pequeña, ficha y panel. Lo que va dentro lleva un radio menor que lo que lo contiene.</li><li>Botones y etiquetas, en píldora y con la letra de texto en negrita.</li><li>Las bandas de color no tocan el borde de la ventana; la cabecera y la portada, sí.</li><li>Sin sombras, degradados ni cristal translúcido. La separación la da el color.</li></ul>
+  </section>
+
+  <section class="fondo-mar banda"><div class="caja seccion"><h2>Los ocho sellos</h2><p class="entradilla sub">Cada faro con su silueta real. Funcionan como índice de etapas, como pegatina y como cuño de pasaporte.</p>
     <div class="sellos">{[['faro-sisargas', 'Illas Sisargas'], ['faro-punta-nariga', 'Punta Nariga'], ['faro-roncudo', 'O Roncudo'], ['faro-laxe', 'Faro de Laxe'], ['faro-vilan', 'Cabo Vilán'], ['faro-muxia', 'Faro de Muxía'], ['faro-tourinan', 'Cabo Touriñán'], ['faro-fisterra', 'Cabo Fisterra']].map(([id, n]) => <Sello id={id} nombre={n} pie="Costa da Morte" />)}</div></div></section>
 
   <section class="ilu"><div class="lam" set:html={panorama('ancho')} /></section>
@@ -64,7 +74,7 @@ const herencia = [
       <h3>Iconos</h3><ul class="iconos lista-limpia">{iconos.map((i) => <li><Icono tipo={i} /></li>)}</ul></div>
   </section>
 
-  <section class="fondo-espuma"><div class="caja seccion dos"><div><h2>Fotografía</h2><div class="prosa"><p>Costa de verdad: mar con viento, piedra mojada, gente de espaldas que da la escala. Sin filtros y sin cielos imposibles. El canto irregular imita el taco de madera y une la foto con el dibujo.</p></div></div><div class="f"><Foto id="portada-2" credito sizes="(min-width: 60rem) 40vw, 100vw" /></div></div></section>
+  <section class="fondo-espuma banda"><div class="caja seccion dos"><div><h2>Fotografía</h2><div class="prosa"><p>Costa de verdad: mar con viento, piedra mojada, gente de espaldas que da la escala. Sin filtros y sin cielos imposibles. Se recortan con la misma esquina que el resto de paneles y nunca llevan texto encima sin una ficha de color debajo.</p></div></div><div class="f"><Foto id="portada-2" credito sizes="(min-width: 60rem) 40vw, 100vw" /></div></div></section>
 
   <section class="caja seccion"><h2>Voz</h2><p class="entradilla sub">Quien escribe ha hecho la etapa. Cuenta lo que hay, avisa de lo que duele y se ríe un poco.</p>
     <table><thead><tr><th>Así</th><th>Así no</th></tr></thead><tbody>
@@ -75,13 +85,17 @@ const herencia = [
 <style>
   .sub { margin: 0.8rem 0 2rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; } .idea { display: grid; grid-template-columns: 0.6fr 1.4fr; gap: 2rem; }
   .herencia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.8rem 3rem; margin: 1.8rem 0 0; } dt { font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.35rem; } dd { margin: 0; }
-  .logos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; } .logos > div { display: grid; place-items: center; min-height: 13rem; font-size: clamp(1.5rem, 3.4vw, 2.7rem); clip-path: var(--talla); padding: 1rem; } .logos .fondo-tinta { color: var(--lima); } .solo svg { height: 9rem; width: auto; }
+  .logos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; } .logos > div { display: grid; place-items: center; min-height: 13rem; font-size: clamp(1.5rem, 3.4vw, 2.7rem); border-radius: var(--panel); overflow: hidden; padding: 1rem; } .logos .fondo-tinta { color: var(--lima); } .solo svg { height: 9rem; width: auto; }
   .reglas { columns: 2; column-gap: 3rem; margin-top: 1.6rem; } .reglas li { break-inside: avoid; margin-bottom: 0.4rem; }
-  .colores { display: flex; min-height: 21rem; } .colores div { flex-basis: 0; padding: 1.3rem 1rem 1.5rem; display: flex; flex-direction: column; min-width: 9.2rem; } .colores b { font: 400 1.45rem/1.1 var(--rotulo); } .colores code { font: 600 0.95rem var(--texto); } .colores p { margin: auto 0 0; font-size: 0.95rem; line-height: 1.35; } .nota { margin-top: 1rem; }
+  .formas { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 0.8rem; } .f-panel { border-radius: var(--panel); padding: 1.6rem 1.7rem 1.8rem; min-height: 15rem; display: flex; flex-direction: column; justify-content: space-between; } .f-panel b { font: 400 var(--t-2)/1 var(--rotulo); } .f-panel p { margin: 0; }
+  .f-foto { position: relative; border-radius: var(--panel); overflow: hidden; min-height: 15rem; } .f-foto :global(.foto) { position: absolute; inset: 0; } .f-foto span { position: absolute; left: 0.8rem; bottom: 0.8rem; background: var(--espuma); border-radius: 999px; padding: 0.3rem 1rem 0.35rem; font-weight: 700; }
+  .f-fichas { display: grid; gap: 0.5rem; } .f-fichas div { background: var(--lima); border-radius: var(--ficha); padding: 0.75rem 1.2rem 0.85rem; } .f-fichas div:first-child { background: var(--tinta); color: var(--espuma); } .f-fichas small { display: block; font-size: 0.93rem; font-weight: 650; } .f-fichas b { font: 400 var(--t-1)/1.1 var(--rotulo); }
+  .f-ctrl { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; background: var(--espuma); border-radius: var(--panel); padding: 1.3rem 1.5rem; }
+  .colores { display: flex; min-height: 21rem; margin-inline: clamp(0.5rem, 1.3vw, 1.4rem); border-radius: var(--r-l); overflow: hidden; } .colores div:last-child { box-shadow: inset 0 0 0 2px var(--piedra); } .colores div { flex-basis: 0; padding: 1.3rem 1rem 1.5rem; display: flex; flex-direction: column; min-width: 9.2rem; } .colores b { font: 400 1.45rem/1.1 var(--rotulo); } .colores code { font: 600 0.95rem var(--texto); } .colores p { margin: auto 0 0; font-size: 0.95rem; line-height: 1.35; } .nota { margin-top: 1rem; }
   .letras { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; } .letras h2 { grid-column: 1 / -1; } .g { font: 400 clamp(2.4rem, 5vw, 4.4rem)/0.98 var(--rotulo); } .a { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.35; }
   .sellos { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.6rem; } .lam :global(svg) { width: 100%; height: clamp(18rem, 46vw, 42rem); display: block; }
-  .dos { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; } .m { padding: 2rem 1rem 0; clip-path: var(--talla); } .m svg { display: block; width: min(80%, 19rem); margin-inline: auto; } .f { height: 24rem; clip-path: var(--talla); } h3 { margin: 1.8rem 0 0.8rem; font-size: var(--t-1); }
-  .iconos { display: flex; flex-wrap: wrap; gap: 0.5rem; } .iconos li { background: var(--tinta); color: var(--lima); width: 3.4rem; height: 3.4rem; display: grid; place-items: center; } .iconos :global(svg) { width: 2.1rem; height: 2.1rem; }
+  .dos { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; } .m { padding: 2rem 1rem 0; border-radius: var(--panel); overflow: hidden; } .m svg { display: block; width: min(80%, 19rem); margin-inline: auto; } .f { height: 24rem; border-radius: var(--panel); overflow: hidden; } h3 { margin: 1.8rem 0 0.8rem; font-size: var(--t-1); }
+  .iconos { display: flex; flex-wrap: wrap; gap: 0.5rem; } .iconos li { background: var(--tinta); color: var(--lima); width: 3.4rem; height: 3.4rem; border-radius: var(--r-s); display: grid; place-items: center; } .iconos :global(svg) { width: 2.1rem; height: 2.1rem; }
   table { width: 100%; border-collapse: collapse; } th { text-align: left; font: 400 var(--t-1) var(--rotulo); } td, th { padding: 0.8rem 1.5rem 0.8rem 0; border-bottom: 3px solid var(--piedra); vertical-align: top; width: 50%; } td:last-child { text-decoration: line-through; text-decoration-color: var(--percebe); }
-  @media (max-width: 56rem) { .idea, .letras, .dos { grid-template-columns: 1fr; } .colores { flex-direction: column; } .colores div { min-height: 7.5rem; } .sellos { grid-template-columns: 1fr 1fr; } .reglas { columns: 1; } .logos { grid-template-columns: 1fr; } }
+  @media (max-width: 56rem) { .idea, .letras, .dos, .formas { grid-template-columns: 1fr; } .colores { flex-direction: column; } .colores div { min-height: 7.5rem; } .sellos { grid-template-columns: 1fr 1fr; } .reglas { columns: 1; } .logos { grid-template-columns: 1fr; } }
 </style>

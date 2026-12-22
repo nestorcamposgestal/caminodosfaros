@@ -17,6 +17,6 @@ const { h, sig } = Astro.props; const d = h.data; const { Content } = await rend
 </Base>
 <style>
   .cab { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; padding-block: clamp(2rem, 5vw, 4rem); } h1 { font-size: clamp(2.5rem, 1.7rem + 3.4vw, 4.8rem); } .entradilla { margin: 1.1rem 0 0; } .ep { font-weight: 650; color: var(--lima); }
-  .marco { height: clamp(16rem, 36vw, 29rem); clip-path: var(--talla); } .prosa-caja { padding-top: 3rem; padding-left: clamp(0rem, 12vw, 11rem); } .ir { margin: 1.8rem 0 0; }
+  .marco { height: clamp(16rem, 36vw, 29rem); border-radius: var(--panel); overflow: hidden; } .prosa-caja { padding-top: 3rem; padding-left: clamp(0rem, 12vw, 11rem); } .ir { margin: 1.8rem 0 0; }
   @media (max-width: 56rem) { .cab { grid-template-columns: 1fr; } }
 </style>
