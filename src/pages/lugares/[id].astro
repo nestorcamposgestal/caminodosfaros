@@ -25,7 +25,7 @@ const extra = otrasFotos(l.id);
   </div></div>
   <div class="caja cuerpo">
     <div><p class="entradilla">{d.resumen}</p><div class="prosa"><Content /></div>
-      {extra.length > 0 && <div class="fotos">{extra.map((x) => <Foto id={x} credito sizes="(min-width: 60rem) 24rem, 100vw" />)}</div>}
+      {extra.length > 0 && <div class="fotos">{extra.map((x) => <Foto id={x} credito sizes="(min-width: 60rem) 30rem, (min-width: 40rem) 48vw, 84vw" />)}</div>}
       {historias.map((h) => <a class="historia fondo-mar" href={ruta(`/historias/${h.id}`)}><b>{h.data.titulo}</b><span>{h.data.entradilla}</span></a>)}
       <Fuentes fuentes={d.fuentes} oficial={d.urlOficial} />
     </div>
@@ -53,7 +53,6 @@ const extra = otrasFotos(l.id);
   .prosa { margin-top: 1.6rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
   dl { margin: 1.4rem 0 0; padding: 0.7rem 1.3rem 0.8rem; background: var(--espuma); border-radius: var(--ficha); } dl div:last-child { border: 0; } dl div { display: flex; justify-content: space-between; gap: 1rem; padding: 0.55rem 0; border-bottom: 2px solid var(--piedra); } dt { font-weight: 650; } dd { margin: 0; text-align: right; }
   .nota { margin-top: 1rem; font-size: 0.96rem; }
-  .fotos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 0.8rem; margin-top: 2.2rem; } .fotos :global(.foto) { height: 17rem; border-radius: var(--ficha); }
   .historia { display: block; padding: 1.4rem 1.6rem 1.6rem; margin-top: 2rem; max-width: var(--lectura); text-decoration: none; border-radius: var(--panel); overflow: hidden; } .historia b { display: block; font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.4rem; } .historia span { color: #fff; }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin-top: 1.8rem; }
   @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } aside { max-width: 21rem; } }

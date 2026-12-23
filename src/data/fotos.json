@@ -21,6 +21,28 @@
   "foco": "45% 40%",
   "modificada": true
  },
+ "ara-solis-2": {
+  "alt": "El sol se esconde en el mar de Fisterra, con el islote del Centolo a la izquierda.",
+  "autor": "Literat Tours",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Posta_de_sol_a_Fisterra_(Gal%C3%ADcia)_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 824,
+  "foco": "25% 55%",
+  "modificada": true
+ },
+ "ara-solis-3": {
+  "alt": "Una pareja de espaldas espera la puesta de sol en el cabo Fisterra.",
+  "autor": "Lameiro",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cami%C3%B1o_de_Fisterra_05-71b,_no_Faro.jpg",
+  "ancho": 1280,
+  "alto": 852,
+  "foco": "50% 65%",
+  "modificada": true
+ },
  "arou": {
   "alt": "Arou y sus playas vistos entre los pinos, con la costa hacia Camelle al fondo.",
   "autor": "m.dolores paderne sa…",
@@ -40,6 +62,28 @@
   "origen": "https://commons.wikimedia.org/wiki/File:H%C3%B3rreo_e_praia_en_Arou,_Camelle,_Camari%C3%B1as_2.jpg",
   "ancho": 1440,
   "alto": 958,
+  "foco": "60% 50%",
+  "modificada": true
+ },
+ "arou-3": {
+  "alt": "Las casas de colores de Arou al pie del monte, con un muro de piedra delante.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Arou_-_panoramio_(1).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 65%",
+  "modificada": true
+ },
+ "arou-4": {
+  "alt": "Un hórreo de piedra en Arou, entre hierba alta, con el mar detrás.",
+  "autor": "Estevoaei",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:H%C3%B3rreo_en_Arou,_Camelle,_Camari%C3%B1as.jpg",
+  "ancho": 1280,
+  "alto": 851,
   "foco": "60% 50%",
   "modificada": true
  },
@@ -65,6 +109,28 @@
   "foco": "65% 40%",
   "modificada": true
  },
+ "cabo-da-nave-2": {
+  "alt": "La ladera verde y el cantil del cabo da Nave al otro lado de la praia de Mar de Fóra.",
+  "autor": "Mariolado",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Mar_de_F%C3%B3ra.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "45% 45%",
+  "modificada": true
+ },
+ "cabo-da-nave-3": {
+  "alt": "El cabo da Nave en silueta sobre el mar, con la luz anaranjada de la tarde.",
+  "autor": "Iago Casabiell González",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_do_Mar_de_Af%C3%B3ra_14VII2013_02.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "20% 85%",
+  "modificada": true
+ },
  "cabo-san-adrian": {
   "alt": "La ermita de Santo Hadrián, blanca, entre toxo en flor, con las Sisargas asomando detrás.",
   "autor": "Modesto Márquez",
@@ -85,6 +151,28 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "40% 55%",
+  "modificada": true
+ },
+ "cabo-san-adrian-3": {
+  "alt": "La espadaña de la ermita de Santo Hadrián en silueta, con el sol entre las nubes sobre el mar.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Santo_Hadrian_do_Mar_(43776057892).jpg",
+  "ancho": 1280,
+  "alto": 453,
+  "foco": "12% 50%",
+  "modificada": true
+ },
+ "cabo-san-adrian-4": {
+  "alt": "Malpica al otro lado del agua, vista desde el lado del cabo San Adrián.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Malpica_2014-09.jpg",
+  "ancho": 1280,
+  "alto": 791,
+  "foco": "50% 50%",
   "modificada": true
  },
  "camarina": {
@@ -109,6 +197,18 @@
   "foco": "50% 55%",
   "modificada": true
  },
+ "camarina-3": {
+  "alt": "Flor masculina de camariña vista de cerca, con los estambres rojos.",
+  "autor": "Krzysztof Ziarnek, Kenraiz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Corema_album_kz03.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 45%",
+  "nota": "Foto hecha en Portugal",
+  "modificada": true
+ },
  "camarinas": {
   "alt": "Barcos de pesca en el puerto de Camariñas, con las casas detrás.",
   "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
@@ -129,6 +229,28 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "45% 45%",
+  "modificada": true
+ },
+ "camarinas-3": {
+  "alt": "Barcas varadas con la marea baja en el puerto de Camariñas, junto a un muro de piedra.",
+  "autor": "Antonio",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Bajamar.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 65%",
+  "modificada": true
+ },
+ "camarinas-4": {
+  "alt": "Nasas apiladas en el puerto de Camariñas, con los pantalanes y el pueblo detrás.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Camari%C3%B1as_2014-09a.jpg",
+  "ancho": 1280,
+  "alto": 801,
+  "foco": "50% 60%",
   "modificada": true
  },
  "camelle": {
@@ -153,6 +275,17 @@
   "foco": "55% 65%",
   "modificada": true
  },
+ "camelle-3": {
+  "alt": "Costa de cantos y rocas rosadas en Camelle, con niebla sobre los montes.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:A_costa_de_Camelle._Galiza-2.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 60%",
+  "modificada": true
+ },
  "canduas": {
   "alt": "Canduas y el estuario do Anllóns vistos desde Semonte, con casas en las dos orillas.",
   "autor": "Diego Romar Cabaleiro",
@@ -162,6 +295,30 @@
   "ancho": 1920,
   "alto": 1094,
   "foco": "60% 60%",
+  "modificada": true
+ },
+ "canduas-2": {
+  "alt": "La ría y la barra de arena del Anllóns vistas desde el mirador de As Grelas, con el Monte Branco enfrente.",
+  "autor": "jfreire",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Mirador_as_Grelas_ao_fondo_Corme_2_-_panoramio.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "50% 45%",
+  "nota": "Desde el mirador de As Grelas",
+  "modificada": true
+ },
+ "canduas-3": {
+  "alt": "El cartel del mirador de As Grelas, con bancos en la hierba y la ría detrás.",
+  "autor": "jfreire",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Mirador_as_Grelas_1_-_panoramio.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "50% 45%",
+  "nota": "En el mirador de As Grelas",
   "modificada": true
  },
  "castelo-de-lourido": {
@@ -197,6 +354,28 @@
   "foco": "50% 50%",
   "modificada": true
  },
+ "castro-de-borneiro-3": {
+  "alt": "Muros de casas circulares y alargadas en el castro de Borneiro, con el bosque detrás.",
+  "autor": "Hardebits",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Castro_de_borneiro_01.jpg",
+  "ancho": 1178,
+  "alto": 884,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "castro-de-borneiro-4": {
+  "alt": "Una losa de piedra hincada entre muros en el castro de Borneiro, parte de una construcción con horno.",
+  "autor": "Lansbricae",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Castro_de_Borneiro_-_Pedra_Formosa,_monumento_con_forno.jpg",
+  "ancho": 1178,
+  "alto": 884,
+  "foco": "50% 40%",
+  "modificada": true
+ },
  "castro-de-castrominan": {
   "alt": "El promontorio del castro de Castromiñán, rodeado de mar por casi todos los lados.",
   "autor": "AArizaga",
@@ -206,6 +385,29 @@
   "ancho": 1920,
   "alto": 1279,
   "foco": "50% 55%",
+  "modificada": true
+ },
+ "castro-de-castrominan-2": {
+  "alt": "El castro de Castromiñán visto desde el aire: el promontorio de hierba, los senderos y el mar rompiendo alrededor.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de octubre de 2023",
+  "modificada": true
+ },
+ "castro-de-castrominan-3": {
+  "alt": "La praia de Arnela con marea baja, algas en la arena y un monte a cada lado.",
+  "autor": "Jseoanepascual",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Arnela.JPG",
+  "ancho": 1280,
+  "alto": 956,
+  "foco": "50% 45%",
+  "nota": "En la praia de Arnela, al sur del castro",
   "modificada": true
  },
  "cemiterio-dos-ingleses": {
@@ -230,6 +432,28 @@
   "foco": "35% 60%",
   "modificada": true
  },
+ "cemiterio-dos-ingleses-3": {
+  "alt": "La entrada de piedra del Cemiterio dos Ingleses, con una cruz encima y pequeñas ofrendas dentro.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:CementerioIngleses_2014-09b.jpg",
+  "ancho": 978,
+  "alto": 1500,
+  "foco": "50% 40%",
+  "modificada": true
+ },
+ "cemiterio-dos-ingleses-4": {
+  "alt": "La verja abierta del Cemiterio dos Ingleses y la placa de la ruta europea de cementerios.",
+  "autor": "Estevoaei",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Placa_Cemiterio_dos_Ingleses_02.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "50% 55%",
+  "modificada": true
+ },
  "cereixo": {
   "alt": "El molino de mareas de Cereixo, un caserón de piedra junto al agua, con una de las torres del pazo detrás.",
   "autor": "José Antonio Gil Martínez",
@@ -252,6 +476,28 @@
   "foco": "50% 55%",
   "modificada": true
  },
+ "cereixo-3": {
+  "alt": "La iglesia románica de Santiago de Cereixo, con su espadaña.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cereixo._Vimianzo._Galiza-1.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "cereixo-4": {
+  "alt": "Relieve de la iglesia de Cereixo que representa el traslado del apóstol Santiago en barca.",
+  "autor": "P.Lameiro",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Vimianzo,_Cereixo_02-04c.JPG",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
+  "modificada": true
+ },
  "corme": {
   "alt": "Barcas y un pesquero en el puerto de Corme en un día nublado.",
   "autor": "JCNazza",
@@ -272,6 +518,29 @@
   "ancho": 1440,
   "alto": 890,
   "foco": "55% 65%",
+  "modificada": true
+ },
+ "corme-3": {
+  "alt": "La Furna do Osmo, una cueva abierta en el cantil, con arena blanca delante.",
+  "autor": "E Mosqueira",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Furna_do_Osmo.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "45% 55%",
+  "nota": "En la praia da Furna do Osmo, en Corme",
+  "modificada": true
+ },
+ "corme-4": {
+  "alt": "Veleros fondeados en Corme en blanco y negro, con nubes bajas sobre el monte.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Corme_(43292090864).jpg",
+  "ancho": 1280,
+  "alto": 427,
+  "foco": "50% 60%",
   "modificada": true
  },
  "cormoran": {
@@ -310,6 +579,29 @@
   "modificada": true,
   "nota": "Vista desde el Roncudo hacia A Tremosa"
  },
+ "costa-da-tremosa-2": {
+  "alt": "Agua blanca entre dos lomos de roca, con cielo oscuro sobre el mar.",
+  "autor": "JCNazza",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cabo_Roncudo_-_panoramio_(6).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
+  "nota": "Junto a Punta Roncudo",
+  "modificada": true
+ },
+ "costa-da-tremosa-3": {
+  "alt": "La costa da Tremosa vista desde el aire: matorral, cantil oscuro y espuma en el borde.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1380,
+  "alto": 920,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true
+ },
  "costa-de-nariga": {
   "alt": "Rocas redondeadas de Punta Nariga que bajan hasta el mar, con el sol reflejado en el agua.",
   "autor": "Vanbasten 23",
@@ -319,6 +611,28 @@
   "ancho": 1920,
   "alto": 1440,
   "foco": "50% 60%",
+  "modificada": true
+ },
+ "costa-de-nariga-2": {
+  "alt": "Roca de granito de unos cuatro metros en Punta Nariga, vaciada por la erosión como si abriera la boca.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:PuntaNarigaRoca.jpg",
+  "ancho": 1280,
+  "alto": 1280,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "costa-de-nariga-3": {
+  "alt": "La costa de Nariga vista desde el aire: granito y matorral hasta el borde y olas en las calas.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de septiembre de 2023",
   "modificada": true
  },
  "dolmen-de-dombate": {
@@ -343,6 +657,29 @@
   "foco": "50% 50%",
   "modificada": true
  },
+ "dolmen-de-dombate-3": {
+  "alt": "El dolmen de Dombate de frente, con la fila de pequeños ídolos de piedra ante la entrada.",
+  "autor": "Piquito",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Dombate_frontal_2013.jpg",
+  "ancho": 1280,
+  "alto": 956,
+  "foco": "50% 55%",
+  "modificada": true
+ },
+ "dolmen-de-dombate-4": {
+  "alt": "El dolmen de Dombate al aire libre durante las excavaciones, con la coraza de piedras a la vista.",
+  "autor": "Lansbricae",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Dombate_-_Cabana_de_Berganti%C3%B1os_-_A_Coru%C3%B1a_(excavaci%C3%B3ns_2009).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "60% 55%",
+  "nota": "Foto de 2009, antes del edificio que hoy lo cubre",
+  "modificada": true
+ },
  "dombate": {
   "alt": "El dolmen de Dombate iluminado sobre fondo negro, con la cámara y el corredor de losas.",
   "autor": "Ángel M. Felicísimo",
@@ -352,6 +689,29 @@
   "ancho": 1920,
   "alto": 1083,
   "foco": "40% 40%",
+  "modificada": true
+ },
+ "dombate-2": {
+  "alt": "Varios de los pequeños ídolos de piedra que aparecieron a la entrada del dolmen de Dombate.",
+  "autor": "Lameiro",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Coru%C3%B1a,_castelo_San_Ant%C3%B3n_02-63c.jpg",
+  "ancho": 1280,
+  "alto": 852,
+  "foco": "50% 50%",
+  "nota": "En el museo del castelo de San Antón, en A Coruña",
+  "modificada": true
+ },
+ "dombate-3": {
+  "alt": "Una losa pintada del dolmen de Dombate, con triángulos y líneas rojas sobre fondo blanco.",
+  "autor": "Ángel M. Felicísimo",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Dolmen_de_Dombate_(29798380222).jpg",
+  "ancho": 1088,
+  "alto": 1086,
+  "foco": "50% 45%",
   "modificada": true
  },
  "duna-de-monte-branco": {
@@ -364,6 +724,29 @@
   "alto": 1440,
   "foco": "70% 28%",
   "modificada": true
+ },
+ "duna-de-monte-branco-2": {
+  "alt": "La duna del Monte Branco de lejos, una mancha clara en la ladera sobre la praia do Trece.",
+  "autor": "Estevoaei",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_do_Trece,_Xavi%C3%B1a,_Camari%C3%B1as_02.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "72% 42%",
+  "modificada": true
+ },
+ "duna-de-monte-branco-3": {
+  "alt": "La duna del Monte Branco vista desde el aire: la lengua de arena blanca sube por la ladera hasta el pinar.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true,
+  "foco": "45% 48%"
  },
  "encaixe": {
   "alt": "Almohada de encaje de Camariñas con sus palillos de madera, alfileres de colores y el encaje a medio hacer.",
@@ -420,6 +803,17 @@
   "foco": "45% 55%",
   "modificada": true
  },
+ "enseada-da-basa-3": {
+  "alt": "Orilla de la enseada da Basa con la marea baja, pinos hasta el agua y la otra ribera al fondo.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Enseada_do_Basa_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 55%",
+  "modificada": true
+ },
  "estuario-do-anllons": {
   "alt": "El estuario do Anllóns con Ponteceso al fondo, visto desde una ladera de pinos.",
   "autor": "Tanja Freibott",
@@ -429,6 +823,29 @@
   "ancho": 1920,
   "alto": 1280,
   "foco": "45% 45%",
+  "modificada": true
+ },
+ "estuario-do-anllons-2": {
+  "alt": "Orilla del Anllóns cerca de la desembocadura, con juncos y las ramas de un eucalipto.",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 3.0 es",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "origen": "https://commons.wikimedia.org/wiki/File:Estuario_del_R%C3%ADo_Anll%C3%B3ns_(Ponteceso,_A_Coru%C3%B1a,_Galicia,_Espa%C3%B1a)_02.JPG",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "estuario-do-anllons-3": {
+  "alt": "El estuario con la marea baja, bancos de arena y casas en la ladera entre la niebla.",
+  "autor": "LBM1948",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:A_Coru%C3%B1a_(provincia)_1992_14.jpg",
+  "ancho": 960,
+  "alto": 632,
+  "foco": "50% 50%",
+  "nota": "Foto de 1992",
   "modificada": true
  },
  "etapa-1": {
@@ -541,6 +958,28 @@
   "foco": "45% 50%",
   "modificada": true
  },
+ "farera-de-vilan-3": {
+  "alt": "La máquina que daba electricidad al faro Vilán, en la exposición del edificio del faro.",
+  "autor": "P.Lameiro",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Camari%C3%B1as,_faro_Vil%C3%A1n_01-13b.JPG",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "45% 50%",
+  "modificada": true
+ },
+ "farera-de-vilan-4": {
+  "alt": "La puerta roja del edificio del faro, con el rótulo «Faro de Cabo Villano».",
+  "autor": "Estruébanos",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "origen": "https://commons.wikimedia.org/wiki/File:Puerta_edificio_faro_cabo_Villano.jpg",
+  "ancho": 1125,
+  "alto": 1500,
+  "foco": "50% 60%",
+  "modificada": true
+ },
  "faro-fisterra": {
   "alt": "Fachada del faro de Fisterra, un edificio blanco de tres alturas con la linterna encima.",
   "autor": "Basotxerri",
@@ -572,6 +1011,39 @@
   "ancho": 1440,
   "alto": 1080,
   "foco": "38% 40%",
+  "modificada": true
+ },
+ "faro-fisterra-4": {
+  "alt": "El faro de Fisterra al final del cabo, visto desde lo alto del monte, con el mar por los dos lados.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_Fisterra,_Galiza_(Spain).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 35%",
+  "modificada": true
+ },
+ "faro-fisterra-5": {
+  "alt": "La linterna del faro de Fisterra de cerca, con la óptica de cristal detrás de los vidrios en rombo.",
+  "autor": "Escorbutum",
+  "licencia": "CC0",
+  "licenciaUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "origen": "https://commons.wikimedia.org/wiki/File:202401241702DSCN8463_Linterna_faro_Finisterre.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "faro-fisterra-6": {
+  "alt": "La luz del faro de Fisterra ilumina la niebla detrás de un pino torcido por el viento.",
+  "autor": "Noel Feans",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Fisterra_-_Flickr_-_Noel_Feans_(3).jpg",
+  "ancho": 1280,
+  "alto": 1172,
+  "foco": "68% 40%",
   "modificada": true
  },
  "faro-laxe": {
@@ -607,6 +1079,28 @@
   "foco": "78% 50%",
   "modificada": true
  },
+ "faro-laxe-4": {
+  "alt": "El faro de Laxe en lo alto de una ladera de brezo, con el sendero que llega hasta él.",
+  "autor": "Triedros",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_Laxe_1.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "55% 45%",
+  "modificada": true
+ },
+ "faro-laxe-5": {
+  "alt": "El faro de Laxe de cerca, con su linterna, y un barco naranja en el mar.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_Laxe_(4063047823).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "52% 50%",
+  "modificada": true
+ },
  "faro-muxia": {
   "alt": "El faro de Muxía a la luz de la tarde, con el cabo Vilán en el horizonte.",
   "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
@@ -629,6 +1123,50 @@
   "foco": "28% 45%",
   "modificada": true
  },
+ "faro-muxia-3": {
+  "alt": "El faro de Muxía al fondo de un campo de piedras redondeadas, bajo un cielo de nubes finas.",
+  "autor": "Mario Sánchez",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Vistas_desde_o_Santuario_da_Virxe_da_Barca,_Mux%C3%ADa,_Galicia.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "66% 50%",
+  "modificada": true
+ },
+ "faro-muxia-4": {
+  "alt": "El faro de Muxía de cerca, con manchas de óxido, y el oleaje rompiendo detrás.",
+  "autor": "Friedhelm Dröge",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Muxia_fd_(4).JPG",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "faro-muxia-5": {
+  "alt": "El faro de Muxía en silueta mientras el sol se pone entre nubes naranjas.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Muxia_(48710160191).jpg",
+  "ancho": 1280,
+  "alto": 581,
+  "foco": "16% 50%",
+  "modificada": true
+ },
+ "faro-muxia-6": {
+  "alt": "El faro de Muxía asoma tras el muro del santuario da Barca, con la espadaña a la derecha.",
+  "autor": "Estruébanos",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:20240126090237_NS_Barca_y_Faro_Mug%C3%ADa_La_Coru%C3%B1a.jpg",
+  "ancho": 1280,
+  "alto": 722,
+  "foco": "14% 60%",
+  "modificada": true
+ },
  "faro-punta-nariga": {
   "alt": "El faro de Punta Nariga enmarcado por el hueco de una gran roca en sombra.",
   "autor": "N O E L | F E A N S",
@@ -649,6 +1187,50 @@
   "ancho": 1280,
   "alto": 853,
   "foco": "50% 45%",
+  "modificada": true
+ },
+ "faro-punta-nariga-3": {
+  "alt": "El faro de Punta Nariga de lejos, blanco sobre un espolón de granito dorado.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:PuntaNariga_2014-08.jpg",
+  "ancho": 1129,
+  "alto": 1500,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "faro-punta-nariga-4": {
+  "alt": "El faro de Punta Nariga encendido, con el cielo azul oscuro de la noche.",
+  "autor": "Ramon Piñeiro",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Punta_Nariga,_Malpica_de_Berganti%C3%B1os,_Galiza_2.jpg",
+  "ancho": 997,
+  "alto": 1500,
+  "foco": "64% 25%",
+  "modificada": true
+ },
+ "faro-punta-nariga-5": {
+  "alt": "La torre de Punta Nariga desde abajo y, en la proa del edificio, la figura de bronce que mira al mar.",
+  "autor": "Iago Casabiell González",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_Punta_Nariga_19VIII2011_03.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "40% 40%",
+  "modificada": true
+ },
+ "faro-punta-nariga-6": {
+  "alt": "Punta Nariga a lo lejos con mar de temporal y rayos de sol que se cuelan entre las nubes.",
+  "autor": "PabloFGarrido",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Punta_Nariga_durante_un_temporal.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "28% 65%",
   "modificada": true
  },
  "faro-roncudo": {
@@ -684,9 +1266,42 @@
   "foco": "45% 50%",
   "modificada": true
  },
+ "faro-roncudo-4": {
+  "alt": "Camino que sube al faro Roncudo entre la niebla, con una cruz blanca sobre las rocas.",
+  "autor": "E Mosqueira",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_Roncudo.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "65% 60%",
+  "modificada": true
+ },
+ "faro-roncudo-5": {
+  "alt": "El faro Roncudo a contraluz, con la pista que lleva a la puerta y nubes en abanico.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_do_Roncudo_(4063059063).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "45% 50%",
+  "modificada": true
+ },
+ "faro-roncudo-6": {
+  "alt": "El faro Roncudo sobre un pedestal de rocas grises, con cielo azul.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_do_Roncudo_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
  "faro-sisargas": {
   "alt": "Gaviotas en vuelo sobre el faro de las illas Sisargas, un edificio de piedra con la torre encima.",
-  "autor": "voilier.evidence@gma…",
+  "autor": "voilier.evidence",
   "licencia": "CC BY 3.0",
   "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
   "origen": "https://commons.wikimedia.org/wiki/File:Sisargas_-_panoramio_(3).jpg",
@@ -697,7 +1312,7 @@
  },
  "faro-sisargas-2": {
   "alt": "Una lancha roja cruza el agua turquesa entre las rocas de las illas Sisargas.",
-  "autor": "voilier.evidence@gma…",
+  "autor": "voilier.evidence",
   "licencia": "CC BY 3.0",
   "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
   "origen": "https://commons.wikimedia.org/wiki/File:Sisargas_-_panoramio_(1).jpg",
@@ -715,6 +1330,39 @@
   "ancho": 1440,
   "alto": 956,
   "foco": "60% 65%",
+  "modificada": true
+ },
+ "faro-sisargas-4": {
+  "alt": "El faro de las Sisargas en lo alto de la isla, rodeado de hierba y roca.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_Illa_Sisarga_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "faro-sisargas-5": {
+  "alt": "Las Sisargas en silueta bajo un cielo de tormenta, con el faro en el centro.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Sisargas_(48411962457).jpg",
+  "ancho": 1280,
+  "alto": 616,
+  "foco": "48% 85%",
+  "modificada": true
+ },
+ "faro-sisargas-6": {
+  "alt": "Edificio abandonado en las illas Sisargas, con los muros desconchados y una gaviota en vuelo.",
+  "autor": "voilier.evidence",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Sisargas_-_panoramio_(2).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
   "modificada": true
  },
  "faro-tourinan": {
@@ -750,6 +1398,39 @@
   "foco": "20% 45%",
   "modificada": true
  },
+ "faro-tourinan-4": {
+  "alt": "El faro Touriñán encendido al anochecer sobre un mar en calma.",
+  "autor": "Iago Casabiell González",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cabo_Touri%C3%B1%C3%A1n_13VII2013_04.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "75% 45%",
+  "modificada": true
+ },
+ "faro-tourinan-5": {
+  "alt": "Los dos faros de Touriñán de lejos, sobre un cantil oscuro con el mar lleno de espuma.",
+  "autor": "JensKunstfreund",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Der_Leuchtturm_Touri%C3%B1%C3%A1n_04.jpg",
+  "ancho": 1280,
+  "alto": 628,
+  "foco": "20% 45%",
+  "modificada": true
+ },
+ "faro-tourinan-6": {
+  "alt": "La torre blanca de Touriñán vista desde el pie, con el óxido asomando en el balcón.",
+  "autor": "JCNazza",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cabo_Touri%C3%B1an_-_panoramio_(1).jpg",
+  "ancho": 1000,
+  "alto": 1500,
+  "foco": "50% 25%",
+  "modificada": true
+ },
  "faro-vilan": {
   "alt": "El faro Vilán, una torre de piedra octogonal, en lo alto de un peñón de granito anaranjado.",
   "autor": "Mussklprozz",
@@ -783,6 +1464,39 @@
   "foco": "50% 45%",
   "modificada": true
  },
+ "faro-vilan-4": {
+  "alt": "El faro Vilán en un día gris de temporal, con las olas rompiendo al pie del peñón.",
+  "autor": "Ramon Piñeiro",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_cabo_Vil%C3%A1n,_Camari%C3%B1as,_Galiza.jpg",
+  "ancho": 1280,
+  "alto": 776,
+  "foco": "70% 45%",
+  "modificada": true
+ },
+ "faro-vilan-5": {
+  "alt": "La antigua óptica del faro Vilán, una torre de lentes de cristal expuesta en el edificio del faro.",
+  "autor": "P.Lameiro",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Camari%C3%B1as,_faro_Vil%C3%A1n_01-09a.JPG",
+  "ancho": 1000,
+  "alto": 1500,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "faro-vilan-6": {
+  "alt": "Una gaviota posada en una roca con el cabo Vilán y su faro desenfocados al fondo.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Cabo_Vil%C3%A1n_(48610870472).jpg",
+  "ancho": 1280,
+  "alto": 761,
+  "foco": "35% 60%",
+  "modificada": true
+ },
  "fisterra": {
   "alt": "Botes de madera de colores fondeados en el puerto de Fisterra.",
   "autor": "Ziegler175",
@@ -803,6 +1517,28 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "60% 40%",
+  "modificada": true
+ },
+ "fisterra-3": {
+  "alt": "El puerto de Fisterra al anochecer, con las farolas encendidas y los barcos en los pantalanes.",
+  "autor": "Feranza",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Finisterre.jpg",
+  "ancho": 1280,
+  "alto": 591,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "fisterra-4": {
+  "alt": "Un montón de nasas y cabos en el puerto de Fisterra, con las casas detrás.",
+  "autor": "Ziegler175",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Finisterre2.jpg",
+  "ancho": 1280,
+  "alto": 842,
+  "foco": "50% 55%",
   "modificada": true
  },
  "herba-de-namorar": {
@@ -850,6 +1586,17 @@
   "foco": "50% 45%",
   "modificada": true
  },
+ "lagoa-de-traba-3": {
+  "alt": "La lagoa de Traba vista desde el aire, entre las dunas de la playa y los cultivos del valle.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true
+ },
  "laxe": {
   "alt": "El pueblo de Laxe desde lo alto, con tejados rojos, el puerto y la playa.",
   "autor": "Mussklprozz",
@@ -883,6 +1630,17 @@
   "foco": "50% 60%",
   "modificada": true
  },
+ "laxe-4": {
+  "alt": "Laxe desde el aire, entre su playa blanca y una cala de roca oscura.",
+  "autor": "Pablo Sanxiao",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Pablo_Sanxiao_-_Laxe.jpg",
+  "ancho": 1280,
+  "alto": 720,
+  "foco": "45% 45%",
+  "modificada": true
+ },
  "lires": {
   "alt": "Lires con la torre de su iglesia, vista desde el otro lado de los prados del río.",
   "autor": "Luis Miguel Bugallo Sánchez",
@@ -905,6 +1663,17 @@
   "foco": "60% 42%",
   "modificada": true
  },
+ "lires-3": {
+  "alt": "La iglesia de Santo Estevo de Lires, de granito, con su espadaña.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Igrexa_de_Santo_Estevo_de_Lires_-_Cee_-_Galiza-2.jpg",
+  "ancho": 1280,
+  "alto": 1104,
+  "foco": "50% 50%",
+  "modificada": true
+ },
  "malpica": {
   "alt": "El puerto de Malpica con barcas fondeadas y las casas apretadas en lo alto de la península.",
   "autor": "Sgarrido1980",
@@ -925,6 +1694,28 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "60% 45%",
+  "modificada": true
+ },
+ "malpica-3": {
+  "alt": "La playa grande de Malpica con la marea baja y el pueblo asomado encima.",
+  "autor": "Sgarrido1980",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:PraiaGrande.JPG",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "malpica-4": {
+  "alt": "Un barco de pesca con decenas de gaviotas alrededor, en el mar de Malpica.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faenando_(6082933707).jpg",
+  "ancho": 1280,
+  "alto": 924,
+  "foco": "55% 65%",
   "modificada": true
  },
  "man-de-camelle": {
@@ -971,6 +1762,17 @@
   "foco": "40% 50%",
   "modificada": true
  },
+ "mar-de-fabula-2": {
+  "alt": "Bloques de granito rosado en la costa de Camelle, con el mar en calma y niebla.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:A_costa_de_Camelle._Galiza-1.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 60%",
+  "modificada": true
+ },
  "merexo": {
   "alt": "La aldea de Merexo vista desde el aire: casas de teja apiñadas entre huertas, prados y monte.",
   "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
@@ -1004,6 +1806,17 @@
   "foco": "45% 50%",
   "modificada": true
  },
+ "monte-branco-3": {
+  "alt": "Ponteceso y las curvas del Anllóns vistos desde el Monte Branco, entre pinos.",
+  "autor": "Elisardojm",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Ponteceso_desde_Monte_Branco,_Ponteceso.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 60%",
+  "modificada": true
+ },
  "monte-corpino": {
   "alt": "Muxía entre dos mares, vista desde las rocas del monte Corpiño.",
   "autor": "Estevoaei",
@@ -1024,6 +1837,28 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "45% 55%",
+  "modificada": true
+ },
+ "monte-corpino-3": {
+  "alt": "Los tejados y el puerto de Muxía desde las rocas del monte Corpiño, con una cruz de piedra en primer plano.",
+  "autor": "Bedinek",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Mux%C3%ADa_-_pohled.jpg",
+  "ancho": 1280,
+  "alto": 964,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "monte-corpino-4": {
+  "alt": "Camino empedrado que sube en curva por el monte Corpiño, en blanco y negro.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:O_Corpi%C3%B1o_(47291107891).jpg",
+  "ancho": 1232,
+  "alto": 1500,
+  "foco": "75% 55%",
   "modificada": true
  },
  "monte-da-facha": {
@@ -1059,6 +1894,17 @@
   "foco": "50% 55%",
   "modificada": true
  },
+ "monte-do-facho-3": {
+  "alt": "El cabo y el faro de Fisterra vistos desde una pista del monte do Facho.",
+  "autor": "CFiesta",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Faro_de_Fisterra.JPG",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "60% 40%",
+  "modificada": true
+ },
  "monte-nariga": {
   "alt": "Laderas de granito de Nariga, con la carretera que baja hacia el faro.",
   "autor": "Vanbasten 23",
@@ -1068,6 +1914,17 @@
   "ancho": 1920,
   "alto": 1440,
   "foco": "45% 50%",
+  "modificada": true
+ },
+ "monte-nariga-2": {
+  "alt": "Monte de Nariga visto desde el aire, con matorral, afloramientos de granito, pistas y un aerogenerador con su sombra.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de septiembre de 2023",
   "modificada": true
  },
  "muxia": {
@@ -1081,6 +1938,40 @@
   "foco": "45% 50%",
   "modificada": true
  },
+ "muxia-2": {
+  "alt": "El puerto de Muxía, con la playa y las casas al pie del monte Corpiño.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:2014_Mux%C3%ADa_-_Galiza.jpg",
+  "ancho": 1280,
+  "alto": 854,
+  "foco": "50% 40%",
+  "modificada": true
+ },
+ "muxia-3": {
+  "alt": "Un secadero de congrio en Muxía, un armazón de palos de madera frente al mar.",
+  "autor": "Brauliofeas",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:SECADERO_DE_CONGRIOS.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "muxia-4": {
+  "alt": "Decenas de barcas de colores fondeadas en la ría, en Muxía.",
+  "autor": "Gerd Eichmann",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Muxia-10-Boote-1996-gje.jpg",
+  "ancho": 1280,
+  "alto": 849,
+  "foco": "50% 55%",
+  "nota": "Foto de 1996",
+  "modificada": true
+ },
  "orcavella": {
   "alt": "Pista de tierra en el monte do Facho entre brezo y toxo, bajo un cielo de nubes grises.",
   "autor": "amaianos",
@@ -1090,6 +1981,28 @@
   "ancho": 1920,
   "alto": 1440,
   "foco": "45% 55%",
+  "modificada": true
+ },
+ "orcavella-2": {
+  "alt": "Los muros bajos de la ermita de San Guillerme, en el monte do Facho, con la ría detrás.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Ermida_de_San_Guillerme,_Fisterra_(4618239806)_(2).jpg",
+  "ancho": 1280,
+  "alto": 848,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "orcavella-3": {
+  "alt": "Nubes bajas y cerradas sobre la ría, vistas desde el monte de San Guillerme.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Vistas_dende_o_Monte_de_San_Guillerme,_Fisterra_(4618245102).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 40%",
   "modificada": true
  },
  "os-muinos": {
@@ -1103,6 +2016,29 @@
   "foco": "50% 50%",
   "modificada": true
  },
+ "os-muinos-2": {
+  "alt": "La playa de Os Muíños desde lo alto, con dunas, toxo en flor y pinar en la otra ladera.",
+  "autor": "jfreire",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_de_Mui%C3%B1os_-_panoramio.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "os-muinos-3": {
+  "alt": "La iglesia de San Xulián de Moraime, de piedra, con su torre y la casa rectoral al lado.",
+  "autor": "Davidh820",
+  "licencia": "CC BY-SA 3.0 es",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/es/deed.en",
+  "origen": "https://commons.wikimedia.org/wiki/File:Monasterio_de_San_Juli%C3%A1n_de_Moraime.JPG",
+  "ancho": 1280,
+  "alto": 896,
+  "foco": "65% 60%",
+  "nota": "En Moraime, al lado de Os Muíños",
+  "modificada": true
+ },
  "os-trasnos-de-aqui": {
   "alt": "Las casas de Malpica bajo un cielo de tormenta dorado, con pájaros volando encima.",
   "autor": "Gregorio Puga Bailón",
@@ -1114,6 +2050,30 @@
   "foco": "45% 45%",
   "modificada": true
  },
+ "os-trasnos-de-aqui-2": {
+  "alt": "Una vaca en silueta en lo alto de una loma, con el cielo rosa del anochecer.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Corme_(51737629586).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "65% 65%",
+  "nota": "En Corme",
+  "modificada": true
+ },
+ "os-trasnos-de-aqui-3": {
+  "alt": "Una cruz de piedra en silueta frente al mar, con nubes de tormenta.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Malpica_(51695616183).jpg",
+  "ancho": 1280,
+  "alto": 683,
+  "foco": "75% 60%",
+  "nota": "En Malpica",
+  "modificada": true
+ },
  "penas-de-traba": {
   "alt": "Las Penas de Traba, una sierra de granito recortada, sobre la playa y las olas.",
   "autor": "Tanja Freibott",
@@ -1123,6 +2083,29 @@
   "ancho": 1920,
   "alto": 1082,
   "foco": "45% 40%",
+  "modificada": true
+ },
+ "penas-de-traba-2": {
+  "alt": "Un gran bloque de granito partido en columnas junto a una poza de agua transparente.",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Costa_da_Morte_-_Camelle_a_Playa_de_Traba07.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "55% 45%",
+  "nota": "En la costa entre Camelle y la praia de Traba",
+  "modificada": true
+ },
+ "penas-de-traba-3": {
+  "alt": "La sierra de Traba y la playa con la marea baja, detrás de un campo de helechos secos.",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Costa_da_Morte_Playa_de_Traba_03.jpg",
+  "ancho": 1280,
+  "alto": 725,
+  "foco": "50% 50%",
   "modificada": true
  },
  "percebeiros": {
@@ -1192,6 +2175,39 @@
   "ancho": 1920,
   "alto": 1280,
   "foco": "70% 70%",
+  "modificada": true
+ },
+ "ponte-do-porto-2": {
+  "alt": "Paseo junto al río en A Ponte do Porto, con las casas en fila en la otra acera.",
+  "autor": "JCNazza",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Ponte_do_Porto_-_panoramio_(1).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "ponte-do-porto-3": {
+  "alt": "La fuente de los leones, de piedra blanca, en una plaza ajardinada de A Ponte do Porto.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:2016._Fonte_dos_le%C3%B3ns._A_Ponte_do_Porto._Camari%C3%B1as._Galiza-1.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "ponte-do-porto-4": {
+  "alt": "El campanario encalado de A Ponte do Porto, con un remate de tejas.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:2016._Campanario._A_Ponte_do_Porto._Camari%C3%B1as._Galiza.jpg",
+  "ancho": 1000,
+  "alto": 1500,
+  "foco": "50% 35%",
   "modificada": true
  },
  "portada-1": {
@@ -1271,6 +2287,39 @@
   "foco": "45% 60%",
   "modificada": true
  },
+ "praia-de-balares-2": {
+  "alt": "La praia de Balarés con la luz baja de la tarde, el regato en la arena y el monte detrás.",
+  "autor": "Elisardojm",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_de_Balar%C3%A9s,_Ponteceso_2.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-de-balares-3": {
+  "alt": "El pinar de Balarés, con mesas de piedra entre los troncos.",
+  "autor": "Iago Casabiell González",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Pi%C3%B1eiral_de_Balar%C3%A9s_8VIII2011.jpg",
+  "ancho": 878,
+  "alto": 1171,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "praia-de-balares-4": {
+  "alt": "Flores moradas de alelí de mar (Matthiola sinuata) en la arena de Balarés.",
+  "autor": "Elisardojm",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Alel%C3%AD_mari%C3%B1o,_Matthiola_sinuata,_praia_Balar%C3%A9s,_Ponteceso.jpg",
+  "ancho": 1178,
+  "alto": 884,
+  "foco": "50% 50%",
+  "modificada": true
+ },
  "praia-de-barizo": {
   "alt": "Curva de arena clara de la praia de Barizo, con casas en la ladera.",
   "autor": "Mussklprozz",
@@ -1291,6 +2340,28 @@
   "ancho": 1440,
   "alto": 956,
   "foco": "35% 60%",
+  "modificada": true
+ },
+ "praia-de-barizo-3": {
+  "alt": "El pequeño muelle de Barizo al abrigo del monte, con el agua en calma.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:BarizoPorto_2014-09.jpg",
+  "ancho": 1280,
+  "alto": 850,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "praia-de-barizo-4": {
+  "alt": "La aldea de Barizo entre maizales y pinos, con las Sisargas en el horizonte.",
+  "autor": "Mussklprozz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Barizo_2014-09.jpg",
+  "ancho": 1280,
+  "alto": 921,
+  "foco": "50% 60%",
   "modificada": true
  },
  "praia-de-beo": {
@@ -1315,6 +2386,28 @@
   "foco": "65% 55%",
   "modificada": true
  },
+ "praia-de-beo-3": {
+  "alt": "Pozas y rocas en la arena de la praia de Beo con la marea baja.",
+  "autor": "Q de Little Social Projects",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Beo_09.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "55% 60%",
+  "modificada": true
+ },
+ "praia-de-beo-4": {
+  "alt": "El área recreativa de la praia de Beo, con pasarela de madera, mesas de piedra y hierba.",
+  "autor": "Triedros",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Beo_-_%C3%81rea_recreativa.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 60%",
+  "modificada": true
+ },
  "praia-de-laxe": {
   "alt": "La praia de Laxe con las casas del pueblo detrás y unos barcos fondeados.",
   "autor": "Mussklprozz",
@@ -1324,6 +2417,39 @@
   "ancho": 1920,
   "alto": 654,
   "foco": "40% 60%",
+  "modificada": true
+ },
+ "praia-de-laxe-2": {
+  "alt": "La praia de Laxe desde la rampa del puerto, con el agua clara y los montes detrás.",
+  "autor": "JCNazza",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Laje_-_panoramio_(15).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 55%",
+  "modificada": true
+ },
+ "praia-de-laxe-3": {
+  "alt": "Las casas de Laxe en fila detrás de la arena, bajo un cielo nublado.",
+  "autor": "JCNazza",
+  "licencia": "CC BY 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Laje_-_panoramio_(16).jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 45%",
+  "modificada": true
+ },
+ "praia-de-laxe-4": {
+  "alt": "La praia de Laxe en blanco y negro, con huellas en la arena, una silla de socorrista y dos personas a lo lejos.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Laxe_(49382954723).jpg",
+  "ancho": 1280,
+  "alto": 595,
+  "foco": "82% 50%",
   "modificada": true
  },
  "praia-de-lobeiras": {
@@ -1392,6 +2518,17 @@
   "foco": "45% 60%",
   "modificada": true
  },
+ "praia-de-nemina-3": {
+  "alt": "La praia de Nemiña al final de la tarde, con olas suaves y el monte al fondo.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Nemi%C3%B1a_-_panoramio.jpg",
+  "ancho": 1421,
+  "alto": 1268,
+  "foco": "60% 50%",
+  "modificada": true
+ },
  "praia-de-ninons": {
   "alt": "La praia de Niñóns, una cala blanca entre pinares con un islote de roca delante.",
   "autor": "Triedros",
@@ -1414,6 +2551,28 @@
   "foco": "60% 50%",
   "modificada": true
  },
+ "praia-de-ninons-3": {
+  "alt": "Un regato de agua verde bordea la arena blanca de la praia de Niñóns.",
+  "autor": "Triedros",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Playa_de_Ni%C3%B1%C3%B3ns_5.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 55%",
+  "modificada": true
+ },
+ "praia-de-ninons-4": {
+  "alt": "Una furna abierta en la roca de Niñóns, con arena dentro y el mar delante.",
+  "autor": "Elisardojm",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_de_Ni%C3%B1%C3%B3ns,_Ponteceso_03.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 45%",
+  "modificada": true
+ },
  "praia-de-reira": {
   "alt": "La Pedra dos Namorados y la costa de Reira, con el cabo Vilán detrás.",
   "autor": "amaianos",
@@ -1434,6 +2593,18 @@
   "ancho": 1440,
   "alto": 1121,
   "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-de-reira-3": {
+  "alt": "El cabo Vilán y sus islotes a contraluz al otro lado de una enseada.",
+  "autor": "Iago Casabiell González",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Enseada_de_Arneli%C3%B1a_30VIII2014_02.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "60% 60%",
+  "nota": "En la enseada de Arneliña",
   "modificada": true
  },
  "praia-de-seaia": {
@@ -1491,6 +2662,28 @@
   "foco": "50% 55%",
   "modificada": true
  },
+ "praia-de-soesto-3": {
+  "alt": "Pasarela de madera que cruza las dunas de Soesto.",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Costa_da_Morte_Playa_de_Soesto_06.jpg",
+  "ancho": 1280,
+  "alto": 721,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "praia-de-soesto-4": {
+  "alt": "La praia de Soesto a contraluz, con nubes finas y olas en la orilla.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_Soesto_(8248198024).jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 70%",
+  "modificada": true
+ },
  "praia-de-traba": {
   "alt": "La praia de Traba, larga y blanca, bajo las Penas de Traba, vista desde los cantiles.",
   "autor": "Tanja Freibott",
@@ -1511,6 +2704,28 @@
   "ancho": 1440,
   "alto": 953,
   "foco": "50% 55%",
+  "modificada": true
+ },
+ "praia-de-traba-3": {
+  "alt": "Hierba de duna sobre la arena blanca de la praia de Traba, con la sierra al fondo.",
+  "autor": "Tanja Freibott",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:DSC02135_Playa_de_Traba.jpg",
+  "ancho": 1280,
+  "alto": 853,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-de-traba-4": {
+  "alt": "Una persona camina sola por la praia de Traba, en blanco y negro.",
+  "autor": "N O E L | F E A N S",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Traba_(49062931803).jpg",
+  "ancho": 1280,
+  "alto": 653,
+  "foco": "88% 45%",
   "modificada": true
  },
  "praia-do-lago": {
@@ -1535,6 +2750,17 @@
   "foco": "40% 60%",
   "modificada": true
  },
+ "praia-do-lago-3": {
+  "alt": "La laguna de la praia do Lago entre pinos, con la barra de arena que la separa del mar.",
+  "autor": "jfreire",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Lago_da_praia_de_Lago_-_panoramio.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "50% 50%",
+  "modificada": true
+ },
  "praia-do-rostro": {
   "alt": "La praia do Rostro, ancha y con dunas, con una lámina de agua remansada en la arena.",
   "autor": "Xosema",
@@ -1555,6 +2781,28 @@
   "ancho": 1440,
   "alto": 651,
   "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-do-rostro-3": {
+  "alt": "Una mata de cardo marítimo en la arena de la praia do Rostro.",
+  "autor": "Jseoanepascual",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Rostro_y_Cardo.png",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "55% 55%",
+  "modificada": true
+ },
+ "praia-do-rostro-4": {
+  "alt": "Una bandada de gaviotas levanta el vuelo sobre el agua remansada de la praia do Rostro.",
+  "autor": "Jseoanepascual",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Perro_asustando_gaviotas_en_Playa_de_Rostro.JPG",
+  "ancho": 1280,
+  "alto": 790,
+  "foco": "60% 40%",
   "modificada": true
  },
  "praia-do-trece": {
@@ -1579,6 +2827,28 @@
   "foco": "55% 60%",
   "modificada": true
  },
+ "praia-do-trece-3": {
+  "alt": "La praia do Trece desde el monte, con matorral y pequeñas calas hasta la punta.",
+  "autor": "Estevoaei",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_do_Trece,_Xavi%C3%B1a,_Camari%C3%B1as_01.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "50% 55%",
+  "modificada": true
+ },
+ "praia-do-trece-4": {
+  "alt": "Pozas entre rocas en la praia do Trece, con el borde blanco de algas y sal.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Algas_e_salitre_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 55%",
+  "modificada": true
+ },
  "praia-dos-cristais": {
   "alt": "Miles de cristales pulidos por el mar, verdes, blancos y marrones, cubren la praia dos Cristais.",
   "autor": "AnaisGoepner",
@@ -1599,6 +2869,28 @@
   "ancho": 1440,
   "alto": 1080,
   "foco": "50% 70%",
+  "modificada": true
+ },
+ "praia-dos-cristais-3": {
+  "alt": "Mosaico hecho con cristales de colores en un muro de piedra junto a la praia dos Cristais.",
+  "autor": "amaianos",
+  "licencia": "CC BY 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia_dos_Cristais,_Laxe._Nunca_Mais.jpg",
+  "ancho": 1178,
+  "alto": 884,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-dos-cristais-4": {
+  "alt": "Las rocas de la praia dos Cristais desde el aire, entre espuma, con la rampa que baja a la cala.",
+  "autor": "Pablo Sanxiao",
+  "licencia": "CC BY-SA 2.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Praia-dos-cristais.jpg",
+  "ancho": 1178,
+  "alto": 663,
+  "foco": "50% 50%",
   "modificada": true
  },
  "prestige": {
@@ -1668,6 +2960,17 @@
   "foco": "45% 50%",
   "modificada": true
  },
+ "punta-do-rostro-3": {
+  "alt": "La punta do Rostro vista desde el aire, con el cantil en sombra y el principio de la playa a la derecha.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de octubre de 2023",
+  "modificada": true
+ },
  "rego-dos-muinos": {
   "alt": "Uno de los molinos del rego dos Muíños, en Borneiro, con paredes de piedra y tejado de lajas.",
   "autor": "Adrián Estévez (Estevoaei)",
@@ -1690,6 +2993,17 @@
   "foco": "40% 60%",
   "modificada": true
  },
+ "rego-dos-muinos-3": {
+  "alt": "El muíño de Ferreiro, en el rego dos Muíños, con el agua cayendo de la canal.",
+  "autor": "Diego Romar Cabaleiro",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "origen": "https://commons.wikimedia.org/wiki/File:Mui%C3%B1o_de_ferreiro.JPG",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "60% 55%",
+  "modificada": true
+ },
  "ria-de-lires": {
   "alt": "El río Castro se abre en la ría de Lires entre juncos y eucaliptos.",
   "autor": "Adrián Estévez (Estevoaei)",
@@ -1710,6 +3024,28 @@
   "ancho": 1440,
   "alto": 715,
   "foco": "60% 50%",
+  "modificada": true
+ },
+ "ria-de-lires-3": {
+  "alt": "El sol se pone en la boca de la ría de Lires, entre bancos de arena.",
+  "autor": "Irimz",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADa_de_Lires.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 60%",
+  "modificada": true
+ },
+ "ria-de-lires-4": {
+  "alt": "Marisma de la ría de Lires, con juncos y agua poco profunda.",
+  "autor": "Luis Miguel Bugallo Sánchez (Lmbuga)",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Lires_-_Cee_-_Galiza-2.jpg",
+  "ancho": 1280,
+  "alto": 854,
+  "foco": "50% 60%",
   "modificada": true
  },
  "ribeira-de-viseo": {
@@ -1746,6 +3082,17 @@
   "foco": "55% 55%",
   "modificada": true
  },
+ "rocas-de-santa-marina-3": {
+  "alt": "Gaviotas posadas en rocas con líquenes anaranjados frente a un islote de granito.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Gaivotas(_Santamari%C3%B1a)_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 65%",
+  "modificada": true
+ },
  "santa-marina": {
   "alt": "El pequeño puerto de Santa Mariña, con lanchas resguardadas entre las rocas.",
   "autor": "m.dolores paderne sa…",
@@ -1768,6 +3115,28 @@
   "foco": "55% 65%",
   "modificada": true
  },
+ "santa-marina-3": {
+  "alt": "Lanchas de pesca varadas sobre remolques en Santa Mariña.",
+  "autor": "Estevoaei",
+  "licencia": "CC BY-SA 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Santa_Mari%C3%B1a,_Xavi%C3%B1a,_Camari%C3%B1as_-_barcos.jpg",
+  "ancho": 1280,
+  "alto": 851,
+  "foco": "60% 60%",
+  "modificada": true
+ },
+ "santa-marina-4": {
+  "alt": "Una cala de arena cerca de Santa Mariña, con una persona sentada en una roca.",
+  "autor": "m.dolores paderne sa…",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Costa_da_Morte_-_panoramio.jpg",
+  "ancho": 1280,
+  "alto": 960,
+  "foco": "50% 55%",
+  "modificada": true
+ },
  "senda-do-anllons": {
   "alt": "Un bote verde amarrado entre las cañas de la orilla del río Anllóns.",
   "autor": "Mussklprozz",
@@ -1787,6 +3156,28 @@
   "origen": "https://commons.wikimedia.org/wiki/File:R%C3%ADoAnll%C3%B3ns_2014-09a.jpg",
   "ancho": 1440,
   "alto": 890,
+  "foco": "50% 50%",
+  "modificada": true
+ },
+ "senda-do-anllons-3": {
+  "alt": "Paseo de losas junto al estuario do Anllóns, con el monte y la arena al fondo.",
+  "autor": "Alfonso Márquez",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "origen": "https://commons.wikimedia.org/wiki/File:Estuario_do_r%C3%ADo_Anll%C3%B3ns.jpg",
+  "ancho": 960,
+  "alto": 720,
+  "foco": "50% 55%",
+  "modificada": true
+ },
+ "senda-do-anllons-4": {
+  "alt": "El río Anllóns con la marea alta en Ponteceso, con una barca blanca y hierba hasta la orilla.",
+  "autor": "jfreire",
+  "licencia": "CC BY-SA 3.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "origen": "https://commons.wikimedia.org/wiki/File:Preamar_en_Ponteceso_-_panoramio.jpg",
+  "ancho": 960,
+  "alto": 720,
   "foco": "50% 50%",
   "modificada": true
  },
@@ -1857,5 +3248,17 @@
   "alto": 1440,
   "foco": "65% 60%",
   "modificada": true
+ },
+ "virxe-do-monte-2": {
+  "alt": "La ermita da Virxe do Monte vista desde el aire, sola entre el pinar y las rocas donde rompe el mar.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1500,
+  "alto": 1000,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true,
+  "foco": "64% 59%"
  }
 }

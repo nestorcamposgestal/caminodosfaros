@@ -103,6 +103,16 @@ a.boton:hover::after { translate: 0.25em 0; }
 @media (max-width: 40rem) { .prosa table { display: block; overflow-x: auto; font-size: 0.93em; } .prosa th, .prosa td { min-width: 6.5rem; } }
 .prosa th, .prosa td { text-align: left; vertical-align: top; padding: 0.55em 0.8em 0.55em 0; border-bottom: 2px solid var(--piedra); }
 
+/* Galería de una página: dos columnas, y con un número impar la primera ocupa el ancho. En el móvil se pasa con el dedo. */
+.fotos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 2.2rem; max-width: 60rem; }
+.fotos > figure.foto { height: 17rem; border-radius: var(--ficha); }
+.fotos > figure.foto:first-child:nth-last-child(odd) { grid-column: 1 / -1; height: 23rem; }
+@media (max-width: 40rem) {
+  .fotos { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin-inline: calc(-1 * var(--borde)); padding: 0 var(--borde) 0.6rem; scroll-padding-inline: var(--borde); overscroll-behavior-x: contain; }
+  .fotos > figure.foto, .fotos > figure.foto:first-child:nth-last-child(odd) { flex: 0 0 84%; height: 17rem; scroll-snap-align: start; }
+  .fotos > figure.foto:only-child { flex-basis: 100%; }
+}
+
 /* Movimiento: corto, una sola cosa a la vez y siempre como respuesta a algo que ha hecho la persona. Nada en bucle. */
 @view-transition { navigation: auto; }
 /* La foto que tocas en una tarjeta crece hasta ser la cabecera de la página siguiente (script en Base.astro) */
