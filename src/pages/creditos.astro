@@ -12,7 +12,7 @@ const fotos = todasLasFotos();
     <h2>Traza, relieve y mapa</h2><ul><li>Traza de las etapas: © <a href="https://www.openstreetmap.org/copyright">colaboradores de OpenStreetMap</a>, licencia ODbL 1.0.</li><li>Relieve, láminas y altitudes: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/">scne.es</a> (Instituto Geográfico Nacional).</li><li>Foto aérea del mapa: Sentinel-2 y PNOA CC-BY 4.0 scne.es. La sirve el IGN cuando la activas.</li><li>Motor del mapa 3D: <a href="https://maplibre.org/">MapLibre GL JS</a>, licencia BSD de tres cláusulas.</li></ul>
     <p>La traza de OpenStreetMap y el track oficial no coinciden al milímetro, así que el mapa y las notas de cada etapa pueden diferir en algo más de un kilómetro.</p>
     <h2>Tipografías</h2><p>Germania One, de John Vargas Beltrán, y Atkinson Hyperlegible Next, del Braille Institute. Ambas con licencia SIL Open Font.</p>
-    <h2>Fotografías</h2><p>Vienen de Wikimedia Commons. Las hemos recortado, reducido y convertido de formato. Las versiones de fotos CC BY-SA conservan esa misma licencia.</p>
+    <h2>Fotografías</h2><p>Vienen de Wikimedia Commons, salvo siete vistas aéreas del Instituto Geográfico Nacional. Las hemos recortado, reducido y convertido de formato. Las versiones de fotos CC BY-SA conservan esa misma licencia.</p>
   </div>
   <ul class="caja lista-limpia fotos">{fotos.map((f) => <li id={f.id}><div class="m"><Foto id={f.id} decorativa sizes="8rem" anchos={[240]} /></div><p>{f.alt}{f.nota && ` ${f.nota}.`}<br /><a href={f.origen} rel="noopener">Foto: {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</p></li>)}</ul>
 </Base>

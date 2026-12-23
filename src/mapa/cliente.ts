@@ -1,5 +1,5 @@
 // Comportamiento del mapa en la página: perfil, ficha, etapas y carga diferida del 3D.
-import { altura, areaPerfil, ejePerfil, enTraza, laminaHTML, mercator, n0, n1, rotular, TIPO, unir, type Lamina, type Punto, type Traza } from './geo';
+import { altura, areaPerfil, bajoElDedo, ejePerfil, enTraza, esc, laminaHTML, mercator, n0, n1, rotular, TIPO, unir, type Lamina, type Punto, type Traza } from './geo';
 import type { Visor3D } from './visor3d';
 
 interface Datos { base: string; laminas: Record<string, Lamina>; puntos: Punto[]; nombres: string[]; completo: boolean }
@@ -43,6 +43,7 @@ function iniciar(raiz: HTMLElement) {
     raiz.style.setProperty('--x', `${x}%`);
     raiz.style.setProperty('--y', `${(altura(t, m) / +raiz.dataset.techo!) * 100}%`);
     $('.lectura').innerHTML = `<b>km ${n1(m / 1000)}</b> ${n0(altura(t, m))} m`;
+    $('[data-ahora]').textContent = `Km ${n1(m / 1000)} · ${n0(altura(t, m))} m`;
     raiz.classList.add('con-posicion');
     if (!desdeBarra) barra.value = String(Math.round(m));
     barra.setAttribute('aria-valuetext', texto);
@@ -55,22 +56,57 @@ function iniciar(raiz: HTMLElement) {
   barra.addEventListener('pointermove', (e) => { if (t && estado === 'quieto' && e.pointerType === 'mouse' && !e.buttons) { const r = barra.getBoundingClientRect(); poner(((e.clientX - r.left) / r.width) * t.km * 1000); } });
 
   /* ---------- ficha de un punto ---------- */
-  function cerrar(devolver = true) { if (ficha.hidden) return; ficha.hidden = true; if (devolver) foco?.focus({ preventScroll: true }); foco = null; }
+  function cerrar(devolver = true) { if (ficha.hidden) return; ficha.hidden = true; raiz.querySelectorAll('.elegida').forEach((x) => x.classList.remove('elegida')); if (devolver) foco?.focus({ preventScroll: true }); foco = null; }
   function mostrar(p: Punto, el: HTMLElement) {
     if (estado === 'vuelo') pausar();
-    foco = el;
-    ficha.innerHTML = `<button type="button" class="cerrar" aria-label="Cerrar la ficha">✕</button><span class="chip"></span><h3 tabindex="-1"></h3><p></p>`;
-    ficha.querySelector('.chip')!.textContent = `${TIPO[p.tipo] ?? 'Lugar'} · Etapa ${p.etapa}`;
-    ficha.querySelector('h3')!.textContent = p.nombre;
-    const q = ficha.querySelector('p')!;
-    if (p.texto) q.textContent = p.texto; else q.remove();
-    if (p.url) { const a = document.createElement('a'); a.className = 'boton'; a.href = p.url; a.textContent = p.clase === 'historia' ? 'Leer la historia' : p.clase === 'faro' ? 'Ver el faro' : 'Ver el lugar'; ficha.append(a); }
-    ficha.querySelector('button')!.addEventListener('click', () => cerrar());
-    ficha.hidden = false;
+    cerrar(false);
+    foco = el; el.classList.add('elegida');
+    const f = p.fotos ?? [], aqui = p.url === location.pathname;
+    ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="Foto anterior">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="Foto siguiente">›</button></div>' : ''}</figure>` : ''}
+<button type="button" class="cerrar" aria-label="Cerrar la ficha">✕</button>
+<div class="cuerpo-f"><h3 tabindex="-1">${esc(p.nombre)}</h3>
+<ul>${[TIPO[p.tipo] ?? 'Lugar', ...(p.datos ?? [])].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${p.texto ? `<p>${esc(p.texto)}</p>` : ''}${p.aviso ? `<p class="ojo">${esc(p.aviso)}</p>` : ''}
+${p.url && !aqui ? `<a class="boton" href="${esc(p.url)}">${p.clase === 'historia' ? 'Leer la historia' : p.clase === 'faro' ? 'Ver el faro' : p.clase === 'cabo' ? `Ver la etapa ${p.etapa}` : 'Ver el lugar'}</a>` : ''}</div>`;
+    if (f.length) {
+      const fig = ficha.querySelector('figure')!, img = fig.querySelector('img')!, pie = fig.querySelector('figcaption')!, cuenta = fig.querySelector('.pase span');
+      let i = 0;
+      const pinta = () => {
+        const x = f[i];
+        img.src = x.src; img.alt = x.alt;
+        pie.innerHTML = `${x.nota ? `${esc(x.nota)}. ` : ''}<a href="${esc(x.origen)}" rel="noopener">Foto: ${esc(x.autor)}</a>, ${x.licenciaUrl ? `<a href="${esc(x.licenciaUrl)}" rel="noopener license">${esc(x.licencia)}</a>` : esc(x.licencia)}`;
+        if (cuenta) cuenta.textContent = `${i + 1} de ${f.length}`;
+      };
+      img.addEventListener('error', () => fig.remove());
+      fig.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-foto]'); if (b) { i = (i + +b.dataset.foto! + f.length) % f.length; pinta(); } });
+      pinta();
+    }
+    ficha.querySelector('.cerrar')!.addEventListener('click', () => cerrar());
+    ficha.hidden = false; ficha.scrollTop = 0;
     ficha.querySelector('h3')!.focus({ preventScroll: true });
-    if (estado === 'quieto') visor?.acercar(p);
+    if (!visor) ficha.scrollIntoView({ block: 'nearest', behavior: quieto.matches ? 'auto' : 'smooth' });
+    // El punto queda en el hueco que deja libre la ficha
+    if (estado === 'quieto') { const { offsetWidth: w, offsetHeight: h } = ficha; visor?.acercar(p, w > lienzo.clientWidth * 0.6 ? [0, -h / 2] : [w / 2, 0]); }
   }
+  // Las marcas de la lámina son enlaces: con JavaScript abren la ficha en vez de irse de la página
+  lamina.addEventListener('click', (e) => {
+    const tocada = (e.target as HTMLElement).closest<HTMLElement>('[data-punto]');
+    if (!tocada) return;
+    const a = bajoElDedo(e, tocada, lamina.querySelectorAll<HTMLElement>('[data-punto]')), p = D.puntos.find((x) => x.id === a.dataset.punto);
+    if (!p || e.metaKey || e.ctrlKey || e.shiftKey) return;
+    e.preventDefault(); mostrar(p, a);
+  });
   raiz.addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (!ficha.hidden) cerrar(); else if (estado !== 'quieto') salir(); } });
+
+  /* ---------- ocultar y mostrar el desnivel ---------- */
+  const pliega = $<HTMLButtonElement>('[data-desnivel]');
+  function plegar(si: boolean) {
+    raiz.classList.toggle('sin-desnivel', si);
+    pliega.setAttribute('aria-expanded', String(!si));
+    pliega.querySelector('span')!.textContent = si ? 'Mostrar desnivel' : 'Ocultar desnivel';
+  }
+  // Se recuerda de una etapa a otra
+  try { if (localStorage.getItem('desnivel') === 'no') plegar(true); } catch { /* sin almacenamiento, sale siempre */ }
+  pliega.addEventListener('click', () => { const si = !raiz.classList.contains('sin-desnivel'); plegar(si); try { localStorage.setItem('desnivel', si ? 'no' : 'si'); } catch { /* nada que guardar */ } });
 
   /* ---------- 3D, solo cuando hace falta ---------- */
   const webgl = (exigente: boolean) => { try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: exigente }); g?.getExtension('WEBGL_lose_context')?.loseContext(); return !!g; } catch { return false; } };

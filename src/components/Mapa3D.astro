@@ -46,7 +46,12 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   <div class="tablero fondo-tinta">
     <div class="datos">
       <h2 data-titulo>{nombres[etapa]}</h2>
-      <p data-cifras>{n1(t.km)} km · +{n0(t.sube)} m · −{n0(t.baja)} m</p>
+      <div class="linea">
+        <p data-cifras>{n1(t.km)} km · +{n0(t.sube)} m · −{n0(t.baja)} m</p>
+        <button type="button" class="pliega" data-desnivel aria-expanded="true" aria-controls={`desnivel-${etapa}`}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M1 20 7.500 9l3.500 5L16 4l7 16z" fill="currentColor" /></svg><span>Ocultar desnivel</span></button>
+      </div>
+      <p class="pista">Toca cualquier punto del mapa para ver su foto.</p>
+      <p class="ahora" data-ahora></p>
       <div class="mandos">
         <button type="button" class="boton lima" data-volar>{etapa ? 'Sobrevolar la etapa' : 'Sobrevolar el Camiño'}</button>
         <div class="en-vuelo" hidden>
@@ -58,7 +63,7 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
         {completo && <a class="ir" data-ir href={`${base}/etapas/1/`} hidden>Ver la etapa</a>}
       </div>
     </div>
-    <div class="grafico">
+    <div class="grafico" id={`desnivel-${etapa}`}>
       <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d={areaPerfil(t)} fill="var(--lima)" /><path class="hecho" d={areaPerfil(t)} fill="var(--toxo)" /></svg>
       <div class="eje" aria-hidden="true" set:html={ejePerfil(t, mios, trazas)} />
       <div class="cursor" aria-hidden="true"><span class="lectura"></span></div>
@@ -102,9 +107,10 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor .m-historia .disco { background: var(--percebe); color: var(--espuma); }
   .visor .marca .nombre { position: absolute; left: 50%; bottom: calc(100% + 0.35rem); translate: -50% 0; padding: 0.26em 0.75em 0.3em; border-radius: 999px; background: var(--tinta); color: var(--espuma); white-space: nowrap; pointer-events: none; }
   .visor :is(.m-lugar, .m-historia) .nombre { opacity: 0; } .visor :is(.m-lugar, .m-historia):is(:hover, :focus-visible) { z-index: 5; } .visor :is(.m-lugar, .m-historia):is(:hover, :focus-visible) .nombre { opacity: 1; }
-  .visor .marca:hover .disco, .visor .marca:focus-visible .disco { background: var(--toxo); color: var(--tinta); } .visor .m-faro:is(:hover, :focus-visible) .disco::before { background: var(--toxo); }
+  .visor .marca:is(:hover, :focus-visible, .elegida) .disco { background: var(--toxo); color: var(--tinta); } .visor .marca.elegida { z-index: 5; } .visor .m-faro:is(:hover, :focus-visible, .elegida) .disco::before { background: var(--toxo); }
   .visor .marca:focus-visible { outline: none; } .visor .marca:focus-visible .disco { outline: 3px solid var(--espuma); outline-offset: 2px; }
-  .visor .m-cabo { z-index: 2; pointer-events: none; } .visor .m-cabo::before { width: 0.85rem; height: 0.85rem; background: var(--lima); border: 3px solid var(--tinta); }
+  .visor .m-cabo { z-index: 2; width: 2.75rem; height: 2.75rem; } .visor .m-cabo::before { width: 0.85rem; height: 0.85rem; background: var(--lima); border: 3px solid var(--tinta); box-sizing: content-box; }
+  .visor .m-cabo:is(:hover, :focus-visible, .elegida)::before, .visor .m-cabo:is(:hover, :focus-visible, .elegida) .nombre { background: var(--toxo); } .visor .m-cabo:focus-visible .nombre { outline: 3px solid var(--tinta); outline-offset: 2px; }
   .visor .m-cabo .nombre { background: var(--espuma); color: var(--tinta); bottom: auto; top: 0.75rem; font: 400 1.1rem/1.1 var(--rotulo); border-radius: var(--r-s) var(--r-s) var(--r-s) 0.15rem; padding: 0.22em 0.6em 0.26em; }
   /* El 3D recoloca los nombres para que no se pisen */
   .visor .nombre[data-lado='abajo'] { bottom: auto; top: calc(100% + 0.35rem); } .visor .m-cabo .nombre[data-lado='abajo'] { top: 0.75rem; } .visor .m-cabo .nombre[data-lado='arriba'] { top: auto; bottom: 0.75rem; }
@@ -124,15 +130,33 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor :is(.par, .barra, .etapas button):focus-visible, .visor .par button:focus-visible { outline: 3px solid var(--toxo); outline-offset: 2px; border-radius: 999px; }
   .visor:not(.con-3d) .solo-3d { display: none; }
   /* Sin JavaScript o sin WebGL no se enseñan mandos que no harían nada */
-  .visor:not(.viva) :is(.capas, .etapas, .mandos), .visor.sin-3d [data-volar] { display: none; }
+  .visor:not(.viva) :is(.capas, .etapas, .mandos, .pliega, .pista), .visor.sin-3d [data-volar] { display: none; }
   .visor .abrir { position: absolute; z-index: 6; left: 50%; bottom: 1.4rem; translate: -50% 0; white-space: nowrap; } .visor .abrir[hidden] { display: none; }
   .visor .aviso { position: absolute; z-index: 6; left: 1rem; bottom: 1rem; max-width: min(28rem, 100% - 2rem); margin: 0; padding: 0.7rem 1.1rem; border-radius: var(--ficha); background: var(--espuma); line-height: 1.4; } .visor .aviso[hidden] { display: none; }
-  .visor .ficha { position: absolute; z-index: 7; left: 1rem; bottom: 1rem; width: min(21rem, 100% - 2rem); max-height: calc(100% - 2rem); overflow: auto; padding: 1.1rem 1.25rem 1.25rem; border-radius: var(--ficha); background: var(--espuma); } .visor .ficha[hidden] { display: none; }
-  .visor .ficha h3 { font-size: var(--t-2); margin: 0.6rem 0 0.5rem; padding-right: 0.5rem; } .visor .ficha h3:focus { outline: none; } .visor .ficha p { font-size: 1rem; line-height: 1.45; margin: 0 0 1rem; }
-  .visor .cerrar { position: absolute; right: 0.6rem; top: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--granito); font-weight: 700; cursor: pointer; } .visor .cerrar:hover { background: var(--toxo); }
+  .visor .ficha { position: absolute; z-index: 7; left: 1rem; bottom: 1rem; width: min(23.5rem, 100% - 2rem); max-height: calc(100% - 2rem); overflow: auto; border-radius: var(--ficha); background: var(--espuma); } .visor .ficha[hidden] { display: none; }
+  .visor .ficha figure { position: relative; margin: 0; background: var(--mar-hondo); } .visor .ficha img { display: block; width: 100%; height: clamp(9rem, 35cqh, 15rem); object-fit: cover; }
+  .visor .ficha figcaption { position: absolute; right: 0; bottom: 0; padding: 0.3rem 0.8rem 0.38rem; background: rgb(15 43 44 / 0.88); color: var(--espuma); font-size: 0.8rem; line-height: 1.3; } .visor .ficha figcaption a { color: inherit; }
+  .visor .pase { position: absolute; left: 0.6rem; top: 0.6rem; display: flex; align-items: center; gap: 0.2rem; padding: 0.2rem; border-radius: 999px; background: var(--tinta); color: var(--espuma); font-size: 0.88rem; font-weight: 650; }
+  .visor .pase button { width: 2.35rem; height: 2.35rem; padding: 0 0 0.15em; border: 0; border-radius: 50%; background: var(--mar-hondo); color: inherit; font: 700 1.5rem/1 var(--texto); cursor: pointer; } .visor .pase button:hover { background: var(--toxo); color: var(--tinta); } .visor .pase span { padding: 0 0.35rem; white-space: nowrap; }
+  .visor .cuerpo-f { padding: 0.95rem 1.2rem 1.1rem; } .visor .cuerpo-f .boton { position: sticky; bottom: 0.9rem; box-shadow: 0 0 0 0.55rem var(--espuma); } .visor .ficha h3 { font-size: var(--t-2); margin: 0 0 0.55rem; } .visor .ficha h3:focus { outline: none; } .visor .ficha p { font-size: 1rem; line-height: 1.42; margin: 0 0 0.9rem; }
+  .visor .ficha li:first-child { background: var(--tinta); color: var(--espuma); }
+  .visor .ficha ul { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0 0 0.75rem; padding: 0; list-style: none; } .visor .ficha li { margin: 0; padding: 0.22em 0.75em 0.28em; border-radius: 999px; background: var(--lima-palida); font-size: 0.9rem; font-weight: 650; line-height: 1.3; }
+  .visor .ficha .ojo { padding: 0.55rem 0.8rem 0.6rem; border-radius: var(--r-s); background: var(--toxo-palido); font-size: 0.93rem; }
+  .visor .cerrar { position: absolute; right: 0.6rem; top: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--granito); font-weight: 700; cursor: pointer; } .visor .cerrar:hover { background: var(--toxo); } .visor .ficha:not(:has(figure)) h3 { padding-right: 2.6rem; }
+  /* Mapa bajo: la foto se pone al lado del texto */
+  @container (max-height: 33rem) and (min-width: 36rem) {
+    .visor .ficha:not([hidden]):has(figure) { display: grid; grid-template-columns: 45% minmax(0, 1fr); width: min(41rem, 100% - 2rem); }
+    .visor .ficha figure { min-height: 17rem; } .visor .ficha img { position: absolute; inset: 0; height: 100%; } .visor .ficha figcaption { left: 0; } .visor .ficha:has(figure) h3 { padding-right: 2.6rem; }
+  }
 
   .visor .tablero { display: grid; grid-template-columns: minmax(17rem, auto) minmax(0, 1fr); gap: 0.4rem 2.6rem; padding: 1.4rem 1.7rem 1rem; }
-  .visor .datos h2 { font-size: var(--t-2); } .visor .datos p { margin: 0.45rem 0 1rem; font-weight: 600; }
+  .visor .datos h2 { font-size: var(--t-2); } .visor .datos p { margin: 0; } .visor .linea { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1rem; margin-top: 0.4rem; font-weight: 600; } .visor .datos .pista { margin: 0.45rem 0 0.9rem; font-size: 0.95rem; line-height: 1.35; } .visor .ahora { display: none; font-weight: 600; }
+  .visor .pliega { display: inline-flex; align-items: center; gap: 0.45em; min-height: 2.4rem; padding: 0.2em 1em 0.25em 0.8em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 700 0.95rem/1.1 var(--texto); cursor: pointer; } .visor .pliega:hover { background: var(--mar); } .visor .pliega svg { color: var(--lima); }
+  /* Sin el desnivel, el tablero se queda en una franja y el mapa gana ese sitio */
+  .visor.sin-desnivel .grafico { display: none; } .visor.sin-desnivel .tablero { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
+  .visor.sin-desnivel .datos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.6rem; } .visor.sin-desnivel .linea { margin-top: 0; } .visor.sin-desnivel .datos .pista { display: none; } .visor.sin-desnivel .mandos { margin-left: auto; }
+  .visor.sin-desnivel:not([data-estado='quieto']) .ahora { display: block; }
+  .visor.sin-desnivel .escena { height: clamp(24rem, 78vh, 54rem); }
   .visor .mandos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; } .visor .en-vuelo, .visor .pasos { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; } .visor :is(.en-vuelo, .pasos, .boton, label)[hidden] { display: none; }
   .visor .salir { background: var(--mar-hondo); } .visor select { min-height: 3.2rem; padding: 0 1.1rem; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 700 1.05rem/1 var(--texto); cursor: pointer; }
   .visor .ir { font-weight: 700; }
@@ -153,17 +177,20 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor .etapas { display: flex; justify-content: center; gap: 0.35rem; padding: 0.7rem 1rem; background: var(--tinta); overflow-x: auto; }
   .visor .etapas button { flex: none; min-width: 3rem; height: 3rem; padding: 0 0.9rem; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 400 1.4rem/1 var(--rotulo); cursor: pointer; } .visor .etapas button:first-child { font: 700 1.05rem/1 var(--texto); }
   .visor .etapas button:hover { background: var(--mar); } .visor .etapas button[aria-pressed='true'] { background: var(--lima); color: var(--tinta); }
-  .visor.completo { width: 100%; margin: 0; border-radius: 0; } .visor.completo .escena { height: max(20rem, calc(100dvh - 4.4rem - 4.4rem - 15.6rem)); }
+  .visor.completo { width: 100%; margin: 0; border-radius: 0; } .visor.completo .escena { height: max(20rem, calc(100dvh - 4.4rem - 4.4rem - 15.6rem)); } .visor.completo.sin-desnivel .escena { height: max(20rem, calc(100dvh - 4.4rem - 4.4rem - 7.4rem)); }
   @media (max-width: 60rem) { .visor .tablero { grid-template-columns: minmax(0, 1fr); padding: 1.1rem 1.1rem 0.9rem; } .visor .grafico { height: 7.6rem; } }
   @media (max-width: 48rem) {
-    .visor .escena { height: 62svh; }
+    .visor .escena { height: 62svh; } .visor.sin-desnivel .escena { height: 74svh; } .visor.sin-desnivel .mandos { margin-left: 0; }
     .visor .lamina :is(.m-lugar, .m-historia) .disco { width: 0.95rem; height: 0.95rem; } .visor .lamina :is(.m-lugar, .m-historia) .disco svg { display: none; }
     /* Antes del 3D la lámina se ve entera y el botón va debajo, sin tapar la traza */
     .visor:not(.abriendo, .completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + 5rem); background: var(--tinta); } .visor.sin-3d:not(.completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + 7.6rem); }
     .visor:not(.abriendo, .completo) .lamina { left: 0; top: 0; translate: none; width: 100%; } .visor:not(.abriendo, .completo) .abrir { bottom: 0.9rem; }
     .visor .en-vuelo { gap: 0.4rem; } .visor .en-vuelo .boton { padding-inline: 1.15rem; } .visor .en-vuelo select { padding-inline: 0.9rem 0.6rem; }
-    .visor.completo .escena { height: 58svh; } .visor .capas { left: 0.6rem; right: 0.6rem; top: 0.6rem; }
+    .visor.completo .escena { height: 58svh; } .visor.completo.sin-desnivel .escena { height: 70svh; } .visor .capas { left: 0.6rem; right: 0.6rem; top: 0.6rem; }
     .visor .par button { padding-inline: 0.85em; font-size: 0.95rem; } .visor .etapas { justify-content: flex-start; padding-inline: 0.7rem; }
+    .visor .ficha { left: 0.6rem; bottom: 0.6rem; width: calc(100% - 1.2rem); max-height: 74cqh; } .visor .ficha img { height: clamp(8rem, 27cqh, 11rem); } .visor .cuerpo-f { padding: 0.8rem 1rem 0.95rem; } .visor .ficha li { font-size: 0.86rem; padding-inline: 0.65em; } .visor .ficha figcaption { font-size: 0.75rem; }
+    /* Con la lámina, la ficha se despliega debajo y así se ven a la vez el punto y su foto */
+    .visor:not(.abriendo, .completo) .escena:has(.ficha:not([hidden])) { height: calc((100vw - 2 * var(--borde)) * 0.75 + 30.4rem); } .visor:not(.abriendo, .completo) .ficha { bottom: auto; top: calc((100vw - 2 * var(--borde)) * 0.75 + 0.6rem); max-height: 29.3rem; scroll-margin: 1rem; } .visor:not(.abriendo, .completo) .ficha img { height: 12.5rem; } .visor .escena:has(.ficha:not([hidden])) :is(.capas, .abrir) { visibility: hidden; }
     .visor .eje .km-u { display: none; } .visor .marca { font-size: 0.88rem; } .visor .m-faro .disco { width: 2.2rem; height: 2.2rem; } .visor .maplibregl-ctrl-group { margin: 0 0.6rem 0.6rem 0; }
   }
   @media print { .visor .capas, .visor .abrir, .visor .mandos { display: none !important; } }

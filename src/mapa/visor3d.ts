@@ -2,7 +2,7 @@
 import { Map as Mapa, Marker, LngLat, NavigationControl, addProtocol, setWorkerUrl, type StyleSpecification, type CameraOptions } from 'maplibre-gl';
 import hoja from 'maplibre-gl/dist/maplibre-gl.css?url'; // como enlace, para que Astro no la adelante a la carga inicial
 import obrero from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { enTraza, interiorMarca, rotular, TIPO, verPunto, type Punto, type Traza } from './geo';
+import { bajoElDedo, enTraza, interiorMarca, rotular, TIPO, verPunto, type Punto, type Traza } from './geo';
 
 const EXAGERACION = 1.35; // La misma que lleva calculada la altura de cámara de vuelo/N.json
 /** Rumbo de cada encuadre. El Camiño entero se mira desde el mar en apaisado y desde el sur en vertical. */
@@ -108,10 +108,10 @@ export async function crear(o: Opciones) {
   mapa.addControl(new NavigationControl({ visualizePitch: true }), 'bottom-right');
   await new Promise<void>((bien, mal) => { const t = setTimeout(() => mal(new Error('El mapa tarda demasiado')), 45000); mapa.once('load', () => { clearTimeout(t); bien(); }); });
 
-  const marcas = o.puntos.map((p) => {
-    const el = document.createElement(p.clase === 'cabo' ? 'span' : 'button');
+  const marcas: { p: Punto; el: HTMLElement; m: Marker; puesta: boolean }[] = o.puntos.map((p) => {
+    const el = document.createElement(p.url ? 'button' : 'span');
     el.className = `marca m-${p.clase}`; el.innerHTML = interiorMarca(p);
-    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${TIPO[p.tipo] ?? 'Lugar'}: ${p.nombre}`); el.onclick = (ev) => { ev.stopPropagation(); o.alPulsar(p, el); }; marcar(el, p, o.quieto); }
+    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${TIPO[p.tipo] ?? 'Lugar'}: ${p.nombre}`); el.dataset.punto = p.id; el.onclick = (ev) => { ev.stopPropagation(); const cual = bajoElDedo(ev, el, marcas.filter((x) => x.puesta && x.p.url).map((x) => x.el)); o.alPulsar(o.puntos.find((x) => x.id === cual.dataset.punto) ?? p, cual); }; marcar(el, p, o.quieto); }
     const m = new Marker({ element: el, anchor: 'center', opacityWhenCovered: p.clase === 'faro' ? '0.45' : '0.2' }).setLngLat(p.coords);
     return { p, el, m, puesta: false };
   });
@@ -152,7 +152,8 @@ export async function crear(o: Opciones) {
       if (n !== etapa) { etapa = n; vuelo = null; for (const l of ['etapa', 'etapa-borde']) mapa.setFilter(l, filtro(n)); colocar(); caminante.setLngLat(enTraza(o.todas[n], 0)); }
       mapa.easeTo({ ...camaraDe(n), duration: seco || o.quieto ? 0 : 1600 });
     },
-    acercar(p: Punto) { suelta(); mapa[o.quieto ? 'jumpTo' : 'flyTo']({ center: p.coords, zoom: Math.max(mapa.getZoom(), 14.3), pitch: 62 }); },
+    /** `hueco` separa el punto del centro, en píxeles, para que la ficha no lo tape. */
+    acercar(p: Punto, hueco: [number, number]) { suelta(); const c = { center: p.coords, zoom: Math.max(mapa.getZoom(), 14.3), pitch: 62, offset: hueco }; if (o.quieto) mapa.easeTo({ ...c, duration: 0 }); else mapa.flyTo(c); },
     /** Coloca la cámara de vuelo en el metro `m`, sin animar. */
     async mirar(m: number) { vuelo ??= await json(`vuelo/${etapa}.json`); mapa.stop(); mapa.setCenterClampedToGround(false); mapa.jumpTo(camara(m)); },
     async volar(desde: number, ritmo: () => number, alAvanzar: (m: number) => void, alAcabar: () => void, entrar: boolean) {

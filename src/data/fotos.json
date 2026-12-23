@@ -1,4 +1,15 @@
 {
+ "aldea-do-roncudo": {
+  "alt": "La aldea do Roncudo vista desde el aire, un puñado de casas junto a la carretera entre monte bajo y fincas.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true
+ },
  "ara-solis": {
   "alt": "El sol baja sobre el mar en el cabo Fisterra, junto al islote del Centolo.",
   "autor": "Arm.arte",
@@ -151,6 +162,17 @@
   "ancho": 1920,
   "alto": 1094,
   "foco": "60% 60%",
+  "modificada": true
+ },
+ "castelo-de-lourido": {
+  "alt": "Pinar y monte bajo del Castelo de Lourido vistos desde el aire, con una pista de tierra que cruza la cima.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
   "modificada": true
  },
  "castro-de-borneiro": {
@@ -949,6 +971,17 @@
   "foco": "40% 50%",
   "modificada": true
  },
+ "merexo": {
+  "alt": "La aldea de Merexo vista desde el aire: casas de teja apiñadas entre huertas, prados y monte.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true
+ },
  "monte-branco": {
   "alt": "Desde el Monte Branco, la barra de arena que cierra la desembocadura del Anllóns.",
   "autor": "Elisardojm",
@@ -991,6 +1024,17 @@
   "ancho": 1440,
   "alto": 960,
   "foco": "45% 55%",
+  "modificada": true
+ },
+ "monte-da-facha": {
+  "alt": "Monte da Facha visto desde el aire, con matorral, pinos y pistas de tierra.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
   "modificada": true
  },
  "monte-do-facho": {
@@ -1282,6 +1326,17 @@
   "foco": "40% 60%",
   "modificada": true
  },
+ "praia-de-lobeiras": {
+  "alt": "Praia de Lobeiras vista desde el aire, con cala de arena, bajos y rocas sueltas dentro del agua.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
+  "modificada": true
+ },
  "praia-de-mar-de-fora": {
   "alt": "La praia de Mar de Fóra, encajada al pie del monte, vista desde el monte do Facho.",
   "autor": "Albamaria.paz",
@@ -1379,6 +1434,17 @@
   "ancho": 1440,
   "alto": 1121,
   "foco": "50% 50%",
+  "modificada": true
+ },
+ "praia-de-seaia": {
+  "alt": "Praia de Seaia vista desde el aire, una media luna de arena clara y agua turquesa entre rocas.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de septiembre de 2023",
   "modificada": true
  },
  "praia-de-seiruga": {
@@ -1567,6 +1633,17 @@
   "ancho": 1440,
   "alto": 1080,
   "foco": "58% 45%",
+  "modificada": true
+ },
+ "punta-buitra": {
+  "alt": "Punta Buitra vista desde el aire: el mar rompe contra el cantil y un sendero llega casi hasta el borde.",
+  "autor": "Obra derivada de PNOA 2023 CC-BY 4.0 scne.es (IGN)",
+  "licencia": "CC BY 4.0",
+  "licenciaUrl": "https://creativecommons.org/licenses/by/4.0/",
+  "origen": "https://pnoa.ign.es/",
+  "ancho": 1800,
+  "alto": 1200,
+  "nota": "Vista aérea de octubre de 2023",
   "modificada": true
  },
  "punta-do-rostro": {
