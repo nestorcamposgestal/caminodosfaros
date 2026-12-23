@@ -3,6 +3,7 @@ titulo: "Los fines de semana en que se abrió el camino"
 seccion: trasnos
 orden: 2
 resumen: "Diciembre de 2012: seis amigos y dos perros salen de Malpica sin saber por dónde se pasa. En enero llegan a Fisterra. Luego hubo que volver con la desbrozadora."
+foto: portada-5
 fuentes:
   - titulo: "Saliendo de Malpica, web oficial (diciembre de 2012)"
     url: "https://www.caminodosfaros.com/2012/12/saliendo-de-malpica/"

@@ -98,6 +98,8 @@ const guia = defineCollection({
     orden: z.number().int(),
     resumen: z.string().max(260),
     foto,
+    /** Especies o detalles que acompañan al texto, con su nombre. */
+    galeria: z.array(z.object({ foto: z.string(), nombre: z.string() })).default([]),
     fuentes: z.array(fuente).default([]),
     urlOficial: z.url().optional(),
   }),

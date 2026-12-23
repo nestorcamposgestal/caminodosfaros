@@ -1,0 +1,12 @@
+Regenerar los datos de public/mapa (solo si cambia la traza de OpenStreetMap, el relieve o la paleta):
+
+  pip install numpy pillow scipy shapely rasterio pyproj affine contourpy requests
+  python src/mapa/herramientas/1-descargar.py /ruta/trabajo && cd /ruta/trabajo
+  H=/ruta/al/repo/src/mapa/herramientas ; P=/ruta/al/repo/public/mapa
+  python $H/2-malla.py
+  python $H/3-relieve.py $P/relieve
+  python $H/pintar.py $P/grabado
+  python $H/4-laminas.py $P/laminas
+  python $H/5-publicar.py $P /ruta/al/repo/datos/etapas-osm.geojson
+
+Los colores del grabado están en pintar.py (BANDAS y las tintas de arriba): son copia de los tokens de src/styles/global.css.

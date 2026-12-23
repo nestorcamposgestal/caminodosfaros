@@ -3,6 +3,10 @@ titulo: "Dunas, cantiles y lo que crece agarrado"
 seccion: naturaleza
 orden: 2
 resumen: "La caramiña que da nombre a Camariñas, la herba de namorar y tres plantas en peligro que caben debajo de una bota. Cómo se hace una duna y cómo se deshace."
+galeria:
+  - { foto: camarina, nombre: "Camariña" }
+  - { foto: herba-de-namorar, nombre: "Herba de namorar" }
+  - { foto: toxo, nombre: "Toxo" }
 fuentes:
   - titulo: "Flora de O Camiño dos Faros, web oficial"
     url: "https://www.caminodosfaros.com/medioambiente/flora/"

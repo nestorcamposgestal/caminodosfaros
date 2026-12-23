@@ -3,6 +3,9 @@ titulo: "Aves: la vecina que cría en la arena"
 seccion: naturaleza
 orden: 4
 resumen: "La píllara das dunas pone los huevos donde tú extiendes la toalla. Por qué importan cuatro meses al año y en qué puntos del camino conviene llevar prismáticos."
+galeria:
+  - { foto: pillara, nombre: "Píllara das dunas" }
+  - { foto: cormoran, nombre: "Cormorán moñudo" }
 fuentes:
   - titulo: "Paraíso ornitológico, web oficial"
     url: "https://www.caminodosfaros.com/ornitologia/"

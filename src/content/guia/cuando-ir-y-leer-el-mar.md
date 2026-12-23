@@ -3,6 +3,7 @@ titulo: "Cuándo ir y cómo leer el mar"
 seccion: preparar
 orden: 3
 resumen: "En diciembre hay nueve horas de luz y la etapa seis pide diez. Mareas, temporales y puesta de sol: las tres consultas que se hacen antes de salir."
+foto: portada-4
 fuentes:
   - titulo: "MeteoGalicia: mareas y lunas"
     url: "https://www.meteogalicia.gal/web/predicion/mareas-e-luas"

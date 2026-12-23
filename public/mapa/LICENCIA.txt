@@ -1,0 +1,13 @@
+Datos del mapa de O Camiño dos Faros
+
+trazas.json, vuelo/
+  Derivados de la relación 11518526 de OpenStreetMap y sus ocho etapas.
+  © colaboradores de OpenStreetMap, licencia ODbL 1.0: https://www.openstreetmap.org/copyright
+  Las altitudes proceden de MDT05 (ver abajo).
+
+relieve/, grabado/, laminas/, mar.geojson
+  Obra derivada de MDT05 y MDT25 CC-BY 4.0 scne.es (Instituto Geográfico Nacional de España).
+  Cambios: reproyección, suavizado, mar a cota 0, redondeo a 0,5 m y dibujo propio de tintas, rayado y líneas de agua.
+  https://creativecommons.org/licenses/by/4.0/
+
+La foto aérea no está aquí: la sirve el IGN (Sentinel-2 y PNOA, CC-BY 4.0 scne.es).

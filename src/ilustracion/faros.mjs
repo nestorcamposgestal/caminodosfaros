@@ -363,7 +363,7 @@ export function sello(id, { nombre = '', pie = '', anillo = true, talla = 0.8 } 
 }
 
 /** Faro suelto, cortado por su línea de agua y con espuma al pie. Para componer panoramas. */
-export function islote(id, { x, y, k, talla = 0.6, agua = C.mar }) {
+export function islote(id, { x, y, k, talla = 0.6 }) {
   const F = FAROS[id], [ya, x0, x1] = F.agua, c = `i-${id}-${Math.floor(R(1e4, 9e4))}`;
   const { roca: suelo, obra } = conDetalle(talla, () => F.pinta());
   let e = '', s = '';

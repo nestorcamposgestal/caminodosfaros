@@ -14,13 +14,18 @@ const piezas = await Promise.all((await getCollection('guia')).filter((g) => g.d
   <div class="caja guia">
     <nav aria-label="En esta página"><ol class="lista-limpia">{piezas.map((p) => <li><a href={`#${p.id}`}>{p.d.titulo}</a></li>)}</ol></nav>
     <div>{piezas.map(({ id, d, C }, i) => (
-      <section id={id} class:list={{ primera: seccion === 'preparar' && i === 0 }}><h2>{d.titulo}</h2><p class="entradilla">{d.resumen}</p>{foto(d.foto) && <div class="marco"><Foto id={d.foto} credito sizes="(min-width: 60rem) 46rem, 100vw" /></div>}<div class="prosa"><C /></div><Fuentes fuentes={d.fuentes} oficial={d.urlOficial} /></section>
+      <section id={id} class:list={{ primera: seccion === 'preparar' && i === 0 }}><h2>{d.titulo}</h2><p class="entradilla">{d.resumen}</p>{foto(d.foto) && <div class="marco"><Foto id={d.foto} credito sizes="(min-width: 60rem) 46rem, 100vw" /></div>}<div class="prosa"><C /></div>{d.galeria.length > 0 && <ul class="galeria lista-limpia">{d.galeria.map((g) => <li><Foto id={g.foto} credito anchos={[400, 800]} sizes="(min-width: 60rem) 16rem, 90vw" /><b>{g.nombre}</b></li>)}</ul>}<Fuentes fuentes={d.fuentes} oficial={d.urlOficial} /></section>
     ))}</div>
   </div>
 </Base>
+<script>
+  // En el móvil las tablas se desplazan de lado: que también se pueda con el teclado.
+  document.querySelectorAll<HTMLTableElement>('.prosa table').forEach((t) => (t.tabIndex = 0));
+</script>
 <style>
   .guia { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: clamp(2rem, 6vw, 5rem); padding-top: 2rem; align-items: start; } nav { position: sticky; top: 6.2rem; } nav a { display: block; padding: 0.5rem 0.95rem 0.55rem; border-radius: var(--r-s); color: var(--tinta); text-decoration: none; font-weight: 600; line-height: 1.3; } nav a:hover { background: var(--lima); color: var(--tinta); }
   section + section { margin-top: var(--aire); } .entradilla { margin: 0.8rem 0 1.4rem; } .marco { height: clamp(15rem, 32vw, 25rem); border-radius: var(--panel); overflow: hidden; margin-bottom: 1.8rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; }
+  .galeria { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: 1rem; margin-top: 2rem; } .galeria :global(.foto) { height: 14rem; border-radius: var(--ficha); } .galeria b { display: block; margin-top: 0.5rem; }
   .primera { border-radius: var(--panel); background: var(--toxo-palido); padding: clamp(1.3rem, 4vw, 2.8rem); }
   @media (max-width: 60rem) { .guia { grid-template-columns: minmax(0, 1fr); } nav { position: static; } nav ol { display: flex; flex-wrap: wrap; gap: 0.4rem; } nav a { background: var(--espuma); border-radius: 999px; } }
 </style>

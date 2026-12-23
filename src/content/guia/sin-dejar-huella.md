@@ -3,6 +3,9 @@ titulo: "Pasar sin dejar huella"
 seccion: naturaleza
 orden: 5
 resumen: "Un camino que se hizo andando se puede deshacer andando. Siete costumbres que cuestan poco y se notan mucho."
+galeria:
+  - { foto: lagarto-arnal, nombre: "Lagarto arnal" }
+  - { foto: bolboreta, nombre: "Macaón" }
 fuentes:
   - titulo: "Recomendaciones, web oficial de O Camiño dos Faros"
     url: "https://www.caminodosfaros.com/recomendaciones/"

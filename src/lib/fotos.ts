@@ -1,6 +1,6 @@
 import type { ImageMetadata } from 'astro';
 import datos from '../data/fotos.json';
-export interface FichaFoto { alt: string; autor: string; licencia: string; licenciaUrl?: string; origen: string; ancho: number; alto: number; foco?: string; modificada?: boolean }
+export interface FichaFoto { alt: string; autor: string; licencia: string; licenciaUrl?: string; origen: string; ancho: number; alto: number; foco?: string; modificada?: boolean; /** Dónde se hizo, si no es el sitio del que habla la página. */ nota?: string }
 const ficheros = import.meta.glob<{ default: ImageMetadata }>('../assets/fotos/*.jpg', { eager: true });
 const fichas = datos as Record<string, FichaFoto>;
 export function foto(id?: string) {

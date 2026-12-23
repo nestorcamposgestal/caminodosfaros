@@ -3,6 +3,7 @@ titulo: "Caminas por Rede Natura"
 seccion: naturaleza
 orden: 1
 resumen: "Casi todo el camino cruza espacios protegidos europeos. Qué significa eso para tus botas y por qué algunos pasos están en discusión."
+foto: portada-6
 fuentes:
   - titulo: "ZEPA Costa da Morte (Norte), Inventario Español del Patrimonio Natural"
     url: "https://www.iepnb.es/areas-tematicas/espacios-protegidos/ES0000176_ZEPA/costa-da-morte-(norte)"

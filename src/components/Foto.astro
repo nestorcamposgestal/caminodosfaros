@@ -18,7 +18,7 @@ const w = f ? [...new Set(anchos.map((a) => Math.min(a, f.src.width)))] : [];
   ) : (
     <Icono tipo={tipo} />
   )}
-  {f && credito && <figcaption><a href={f.origen} rel="noopener">© {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</figcaption>}
+  {f && credito && <figcaption>{f.nota && `${f.nota}. `}<a href={f.origen} rel="noopener">Foto: {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</figcaption>}
 </figure>
 <style>
   .foto { margin: 0; position: relative; overflow: hidden; background: var(--mar); height: 100%; }

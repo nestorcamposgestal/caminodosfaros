@@ -35,7 +35,7 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
         <p class="entradilla">{d.lema}</p>
       </div>
       <dl>
-        <div><dt>Distancia</dt><dd>{num(d.km)} km</dd></div>
+        <div><dt>Distancia</dt><dd>{num(d.km)} km</dd><dd class="menor">{num(p.km)} km sobre el mapa</dd></div>
         <div><dt>A ritmo trasno</dt><dd>{horas(d.horasTotal)}</dd><dd class="menor">{horas(d.horasMarcha)} andando</dd></div>
         <div><dt>Subida y bajada</dt><dd>+{p.sube} m</dd><dd class="menor">−{p.baja} m</dd></div>
         <div><dt>Dificultad</dt><dd>{DIFICULTAD[d.dificultad]}</dd><dd class="menor">{d.dificultad} de 3</dd></div>
