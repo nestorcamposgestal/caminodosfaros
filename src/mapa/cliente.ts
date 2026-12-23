@@ -64,7 +64,7 @@ function iniciar(raiz: HTMLElement) {
     const f = p.fotos ?? [], aqui = p.url === location.pathname;
     ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="Foto anterior">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="Foto siguiente">›</button></div>' : ''}</figure>` : ''}
 <button type="button" class="cerrar" aria-label="Cerrar la ficha">✕</button>
-<div class="cuerpo-f"><h3 tabindex="-1">${esc(p.nombre)}</h3>
+<div class="cuerpo-f"><h2 tabindex="-1">${esc(p.nombre)}</h2>
 <ul>${[TIPO[p.tipo] ?? 'Lugar', ...(p.datos ?? [])].map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${p.texto ? `<p>${esc(p.texto)}</p>` : ''}${p.aviso ? `<p class="ojo">${esc(p.aviso)}</p>` : ''}
 ${p.url && !aqui ? `<a class="boton" href="${esc(p.url)}">${p.clase === 'historia' ? 'Leer la historia' : p.clase === 'faro' ? 'Ver el faro' : p.clase === 'cabo' ? `Ver la etapa ${p.etapa}` : 'Ver el lugar'}</a>` : ''}</div>`;
     if (f.length) {
@@ -83,7 +83,7 @@ ${p.url && !aqui ? `<a class="boton" href="${esc(p.url)}">${p.clase === 'histori
     }
     ficha.querySelector('.cerrar')!.addEventListener('click', () => cerrar());
     ficha.hidden = false; ficha.scrollTop = 0;
-    ficha.querySelector('h3')!.focus({ preventScroll: true });
+    ficha.querySelector('h2')!.focus({ preventScroll: true });
     if (!visor) ficha.scrollIntoView({ block: 'nearest', behavior: quieto.matches ? 'auto' : 'smooth' });
     // El punto queda en el hueco que deja libre la ficha
     if (estado === 'quieto') { const { offsetWidth: w, offsetHeight: h } = ficha; visor?.acercar(p, w > lienzo.clientWidth * 0.6 ? [0, -h / 2] : [w / 2, 0]); }

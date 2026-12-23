@@ -141,15 +141,15 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor .ficha figcaption { position: absolute; right: 0; bottom: 0; padding: 0.3rem 0.8rem 0.38rem; background: rgb(15 43 44 / 0.88); color: var(--espuma); font-size: 0.8rem; line-height: 1.3; } .visor .ficha figcaption a { color: inherit; }
   .visor .pase { position: absolute; left: 0.6rem; top: 0.6rem; display: flex; align-items: center; gap: 0.2rem; padding: 0.2rem; border-radius: 999px; background: var(--tinta); color: var(--espuma); font-size: 0.88rem; font-weight: 650; }
   .visor .pase button { width: 2.35rem; height: 2.35rem; padding: 0 0 0.15em; border: 0; border-radius: 50%; background: var(--mar-hondo); color: inherit; font: 700 1.5rem/1 var(--texto); cursor: pointer; } .visor .pase button:hover { background: var(--toxo); color: var(--tinta); } .visor .pase span { padding: 0 0.35rem; white-space: nowrap; }
-  .visor .cuerpo-f { padding: 0.95rem 1.2rem 1.1rem; } .visor .cuerpo-f .boton { position: sticky; bottom: 0.9rem; box-shadow: 0 0 0 0.55rem var(--espuma); } .visor .ficha h3 { font-size: var(--t-2); margin: 0 0 0.55rem; } .visor .ficha h3:focus { outline: none; } .visor .ficha p { font-size: 1rem; line-height: 1.42; margin: 0 0 0.9rem; }
+  .visor .cuerpo-f { padding: 0.95rem 1.2rem 1.1rem; } .visor .cuerpo-f .boton { position: sticky; bottom: 0.9rem; box-shadow: 0 0 0 0.55rem var(--espuma); } .visor .ficha h2 { font-size: var(--t-2); margin: 0 0 0.55rem; } .visor .ficha h2:focus { outline: none; } .visor .ficha p { font-size: 1rem; line-height: 1.42; margin: 0 0 0.9rem; }
   .visor .ficha li:first-child { background: var(--tinta); color: var(--espuma); }
   .visor .ficha ul { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0 0 0.75rem; padding: 0; list-style: none; } .visor .ficha li { margin: 0; padding: 0.22em 0.75em 0.28em; border-radius: 999px; background: var(--lima-palida); font-size: 0.9rem; font-weight: 650; line-height: 1.3; }
   .visor .ficha .ojo { padding: 0.55rem 0.8rem 0.6rem; border-radius: var(--r-s); background: var(--toxo-palido); font-size: 0.93rem; }
-  .visor .cerrar { position: absolute; right: 0.6rem; top: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--granito); font-weight: 700; cursor: pointer; } .visor .cerrar:hover { background: var(--toxo); } .visor .ficha:not(:has(figure)) h3 { padding-right: 2.6rem; }
+  .visor .cerrar { position: absolute; right: 0.6rem; top: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--granito); font-weight: 700; cursor: pointer; } .visor .cerrar:hover { background: var(--toxo); } .visor .ficha:not(:has(figure)) h2 { padding-right: 2.6rem; }
   /* Mapa bajo: la foto se pone al lado del texto */
   @container (max-height: 33rem) and (min-width: 36rem) {
     .visor .ficha:not([hidden]):has(figure) { display: grid; grid-template-columns: 45% minmax(0, 1fr); width: min(41rem, 100% - 2rem); }
-    .visor .ficha figure { min-height: 17rem; } .visor .ficha img { position: absolute; inset: 0; height: 100%; } .visor .ficha figcaption { left: 0; } .visor .ficha:has(figure) h3 { padding-right: 2.6rem; }
+    .visor .ficha figure { min-height: 17rem; } .visor .ficha img { position: absolute; inset: 0; height: 100%; } .visor .ficha figcaption { left: 0; } .visor .ficha:has(figure) h2 { padding-right: 2.6rem; }
   }
 
   .visor .tablero { display: grid; grid-template-columns: minmax(17rem, auto) minmax(0, 1fr); gap: 0.4rem 2.6rem; padding: 1.4rem 1.7rem 1rem; }
