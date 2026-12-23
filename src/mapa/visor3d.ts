@@ -1,14 +1,16 @@
 // Mapa 3D con MapLibre. Este módulo (y la librería) solo se descarga cuando hace falta.
-import { Map as Mapa, Marker, LngLat, NavigationControl, addProtocol, setWorkerUrl, type StyleSpecification, type CameraOptions } from 'maplibre-gl';
+import { Map as Mapa, Marker, LngLat, NavigationControl, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification, type CameraOptions } from 'maplibre-gl';
 import hoja from 'maplibre-gl/dist/maplibre-gl.css?url'; // como enlace, para que Astro no la adelante a la carga inicial
 import obrero from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
 import { bajoElDedo, enTraza, interiorMarca, rotular, TIPO, verPunto, type Punto, type Traza } from './geo';
 
+/** Desde este acercamiento los carteles de pueblo dejan paso a cada servicio suelto. */
+const CERCA = 12.6;
 const EXAGERACION = 1.35; // La misma que lleva calculada la altura de cámara de vuelo/N.json
 /** Rumbo de cada encuadre. El Camiño entero se mira desde el mar en apaisado y desde el sur en vertical. */
 const RUMBO = [132, 0, 20, 0, 30, 25, 60, 75, 80];
 interface Vuelo { paso: number; total: number; v: number[][] }
-export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; quieto: boolean; dosDedos: boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
+export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; quieto: boolean; dosDedos: boolean; /** Qué puntos quiere ver la persona. */ ve(p: Punto): boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
 
 let registrado = false;
 function teselas(base: string, indices: Record<string, Record<string, Record<string, number[]>>>) {
@@ -58,6 +60,15 @@ function estilo(base: string, trazas: Traza[], etapa: number): StyleSpecificatio
       { id: 'etapa', type: 'line', source: 'trazas', filter: filtro(etapa), layout: { 'line-join': 'round', 'line-cap': 'round' }, paint: { 'line-color': c('lima'), 'line-width': ancho(4, 7, 10) } },
     ],
   };
+}
+/** Icono de un servicio dibujado para el lienzo: una placa cuadrada, para que no se confunda con los lugares, que son redondos. */
+function placa(tipo: string, mar: string, espuma: string) {
+  const l = 56, c = document.createElement('canvas'), g = c.getContext('2d')!, d = document.querySelector(`#mapa-${tipo} path`)?.getAttribute('d') ?? '';
+  c.width = c.height = l;
+  g.fillStyle = espuma; g.beginPath(); g.roundRect(1, 1, l - 2, l - 2, 16); g.fill();
+  g.fillStyle = mar; g.beginPath(); g.roundRect(5, 5, l - 10, l - 10, 12); g.fill();
+  g.fillStyle = espuma; g.translate(11, 11); g.scale(34 / 24, 34 / 24); g.fill(new Path2D(d), 'evenodd');
+  return g.getImageData(0, 0, l, l);
 }
 const filtro = (n: number) => (n ? ['==', ['get', 'n'], n] : ['>', ['get', 'n'], 0]) as never;
 export function marcar(el: HTMLElement, p: Punto, quieto: boolean) {
@@ -113,25 +124,44 @@ export async function crear(o: Opciones) {
   mapa.addControl(new NavigationControl({ visualizePitch: true }), 'bottom-right');
   await new Promise<void>((bien, mal) => { const t = setTimeout(() => mal(new Error('El mapa tarda demasiado')), 45000); mapa.once('load', () => { clearTimeout(t); bien(); }); });
 
-  const marcas: { p: Punto; el: HTMLElement; m: Marker; puesta: boolean }[] = o.puntos.map((p) => {
+  const crearMarca = (p: Punto): { p: Punto; el: HTMLElement; m: Marker; puesta: boolean } => {
     const el = document.createElement(p.url ? 'button' : 'span');
     el.className = `marca m-${p.clase}`; el.innerHTML = interiorMarca(p);
-    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${TIPO[p.tipo] ?? 'Lugar'}: ${p.nombre}`); el.dataset.punto = p.id; el.onclick = (ev) => { ev.stopPropagation(); const cual = bajoElDedo(ev, el, marcas.filter((x) => x.puesta && x.p.url).map((x) => x.el)); o.alPulsar(o.puntos.find((x) => x.id === cual.dataset.punto) ?? p, cual); }; marcar(el, p, o.quieto); }
+    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${TIPO[p.tipo] ?? 'Lugar'}: ${p.nombre}`); el.dataset.punto = p.id; el.onclick = (ev) => { ev.stopPropagation(); const cual = bajoElDedo(ev, el, marcas.filter((x) => x.puesta && x.p.url).map((x) => x.el)); o.alPulsar(marcas.find((x) => x.p.id === cual.dataset.punto)?.p ?? p, cual); }; marcar(el, p, o.quieto); }
     const m = new Marker({ element: el, anchor: 'center', opacityWhenCovered: p.clase === 'faro' ? '0.45' : '0.2' }).setLngLat(p.coords);
     return { p, el, m, puesta: false };
-  });
+  };
+  const marcas = o.puntos.map(crearMarca);
   const yo = document.createElement('span');
   yo.className = 'caminante';
   const caminante = new Marker({ element: yo, opacityWhenCovered: '0.7' }).setLngLat(enTraza(o.todas[etapa], 0)).addTo(mapa);
-  const oculta = new Set<string>();
-  const colocar = () => { for (const x of marcas) { const si = verPunto(x.p, etapa) && !oculta.has(x.p.clase === 'historia' ? 'lugar' : x.p.clase); if (si !== x.puesta) { if (si) x.m.addTo(mapa); else x.m.remove(); x.puesta = si; } } };
-  const detalle = () => { const z = mapa.getZoom(); o.lienzo.classList.toggle('de-lejos', z < 11.2); o.lienzo.classList.toggle('muy-lejos', z < 9.7); };
+  const colocar = (salen = false) => { for (const x of marcas) { const si = verPunto(x.p, etapa) && o.ve(x.p); if (si !== x.puesta) { if (si) { x.el.classList.toggle('sale', salen); x.m.addTo(mapa); } else x.m.remove(); x.puesta = si; } } };
+  const detalle = () => { const z = mapa.getZoom(); o.lienzo.classList.toggle('de-lejos', z < 11.2); o.lienzo.classList.toggle('muy-lejos', z < 9.7); o.lienzo.classList.toggle('de-cerca', z >= CERCA); };
   mapa.on('zoom', detalle); detalle();
 
-  const rotulos = () => rotular(marcas.filter((x) => x.puesta).map((x) => ({ el: x.el, ...(({ x: px, y: py }) => ({ x: px, y: py }))(mapa.project(x.p.coords)) })), o.lienzo.clientWidth);
+  const rotulos = () => rotular(marcas.filter((x) => x.puesta && !(x.p.clase === 'pueblo' && mapa.getZoom() >= CERCA)).map((x) => ({ el: x.el, ...(({ x: px, y: py }) => ({ x: px, y: py }))(mapa.project(x.p.coords)) })), o.lienzo.clientWidth);
   let ultima = 0;
   mapa.on('move', () => { const t = performance.now(); if (t - ultima > 200) { ultima = t; rotulos(); } });
   mapa.on('moveend', rotulos);
+
+  /* ---------- servicios ---------- */
+  let sueltos: Punto[] = [];
+  // Una sola marca para el servicio elegido y otra para el que asoma al pasar el ratón
+  const senal = (clase: string) => { const el = document.createElement('span'); el.className = `marca m-servicio ${clase}`; const m = new Marker({ element: el, opacityWhenCovered: '0.6' }); return { el, poner(p: Punto | null) { if (p) { el.innerHTML = interiorMarca(p); m.setLngLat(p.coords).addTo(mapa); } else m.remove(); return el; } }; };
+  const elegido = senal('elegida'), asomo = senal('asoma');
+  const bajo = (q: { x: number; y: number }, r: number) => {
+    if (!mapa.getLayer('servicios')) return;
+    const f = mapa.queryRenderedFeatures([[q.x - r, q.y - r], [q.x + r, q.y + r]], { layers: ['servicios'] }).map((x) => sueltos[x.properties.i]);
+    const lejos = (p: Punto) => { const a = mapa.project(p.coords); return Math.hypot(a.x - q.x, a.y - q.y); };
+    return f.sort((a, b) => lejos(a) - lejos(b))[0];
+  };
+  mapa.on('click', (e) => { const p = bajo(e.point, 12); if (p) { asomo.poner(null); o.alPulsar(p, elegido.poner(p)); } });
+  let asomado: Punto | undefined;
+  mapa.on('mousemove', (e) => { const p = bajo(e.point, 2); if (p === asomado) return; asomado = p; mapa.getCanvas().style.cursor = p ? 'pointer' : ''; asomo.poner(p ?? null); });
+  const filtraServicios = () => {
+    if (!mapa.getLayer('servicios')) return;
+    (mapa.getSource('servicios') as GeoJSONSource).setData({ type: 'FeatureCollection', features: sueltos.flatMap((p, i) => (verPunto(p, etapa) && o.ve(p) ? [{ type: 'Feature' as const, properties: { i, t: p.tipo, d: p.servicio!.d }, geometry: { type: 'Point' as const, coordinates: p.coords } }] : [])) });
+  };
 
   const suelta = () => mapa.setCenterClampedToGround(true);
   for (const e of ['dragstart', 'rotatestart', 'pitchstart', 'wheel'] as const) mapa.on(e, (ev) => { if ((ev as { originalEvent?: Event }).originalEvent) { suelta(); o.alTocar(); } });
@@ -146,7 +176,21 @@ export async function crear(o: Opciones) {
   return {
     mapa,
     posicion: (m: number) => caminante.setLngLat(enTraza(o.todas[etapa], m)),
-    capa(nombre: 'faro' | 'lugar', si: boolean) { if (si) oculta.delete(nombre); else oculta.add(nombre); colocar(); rotulos(); },
+    /** Vuelve a preguntar qué puntos se ven, porque han cambiado los filtros. */
+    filtrar() { colocar(true); filtraServicios(); rotulos(); },
+    /** Añade los pueblos, como carteles, y sus servicios, como placas que se van repartiendo el sitio al acercarse. */
+    servicios(pueblos: Punto[], todos: Punto[]) {
+      if (sueltos.length) return;
+      sueltos = todos;
+      const css = getComputedStyle(document.documentElement);
+      for (const t of new Set(todos.map((p) => p.tipo))) mapa.addImage(`sv-${t}`, placa(t, css.getPropertyValue('--mar').trim(), css.getPropertyValue('--espuma').trim()), { pixelRatio: 2 });
+      mapa.addSource('servicios', { type: 'geojson', data: { type: 'FeatureCollection', features: [] } });
+      mapa.addLayer({ id: 'servicios', type: 'symbol', source: 'servicios', minzoom: CERCA, layout: { 'icon-image': ['concat', 'sv-', ['get', 't']], 'icon-size': ['interpolate', ['linear'], ['zoom'], CERCA, 0.8, 14.5, 1], 'icon-overlap': ['step', ['zoom'], 'never', 15.6, 'always'], 'icon-padding': 1, 'symbol-sort-key': ['get', 'd'] } });
+      marcas.push(...pueblos.map(crearMarca));
+    },
+    /** Marca un servicio suelto, o quita la marca. */
+    senalar: (p: Punto | null) => elegido.poner(p),
+    elemento: (id: string) => marcas.find((x) => x.p.id === id)?.el,
     aspecto(f: boolean) {
       foto = f;
       mapa.setLayoutProperty('grabado', 'visibility', foto ? 'none' : 'visible');
@@ -154,11 +198,11 @@ export async function crear(o: Opciones) {
     },
     encuadrar(n: number, seco = false) {
       parar(); suelta();
-      if (n !== etapa) { etapa = n; vuelo = null; for (const l of ['etapa', 'etapa-borde']) mapa.setFilter(l, filtro(n)); colocar(); caminante.setLngLat(enTraza(o.todas[n], 0)); }
+      if (n !== etapa) { etapa = n; vuelo = null; for (const l of ['etapa', 'etapa-borde']) mapa.setFilter(l, filtro(n)); colocar(); filtraServicios(); caminante.setLngLat(enTraza(o.todas[n], 0)); }
       mapa.easeTo({ ...camaraDe(n), duration: seco || o.quieto ? 0 : 1600 });
     },
     /** `hueco` separa el punto del centro, en píxeles, para que la ficha no lo tape. */
-    acercar(p: Punto, hueco: [number, number]) { suelta(); const c = { center: p.coords, zoom: Math.max(mapa.getZoom(), 14.3), pitch: 62, offset: hueco }; if (o.quieto) mapa.easeTo({ ...c, duration: 0 }); else mapa.flyTo(c); },
+    acercar(p: Punto, hueco: [number, number]) { suelta(); const c = { center: p.coords, zoom: Math.max(mapa.getZoom(), { servicio: 15.2, pueblo: 14.8 }[p.clase as string] ?? 14.3), pitch: p.clase === 'servicio' || p.clase === 'pueblo' ? 48 : 62, offset: hueco }; if (o.quieto) mapa.easeTo({ ...c, duration: 0 }); else mapa.flyTo(c); },
     /** Coloca la cámara de vuelo en el metro `m`, sin animar. */
     async mirar(m: number) { vuelo ??= await json(`vuelo/${etapa}.json`); mapa.stop(); mapa.setCenterClampedToGround(false); mapa.jumpTo(camara(m)); },
     async volar(desde: number, ritmo: () => number, alAvanzar: (m: number) => void, alAcabar: () => void, entrar: boolean) {

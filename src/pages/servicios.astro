@@ -1,0 +1,192 @@
+---
+// Dormir, comer y demás, pueblo a pueblo. Sin JavaScript se ve la lista entera; con él, cada tipo se abre al tocarlo.
+import Base from '../layouts/Base.astro';
+import Portadilla from '../components/Portadilla.astro';
+import Foto from '../components/Foto.astro';
+import Icono from '../components/Icono.astro';
+import { ruta } from '../lib/web';
+import { AVISO_AGUA, CLASES, FECHA, lejania, OFICIAL, pueblos, servicios, soloOficial, telefono, type Servicio } from '../lib/servicios';
+const tipos = Object.keys(CLASES);
+/** En los pueblos con muchas camas la lista se parte por clase de alojamiento. */
+const FAMILIAS: [string, RegExp][] = [['Albergues', /albergue/i], ['Hoteles', /^hotel/i], ['Pensiones y hostales', /^pensi/i], ['Apartamentos', /^apart/i], ['Casas rurales', /^casa/i], ['Campings', /camping/i]];
+const partes = (l: Servicio[]): [string, Servicio[]][] => l.length < 11 || l[0].t !== 'dormir' ? [['', l]]
+  : FAMILIAS.map(([n, r]) => [n, l.filter((s) => FAMILIAS.find(([, q]) => q.test(s.c))?.[1] === r)] as [string, Servicio[]]).filter(([, x]) => x.length);
+const lista = pueblos.map((p) => {
+  const suyos = servicios.filter((s) => s.p === p.id);
+  return { ...p, grupos: tipos.map((t) => ({ t, de: suyos.filter((s) => s.t === t).sort((a, b) => (t === 'agua' ? a.e - b.e || a.km - b.km : 0)), solo: soloOficial.filter((s) => s.p === p.id && s.t === t) })).filter((g) => g.de.length + g.solo.length) };
+});
+const mapa = (a: string) => `${ruta('/mapa')}#${a}`;
+const km = (v: number) => v.toLocaleString('es-ES', { maximumFractionDigits: 1 });
+---
+<Base titulo="Dormir, comer y comprar" descripcion="Alojamientos, restaurantes, bares, panaderías, fuentes, farmacias y taxis de O Camiño dos Faros, pueblo a pueblo y en orden de marcha.">
+  <Portadilla titulo="Dormir, comer y comprar" fondo="lima" perfil={3}><p>Lo que hay a pie de camino, pueblo a pueblo y en el orden en que vas a pasar. Di qué buscas y en qué etapa.</p></Portadilla>
+  <script is:inline>document.documentElement.classList.add('js');</script>
+  <noscript><style is:inline>.grupo[hidden] { content-visibility: visible !important; display: block !important; }</style></noscript>
+
+  <svg width="0" height="0" class="sprite" aria-hidden="true">{[...tipos, 'telefono', 'foto', 'web', 'mapa'].map((t) => <symbol id={`i-${t}`} viewBox="0 0 24 24"><Icono tipo={t} /></symbol>)}</svg>
+  <div class="mandos">
+    <div class="caja">
+      <div class="tipos" role="group" aria-label="Qué buscas">
+        <button type="button" data-tipo="" aria-pressed="true">Todo</button>
+        {tipos.map((t) => <button type="button" data-tipo={t} aria-pressed="false"><Icono tipo={t} />{CLASES[t].corto}</button>)}
+      </div>
+      <label class="donde"><span class="oculto">Etapa</span><select data-etapa><option value="0">Todo el Camiño</option>{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={n}>Etapa {n}</option>)}</select></label>
+    </div>
+  </div>
+
+  <div class="caja cuerpo">
+    <nav class="indice" aria-label="Pueblos"><ol class="lista-limpia">{lista.map((p) => <li data-pueblo={p.id}><a href={`#${p.id}`}>{p.nombre}<i data-cuantos></i></a></li>)}</ol></nav>
+    <div class="pueblos">
+      <p class="cuenta" role="status" data-cuenta>{servicios.length + soloOficial.length} sitios en {lista.length} paradas. Datos de {FECHA}: llama antes de contar con ellos, sobre todo fuera del verano.</p>
+      {lista.map((p) => (
+        <article class="pueblo" id={p.id} data-pueblo={p.id} data-etapas={p.etapas.join(' ')}>
+          <div class="cabeza">
+            <div class="marco"><Foto id={p.foto} credito anchos={[480, 800]} sizes="(min-width: 60rem) 20rem, 100vw" /></div>
+            <div>
+              <p class="papel">{p.papel}</p>
+              <h2>{p.nombre}</h2>
+              <p class="nota">{p.nota}</p>
+              <ul class="saltos lista-limpia">
+                <li><a href={mapa(`pueblo-${p.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>Ver en el mapa<span class="oculto"> los servicios de {p.nombre}</span></a></li>
+                {p.taxi && <li><a href={`tel:+34${p.taxi}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-taxi" /></svg>Taxis: {telefono(p.taxi)}</a></li>}
+              </ul>
+            </div>
+          </div>
+          <ul class="pildoras lista-limpia">{p.grupos.map((g) => <li><a href={`#${p.id}-${g.t}`} data-abre={g.t}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href={`#i-${g.t}`} /></svg>{CLASES[g.t].nombre}<b>{g.de.length + g.solo.length}</b></a></li>)}</ul>
+          <p class="nada" data-nada hidden></p>
+          {p.grupos.map((g) => (
+            <section class="grupo" id={`${p.id}-${g.t}`} data-tipo={g.t} hidden="until-found" aria-label={`${CLASES[g.t].nombre} en ${p.nombre}`}>
+              <div class="dentro">
+                <h3>{CLASES[g.t].nombre}</h3>
+                {g.t === 'agua' && <p class="ojo">{AVISO_AGUA}</p>}
+                {g.t === 'agua' || g.t === 'dinero' ? (
+                  <ul class="cortos lista-limpia">{g.de.map((s) => <li><a href={mapa(`s-${s.id}`)}><b>{s.n}</b> km {km(s.km)} · {lejania(s.d).toLowerCase()}<span class="oculto">, ver en el mapa</span></a></li>)}</ul>
+                ) : partes(g.de).map(([titulo, de]) => (
+                  <>
+                    {titulo && <h4>{titulo}</h4>}
+                    <ul class="sitios lista-limpia">{de.map((s) => (
+                      <li>
+                        <p class="n">{s.n}</p>
+                        <p class="c">{s.c !== s.n && <b>{s.c}</b>}{lejania(s.d)}{s.dir && `. ${s.dir}`}</p>
+                        <p class="acc">
+                          {s.tel && <a class="tel" href={`tel:+34${s.tel[0]}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-telefono" /></svg><span class="oculto">Llamar a {s.n}: </span>{telefono(s.tel[0])}</a>}
+                          {s.of && <a href={s.of} rel="noopener"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-foto" /></svg>Fotos<span class="oculto"> de {s.n} en la web oficial</span></a>}
+                          {s.web && <a href={s.web} rel="noopener nofollow"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-web" /></svg>Web<span class="oculto"> de {s.n}</span></a>}
+                          <a href={mapa(`s-${s.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>Mapa<span class="oculto">: {s.n}</span></a>
+                        </p>
+                      </li>
+                    ))}</ul>
+                  </>
+                ))}
+                {g.solo.length > 0 && <p class="solo">También en la web oficial, con fotos y teléfono: {g.solo.map((s, i) => <>{i > 0 && ', '}<a href={s.of} rel="noopener">{s.n}</a></>)}.</p>}
+              </div>
+            </section>
+          ))}
+        </article>
+      ))}
+      <aside class="panel-marca fondo-mar resto">
+        <h2>Moverse y organizarse</h2>
+        <dl>
+          <div><dt>Taxis</dt><dd>Son los que resuelven el final de cada etapa. Los trasnos mantienen <a href={`${OFICIAL}/taxis/`} rel="noopener">una lista con teléfonos y precios orientativos</a>. Reserva la víspera.</dd></div>
+          <div><dt>Autobuses</dt><dd>Mira tu día concreto en <a href="https://www.bus.gal/" rel="noopener">bus.gal</a>, <a href="https://www.monbus.es/" rel="noopener">Monbus</a> y <a href="https://www.arriva.gal/" rel="noopener">Arriva</a>. Te contamos cómo encajarlos en <a href={ruta('/preparar#como-llegar-y-volver')}>cómo llegar y volver</a>.</dd></div>
+          <div><dt>Que te lo organicen</dt><dd>La web oficial recomienda <a href={`${OFICIAL}/agencia/`} rel="noopener">una agencia local</a> que se ocupa de camas, traslados y mochilas.</dd></div>
+        </dl>
+      </aside>
+      <p class="fuente">Fuentes: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL) y <a href="https://abertos.xunta.gal/" rel="noopener">Turismo de Galicia, datos abiertos</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="noopener license">CC BY-SA 4.0</a>), cruzados por nosotros. Salir aquí no es una recomendación. ¿Falta uno o ha cerrado? Corrígelo en OpenStreetMap y entrará en la próxima actualización.</p>
+    </div>
+  </div>
+</Base>
+<script>
+  import { CLASES } from '../mapa/servicio';
+  const $$ = <T extends HTMLElement>(s: string, d: ParentNode = document) => [...d.querySelectorAll<T>(s)];
+  const quieto = matchMedia('(prefers-reduced-motion: reduce)');
+  const articulos = $$('article.pueblo'), cuenta = document.querySelector<HTMLElement>('[data-cuenta]')!, dato = cuenta.textContent!;
+  const botones = $$<HTMLButtonElement>('.tipos [data-tipo]'), etapaS = document.querySelector<HTMLSelectElement>('[data-etapa]')!;
+  let tipo = '', etapa = 0;
+  const grupos = (a: HTMLElement) => $$('.grupo', a);
+  const abierto = (g: HTMLElement) => !g.hasAttribute('hidden');
+  function poner(g: HTMLElement, si: boolean, animar = false) {
+    if (abierto(g) === si) return;
+    if (si) g.removeAttribute('hidden'); else g.setAttribute('hidden', 'until-found');
+    document.querySelector(`[data-abre][href="#${g.id}"]`)?.setAttribute('aria-expanded', String(si));
+    if (si && animar && !quieto.matches) g.firstElementChild!.animate({ opacity: [0, 1], translate: ['0 -0.5rem', '0 0'] }, { duration: 240, easing: 'ease-out' });
+  }
+  $$<HTMLAnchorElement>('[data-abre]').forEach((a) => {
+    a.setAttribute('role', 'button'); a.setAttribute('aria-expanded', 'false');
+    const g = document.getElementById(a.hash.slice(1))!;
+    const pulsar = (e: Event) => { e.preventDefault(); const si = !abierto(g); grupos(g.parentElement!).forEach((x) => poner(x, x === g && si, true)); };
+    a.addEventListener('click', pulsar);
+    a.addEventListener('keydown', (e) => { if (e.key === ' ') pulsar(e); });
+    // Al buscar un nombre con el buscador del navegador, su lista se abre sola
+    g.addEventListener('beforematch', () => { grupos(g.parentElement!).forEach((x) => { if (x !== g) poner(x, false); }); a.setAttribute('aria-expanded', 'true'); });
+  });
+  function filtrar() {
+    let sitios = 0, paradas = 0;
+    for (const a of articulos) {
+      const dentro = !etapa || a.dataset.etapas!.split(' ').includes(String(etapa)), nada = a.querySelector<HTMLElement>('[data-nada]')!, li = document.querySelector<HTMLElement>(`.indice [data-pueblo="${a.id}"]`)!;
+      a.hidden = li.hidden = !dentro;
+      let n = 0;
+      for (const p of $$<HTMLAnchorElement>('[data-abre]', a)) if (!tipo || p.dataset.abre === tipo) n += +p.querySelector('b')!.textContent!;
+      grupos(a).forEach((g) => poner(g, !!tipo && g.dataset.tipo === tipo));
+      nada.hidden = !tipo || n > 0; nada.textContent = tipo ? `Aquí no hay ${CLASES[tipo].nada} que nos conste.` : '';
+      li.classList.toggle('vacio', !n); li.querySelector('[data-cuantos]')!.textContent = tipo ? String(n) : '';
+      if (dentro) { sitios += n; if (n) paradas++; }
+    }
+    cuenta.textContent = tipo || etapa ? `${sitios} ${sitios === 1 ? 'sitio' : 'sitios'} en ${paradas} ${paradas === 1 ? 'parada' : 'paradas'}${etapa ? ` de la etapa ${etapa}` : ''}. Llama antes de contar con ellos.` : dato;
+    botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tipo === tipo)));
+    etapaS.value = String(etapa);
+    const q = new URLSearchParams([...(tipo ? [['ver', tipo]] : []), ...(etapa ? [['etapa', String(etapa)]] : [])]).toString();
+    history.replaceState(null, '', location.pathname + (q ? `?${q}` : '') + location.hash);
+  }
+  // Al filtrar a media página, se vuelve al principio de la lista
+  const arriba = () => { const m = document.querySelector<HTMLElement>('.cuerpo')!, y = m.getBoundingClientRect().top; if (y < 0) scrollTo({ top: scrollY + y - 140, behavior: 'instant' }); };
+  botones.forEach((b) => b.addEventListener('click', () => { tipo = b.dataset.tipo!; filtrar(); arriba(); if (!quieto.matches) document.querySelector('.pueblos')!.animate({ opacity: [0.35, 1] }, { duration: 220, easing: 'ease-out' }); b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: quieto.matches ? 'auto' : 'smooth' }); }));
+  etapaS.addEventListener('change', () => { etapa = +etapaS.value; filtrar(); arriba(); });
+  const q = new URLSearchParams(location.search);
+  tipo = CLASES[q.get('ver') ?? ''] ? q.get('ver')! : ''; etapa = /^[1-8]$/.test(q.get('etapa') ?? '') ? +q.get('etapa')! : 0;
+  if (tipo || etapa) filtrar();
+  const deAqui = document.getElementById(location.hash.slice(1));
+  if (deAqui?.classList.contains('grupo')) poner(deAqui, true);
+  if (tipo || etapa) deAqui?.scrollIntoView({ behavior: 'instant' }); // al filtrar se ha movido de sitio
+</script>
+<style>
+  .sprite { position: absolute; }
+  .mandos { position: sticky; top: 4.4rem; z-index: 20; padding-block: 0.7rem; background: var(--granito); }
+  :global(html:not(.js)) .mandos { display: none; }
+  .mandos > .caja { display: flex; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; }
+  .tipos { display: flex; flex-wrap: wrap; gap: 0.3rem; }
+  .tipos button { display: inline-flex; align-items: center; gap: 0.45rem; flex: none; min-height: 2.9rem; padding: 0.3rem 0.85rem 0.36rem 0.65rem; border: 0; border-radius: 999px; background: var(--espuma); color: var(--tinta); font: 650 1rem/1.2 var(--texto); cursor: pointer; transition: background-color 0.15s; }
+  .tipos button:first-child { padding-inline: 1.1rem; } .tipos button:hover { background: var(--lima-palida); } .tipos button[aria-pressed='true'] { background: var(--tinta); color: var(--espuma); }
+  .tipos :global(svg) { width: 1.35rem; height: 1.35rem; color: var(--mar-hondo); } .tipos [aria-pressed='true'] :global(svg) { color: var(--lima); }
+  .donde select { min-height: 2.9rem; padding: 0 0.9rem; border: 0; border-radius: 999px; background: var(--lima); color: var(--tinta); font: 700 1rem/1 var(--texto); cursor: pointer; }
+  .cuerpo { display: grid; grid-template-columns: 13.5rem minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; padding-top: 1rem; }
+  .indice { position: sticky; top: 9.4rem; max-height: calc(100dvh - 10.5rem); overflow: auto; scrollbar-width: thin; }
+  .indice a { display: flex; justify-content: space-between; gap: 0.5rem; padding: 0.3rem 0.8rem 0.36rem; border-radius: var(--r-s); color: var(--tinta); text-decoration: none; font-weight: 600; font-size: 0.98rem; line-height: 1.3; } .indice a:hover { background: var(--lima); } .indice i { font-style: normal; font-weight: 700; color: var(--mar-hondo); } .indice .vacio a { opacity: 0.72; font-weight: 400; }
+  .cuenta { margin: 0 0 1.2rem; font-weight: 600; max-width: 46rem; }
+  .pueblo { margin-bottom: 1.2rem; padding: 0.6rem; border-radius: var(--panel); background: var(--espuma); scroll-margin-top: 9.2rem; }
+  .cabeza { display: grid; grid-template-columns: 20rem minmax(0, 1fr); gap: 1.6rem; align-items: center; }
+  .marco { height: 13.5rem; overflow: hidden; border-radius: calc(var(--r-l) - 0.55rem) calc(var(--r-l) - 0.55rem) var(--r-s) 0.2rem; }
+  .marco :global(figcaption) { font-size: 0.72rem; }
+  .papel { margin: 0 0 0.2rem; font-weight: 650; font-size: 0.95rem; color: var(--lima-texto); } .pueblo h2 { font-size: var(--t-2); } .nota { margin: 0.5rem 1rem 0.8rem 0; line-height: 1.5; }
+  .saltos { display: flex; flex-wrap: wrap; gap: 0.3rem 1.3rem; } .saltos a { display: inline-flex; align-items: center; gap: 0.4rem; min-height: 2rem; font-weight: 650; } .saltos :global(svg) { width: 1.2rem; height: 1.2rem; }
+  .pildoras { display: flex; flex-wrap: wrap; gap: 0.4rem; padding: 0.9rem 0.6rem 0.6rem; }
+  .pildoras a { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 2.75rem; padding: 0.25rem 0.9rem 0.3rem 0.75rem; border-radius: 999px; background: var(--granito); color: var(--tinta); text-decoration: none; font-weight: 650; line-height: 1.2; transition: background-color 0.15s; }
+  .pildoras a:hover { background: var(--lima-palida); } .pildoras a[aria-expanded='true'] { background: var(--lima); } .pildoras b { min-width: 1.6em; padding: 0.08em 0.4em 0.12em; border-radius: 999px; background: var(--espuma); text-align: center; font-size: 0.92rem; } .pildoras :global(svg) { width: 1.35rem; height: 1.35rem; color: var(--mar-hondo); }
+  .nada { margin: 0; padding: 0.2rem 0.8rem 0.9rem; font-weight: 600; }
+  .grupo { scroll-margin-top: 9.2rem; } .dentro { padding: 0.8rem 0.6rem 0.8rem; } .dentro h3 { font-size: var(--t-1); margin: 0 0.2rem 0.8rem; } .dentro h4 { margin: 1.3rem 0.2rem 0.6rem; font: 700 1.05rem/1.2 var(--texto); } .dentro h3 + h4 { margin-top: 0; }
+  .sitios { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17.5rem), 1fr)); gap: 0.6rem; }
+  .sitios li { display: flex; flex-direction: column; padding: 0.85rem 1rem 0.8rem; border-radius: var(--ficha); background: var(--granito); } .sitios p { margin: 0; }
+  .n { font-weight: 700; font-size: 1.1rem; line-height: 1.25; } .c { margin-top: 0.25rem !important; font-size: 0.95rem; line-height: 1.4; } .c b { display: block; font-weight: 600; }
+  .acc { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; margin-top: auto !important; padding-top: 0.6rem; } .acc a { display: inline-flex; align-items: center; gap: 0.3rem; min-height: 2.1rem; font-weight: 650; font-size: 0.95rem; } .acc :global(svg) { width: 1.05rem; height: 1.05rem; }
+  .acc .tel { padding: 0.15rem 0.85rem 0.2rem 0.7rem; border-radius: 999px; background: var(--tinta); color: var(--espuma); text-decoration: none; white-space: nowrap; } .acc .tel:hover { background: var(--mar); } .acc .tel :global(svg) { color: var(--lima); }
+  .cortos { display: flex; flex-wrap: wrap; gap: 0.4rem; } .cortos a { display: inline-block; padding: 0.5rem 0.95rem 0.55rem; border-radius: 999px; background: var(--granito); color: var(--tinta); text-decoration: none; font-size: 0.95rem; line-height: 1.3; } .cortos a:hover { background: var(--lima-palida); }
+  .ojo { margin: 0 0 0.8rem; padding: 0.6rem 0.95rem 0.65rem; border-radius: var(--r-s); background: var(--toxo-palido); font-size: 0.97rem; } .solo { margin: 0.9rem 0.2rem 0; font-size: 0.97rem; }
+  .resto { margin-top: 2.4rem; padding: clamp(1.5rem, 4vw, 2.8rem); } .resto h2 { font-size: var(--t-2); } .resto dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.4rem 2.2rem; margin: 1.3rem 0 0; } .resto dt { font: 400 1.35rem/1.1 var(--rotulo); color: var(--lima); } .resto dd { margin: 0.4rem 0 0; line-height: 1.5; }
+  .fuente { margin: 1.6rem 0 0; font-size: 0.92rem; line-height: 1.5; max-width: 52rem; }
+  @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } .indice { display: none; } .cabeza { grid-template-columns: 15rem minmax(0, 1fr); } }
+  @media (max-width: 79rem) { .mandos > .caja { width: 100%; padding-inline: var(--borde); } .tipos { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--borde)); padding-right: var(--borde); order: 2; } .donde { flex: none; } }
+  @media (max-width: 40rem) {
+    .cabeza { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; } .cabeza > div:last-child { padding-inline: 0.6rem; } .marco { height: 11.5rem; } .nota { margin-right: 0; }
+    .pildoras { padding-inline: 0.4rem; } .dentro { padding-inline: 0.2rem; }
+  }
+</style>

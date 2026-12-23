@@ -1,0 +1,9758 @@
+{
+"fecha": "2026-12-23",
+"servicios": [
+{
+"id": "on6773953901",
+"n": "Fonte de Canido",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.81785,
+43.32445
+],
+"f": "O",
+"e": 1,
+"km": 1.4,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "on4341734071",
+"n": "Fonte de Navenllos",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.83014,
+43.33056
+],
+"f": "O",
+"e": 1,
+"km": 2.9,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "on3663279382",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.81187,
+43.32325
+],
+"f": "O",
+"e": 1,
+"km": 0.8,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "on4341734021",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.81474,
+43.32292
+],
+"f": "O",
+"e": 1,
+"km": 1.0,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "on3747299920",
+"n": "Fonte do Santo",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.83128,
+43.3386
+],
+"f": "O",
+"e": 1,
+"km": 3.8,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on6738746561",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.83109,
+43.33948
+],
+"f": "O",
+"e": 1,
+"km": 3.9,
+"d": 20,
+"p": "malpica"
+},
+{
+"id": "on6373719070",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.8164,
+43.3225
+],
+"f": "O",
+"e": 1,
+"km": 1.1,
+"d": 90,
+"p": "malpica"
+},
+{
+"id": "on6383123186",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.81044,
+43.32213
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 160,
+"p": "malpica"
+},
+{
+"id": "on6373719032",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.8184,
+43.31991
+],
+"f": "O",
+"e": 1,
+"km": 1.3,
+"d": 370,
+"p": "malpica"
+},
+{
+"id": "on6604087723",
+"n": "O Submarino",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81123,
+43.32352
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 0,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/bares/bar-submarino-malpica/"
+},
+{
+"id": "on6604087724",
+"n": "Pub Leño",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81114,
+43.32409
+],
+"f": "O",
+"e": 1,
+"km": 0.6,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "on2423974243",
+"n": "Café de Mar",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81153,
+43.32325
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on5080243877",
+"n": "Cervecería O'Cruceiro",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.8095,
+43.32404
+],
+"f": "O",
+"e": 1,
+"km": 0.4,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on6604087727",
+"n": "El Patio",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81063,
+43.32448
+],
+"f": "O",
+"e": 1,
+"km": 0.6,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on6604087730",
+"n": "Oceano",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81336,
+43.32282
+],
+"f": "O",
+"e": 1,
+"km": 0.9,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on6604087726",
+"n": "Prisma",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.81058,
+43.32451
+],
+"f": "O",
+"e": 1,
+"km": 0.6,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on5080243872",
+"n": "Santiago Apóstol",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.80994,
+43.32372
+],
+"f": "O",
+"e": 1,
+"km": 0.4,
+"d": 60,
+"p": "malpica"
+},
+{
+"id": "on8602778653",
+"n": "O Cruce",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.81998,
+43.32005
+],
+"f": "O",
+"e": 1,
+"km": 1.3,
+"d": 400,
+"p": "malpica"
+},
+{
+"id": "on8602778649",
+"n": "Doble V",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.82497,
+43.31835
+],
+"f": "O",
+"e": 1,
+"km": 1.3,
+"d": 810,
+"p": "malpica"
+},
+{
+"id": "on12813450221",
+"n": "Pulpeira Darsena",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.80925,
+43.32403
+],
+"f": "O",
+"e": 1,
+"km": 0.4,
+"d": 0,
+"p": "malpica"
+},
+{
+"id": "t14121",
+"n": "O Vagalume",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81226,
+43.32302
+],
+"tel": [
+"981720957"
+],
+"f": "TO",
+"e": 1,
+"km": 0.8,
+"d": 10,
+"p": "malpica"
+},
+{
+"id": "on14120708401",
+"n": "San Francisco",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81071,
+43.32427
+],
+"tel": [
+"981720489"
+],
+"web": "http://www.sanfranciscomalpica.com",
+"dir": "Rúa Eduardo Pondal 5-7",
+"f": "O",
+"e": 1,
+"km": 0.6,
+"d": 20,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-san-francisco-malpica/"
+},
+{
+"id": "t14112",
+"n": "Restaurante Casa Antonio",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81083,
+43.32344
+],
+"tel": [
+"608555899"
+],
+"f": "T",
+"e": 1,
+"km": 0.7,
+"d": 40,
+"p": "malpica"
+},
+{
+"id": "on4791557222",
+"n": "Casa Rosa",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.8143,
+43.32235
+],
+"dir": "Rúa Emilio González López 57",
+"f": "O",
+"e": 1,
+"km": 1.0,
+"d": 60,
+"p": "malpica"
+},
+{
+"id": "t210616000410",
+"n": "Restaurante Material",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81006,
+43.32369
+],
+"tel": [
+"881982684"
+],
+"f": "T",
+"e": 1,
+"km": 0.4,
+"d": 70,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-material-malpica/"
+},
+{
+"id": "on4435136791",
+"n": "Bar Restaurante O Cachón",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81014,
+43.32325
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 100,
+"p": "malpica"
+},
+{
+"id": "on4680233143",
+"n": "O Burato",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.81014,
+43.32325
+],
+"dir": "Praza de Anselmo Villar Amigo",
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 100,
+"p": "malpica"
+},
+{
+"id": "on8602778652",
+"n": "Hamburg",
+"t": "comer",
+"c": "Comida rápida",
+"x": [
+-8.82184,
+43.31867
+],
+"f": "O",
+"e": 1,
+"km": 1.3,
+"d": 620,
+"p": "malpica"
+},
+{
+"id": "t11325",
+"n": "O Esqueiro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.82783,
+43.31939
+],
+"web": "https://www.hotelrestauranteoesqueiro.es/es",
+"f": "T",
+"e": 1,
+"km": 2.3,
+"d": 810,
+"p": "malpica"
+},
+{
+"id": "t14107",
+"n": "O Dourado",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.82534,
+43.31848
+],
+"tel": [
+"981721042"
+],
+"f": "TO",
+"e": 1,
+"km": 1.3,
+"d": 830,
+"p": "malpica"
+},
+{
+"id": "on5080243873",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.80978,
+43.32367
+],
+"f": "O",
+"e": 1,
+"km": 0.4,
+"d": 50,
+"p": "malpica"
+},
+{
+"id": "on5080243860",
+"n": "Banco Sabadell",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.81056,
+43.32324
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 70,
+"p": "malpica"
+},
+{
+"id": "on5080243849",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.81058,
+43.32303
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 80,
+"p": "malpica"
+},
+{
+"id": "t37657",
+"n": "Hostal J.B.",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-8.81157,
+43.32322
+],
+"tel": [
+"981721906",
+"647696795"
+],
+"web": "http://www.hostaljbmalpica.com",
+"dir": "Rúa da Praia 3",
+"f": "TO",
+"e": 1,
+"km": 0.8,
+"d": 10,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-jb-malpica/"
+},
+{
+"id": "t32418",
+"n": "Bar Novo",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-8.81233,
+43.32283
+],
+"tel": [
+"981720017"
+],
+"f": "T",
+"e": 1,
+"km": 0.8,
+"d": 20,
+"p": "malpica"
+},
+{
+"id": "on5080243847",
+"n": "Pensión Panchito",
+"t": "dormir",
+"c": "Pensión",
+"x": [
+-8.81076,
+43.32308
+],
+"tel": [
+"981720307"
+],
+"dir": "Praza de Anselmo Villar Amigo 6",
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 60,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-panchito-malpica/"
+},
+{
+"id": "t33245",
+"n": "Hotel Fonte do Fraire",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-8.81826,
+43.32266
+],
+"tel": [
+"981720732"
+],
+"web": "http://www.hotelfontedofraile.com",
+"f": "TO",
+"e": 1,
+"km": 1.3,
+"d": 90,
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-fonte-do-fraile-malpica/"
+},
+{
+"id": "t27868",
+"n": "Pensión O Esqueiro",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-8.82792,
+43.31939
+],
+"tel": [
+"981720756"
+],
+"f": "T",
+"e": 1,
+"km": 2.3,
+"d": 810,
+"p": "malpica"
+},
+{
+"id": "t15719",
+"n": "Casa Arpón",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-8.83375,
+43.31406
+],
+"tel": [
+"981720728"
+],
+"web": "http://www.casaarpon.blogspot.com",
+"f": "T",
+"e": 1,
+"km": 8.7,
+"d": 1010,
+"p": "malpica"
+},
+{
+"id": "on5080243876",
+"n": "Marlisa",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-8.8096,
+43.32396
+],
+"f": "O",
+"e": 1,
+"km": 0.4,
+"d": 20,
+"p": "malpica"
+},
+{
+"id": "on11257445061",
+"n": "Aliprox",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.81508,
+43.32244
+],
+"f": "O",
+"e": 1,
+"km": 1.0,
+"d": 50,
+"p": "malpica"
+},
+{
+"id": "on5080243858",
+"n": "Os lambóns Tienda de larpeiradas",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-8.81025,
+43.32331
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 90,
+"p": "malpica"
+},
+{
+"id": "on8602778651",
+"n": "Covirán",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.82151,
+43.31892
+],
+"f": "O",
+"e": 1,
+"km": 1.3,
+"d": 580,
+"p": "malpica"
+},
+{
+"id": "ow288714718",
+"n": "Centro de Saúde de Malpica",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-8.80977,
+43.32483
+],
+"f": "O",
+"e": 1,
+"km": 0.5,
+"d": 30,
+"p": "malpica"
+},
+{
+"id": "on4101921206",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.81448,
+43.3225
+],
+"tel": [
+"981720266"
+],
+"dir": "Rúa Emilio González López 68",
+"f": "O",
+"e": 1,
+"km": 1.0,
+"d": 40,
+"p": "malpica"
+},
+{
+"id": "on2922706247",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.81101,
+43.32299
+],
+"dir": "Praza de Anselmo Villar Amigo 1",
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 50,
+"p": "malpica"
+},
+{
+"id": "on4143277062",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-8.81092,
+43.323
+],
+"f": "O",
+"e": 1,
+"km": 0.7,
+"d": 60,
+"p": "malpica"
+},
+{
+"id": "on3749166118",
+"n": "A Fonte Nova",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.84774,
+43.31834
+],
+"f": "O",
+"e": 1,
+"km": 9.2,
+"d": 10,
+"p": "barizo"
+},
+{
+"id": "on4341734015",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.84444,
+43.31935
+],
+"f": "O",
+"e": 1,
+"km": 8.7,
+"d": 20,
+"p": "barizo"
+},
+{
+"id": "ow722284558",
+"n": "Restaurante Seiruga",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.8595,
+43.31416
+],
+"tel": [
+"981191609"
+],
+"web": "https://www.restauranteseiruga.com/",
+"dir": "24",
+"f": "O",
+"e": 1,
+"km": 11.2,
+"d": 10,
+"p": "barizo"
+},
+{
+"id": "t14128",
+"n": "La Ratona",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.87134,
+43.31431
+],
+"tel": [
+"609767531"
+],
+"f": "TO",
+"e": 1,
+"km": 13.9,
+"d": 40,
+"p": "barizo",
+"of": "https://www.caminodosfaros.com/bares/bar-la-ratona-barizo/"
+},
+{
+"id": "t968",
+"n": "As Garzas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.87183,
+43.32025
+],
+"tel": [
+"981721765"
+],
+"web": "http://www.asgarzas.com/es/restaurante/",
+"f": "T",
+"e": 1,
+"km": 13.2,
+"d": 90,
+"p": "barizo",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-as-garzas-barizo/"
+},
+{
+"id": "t266557523",
+"n": "As Garzas",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-8.87184,
+43.32021
+],
+"tel": [
+"981721765"
+],
+"web": "http://www.asgarzas.com",
+"f": "TO",
+"e": 1,
+"km": 13.2,
+"d": 90,
+"p": "barizo"
+},
+{
+"id": "t16905",
+"n": "Casa da Vasca",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-8.87172,
+43.32038
+],
+"tel": [
+"981721960",
+"981707105"
+],
+"web": "http://www.casadavasca.com",
+"dir": "42",
+"f": "TO",
+"e": 1,
+"km": 13.2,
+"d": 100,
+"p": "barizo",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-vasca-barizo/"
+},
+{
+"id": "t200622000369",
+"n": "Cabanas de Vendaval",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-8.86536,
+43.31128
+],
+"f": "T",
+"e": 1,
+"km": 11.5,
+"d": 520,
+"p": "barizo",
+"of": "https://www.caminodosfaros.com/alojamientos/cabanas-de-vendaval/"
+},
+{
+"id": "on4151611999",
+"n": "Casa da Sebe Turismo Rural",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-8.87015,
+43.30546
+],
+"tel": [
+"981720655"
+],
+"web": "http://www.casadasebe.net/",
+"dir": "O Castro, Barizo",
+"f": "O",
+"e": 1,
+"km": 14.6,
+"d": 800,
+"p": "barizo"
+},
+{
+"id": "on3745584590",
+"n": "Fonte da Barda",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.92656,
+43.28219
+],
+"f": "O",
+"e": 2,
+"km": 4.6,
+"d": 0,
+"p": "ninons"
+},
+{
+"id": "on4350658508",
+"n": "Fonte de San Xoán",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.89523,
+43.28967
+],
+"f": "O",
+"e": 2,
+"km": 0.3,
+"d": 800,
+"p": "ninons"
+},
+{
+"id": "on12860243393",
+"n": "VUT Casa Vacacional Niñones",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-8.88842,
+43.28374
+],
+"tel": [
+"620607998"
+],
+"dir": "Lugar da Lama 3",
+"f": "O",
+"e": 2,
+"km": 0.3,
+"d": 1610,
+"p": "ninons",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-casa-vacacional-ninons/"
+},
+{
+"id": "on1084700149",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.95716,
+43.26545
+],
+"f": "O",
+"e": 2,
+"km": 16.7,
+"d": 0,
+"p": "corme"
+},
+{
+"id": "on4931682921",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.96527,
+43.26435
+],
+"f": "O",
+"e": 2,
+"km": 15.7,
+"d": 0,
+"p": "corme"
+},
+{
+"id": "on13439223109",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.9606,
+43.28277
+],
+"f": "O",
+"e": 2,
+"km": 9.4,
+"d": 0,
+"p": "corme"
+},
+{
+"id": "on3151501265",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.95019,
+43.2641
+],
+"f": "O",
+"e": 2,
+"km": 17.5,
+"d": 70,
+"p": "corme"
+},
+{
+"id": "on1092786839",
+"n": "Café-Bar A Torriña",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96451,
+43.26468
+],
+"f": "O",
+"e": 2,
+"km": 15.7,
+"d": 30,
+"p": "corme",
+"of": "https://www.caminodosfaros.com/bares/taberna-a-torrina-corme/"
+},
+{
+"id": "on1092786849",
+"n": "O Bar de Lao",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96448,
+43.26472
+],
+"f": "O",
+"e": 2,
+"km": 15.7,
+"d": 30,
+"p": "corme"
+},
+{
+"id": "on1092786841",
+"n": "Mini-Bar",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96434,
+43.26477
+],
+"f": "O",
+"e": 2,
+"km": 15.7,
+"d": 40,
+"p": "corme"
+},
+{
+"id": "on1092088081",
+"n": "Café-Bar Faro Roncudo",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96195,
+43.26501
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 70,
+"p": "corme"
+},
+{
+"id": "on1092087901",
+"n": "Café-Bar Osmo",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96212,
+43.26498
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 80,
+"p": "corme"
+},
+{
+"id": "on1092167036",
+"n": "O Bar de Jorge",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96193,
+43.26514
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 80,
+"p": "corme"
+},
+{
+"id": "on1092087882",
+"n": "Cafetería O Casino",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96222,
+43.26497
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 90,
+"p": "corme",
+"of": "https://www.caminodosfaros.com/restaurantes/cafe-bar-casino-corme/"
+},
+{
+"id": "on1092087850",
+"n": "Café-Bar Lista",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.9623,
+43.26496
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 90,
+"p": "corme"
+},
+{
+"id": "on1092786834",
+"n": "Bodegón O Labrego",
+"t": "bar",
+"c": "Café",
+"x": [
+-8.96306,
+43.265
+],
+"f": "O",
+"e": 2,
+"km": 15.9,
+"d": 110,
+"p": "corme"
+},
+{
+"id": "t15115",
+"n": "Miramar de Corme",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.96046,
+43.26539
+],
+"tel": [
+"981738039"
+],
+"web": "http://www.miramardecorme.com",
+"f": "TO",
+"e": 2,
+"km": 16.2,
+"d": 10,
+"p": "corme",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-miramar-corme/"
+},
+{
+"id": "on1092167266",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.9608,
+43.26538
+],
+"f": "O",
+"e": 2,
+"km": 16.2,
+"d": 30,
+"p": "corme"
+},
+{
+"id": "on1092167203",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.96142,
+43.26519
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 60,
+"p": "corme"
+},
+{
+"id": "t272217813",
+"n": "Apartamentos Turísticos Playa de Osmo",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.95869,
+43.26545
+],
+"tel": [
+"981705278",
+"639952265",
+"981738679"
+],
+"web": "http://www.playadeosmo.com",
+"dir": "Rúa A Serra",
+"f": "TO",
+"e": 2,
+"km": 16.6,
+"d": 50,
+"p": "corme",
+"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-playa-de-osmo-corme/"
+},
+{
+"id": "on13545982422",
+"n": "Vila Maruja Corme",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-8.96641,
+43.26598
+],
+"web": "https://galitrips.es/accommodation/villa-maruja-corme/",
+"f": "O",
+"e": 2,
+"km": 15.7,
+"d": 200,
+"p": "corme"
+},
+{
+"id": "on4317935089",
+"n": "Casa de Rosita",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-8.94218,
+43.27234
+],
+"f": "O",
+"e": 2,
+"km": 17.3,
+"d": 1090,
+"p": "corme"
+},
+{
+"id": "on1092167393",
+"n": "Supermercado Miramar",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.96005,
+43.26596
+],
+"f": "O",
+"e": 2,
+"km": 16.3,
+"d": 30,
+"p": "corme"
+},
+{
+"id": "on13439251988",
+"n": "Coviran",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.95833,
+43.26638
+],
+"f": "O",
+"e": 2,
+"km": 16.4,
+"d": 50,
+"p": "corme"
+},
+{
+"id": "ow93544503",
+"n": "Centro de Saúde Casa do Mar de Corme",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-8.96166,
+43.26455
+],
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 30,
+"p": "corme"
+},
+{
+"id": "on1092031573",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.96105,
+43.26511
+],
+"dir": "Rúa Real 3",
+"f": "O",
+"e": 2,
+"km": 16.1,
+"d": 30,
+"p": "corme"
+},
+{
+"id": "on3745785296",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.94377,
+43.24316
+],
+"f": "O",
+"e": 2,
+"km": 21.1,
+"d": 10,
+"p": "balares"
+},
+{
+"id": "ow371085768",
+"n": "O Chiringuito de Balarés",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.94429,
+43.24301
+],
+"tel": [
+"661247228"
+],
+"dir": "Playa de Balarés",
+"f": "O",
+"e": 2,
+"km": 21.1,
+"d": 20,
+"p": "balares"
+},
+{
+"id": "t230329000630",
+"n": "Restaurante Balares",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.93822,
+43.24494
+],
+"tel": [
+"622591400"
+],
+"web": "https://www.balares.es/restaurante",
+"f": "T",
+"e": 2,
+"km": 21.4,
+"d": 210,
+"p": "balares",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-balares/"
+},
+{
+"id": "t221121000246",
+"n": "Hotel Balares",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-8.93828,
+43.24497
+],
+"tel": [
+"622591400"
+],
+"web": "https://www.balares.es/",
+"f": "T",
+"e": 2,
+"km": 21.4,
+"d": 200,
+"p": "balares",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-balares/"
+},
+{
+"id": "on13439233894",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.90064,
+43.24256
+],
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 50,
+"p": "ponteceso"
+},
+{
+"id": "on6636694502",
+"n": "Rosalia",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.8999,
+43.24291
+],
+"dir": "Avenida Eduardo Pondal",
+"f": "O",
+"e": 3,
+"km": 0.0,
+"d": 120,
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/bares/cafe-bar-rosalia-ponteceso/"
+},
+{
+"id": "t15106",
+"n": "Casa Eiroa",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.90002,
+43.24291
+],
+"tel": [
+"981714008"
+],
+"dir": "Avenida Eduardo Pondal",
+"f": "TO",
+"e": 2,
+"km": 26.7,
+"d": 110,
+"p": "ponteceso"
+},
+{
+"id": "t15111",
+"n": "La Pesqueira",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.89364,
+43.23967
+],
+"tel": [
+"981714107"
+],
+"f": "T",
+"e": 3,
+"km": 0.3,
+"d": 650,
+"p": "ponteceso"
+},
+{
+"id": "t200131000386",
+"n": "O Fontán Restaurante",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.88036,
+43.24956
+],
+"f": "T",
+"e": 2,
+"km": 26.7,
+"d": 1870,
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-o-fontan-tella-ponteceso/"
+},
+{
+"id": "on6636694501",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.90019,
+43.24265
+],
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 90,
+"p": "ponteceso"
+},
+{
+"id": "on5637247521",
+"n": "Banco Sabadell",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.89887,
+43.24268
+],
+"dir": "Avenida Eduardo Pondal 18",
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 190,
+"p": "ponteceso"
+},
+{
+"id": "t34722",
+"n": "Varela",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-8.89994,
+43.24269
+],
+"tel": [
+"981714303"
+],
+"f": "T",
+"e": 2,
+"km": 26.7,
+"d": 110,
+"p": "ponteceso"
+},
+{
+"id": "t16911",
+"n": "Pensión Teyma",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-8.89389,
+43.24364
+],
+"tel": [
+"981715404"
+],
+"web": "http://www.pensionteyma.com/",
+"f": "T",
+"e": 2,
+"km": 26.7,
+"d": 610,
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-teyma-ponteceso/"
+},
+{
+"id": "t17415",
+"n": "O Fontán",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-8.88028,
+43.24953
+],
+"tel": [
+"981714855"
+],
+"f": "T",
+"e": 2,
+"km": 26.7,
+"d": 1870,
+"p": "ponteceso"
+},
+{
+"id": "on5637247120",
+"n": "Dia",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.8982,
+43.24261
+],
+"f": "O",
+"e": 3,
+"km": 0.0,
+"d": 240,
+"p": "ponteceso"
+},
+{
+"id": "on5637237330",
+"n": "Eroski",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.89806,
+43.24303
+],
+"dir": "Avenida Eduardo Pondal 21",
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 260,
+"p": "ponteceso"
+},
+{
+"id": "ow1279918934",
+"n": "Tienda",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-8.89337,
+43.24436
+],
+"dir": "CR LC-422, 11 D",
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 670,
+"p": "ponteceso"
+},
+{
+"id": "on11073423072",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.89859,
+43.24288
+],
+"dir": "Avenida Eduardo Pondal 19",
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 220,
+"p": "ponteceso"
+},
+{
+"id": "on3633463340",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.89493,
+43.2424
+],
+"dir": "Avenida Anllóns 1",
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 510,
+"p": "ponteceso"
+},
+{
+"id": "ow288714248",
+"n": "Centro de Saúde e Punto de Atención Continuada de Ponteceso",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-8.89211,
+43.24049
+],
+"dir": "Rúa Eduardo Blanco Amor 16",
+"f": "O",
+"e": 3,
+"km": 0.1,
+"d": 760,
+"p": "ponteceso"
+},
+{
+"id": "on3633463351",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-8.90021,
+43.24274
+],
+"f": "O",
+"e": 2,
+"km": 26.7,
+"d": 90,
+"p": "ponteceso"
+},
+{
+"id": "on6215821405",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.91849,
+43.21119
+],
+"f": "O",
+"e": 3,
+"km": 4.8,
+"d": 1370,
+"p": "neano"
+},
+{
+"id": "on14067828701",
+"n": "Terraceo Bar",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.93115,
+43.21981
+],
+"f": "O",
+"e": 3,
+"km": 5.0,
+"d": 20,
+"p": "neano"
+},
+{
+"id": "t11328",
+"n": "Mar de Ardora",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.93453,
+43.21833
+],
+"tel": [
+"981754311"
+],
+"f": "TO",
+"e": 3,
+"km": 5.3,
+"d": 70,
+"p": "neano",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-mar-de-ardora-canduas/"
+},
+{
+"id": "t15597",
+"n": "Monte Blanco",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.91469,
+43.22764
+],
+"tel": [
+"981714330"
+],
+"f": "T",
+"e": 3,
+"km": 3.3,
+"d": 450,
+"p": "neano"
+},
+{
+"id": "t280379711",
+"n": "Reggio",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.91419,
+43.22653
+],
+"tel": [
+"981718481"
+],
+"f": "TO",
+"e": 3,
+"km": 3.3,
+"d": 550,
+"p": "neano"
+},
+{
+"id": "on6634816186",
+"n": "Casa Sabelo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.91202,
+43.2261
+],
+"f": "O",
+"e": 3,
+"km": 3.3,
+"d": 720,
+"p": "neano"
+},
+{
+"id": "on10557668982",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-8.92949,
+43.21866
+],
+"f": "O",
+"e": 3,
+"km": 5.1,
+"d": 210,
+"p": "neano"
+},
+{
+"id": "t240126000323",
+"n": "Aparthotel Porto Cabana",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.93058,
+43.22039
+],
+"tel": [
+"666362129",
+"981705332"
+],
+"web": "https://www.miramarstays.com/",
+"dir": "A Carballa",
+"f": "TO",
+"e": 3,
+"km": 4.9,
+"d": 40,
+"p": "neano"
+},
+{
+"id": "t31852",
+"n": "My Rooms City Monte Blanco",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-8.91464,
+43.22781
+],
+"tel": [
+"881087615",
+"981714428"
+],
+"f": "T",
+"e": 3,
+"km": 3.3,
+"d": 440,
+"p": "neano"
+},
+{
+"id": "t31139",
+"n": "Costa Verde",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-8.91439,
+43.22719
+],
+"tel": [
+"981714087",
+"981714003"
+],
+"f": "T",
+"e": 3,
+"km": 3.3,
+"d": 490,
+"p": "neano"
+},
+{
+"id": "on12174497617",
+"n": "Covirán",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.92993,
+43.21892
+],
+"f": "O",
+"e": 3,
+"km": 5.1,
+"d": 160,
+"p": "neano"
+},
+{
+"id": "on6634757285",
+"n": "A Carballa",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-8.92486,
+43.22172
+],
+"f": "O",
+"e": 3,
+"km": 4.6,
+"d": 280,
+"p": "neano"
+},
+{
+"id": "on6635596886",
+"n": "Super MM",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.91488,
+43.22679
+],
+"f": "O",
+"e": 3,
+"km": 3.3,
+"d": 490,
+"p": "neano"
+},
+{
+"id": "on6634803387",
+"n": "Lita",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-8.91395,
+43.22647
+],
+"f": "O",
+"e": 3,
+"km": 3.3,
+"d": 570,
+"p": "neano"
+},
+{
+"id": "on6634821585",
+"n": "O Sabio",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-8.91278,
+43.22611
+],
+"f": "O",
+"e": 3,
+"km": 3.3,
+"d": 670,
+"p": "neano"
+},
+{
+"id": "ow288711085",
+"n": "Centro de Saúde de Cesullas",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-8.92943,
+43.22005
+],
+"tel": [
+"981705317"
+],
+"dir": "A Carballa, Cesullas 6",
+"f": "O",
+"e": 3,
+"km": 4.8,
+"d": 70,
+"p": "neano"
+},
+{
+"id": "on4101920318",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-8.92855,
+43.21896
+],
+"tel": [
+"981754115"
+],
+"dir": "A Carballa 27",
+"f": "O",
+"e": 3,
+"km": 4.8,
+"d": 200,
+"p": "neano"
+},
+{
+"id": "on13898675547",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-8.91439,
+43.2276
+],
+"f": "O",
+"e": 3,
+"km": 3.3,
+"d": 470,
+"p": "neano"
+},
+{
+"id": "on6425544582",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-8.95273,
+43.19593
+],
+"f": "O",
+"e": 3,
+"km": 9.3,
+"d": 180,
+"p": "canduas"
+},
+{
+"id": "on6639572886",
+"n": "O Cruceiro",
+"t": "bar",
+"c": "Bar",
+"x": [
+-8.9492,
+43.21535
+],
+"f": "O",
+"e": 3,
+"km": 6.8,
+"d": 90,
+"p": "canduas"
+},
+{
+"id": "t12152",
+"n": "Restaurante San Martín",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.94277,
+43.21641
+],
+"f": "TO",
+"e": 3,
+"km": 6.3,
+"d": 40,
+"p": "canduas"
+},
+{
+"id": "on6694656386",
+"n": "A Ria",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-8.94405,
+43.21527
+],
+"f": "O",
+"e": 3,
+"km": 6.4,
+"d": 60,
+"p": "canduas"
+},
+{
+"id": "t150629000151",
+"n": "A Casa da Estrella",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.95936,
+43.21478
+],
+"tel": [
+"686549296"
+],
+"web": "https://www.acasadaestrella.es/",
+"f": "T",
+"e": 3,
+"km": 15.8,
+"d": 20,
+"p": "canduas"
+},
+{
+"id": "on12092018783",
+"n": "Casa Camiño dos Faros",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.9361,
+43.21795
+],
+"f": "O",
+"e": 3,
+"km": 5.4,
+"d": 170,
+"p": "canduas"
+},
+{
+"id": "t210806000187",
+"n": "Cabañas da Fonte",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.96,
+43.20697
+],
+"tel": [
+"636167776"
+],
+"web": "https://cabanasdecanduas.com/",
+"f": "T",
+"e": 3,
+"km": 15.2,
+"d": 350,
+"p": "canduas"
+},
+{
+"id": "t150710000053",
+"n": "Casas Cuncheiro",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-8.95411,
+43.21492
+],
+"tel": [
+"679209583"
+],
+"web": "http://www.casascuncheiro.com/",
+"f": "T",
+"e": 3,
+"km": 7.2,
+"d": 360,
+"p": "canduas",
+"of": "https://www.caminodosfaros.com/alojamientos/casas-de-cuncheiro-canduas/"
+},
+{
+"id": "on13440529939",
+"n": "Panadería Fariña",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-8.95637,
+43.22004
+],
+"f": "O",
+"e": 3,
+"km": 16.5,
+"d": 10,
+"p": "canduas"
+},
+{
+"id": "on13439371163",
+"n": "As Grelas Supermercado",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-8.94815,
+43.21521
+],
+"f": "O",
+"e": 3,
+"km": 6.8,
+"d": 20,
+"p": "canduas"
+},
+{
+"id": "on11062768561",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.00801,
+43.22177
+],
+"f": "O",
+"e": 3,
+"km": 24.6,
+"d": 220,
+"p": "laxe"
+},
+{
+"id": "on6595890565",
+"n": "Fonte Férrea",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.00605,
+43.19177
+],
+"f": "O",
+"e": 4,
+"km": 8.0,
+"d": 2480,
+"p": "laxe"
+},
+{
+"id": "on13014535096",
+"n": "A Ventana",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.00536,
+43.22217
+],
+"tel": [
+"981728319"
+],
+"dir": "Rúa Real 14",
+"f": "O",
+"e": 3,
+"km": 24.8,
+"d": 10,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/bares/pub-a-ventana-laxe/"
+},
+{
+"id": "on4923018725",
+"n": "Bar 23 2.0",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00544,
+43.2222
+],
+"f": "O",
+"e": 3,
+"km": 24.8,
+"d": 10,
+"p": "laxe"
+},
+{
+"id": "on13338696077",
+"n": "A Nova Despensa",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00576,
+43.22101
+],
+"dir": "Rúa Rosalía de Castro 18",
+"f": "O",
+"e": 3,
+"km": 24.6,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on13338696079",
+"n": "El Mirador",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00563,
+43.22143
+],
+"f": "O",
+"e": 3,
+"km": 24.6,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on13123030301",
+"n": "Mareira",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.00587,
+43.22064
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on13723816074",
+"n": "Casa do Pescador",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00443,
+43.22344
+],
+"f": "O",
+"e": 4,
+"km": 0.1,
+"d": 30,
+"p": "laxe"
+},
+{
+"id": "on13691310019",
+"n": "Vila de Laxe",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00427,
+43.21794
+],
+"dir": "Avenida Cesáreo Pondal 15",
+"f": "O",
+"e": 3,
+"km": 24.2,
+"d": 50,
+"p": "laxe"
+},
+{
+"id": "on13691310020",
+"n": "O Ben Me Sabe",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.00428,
+43.21766
+],
+"dir": "Avenida Cesáreo Pondal 20",
+"f": "O",
+"e": 3,
+"km": 24.2,
+"d": 70,
+"p": "laxe"
+},
+{
+"id": "on13697415428",
+"n": "Cervecería Pérez",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00484,
+43.21752
+],
+"dir": "Rúa Vila Amparo 17",
+"f": "O",
+"e": 3,
+"km": 24.2,
+"d": 120,
+"p": "laxe"
+},
+{
+"id": "on13697415429",
+"n": "O Quitapenas",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.00464,
+43.21682
+],
+"f": "O",
+"e": 3,
+"km": 24.2,
+"d": 150,
+"p": "laxe"
+},
+{
+"id": "on4788974922",
+"n": "Mar de Fondo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00532,
+43.22203
+],
+"f": "O",
+"e": 3,
+"km": 24.8,
+"d": 10,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-mar-de-fondo-laxe/"
+},
+{
+"id": "on13338696078",
+"n": "A Cervecería de Laxe",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00584,
+43.22081
+],
+"dir": "Rúa Rosalía de Castro 24",
+"f": "O",
+"e": 3,
+"km": 24.6,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on13714562248",
+"n": "O Recodo de Antia",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.0056,
+43.21989
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on4434415291",
+"n": "Áncora taberna",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00565,
+43.22001
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "t180205000049",
+"n": "Mar de Laxe",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00517,
+43.21897
+],
+"f": "TO",
+"e": 3,
+"km": 24.3,
+"d": 30,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-mar-de-laxe/"
+},
+{
+"id": "t280380116",
+"n": "O Bocho",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00547,
+43.22195
+],
+"tel": [
+"658580883"
+],
+"f": "TO",
+"e": 3,
+"km": 24.7,
+"d": 30,
+"p": "laxe"
+},
+{
+"id": "t14073",
+"n": "Apraceria",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00575,
+43.22181
+],
+"tel": [
+"981728015"
+],
+"f": "T",
+"e": 3,
+"km": 24.7,
+"d": 40,
+"p": "laxe"
+},
+{
+"id": "t11326",
+"n": "Casa do Arco",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00581,
+43.22183
+],
+"web": "http://www.casadoarco.es",
+"f": "T",
+"e": 3,
+"km": 24.7,
+"d": 40,
+"p": "laxe"
+},
+{
+"id": "on4925309855",
+"n": "Rabo de Peixe",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.0057,
+43.22183
+],
+"f": "O",
+"e": 3,
+"km": 24.7,
+"d": 40,
+"p": "laxe"
+},
+{
+"id": "on13711009318",
+"n": "Rincón De Lucas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00323,
+43.2166
+],
+"f": "O",
+"e": 3,
+"km": 24.1,
+"d": 100,
+"p": "laxe"
+},
+{
+"id": "on13691314838",
+"n": "Mareas Vivas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00322,
+43.2162
+],
+"f": "O",
+"e": 3,
+"km": 24.0,
+"d": 140,
+"p": "laxe"
+},
+{
+"id": "t14088",
+"n": "Marisquería Zurich",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.00293,
+43.21435
+],
+"tel": [
+"981728081"
+],
+"f": "TO",
+"e": 3,
+"km": 23.9,
+"d": 290,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-zurich-laxe/"
+},
+{
+"id": "t240520000422",
+"n": "Restaurante Arrueiro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.01233,
+43.19239
+],
+"tel": [
+"617747206"
+],
+"web": "http://www.arrueiro.com",
+"f": "T",
+"e": 4,
+"km": 8.0,
+"d": 1990,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-arrueiro-soesto/"
+},
+{
+"id": "on13691287191",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.00566,
+43.22004
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "on13691287193",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.0057,
+43.22012
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "t250827000413",
+"n": "Apartamentos Praia dos Cristais",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.00489,
+43.22328
+],
+"tel": [
+"635803496"
+],
+"f": "T",
+"e": 4,
+"km": 0.1,
+"d": 0,
+"p": "laxe"
+},
+{
+"id": "t200730000784",
+"n": "Cabanas Narea",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.0013,
+43.21656
+],
+"tel": [
+"686962446"
+],
+"web": "https://cabanasnarea.com/",
+"f": "TO",
+"e": 3,
+"km": 23.9,
+"d": 10,
+"p": "laxe"
+},
+{
+"id": "t32595",
+"n": "La Casita del Príncipe",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.00119,
+43.21639
+],
+"tel": [
+"981631462",
+"620961882"
+],
+"f": "T",
+"e": 3,
+"km": 23.9,
+"d": 20,
+"p": "laxe"
+},
+{
+"id": "t190627000464",
+"n": "O Náutico",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.00557,
+43.21982
+],
+"tel": [
+"981081249"
+],
+"web": "https://www.hotelonauticolaxe.com/",
+"f": "TO",
+"e": 3,
+"km": 24.5,
+"d": 30,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-o-nautico-laxe/"
+},
+{
+"id": "t11223",
+"n": "Hotel Casa do Arco",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.0058,
+43.22184
+],
+"tel": [
+"981735153",
+"981706904"
+],
+"web": "http://www.casadoarco.es/contenido.php?idget=alojamiento#",
+"dir": "Praza Ramón Juega 1",
+"f": "TO",
+"e": 3,
+"km": 24.7,
+"d": 40,
+"p": "laxe"
+},
+{
+"id": "t180504000049",
+"n": "Hotel Vida Mar de Laxe",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.00532,
+43.21895
+],
+"tel": [
+"881098207",
+"881820328"
+],
+"web": "https://vidahoteles.com/hotel-vida-mardelaxe/",
+"dir": "Rúa Rosalía de Castro 62",
+"f": "TO",
+"e": 3,
+"km": 24.4,
+"d": 50,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-vida-mar-laxe/"
+},
+{
+"id": "t36000",
+"n": "Hostal Bahía",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.00462,
+43.22401
+],
+"tel": [
+"981728304",
+"630160317",
+"981728207"
+],
+"web": "http://www.bahialaxe.com",
+"dir": "Rúa Camiño da Besugueira 24",
+"f": "TO",
+"e": 4,
+"km": 0.1,
+"d": 60,
+"p": "laxe"
+},
+{
+"id": "t33173",
+"n": "O Pescador",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.00614,
+43.2215
+],
+"tel": [
+"981728195"
+],
+"web": "http://www.finisterrae.com/opescador",
+"f": "T",
+"e": 3,
+"km": 24.6,
+"d": 60,
+"p": "laxe"
+},
+{
+"id": "t33400",
+"n": "Hotel Playa de Laxe",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.00328,
+43.21672
+],
+"tel": [
+"981739000",
+"609366130"
+],
+"web": "http://www.playadelaxe.com",
+"dir": "Avenida Cesáreo Pondal 27",
+"f": "TO",
+"e": 3,
+"km": 24.1,
+"d": 90,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-playa-de-laxe/"
+},
+{
+"id": "t220329000618",
+"n": "Islow Coliving",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.00386,
+43.20681
+],
+"web": "https://islowcoliving.com/",
+"f": "T",
+"e": 3,
+"km": 23.7,
+"d": 1050,
+"p": "laxe"
+},
+{
+"id": "t260526000329",
+"n": "Casas das Laixas",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.00225,
+43.20511
+],
+"tel": [
+"608712022"
+],
+"f": "T",
+"e": 3,
+"km": 23.5,
+"d": 1160,
+"p": "laxe"
+},
+{
+"id": "t260806000046",
+"n": "Playa de Soesto",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.01142,
+43.19814
+],
+"web": "https://playadesoesto.com/",
+"f": "T",
+"e": 4,
+"km": 5.1,
+"d": 1740,
+"p": "laxe"
+},
+{
+"id": "t33763",
+"n": "Arrueiro",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.01231,
+43.19244
+],
+"tel": [
+"617749636"
+],
+"web": "http://www.arrueiro.com",
+"f": "T",
+"e": 4,
+"km": 8.0,
+"d": 1990,
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-do-arrueiro-soesto/"
+},
+{
+"id": "on13697553581",
+"n": "Covirán",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.00588,
+43.21994
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 40,
+"p": "laxe"
+},
+{
+"id": "on5807888653",
+"n": "Eroski",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.00464,
+43.21814
+],
+"f": "O",
+"e": 3,
+"km": 24.3,
+"d": 60,
+"p": "laxe"
+},
+{
+"id": "on4101925520",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.0054,
+43.21946
+],
+"tel": [
+"981735332"
+],
+"dir": "Rúa Rosalía de Castro 54",
+"f": "O",
+"e": 3,
+"km": 24.4,
+"d": 30,
+"p": "laxe"
+},
+{
+"id": "ow288711087",
+"n": "Centro de Saúde de Laxe",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.00346,
+43.21703
+],
+"dir": "Avenida Cesáreo Pondal 23",
+"f": "O",
+"e": 3,
+"km": 24.1,
+"d": 70,
+"p": "laxe"
+},
+{
+"id": "on4101920886",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.0016,
+43.21474
+],
+"tel": [
+"981735418"
+],
+"dir": "Avenida Cesáreo Pondal 74",
+"f": "O",
+"e": 3,
+"km": 23.8,
+"d": 190,
+"p": "laxe"
+},
+{
+"id": "on13691287125",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-9.00551,
+43.22006
+],
+"f": "O",
+"e": 3,
+"km": 24.5,
+"d": 10,
+"p": "laxe"
+},
+{
+"id": "on3728883063",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.03936,
+43.1937
+],
+"f": "O",
+"e": 4,
+"km": 9.1,
+"d": 0,
+"p": "traba"
+},
+{
+"id": "on12022577241",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.05576,
+43.18315
+],
+"f": "O",
+"e": 4,
+"km": 11.3,
+"d": 20,
+"p": "traba"
+},
+{
+"id": "on13972129301",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.05491,
+43.18307
+],
+"f": "O",
+"e": 4,
+"km": 11.2,
+"d": 20,
+"p": "traba"
+},
+{
+"id": "on11467099461",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.03334,
+43.18661
+],
+"f": "O",
+"e": 4,
+"km": 9.8,
+"d": 790,
+"p": "traba"
+},
+{
+"id": "on6174674973",
+"n": "Fonte do Sapo",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.04501,
+43.17634
+],
+"f": "O",
+"e": 4,
+"km": 10.7,
+"d": 910,
+"p": "traba"
+},
+{
+"id": "on12788132071",
+"n": "Fonte da Cabanela",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.04107,
+43.17839
+],
+"f": "O",
+"e": 4,
+"km": 10.7,
+"d": 940,
+"p": "traba"
+},
+{
+"id": "on12788132064",
+"n": "Fonte de Cuíña",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.02692,
+43.18077
+],
+"f": "O",
+"e": 4,
+"km": 9.8,
+"d": 1540,
+"p": "traba"
+},
+{
+"id": "on5135064421",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.01958,
+43.17518
+],
+"f": "O",
+"e": 4,
+"km": 9.8,
+"d": 2380,
+"p": "traba"
+},
+{
+"id": "on4355071520",
+"n": "Bar Os Espiños",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.05269,
+43.18253
+],
+"tel": [
+"981728004"
+],
+"dir": "10",
+"f": "O",
+"e": 4,
+"km": 11.0,
+"d": 100,
+"p": "traba",
+"of": "https://www.caminodosfaros.com/bares/bar-os-espinos-mordomo/"
+},
+{
+"id": "on10933509878",
+"n": "O Panadeiro",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.04366,
+43.17854
+],
+"f": "O",
+"e": 4,
+"km": 10.7,
+"d": 770,
+"p": "traba"
+},
+{
+"id": "on11816970877",
+"n": "Café-Bar Costa Brava",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.04007,
+43.17724
+],
+"f": "O",
+"e": 4,
+"km": 10.7,
+"d": 1080,
+"p": "traba"
+},
+{
+"id": "on10933485820",
+"n": "O Panadeiro",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.04369,
+43.17858
+],
+"f": "O",
+"e": 4,
+"km": 10.7,
+"d": 770,
+"p": "traba"
+},
+{
+"id": "on12017193709",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09027,
+43.18681
+],
+"f": "O",
+"e": 4,
+"km": 16.0,
+"d": 10,
+"p": "camelle"
+},
+{
+"id": "on12124295777",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09053,
+43.1792
+],
+"f": "O",
+"e": 4,
+"km": 14.9,
+"d": 10,
+"p": "camelle"
+},
+{
+"id": "on11202717762",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09182,
+43.18307
+],
+"f": "O",
+"e": 4,
+"km": 15.5,
+"d": 20,
+"p": "camelle"
+},
+{
+"id": "on9771222568",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09291,
+43.17894
+],
+"f": "O",
+"e": 4,
+"km": 15.1,
+"d": 80,
+"p": "camelle"
+},
+{
+"id": "on3725936495",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09279,
+43.18358
+],
+"f": "O",
+"e": 4,
+"km": 15.6,
+"d": 90,
+"p": "camelle"
+},
+{
+"id": "on3726018669",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.09455,
+43.17165
+],
+"f": "O",
+"e": 4,
+"km": 15.0,
+"d": 860,
+"p": "camelle"
+},
+{
+"id": "on13026025452",
+"n": "Bar O Paella",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.09119,
+43.18467
+],
+"dir": "Rúa do Porto 21",
+"f": "O",
+"e": 4,
+"km": 15.7,
+"d": 30,
+"p": "camelle"
+},
+{
+"id": "on3726107528",
+"n": "Cafe Burger A Molinera",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.09255,
+43.17978
+],
+"tel": [
+"981710320"
+],
+"dir": "Rúa Principal 79",
+"f": "O",
+"e": 4,
+"km": 15.1,
+"d": 40,
+"p": "camelle"
+},
+{
+"id": "ow661039061",
+"n": "Café Pub Marítimo",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.09212,
+43.17849
+],
+"tel": [
+"625083915"
+],
+"web": "http://antiga.camarinas.net/camarinas_directorio/elemento_directorio.php?id_language=1&id_directorio=208",
+"dir": "Paseo Marítimo 1",
+"f": "O",
+"e": 4,
+"km": 15.0,
+"d": 80,
+"p": "camelle"
+},
+{
+"id": "on4355068566",
+"n": "Café Bar Rotterdam",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.09056,
+43.18545
+],
+"tel": [
+"981710215"
+],
+"web": "https://www.paxinasgalegas.es/rotterdam-213107em.html",
+"dir": "Rúa do Porto 20",
+"f": "O",
+"e": 4,
+"km": 15.8,
+"d": 10,
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/restaurantes/bar-restaurante-rotterdam-camelle/"
+},
+{
+"id": "on9933991514",
+"n": "Miña Nai",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.09084,
+43.18491
+],
+"tel": [
+"981461839"
+],
+"dir": "Rúa do Porto 14",
+"f": "O",
+"e": 4,
+"km": 15.8,
+"d": 10,
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-mina-nai-camelle/"
+},
+{
+"id": "on4141445469",
+"n": "Bar O Estanco",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.09235,
+43.18458
+],
+"tel": [
+"981710152"
+],
+"dir": "Rúa do Porto 5",
+"f": "O",
+"e": 4,
+"km": 15.7,
+"d": 110,
+"p": "camelle"
+},
+{
+"id": "ow368744449",
+"n": "Apartamento Camelle",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.09153,
+43.1841
+],
+"web": "https://www.booking.com/hotel/es/apartamento-porto-de-camelle-camelle.es.html",
+"dir": "Rúa do Muelle 10",
+"f": "O",
+"e": 4,
+"km": 15.6,
+"d": 30,
+"p": "camelle"
+},
+{
+"id": "t221122000276",
+"n": "O Refuxio do Náufrago",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.09257,
+43.18016
+],
+"tel": [
+"623994992"
+],
+"web": "http://www.orefuxiodonaufrago.com",
+"dir": "Rúa Principal 66",
+"f": "TO",
+"e": 4,
+"km": 15.2,
+"d": 50,
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/alojamientos/albergue-o-refuxio-do-naufrago-camelle/"
+},
+{
+"id": "ow1075001899",
+"n": "Apartamento playa Camelle bajo",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.09243,
+43.18605
+],
+"web": "https://www.alojamiento.io/property/apto-playa-camelle-bajo/BC-8215254",
+"dir": "Rúa Tarasca 20",
+"f": "O",
+"e": 4,
+"km": 15.9,
+"d": 170,
+"p": "camelle"
+},
+{
+"id": "on3725936496",
+"n": "Supermercado A Fonte",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.09285,
+43.18354
+],
+"tel": [
+"981710459"
+],
+"dir": "Rúa Fonte do Cano 7",
+"f": "O",
+"e": 4,
+"km": 15.6,
+"d": 90,
+"p": "camelle"
+},
+{
+"id": "ow368766830",
+"n": "Centro de Saúde de Camelle",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.09023,
+43.17918
+],
+"tel": [
+"981710513"
+],
+"web": "https://xxicoruna.sergas.gal/Paxinas/web.aspx?tipo=paxtxt&idLista=3&idContido=348&migtab=96%3B348&idTax=162&idioma=es",
+"dir": "Rúa Campo da Area",
+"f": "O",
+"e": 4,
+"km": 14.9,
+"d": 20,
+"p": "camelle"
+},
+{
+"id": "on3726067991",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.0928,
+43.17841
+],
+"tel": [
+"981710179"
+],
+"web": "https://www.paxinasgalegas.es/santos-suarez-carolina-100361em.html",
+"dir": "Rúa Principal 114",
+"f": "O",
+"e": 4,
+"km": 15.1,
+"d": 110,
+"p": "camelle"
+},
+{
+"id": "on3730551636",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.11145,
+43.18506
+],
+"f": "O",
+"e": 5,
+"km": 0.5,
+"d": 0,
+"p": "arou"
+},
+{
+"id": "on11160227187",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.10675,
+43.18484
+],
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 0,
+"p": "arou"
+},
+{
+"id": "on3725785056",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.11562,
+43.1925
+],
+"f": "O",
+"e": 5,
+"km": 1.7,
+"d": 10,
+"p": "arou"
+},
+{
+"id": "on11162447484",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.10403,
+43.18691
+],
+"f": "O",
+"e": 4,
+"km": 17.7,
+"d": 10,
+"p": "arou"
+},
+{
+"id": "on13999316245",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.10686,
+43.18365
+],
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 110,
+"p": "arou"
+},
+{
+"id": "on11463307209",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.1066,
+43.18227
+],
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 260,
+"p": "arou"
+},
+{
+"id": "on13971754572",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.11346,
+43.18311
+],
+"f": "O",
+"e": 5,
+"km": 0.5,
+"d": 260,
+"p": "arou"
+},
+{
+"id": "on11463237757",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.10737,
+43.18114
+],
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 390,
+"p": "arou"
+},
+{
+"id": "on13081462146",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.12764,
+43.1797
+],
+"f": "O",
+"e": 5,
+"km": 4.2,
+"d": 1340,
+"p": "arou"
+},
+{
+"id": "on6745394112",
+"n": "O Colmado d'Arou",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.10838,
+43.18439
+],
+"tel": [
+"677017292"
+],
+"web": "https://go.nordqr.com/52q6xc",
+"dir": "Rúa de Abaixo 5",
+"f": "O",
+"e": 5,
+"km": 0.3,
+"d": 80,
+"p": "arou",
+"of": "https://www.caminodosfaros.com/restaurantes/o-colmado-darou/"
+},
+{
+"id": "on6745394111",
+"n": "Café Bar Galicia",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.1076,
+43.18392
+],
+"tel": [
+"607533787"
+],
+"dir": "Rúa Principal 25",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 120,
+"p": "arou",
+"of": "https://www.caminodosfaros.com/bares/bar-galicia-arou/"
+},
+{
+"id": "ow1078738607",
+"n": "Hotel Vivienda Turística Vacacional Maricarmen",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.11116,
+43.18454
+],
+"tel": [
+"665916726"
+],
+"web": "https://vivienda-turistica-vacacional-maricarmen.delamuerte.info/es/?from=2025-08-02&to=2025-08-31&adults=2&currency=3&children=0#rooms",
+"f": "O",
+"e": 5,
+"km": 0.5,
+"d": 60,
+"p": "arou"
+},
+{
+"id": "on13973993667",
+"n": "Apartamento O Curro De Arou 1",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.10777,
+43.18433
+],
+"tel": [
+"687023078"
+],
+"web": "https://o-curro-de-1.delamuerte.info/es/",
+"dir": "Rúa de Abaixo 14",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 80,
+"p": "arou"
+},
+{
+"id": "on13973993657",
+"n": "Villa O Curro De Arou",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.10774,
+43.18438
+],
+"tel": [
+"687023078"
+],
+"web": "https://villa-o-curro-de.delamuerte.info/es/",
+"dir": "Rúa de Abaixo 12",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 80,
+"p": "arou"
+},
+{
+"id": "ow1071178739",
+"n": "Os Faros Pisos Turísticos",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.1068,
+43.18387
+],
+"tel": [
+"669136779"
+],
+"web": "https://osfarospisosturisticos.es/",
+"dir": "Rúa da Praia 3",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 90,
+"p": "arou",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-os-faros-pisos-turisticos-arou/"
+},
+{
+"id": "ow1071178748",
+"n": "Casa de Piedra",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.1072,
+43.18371
+],
+"tel": [
+"677597675"
+],
+"web": "https://vivircomagalegos.com/Casas-rurales-galicia/casa-de-piedra",
+"dir": "Rúa Principal 6",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 120,
+"p": "arou"
+},
+{
+"id": "ow1171548846",
+"n": "Apartamentos María de Lucía",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.10626,
+43.18326
+],
+"tel": [
+"619439726"
+],
+"web": "https://katestravelexperience.eu/apartamentos-maria-de-lucia-arou-spain?correlationID=eae91ec4-61d4-4864-9998-8fbd50d2f183",
+"f": "O",
+"e": 5,
+"km": 0.1,
+"d": 150,
+"p": "arou",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-apartamentos-maria-de-lucia/"
+},
+{
+"id": "ow437560130",
+"n": "Complexo Turístico de Aldea Madeira",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.14326,
+43.16878
+],
+"dir": "Estrada das Pescaduira a Brañas Verdes",
+"f": "O",
+"e": 5,
+"km": 6.7,
+"d": 1860,
+"p": "arou"
+},
+{
+"id": "on6744031572",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.18835,
+43.15916
+],
+"f": "O",
+"e": 5,
+"km": 12.5,
+"d": 10,
+"p": "vilan"
+},
+{
+"id": "on4352598501",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.21029,
+43.15215
+],
+"f": "O",
+"e": 5,
+"km": 16.8,
+"d": 210,
+"p": "vilan"
+},
+{
+"id": "on5640045435",
+"n": "Cafetería Museo del Faro",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.21113,
+43.15997
+],
+"dir": "Estrada do Cabo Vilán a Camariñas",
+"f": "O",
+"e": 5,
+"km": 15.8,
+"d": 40,
+"p": "vilan"
+},
+{
+"id": "on4353519826",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.15897,
+43.12928
+],
+"f": "O",
+"e": 6,
+"km": 7.7,
+"d": 0,
+"p": "camarinas"
+},
+{
+"id": "on4352598498",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.15789,
+43.13033
+],
+"f": "O",
+"e": 6,
+"km": 7.9,
+"d": 10,
+"p": "camarinas"
+},
+{
+"id": "on7981210979",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.18335,
+43.1296
+],
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 10,
+"p": "camarinas"
+},
+{
+"id": "on9565556061",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.19096,
+43.12499
+],
+"f": "O",
+"e": 5,
+"km": 22.2,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on8027761478",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.15783,
+43.131
+],
+"f": "O",
+"e": 6,
+"km": 7.9,
+"d": 80,
+"p": "camarinas"
+},
+{
+"id": "on7981210980",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.18342,
+43.13094
+],
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 150,
+"p": "camarinas"
+},
+{
+"id": "on12097447609",
+"n": "Café Bar A Ria",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18091,
+43.12962
+],
+"tel": [
+"981736304"
+],
+"dir": "Avenida da Coruña",
+"f": "O",
+"e": 6,
+"km": 0.3,
+"d": 0,
+"p": "camarinas"
+},
+{
+"id": "on5639968375",
+"n": "San Remo",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18267,
+43.12997
+],
+"tel": [
+"981737357"
+],
+"dir": "Rúa San Miguel 1",
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 30,
+"p": "camarinas"
+},
+{
+"id": "on5639940992",
+"n": "Victoria",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18305,
+43.12992
+],
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 30,
+"p": "camarinas"
+},
+{
+"id": "on5639940995",
+"n": "O Percebe",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.1847,
+43.129
+],
+"f": "O",
+"e": 5,
+"km": 23.5,
+"d": 40,
+"p": "camarinas"
+},
+{
+"id": "on5639940990",
+"n": "Ave del mar",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18444,
+43.12931
+],
+"f": "O",
+"e": 5,
+"km": 23.5,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on7987109505",
+"n": "O Curbeiro",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18442,
+43.12935
+],
+"f": "O",
+"e": 5,
+"km": 23.5,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on12089622436",
+"n": "Piña",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18359,
+43.12991
+],
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on7982195289",
+"n": "José Manuel",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.1827,
+43.13191
+],
+"f": "O",
+"e": 6,
+"km": 0.7,
+"d": 200,
+"p": "camarinas"
+},
+{
+"id": "ow855953448",
+"n": "Pub Snack",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.18497,
+43.13365
+],
+"f": "O",
+"e": 6,
+"km": 0.8,
+"d": 350,
+"p": "camarinas"
+},
+{
+"id": "on12097447608",
+"n": "Ali Döner Kebab",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18104,
+43.12966
+],
+"tel": [
+"654462462"
+],
+"dir": "Rúa Cantón Miguel Feijóo 5",
+"f": "O",
+"e": 6,
+"km": 0.3,
+"d": 0,
+"p": "camarinas"
+},
+{
+"id": "on13440685087",
+"n": "Taberna do Bico",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18414,
+43.12678
+],
+"f": "O",
+"e": 5,
+"km": 23.2,
+"d": 0,
+"p": "camarinas"
+},
+{
+"id": "t12218",
+"n": "Cafe Bar Restaurante Parrillada Rojo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.16404,
+43.15234
+],
+"tel": [
+"722387741"
+],
+"f": "TO",
+"e": 6,
+"km": 4.5,
+"d": 10,
+"p": "camarinas"
+},
+{
+"id": "t277256005",
+"n": "Playa do Cansorro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18182,
+43.12994
+],
+"tel": [
+"637465395",
+"981737196"
+],
+"web": "http://restauranteamarinadecamarinas.com/",
+"dir": "Rúa Cantón Miguel Feijóo 2",
+"f": "TO",
+"e": 6,
+"km": 0.2,
+"d": 10,
+"p": "camarinas"
+},
+{
+"id": "on6720055824",
+"n": "A Mariña de Camariñas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18198,
+43.13001
+],
+"tel": [
+"981737196"
+],
+"web": "https://amarinacamarinas.es/",
+"dir": "Rúa Cantón Miguel Feijóo 2",
+"f": "O",
+"e": 6,
+"km": 0.2,
+"d": 20,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-la-marina-camarinas/"
+},
+{
+"id": "t12201",
+"n": "Catro Ventos",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18081,
+43.13283
+],
+"tel": [
+"981736064"
+],
+"f": "T",
+"e": 6,
+"km": 0.7,
+"d": 30,
+"p": "camarinas"
+},
+{
+"id": "t230328000591",
+"n": "Playa",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18378,
+43.12954
+],
+"tel": [
+"981736141"
+],
+"dir": "Av. Ambrosio Feijóo 3",
+"f": "TO",
+"e": 6,
+"km": 0.0,
+"d": 30,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-playa-de-camarinas/"
+},
+{
+"id": "t251126000193",
+"n": "Agocho do Bico",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18228,
+43.13022
+],
+"web": "https://dobico.es/agocho/",
+"f": "T",
+"e": 6,
+"km": 0.2,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on10251562909",
+"n": "O Curbeiro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18439,
+43.12938
+],
+"f": "O",
+"e": 6,
+"km": 0.0,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "on5639940994",
+"n": "Puerto Arnela",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18458,
+43.1292
+],
+"f": "O",
+"e": 5,
+"km": 23.5,
+"d": 50,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-puerto-arnela-camarinas/"
+},
+{
+"id": "ow659792419",
+"n": "Club Náutico de Camariñas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18312,
+43.12673
+],
+"tel": [
+"981737130"
+],
+"web": "https://cncamarinas.com/",
+"dir": "Peirao Novo",
+"f": "O",
+"e": 5,
+"km": 23.2,
+"d": 80,
+"p": "camarinas"
+},
+{
+"id": "t12208",
+"n": "Meu Lar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18186,
+43.13272
+],
+"tel": [
+"981736160"
+],
+"f": "T",
+"e": 6,
+"km": 0.7,
+"d": 110,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/bares/bar-restaurante-o-meu-lar-camarinas/"
+},
+{
+"id": "on4139274772",
+"n": "Gaviota",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18499,
+43.12999
+],
+"f": "O",
+"e": 6,
+"km": 0.0,
+"d": 130,
+"p": "camarinas"
+},
+{
+"id": "on7982195286",
+"n": "Villa de oro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18279,
+43.13112
+],
+"f": "O",
+"e": 6,
+"km": 0.2,
+"d": 150,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-villa-de-oro-camarinas/"
+},
+{
+"id": "on7982195292",
+"n": "Moleda",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.18337,
+43.13491
+],
+"f": "O",
+"e": 6,
+"km": 0.8,
+"d": 240,
+"p": "camarinas"
+},
+{
+"id": "on7982195301",
+"n": "Stella del mare",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.1839,
+43.13479
+],
+"f": "O",
+"e": 6,
+"km": 0.8,
+"d": 280,
+"p": "camarinas"
+},
+{
+"id": "on7981496003",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.18142,
+43.12981
+],
+"f": "O",
+"e": 6,
+"km": 0.2,
+"d": 0,
+"p": "camarinas"
+},
+{
+"id": "on9948060034",
+"n": "Banco Sabadell",
+"t": "dinero",
+"c": "Cajero",
+"x": [
+-9.18232,
+43.13014
+],
+"f": "O",
+"e": 6,
+"km": 0.2,
+"d": 40,
+"p": "camarinas"
+},
+{
+"id": "t221122000262",
+"n": "Barometro",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.18481,
+43.12792
+],
+"web": "https://hotelbarometro.com/",
+"f": "T",
+"e": 5,
+"km": 23.4,
+"d": 20,
+"p": "camarinas"
+},
+{
+"id": "t35004",
+"n": "Hotel Playa de Camariñas",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.17652,
+43.1387
+],
+"tel": [
+"981737306",
+"663585076"
+],
+"web": "https://hotelplayadecamarinas.com/",
+"dir": "52",
+"f": "TO",
+"e": 6,
+"km": 1.7,
+"d": 20,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/hostal-playa-de-camarinas/"
+},
+{
+"id": "t264864133",
+"n": "Catro Ventos",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.18086,
+43.13308
+],
+"tel": [
+"981736064"
+],
+"f": "T",
+"e": 6,
+"km": 0.8,
+"d": 30,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-catro-ventos-camarinas/"
+},
+{
+"id": "t31713",
+"n": "O Parranda",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.18105,
+43.12995
+],
+"tel": [
+"617078999",
+"629840851"
+],
+"web": "https://www.hotelnuevoparranda.com/",
+"f": "TO",
+"e": 6,
+"km": 0.3,
+"d": 30,
+"p": "camarinas"
+},
+{
+"id": "t251029000657",
+"n": "Apartamentos Turísticos Praia do Cansorro",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.18019,
+43.12928
+],
+"tel": [
+"637465395"
+],
+"f": "T",
+"e": 6,
+"km": 0.3,
+"d": 40,
+"p": "camarinas"
+},
+{
+"id": "t251202000007",
+"n": "Dobico Rooms",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.18228,
+43.13025
+],
+"web": "https://dobico.es/rooms/",
+"f": "T",
+"e": 6,
+"km": 0.2,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "t36730",
+"n": "Puerto Arnela",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.18465,
+43.12924
+],
+"tel": [
+"981705477",
+"610972577",
+"981737240"
+],
+"web": "http://www.hotelpuertoarnela.com",
+"f": "TO",
+"e": 5,
+"km": 23.5,
+"d": 50,
+"p": "camarinas"
+},
+{
+"id": "t280376332",
+"n": "Ave del mar",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.18455,
+43.12937
+],
+"tel": [
+"981737298"
+],
+"f": "TO",
+"e": 5,
+"km": 23.5,
+"d": 60,
+"p": "camarinas"
+},
+{
+"id": "t35298",
+"n": "Scala",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.18303,
+43.13014
+],
+"tel": [
+"981737109"
+],
+"f": "T",
+"e": 6,
+"km": 0.1,
+"d": 60,
+"p": "camarinas"
+},
+{
+"id": "t210603000088",
+"n": "O Mar de Preciosa",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.17953,
+43.12914
+],
+"tel": [
+"657063739"
+],
+"web": "https://omardepreciosa.com",
+"f": "T",
+"e": 6,
+"km": 0.3,
+"d": 80,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/o-mar-de-preciosa-camarinas/"
+},
+{
+"id": "t221017000140",
+"n": "Hotel Devalar do Mar",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.17807,
+43.13967
+],
+"tel": [
+"634916631",
+"616501459"
+],
+"web": "https://hoteldevalardomar.com/",
+"dir": "Rúa Carme 16",
+"f": "TO",
+"e": 6,
+"km": 1.6,
+"d": 140,
+"p": "camarinas"
+},
+{
+"id": "t261233867",
+"n": "Stella del Mare",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.18394,
+43.13483
+],
+"web": "http://www.stelladelmare.es",
+"f": "T",
+"e": 6,
+"km": 0.8,
+"d": 280,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-stella-mare/"
+},
+{
+"id": "t240613000407",
+"n": "Las Cabañas de la Luz",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.15928,
+43.15056
+],
+"f": "T",
+"e": 6,
+"km": 4.9,
+"d": 290,
+"p": "camarinas"
+},
+{
+"id": "t21667",
+"n": "Sara",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.15706,
+43.14608
+],
+"tel": [
+"981731091"
+],
+"f": "T",
+"e": 6,
+"km": 5.1,
+"d": 480,
+"p": "camarinas"
+},
+{
+"id": "t260087665",
+"n": "Hotel Rústico Lugar do Cotariño",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.18658,
+43.14553
+],
+"tel": [
+"639638634",
+"902877569",
+"629214379"
+],
+"web": "https://www.docotarino.com/",
+"f": "TO",
+"e": 6,
+"km": 1.5,
+"d": 1050,
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-rustico-lugar-do-cotarino/"
+},
+{
+"id": "on7981496004",
+"n": "Eroski",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.18115,
+43.1298
+],
+"f": "O",
+"e": 6,
+"km": 0.3,
+"d": 10,
+"p": "camarinas"
+},
+{
+"id": "on12089622464",
+"n": "Froiz",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.17961,
+43.12988
+],
+"f": "O",
+"e": 6,
+"km": 0.4,
+"d": 40,
+"p": "camarinas"
+},
+{
+"id": "on13128253201",
+"n": "Panaderia Barcia",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.17971,
+43.13545
+],
+"f": "O",
+"e": 6,
+"km": 1.2,
+"d": 110,
+"p": "camarinas"
+},
+{
+"id": "on7982195302",
+"n": "Spar",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.18398,
+43.13516
+],
+"dir": "Ronda San Xurxo 14",
+"f": "O",
+"e": 6,
+"km": 0.8,
+"d": 300,
+"p": "camarinas"
+},
+{
+"id": "on7982195303",
+"n": "Garrote",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.18397,
+43.13532
+],
+"f": "O",
+"e": 6,
+"km": 0.8,
+"d": 310,
+"p": "camarinas"
+},
+{
+"id": "on4101923328",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.18086,
+43.12991
+],
+"tel": [
+"981737301"
+],
+"dir": "Insuela",
+"f": "O",
+"e": 6,
+"km": 0.3,
+"d": 40,
+"p": "camarinas"
+},
+{
+"id": "ow1446952920",
+"n": "Centro de Saúde de Camariñas",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.18399,
+43.13047
+],
+"dir": "Rúa Río do Prado, Camariñas",
+"f": "O",
+"e": 6,
+"km": 0.1,
+"d": 120,
+"p": "camarinas"
+},
+{
+"id": "on4101924537",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.18265,
+43.13129
+],
+"tel": [
+"981736280"
+],
+"dir": "Areal",
+"f": "O",
+"e": 6,
+"km": 0.2,
+"d": 170,
+"p": "camarinas"
+},
+{
+"id": "on10921871110",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.1146,
+43.13756
+],
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 10,
+"p": "ponte-do-porto"
+},
+{
+"id": "on10921801068",
+"n": "Bar Central",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.11588,
+43.13812
+],
+"dir": "Rúa do Outeiro 12",
+"f": "O",
+"e": 6,
+"km": 13.2,
+"d": 0,
+"p": "ponte-do-porto"
+},
+{
+"id": "on13428121102",
+"n": "Casa Trabeiro",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.11714,
+43.13783
+],
+"tel": [
+"981730036"
+],
+"dir": "Rúa do Outeiro 50",
+"f": "O",
+"e": 6,
+"km": 13.0,
+"d": 10,
+"p": "ponte-do-porto"
+},
+{
+"id": "on13440688267",
+"n": "Pub Desierto",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.11941,
+43.13475
+],
+"f": "O",
+"e": 6,
+"km": 13.8,
+"d": 20,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow1090596664",
+"n": "Sociedad Instructiva y Recreativa Casino",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.11457,
+43.13784
+],
+"tel": [
+"981731272"
+],
+"dir": "Plaza de San Roque 1",
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 20,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow498950484",
+"n": "El Bar de Sophia",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.11107,
+43.14158
+],
+"tel": [
+"692525703"
+],
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 520,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4353920081",
+"n": "O Cabazo",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.1103,
+43.14224
+],
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 620,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow370960677",
+"n": "Ibu Beer&Grill",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.14904,
+43.13888
+],
+"tel": [
+"687432786"
+],
+"dir": "48",
+"f": "O",
+"e": 6,
+"km": 9.4,
+"d": 10,
+"p": "ponte-do-porto"
+},
+{
+"id": "t28378",
+"n": "Pizzaría A Xunqueira",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.11676,
+43.13747
+],
+"tel": [
+"981730450",
+"981730397"
+],
+"web": "http://antiga.camarinas.net/camarinas_directorio/elemento_directorio.php?id_language=3&id_directorio=135",
+"dir": "Rúa do Outeiro 37",
+"f": "TO",
+"e": 6,
+"km": 13.1,
+"d": 10,
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/restaurantes/pizzeria-xunqueira-ponte-do-porto/"
+},
+{
+"id": "t12197",
+"n": "Brasil",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.11489,
+43.13947
+],
+"tel": [
+"981730340"
+],
+"f": "T",
+"e": 6,
+"km": 13.2,
+"d": 170,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4353920078",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.11559,
+43.13813
+],
+"dir": "Rúa do Outeiro 13",
+"f": "O",
+"e": 6,
+"km": 13.2,
+"d": 10,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4353946756",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.11586,
+43.13627
+],
+"f": "O",
+"e": 6,
+"km": 13.5,
+"d": 20,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4353920076",
+"n": "Bbva",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.11539,
+43.13671
+],
+"f": "O",
+"e": 6,
+"km": 13.4,
+"d": 20,
+"p": "ponte-do-porto"
+},
+{
+"id": "t250812000219",
+"n": "Lembranza Guest House",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.11475,
+43.13701
+],
+"tel": [
+"617406844",
+"674971866"
+],
+"web": "https://lembranzaguesthouse.com/",
+"f": "TO",
+"e": 6,
+"km": 13.4,
+"d": 40,
+"p": "ponte-do-porto"
+},
+{
+"id": "t34724",
+"n": "La Fe",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.13414,
+43.13781
+],
+"tel": [
+"981731133",
+"650420058"
+],
+"web": "http://pensionlafe.es",
+"f": "T",
+"e": 6,
+"km": 11.3,
+"d": 60,
+"p": "ponte-do-porto"
+},
+{
+"id": "t35259",
+"n": "Hostal O Pincho",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.11435,
+43.13965
+],
+"tel": [
+"981730250",
+"671090546"
+],
+"web": "https://hostal-o-pincho.rutasporespana.top/",
+"dir": "Rúa Alto do Penedo, 22",
+"f": "TO",
+"e": 6,
+"km": 13.2,
+"d": 200,
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-o-pincho/"
+},
+{
+"id": "t36642",
+"n": "Casal de Cereixo",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.13006,
+43.11531
+],
+"tel": [
+"981716244",
+"670519291"
+],
+"web": "http://www.casaruraldecereixo.com",
+"f": "T",
+"e": 6,
+"km": 15.6,
+"d": 1340,
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/alojamientos/casal-de-cereixo-tufions/"
+},
+{
+"id": "t170713000334",
+"n": "A Casa da Canle",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.09908,
+43.14628
+],
+"tel": [
+"669182137"
+],
+"web": "http://acasadacanle.com/",
+"dir": "102",
+"f": "TO",
+"e": 6,
+"km": 13.3,
+"d": 1590,
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-casa-da-canle/"
+},
+{
+"id": "on4711579489",
+"n": "A Casa do Raposito",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-9.09434,
+43.13559
+],
+"web": "http://www.thelittlefoxhouse.com",
+"dir": "39",
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 1670,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow862926225",
+"n": "Eroski",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.11836,
+43.13514
+],
+"tel": [
+"981730574"
+],
+"web": "https://www.eroski.es/localizador-de-tiendas/supermercado-fr/a-coruna/camarinas/eroskicity-ponte-do-porto/",
+"dir": "Rúa Gándara 34",
+"f": "O",
+"e": 6,
+"km": 13.7,
+"d": 30,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4353920083",
+"n": "Panadería Caión",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.11472,
+43.13711
+],
+"tel": [
+"670413721"
+],
+"dir": "Praza de San Roque 8",
+"f": "O",
+"e": 6,
+"km": 13.4,
+"d": 30,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4354004453",
+"n": "Panadería de León",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.1484,
+43.13625
+],
+"tel": [
+"981730703"
+],
+"web": "https://www.paxinasgalegas.es/de-leon-106304em.html",
+"dir": "Rúa Principal 2",
+"f": "O",
+"e": 6,
+"km": 9.9,
+"d": 90,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow1456238066",
+"n": "Supercor",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-9.11268,
+43.14058
+],
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 360,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow1175349125",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.11486,
+43.13764
+],
+"tel": [
+"981730001"
+],
+"dir": "Plaza de San Roque 2",
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 10,
+"p": "ponte-do-porto"
+},
+{
+"id": "ow476962858",
+"n": "Centro de Saúde da Ponte do Porto",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.11465,
+43.13935
+],
+"f": "O",
+"e": 6,
+"km": 13.2,
+"d": 160,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4101920352",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.1033,
+43.13937
+],
+"tel": [
+"981730897"
+],
+"dir": "Lexas",
+"f": "O",
+"e": 6,
+"km": 13.3,
+"d": 950,
+"p": "ponte-do-porto"
+},
+{
+"id": "on4355446557",
+"n": "Hostal Restaurante Barco da Vella",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.16468,
+43.10446
+],
+"tel": [
+"981750645",
+"658045162"
+],
+"dir": "Playa de Lago 151",
+"f": "O",
+"e": 6,
+"km": 21.4,
+"d": 10,
+"p": "lago"
+},
+{
+"id": "t14413",
+"n": "Restaurante El Paraiso",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.16469,
+43.10492
+],
+"tel": [
+"981750790",
+"620062445"
+],
+"f": "TO",
+"e": 6,
+"km": 21.4,
+"d": 10,
+"p": "lago",
+"of": "https://www.caminodosfaros.com/bares/bar-restaurante-paraiso-praia-lago/"
+},
+{
+"id": "t32252",
+"n": "Restaurante Casa Carmela",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.17736,
+43.09876
+],
+"tel": [
+"981750400"
+],
+"f": "TO",
+"e": 6,
+"km": 23.1,
+"d": 20,
+"p": "lago",
+"of": "https://www.caminodosfaros.com/restaurantes/casa-carmela-merexo/"
+},
+{
+"id": "on2895677015",
+"n": "Café Bar Plaza",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.15138,
+43.08341
+],
+"f": "O",
+"e": 6,
+"km": 21.6,
+"d": 2420,
+"p": "lago"
+},
+{
+"id": "t28532",
+"n": "Barco da Vella",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.16475,
+43.10442
+],
+"tel": [
+"981750645"
+],
+"f": "T",
+"e": 6,
+"km": 21.4,
+"d": 20,
+"p": "lago"
+},
+{
+"id": "t35025",
+"n": "Hostal Playa de Lago",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.16408,
+43.10502
+],
+"tel": [
+"981750793"
+],
+"web": "https://hotelplayadelago.com/",
+"dir": "Playa do Lago",
+"f": "TO",
+"e": 6,
+"km": 21.4,
+"d": 60,
+"p": "lago",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-playa-de-lago/"
+},
+{
+"id": "t3052",
+"n": "Camping Lago Mar",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.16953,
+43.10318
+],
+"tel": [
+"981750628",
+"655425216"
+],
+"web": "http://www.campinglagomar.es",
+"dir": "Playa de Lago",
+"f": "TO",
+"e": 6,
+"km": 22.1,
+"d": 70,
+"p": "lago",
+"of": "https://www.caminodosfaros.com/alojamientos/camping-lago-mar/"
+},
+{
+"id": "t11446",
+"n": "Camping O'Paraíso",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.16347,
+43.10462
+],
+"tel": [
+"981750695",
+"675181040",
+"658574776"
+],
+"f": "TO",
+"e": 6,
+"km": 21.5,
+"d": 80,
+"p": "lago"
+},
+{
+"id": "t21696",
+"n": "Atlantico",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.17885,
+43.09592
+],
+"tel": [
+"678056799"
+],
+"dir": "Lago de Merexo 108",
+"f": "TO",
+"e": 6,
+"km": 23.4,
+"d": 100,
+"p": "lago"
+},
+{
+"id": "t3055",
+"n": "Camping Praia de Leis",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.16064,
+43.11494
+],
+"tel": [
+"981730304"
+],
+"f": "TO",
+"e": 6,
+"km": 20.0,
+"d": 130,
+"p": "lago"
+},
+{
+"id": "t210610000302",
+"n": "Et Suseia",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.15978,
+43.08456
+],
+"tel": [
+"620854011"
+],
+"f": "T",
+"e": 6,
+"km": 23.5,
+"d": 1830,
+"p": "lago"
+},
+{
+"id": "t21592",
+"n": "Pensión Plaza",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.15141,
+43.08339
+],
+"tel": [
+"667311310",
+"981750452"
+],
+"web": "http://www.plazapension.com/",
+"f": "TO",
+"e": 6,
+"km": 21.6,
+"d": 2420,
+"p": "lago"
+},
+{
+"id": "t230620000600",
+"n": "A de Lucía",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.152,
+43.08314
+],
+"f": "T",
+"e": 6,
+"km": 21.6,
+"d": 2430,
+"p": "lago"
+},
+{
+"id": "on2895677014",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.15226,
+43.08333
+],
+"dir": "Lugar Quintáns 25",
+"f": "O",
+"e": 6,
+"km": 21.6,
+"d": 2400,
+"p": "lago"
+},
+{
+"id": "on4352319517",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.18797,
+43.08486
+],
+"f": "O",
+"e": 6,
+"km": 25.5,
+"d": 0,
+"p": "os-muinos"
+},
+{
+"id": "on4355446553",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.19367,
+43.08887
+],
+"f": "O",
+"e": 6,
+"km": 26.9,
+"d": 0,
+"p": "os-muinos"
+},
+{
+"id": "on11834503308",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.20039,
+43.08535
+],
+"f": "O",
+"e": 6,
+"km": 26.9,
+"d": 660,
+"p": "os-muinos"
+},
+{
+"id": "on6542333218",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.21423,
+43.08202
+],
+"f": "O",
+"e": 7,
+"km": 1.7,
+"d": 820,
+"p": "os-muinos"
+},
+{
+"id": "on2895685867",
+"n": "París",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.18838,
+43.08322
+],
+"f": "O",
+"e": 6,
+"km": 25.3,
+"d": 70,
+"p": "os-muinos"
+},
+{
+"id": "on2895685868",
+"n": "Pataca",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.18911,
+43.08273
+],
+"f": "O",
+"e": 6,
+"km": 25.3,
+"d": 140,
+"p": "os-muinos"
+},
+{
+"id": "t16068",
+"n": "O Pinar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.19114,
+43.08103
+],
+"tel": [
+"981750732"
+],
+"f": "T",
+"e": 6,
+"km": 25.3,
+"d": 390,
+"p": "os-muinos"
+},
+{
+"id": "on2895685869",
+"n": "Aparthotel Los Molinos",
+"t": "dormir",
+"c": "Hotel",
+"x": [
+-9.18948,
+43.08274
+],
+"tel": [
+"981750612"
+],
+"web": "http://www.aparthotelmolinos.es/",
+"f": "O",
+"e": 6,
+"km": 25.3,
+"d": 160,
+"p": "os-muinos"
+},
+{
+"id": "t220804000067",
+"n": "O Relax do Río",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.19039,
+43.08261
+],
+"web": "https://pensionorelaxdorio.es/",
+"f": "T",
+"e": 6,
+"km": 25.4,
+"d": 220,
+"p": "os-muinos"
+},
+{
+"id": "on6773866337",
+"n": "Hostel Monasterio de Moraime",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.19994,
+43.08494
+],
+"tel": [
+"881076055"
+],
+"web": "https://hostelmonasteriodemoraime.com/",
+"f": "O",
+"e": 6,
+"km": 26.8,
+"d": 670,
+"p": "os-muinos"
+},
+{
+"id": "t280383478",
+"n": "Casa O Gurés",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.20358,
+43.07497
+],
+"web": "http://www.casaogures.com/",
+"f": "T",
+"e": 6,
+"km": 25.4,
+"d": 1580,
+"p": "os-muinos"
+},
+{
+"id": "t250515000282",
+"n": "Casa Fontana",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.20753,
+43.07042
+],
+"f": "T",
+"e": 6,
+"km": 25.4,
+"d": 2160,
+"p": "os-muinos"
+},
+{
+"id": "on4101923369",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.19126,
+43.08317
+],
+"tel": [
+"981750741"
+],
+"dir": "Os Muiños 97",
+"f": "O",
+"e": 6,
+"km": 25.4,
+"d": 240,
+"p": "os-muinos"
+},
+{
+"id": "on6423277835",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.21397,
+43.10245
+],
+"f": "O",
+"e": 6,
+"km": 29.9,
+"d": 0,
+"p": "muxia"
+},
+{
+"id": "on5079764921",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.21565,
+43.1037
+],
+"f": "O",
+"e": 6,
+"km": 30.1,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "on6542316218",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.21657,
+43.10605
+],
+"f": "O",
+"e": 6,
+"km": 30.5,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on3721349095",
+"n": "Fonte de Chorente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.20349,
+43.09653
+],
+"f": "O",
+"e": 6,
+"km": 28.3,
+"d": 70,
+"p": "muxia"
+},
+{
+"id": "on2895477949",
+"n": "Bar O Porto",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21713,
+43.10602
+],
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "on5638075391",
+"n": "Miramar",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21653,
+43.104
+],
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on5455015083",
+"n": "O Chocolate",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.21745,
+43.10538
+],
+"tel": [
+"649080072"
+],
+"dir": "Rúa Real 10",
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on2895477952",
+"n": "O Xardín",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21578,
+43.10332
+],
+"f": "O",
+"e": 6,
+"km": 30.1,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on5640438760",
+"n": "A‘Dorna",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21722,
+43.10437
+],
+"f": "O",
+"e": 6,
+"km": 30.3,
+"d": 60,
+"p": "muxia"
+},
+{
+"id": "on5638343369",
+"n": "Caramba",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21722,
+43.10376
+],
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 90,
+"p": "muxia"
+},
+{
+"id": "on5638046229",
+"n": "O Espeto",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.21743,
+43.10286
+],
+"f": "O",
+"e": 7,
+"km": 0.0,
+"d": 90,
+"p": "muxia"
+},
+{
+"id": "on4433989589",
+"n": "A Marina",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21719,
+43.10568
+],
+"tel": [
+"629172124"
+],
+"dir": "Avenida da Mariña 30",
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 0,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/bares/bar-marina-muxia/"
+},
+{
+"id": "on7780900210",
+"n": "A Casa do Peixe",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21398,
+43.10216
+],
+"f": "O",
+"e": 6,
+"km": 29.9,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "t211220000167",
+"n": "A Furna",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21719,
+43.10548
+],
+"tel": [
+"600203526",
+"621230867"
+],
+"web": "https://afurna.es/",
+"dir": "Avenida Mariña 26",
+"f": "TO",
+"e": 6,
+"km": 30.4,
+"d": 10,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/restaurantes/a-furna-gastrobar-muxia/"
+},
+{
+"id": "on2895477948",
+"n": "As Baleas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21718,
+43.10538
+],
+"tel": [
+"981747549"
+],
+"dir": "Avenida Mariña",
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 10,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/restaurantes/pizzeria-as-baleas-muxia/"
+},
+{
+"id": "t14427",
+"n": "Pedra D'Abalar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21712,
+43.10609
+],
+"tel": [
+"981742063"
+],
+"dir": "Marina 6",
+"f": "TO",
+"e": 6,
+"km": 30.5,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "on5638075389",
+"n": "A Casa dos Congrios",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21719,
+43.10594
+],
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "on5639173666",
+"n": "A de Loló",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21745,
+43.10679
+],
+"f": "O",
+"e": 6,
+"km": 30.6,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "t14421",
+"n": "D'Álvaro",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21711,
+43.10511
+],
+"tel": [
+"981742501"
+],
+"web": "https://www.alonxadalvaro.com/",
+"dir": "Rúa Mariña 22",
+"f": "TO",
+"e": 6,
+"km": 30.4,
+"d": 20,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/restaurantes/a-lonxa-dalvaro-muxia/"
+},
+{
+"id": "on2895477950",
+"n": "Praia das Lanchas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21674,
+43.10621
+],
+"tel": [
+"881820705"
+],
+"f": "O",
+"e": 6,
+"km": 30.5,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "on9103879580",
+"n": "Sondemar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21417,
+43.10236
+],
+"f": "O",
+"e": 6,
+"km": 29.9,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "t14412",
+"n": "Bodegon el Cordobes",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21641,
+43.10382
+],
+"f": "TO",
+"e": 6,
+"km": 30.2,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on5638343374",
+"n": "O Prestige",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2175,
+43.10553
+],
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "t170705000132",
+"n": "AlemAna",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21749,
+43.10599
+],
+"tel": [
+"600551535"
+],
+"web": "https://www.hotelesyo.com/pension-rustica-alemana/",
+"f": "TO",
+"e": 6,
+"km": 30.5,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "on9103879573",
+"n": "O Cornecho",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21722,
+43.10411
+],
+"dir": "Rúa Eduardo Pondal 19",
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 70,
+"p": "muxia"
+},
+{
+"id": "on13263983975",
+"n": "Bar Restaurante El Riojano",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.20901,
+43.09865
+],
+"tel": [
+"981742320"
+],
+"web": "https://www.tripadvisor.es/Restaurant_Review-g815520-d992502-Reviews-Bar_El_Riojano-Muxia_Province_of_A_Coruna_Galicia.html",
+"dir": "Estrada á Praia de Espiñeirido 15",
+"f": "O",
+"e": 6,
+"km": 29.1,
+"d": 110,
+"p": "muxia"
+},
+{
+"id": "on4913634918",
+"n": "Parrillada Riamar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.21187,
+43.09806
+],
+"tel": [
+"981742431"
+],
+"web": "https://www.tripadvisor.es/Restaurant_Review-g815520-d7304091-Reviews-Parrillada_Riamar-Muxia_Province_of_A_Coruna_Galicia.html",
+"f": "O",
+"e": 6,
+"km": 29.5,
+"d": 110,
+"p": "muxia"
+},
+{
+"id": "on5638075392",
+"n": "Santander",
+"t": "dinero",
+"c": "Cajero",
+"x": [
+-9.21658,
+43.10406
+],
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on5638343360",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.21676,
+43.10403
+],
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "on12829261002",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.21696,
+43.10425
+],
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 50,
+"p": "muxia"
+},
+{
+"id": "t161226000051",
+"n": "Sambad",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21717,
+43.10714
+],
+"f": "T",
+"e": 6,
+"km": 30.6,
+"d": 0,
+"p": "muxia"
+},
+{
+"id": "t170814000134",
+"n": "A de Loló Four Rooms",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21731,
+43.1075
+],
+"tel": [
+"981742422"
+],
+"f": "T",
+"e": 6,
+"km": 30.6,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "on6182281024",
+"n": "Camiño da Barca",
+"t": "dormir",
+"c": "Hotel",
+"x": [
+-9.21731,
+43.10703
+],
+"f": "O",
+"e": 6,
+"km": 30.6,
+"d": 10,
+"p": "muxia"
+},
+{
+"id": "t280376290",
+"n": "A de Loló",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21746,
+43.10677
+],
+"tel": [
+"650196201",
+"981742422"
+],
+"web": "http://www.hoteladelolo.com/",
+"dir": "Rua Virxe da Barca 37",
+"f": "TO",
+"e": 6,
+"km": 30.6,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "on9103879570",
+"n": "Apartamentos Vida Muxía",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21729,
+43.10517
+],
+"tel": [
+"881098207"
+],
+"web": "https://vidahoteles.com/estancias-combinadas-en-galicia/apartamentos-vida-muxia-001/",
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "t190530000553",
+"n": "Pensión Rústica Alemana",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21744,
+43.10613
+],
+"f": "TO",
+"e": 6,
+"km": 30.5,
+"d": 20,
+"p": "muxia"
+},
+{
+"id": "t260629000410",
+"n": "Albergue Muxía Mare",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.2181,
+43.10222
+],
+"tel": [
+"664102205"
+],
+"web": "https://www.alberguemuxiamare.es/",
+"dir": "Rúa Castelao 14",
+"f": "TO",
+"e": 7,
+"km": 0.1,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "t280381812",
+"n": "Albergue da Costa",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.21955,
+43.10084
+],
+"tel": [
+"608895232",
+"676363820"
+],
+"web": "http://www.dacostamuxia.com/",
+"f": "TO",
+"e": 7,
+"km": 0.3,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "t36318",
+"n": "Hostal La Cruz",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.214,
+43.10172
+],
+"tel": [
+"981742084"
+],
+"web": "http://hotellacruz.com",
+"f": "TO",
+"e": 6,
+"km": 29.9,
+"d": 30,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-la-cruz-muxia/"
+},
+{
+"id": "t260814000104",
+"n": "Playacruz",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21461,
+43.10258
+],
+"tel": [
+"620802029"
+],
+"f": "TO",
+"e": 6,
+"km": 30.0,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "t260810000066",
+"n": "Valentinas",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21492,
+43.10272
+],
+"f": "T",
+"e": 6,
+"km": 30.0,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "t280376700",
+"n": "Albergue Bela Muxía",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.21767,
+43.10694
+],
+"tel": [
+"981742041",
+"687798222"
+],
+"web": "http://www.belamuxia.com",
+"dir": "Rúa da Encarnación 30",
+"f": "TO",
+"e": 6,
+"km": 30.6,
+"d": 40,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/alojamientos/albergue-bela-muxia/"
+},
+{
+"id": "t180702000016",
+"n": "Apartamentos A Buginha",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.2175,
+43.10596
+],
+"web": "https://www.hotelesyo.com/a-bughina-apartamentos/",
+"f": "TO",
+"e": 6,
+"km": 30.4,
+"d": 40,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-a-bughina-muxia/"
+},
+{
+"id": "t200722000518",
+"n": "Apartamentos Turísticos Alumar",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21833,
+43.10403
+],
+"f": "T",
+"e": 6,
+"km": 32.2,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "t210526000661",
+"n": "Apartamentos Turísticos Haz Amigo",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21861,
+43.10608
+],
+"tel": [
+"661012610"
+],
+"web": "https://www.apartamentoshazamigos.es/",
+"f": "T",
+"e": 6,
+"km": 31.8,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "t240528000561",
+"n": "Apartamentos Turísticos Marusia",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21769,
+43.10733
+],
+"tel": [
+"611365196"
+],
+"web": "http://www.afurna.es",
+"f": "T",
+"e": 6,
+"km": 30.6,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "t259876943",
+"n": "Pedra d'Abalar",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21756,
+43.10575
+],
+"tel": [
+"981742063",
+"981742571"
+],
+"web": "https://www.pedradabalar.com/",
+"f": "TO",
+"e": 6,
+"km": 30.4,
+"d": 40,
+"p": "muxia"
+},
+{
+"id": "t280379719",
+"n": "Casa Isolina",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.21633,
+43.10342
+],
+"tel": [
+"981742386",
+"981742367",
+"630581744"
+],
+"web": "http://concellomuxia.com/es/item/pension-casa-isolina/",
+"f": "TO",
+"e": 6,
+"km": 30.2,
+"d": 50,
+"p": "muxia"
+},
+{
+"id": "t258609953",
+"n": "Hábitat",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.21688,
+43.10395
+],
+"tel": [
+"981742084"
+],
+"f": "TO",
+"e": 6,
+"km": 30.2,
+"d": 50,
+"p": "muxia"
+},
+{
+"id": "t150707000031",
+"n": "Albergue Arribada",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.21805,
+43.10502
+],
+"tel": [
+"981742516"
+],
+"web": "https://www.arribadaalbergue.com/",
+"dir": "Calle José María del Río 30",
+"f": "TO",
+"e": 6,
+"km": 30.4,
+"d": 80,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/alojamientos/albergue-arribada/"
+},
+{
+"id": "t260810000067",
+"n": "Apartamentos Turísticos A de Rita",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.21792,
+43.10439
+],
+"tel": [
+"672706301"
+],
+"f": "T",
+"e": 6,
+"km": 32.2,
+"d": 90,
+"p": "muxia"
+},
+{
+"id": "t190114000163",
+"n": "Solpor do Coído",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.21711,
+43.10346
+],
+"tel": [
+"629172124"
+],
+"f": "TO",
+"e": 6,
+"km": 30.2,
+"d": 100,
+"p": "muxia"
+},
+{
+"id": "t280381880",
+"n": "Albergue Muxía",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.21598,
+43.10199
+],
+"tel": [
+"981742118",
+"609615533"
+],
+"web": "http://www.albergueamuxia.com/",
+"dir": "Rúa Enfesto 12",
+"f": "TO",
+"e": 6,
+"km": 30.0,
+"d": 150,
+"p": "muxia"
+},
+{
+"id": "t280380562",
+"n": "Albergue de Peregrinos de Muxía",
+"t": "dormir",
+"c": "Albergue público",
+"x": [
+-9.21554,
+43.10145
+],
+"tel": [
+"610264325"
+],
+"web": "https://www.caminodesantiago.gal/recurso/280380562/",
+"dir": "Rúa Enfesto 22",
+"f": "TO",
+"e": 6,
+"km": 29.9,
+"d": 160,
+"p": "muxia"
+},
+{
+"id": "t200629000503",
+"n": "Parador Costa da Morte",
+"t": "dormir",
+"c": "Hotel de 4 estrellas",
+"x": [
+-9.22911,
+43.08704
+],
+"tel": [
+"881161111",
+"881161110"
+],
+"web": "https://www.parador.es/es/paradores/parador-costa-da-morte",
+"dir": "Lugar de Lourido",
+"f": "TO",
+"e": 7,
+"km": 2.6,
+"d": 210,
+"p": "muxia",
+"of": "https://www.caminodosfaros.com/alojamientos/parador-da-costa-da-morte-muxia/"
+},
+{
+"id": "ow1178724788",
+"n": "Pensión Rústica O Rincón Da Baiuca",
+"t": "dormir",
+"c": "Pensión",
+"x": [
+-9.20944,
+43.09637
+],
+"tel": [
+"981742583"
+],
+"web": "https://elijahstravelexperience.eu/o-rincon-da-camposa-muxia1-spain",
+"dir": "Carretera Praia Espiñeirido",
+"f": "O",
+"e": 6,
+"km": 28.4,
+"d": 300,
+"p": "muxia"
+},
+{
+"id": "on5638343371",
+"n": "Jurés",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.21743,
+43.1052
+],
+"f": "O",
+"e": 6,
+"km": 30.4,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on5640180903",
+"n": "Casa Cuíñas",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-9.21782,
+43.10643
+],
+"f": "O",
+"e": 6,
+"km": 30.5,
+"d": 50,
+"p": "muxia"
+},
+{
+"id": "on2895477954",
+"n": "Froiz",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.21731,
+43.10428
+],
+"f": "O",
+"e": 6,
+"km": 30.3,
+"d": 70,
+"p": "muxia"
+},
+{
+"id": "on2895477953",
+"n": "Eroski City",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.21765,
+43.10348
+],
+"dir": "Praza da Camposa",
+"f": "O",
+"e": 6,
+"km": 32.2,
+"d": 80,
+"p": "muxia"
+},
+{
+"id": "on4101920792",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.21651,
+43.10396
+],
+"tel": [
+"981742015"
+],
+"dir": "Rúa Real 45",
+"f": "O",
+"e": 6,
+"km": 30.2,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "or20271847",
+"n": "Centro de Saúde de Muxía",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.21808,
+43.10157
+],
+"dir": "Rúa Saúde, Muxía",
+"f": "O",
+"e": 7,
+"km": 0.1,
+"d": 80,
+"p": "muxia"
+},
+{
+"id": "on9103879572",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-9.21678,
+43.10448
+],
+"f": "O",
+"e": 6,
+"km": 30.3,
+"d": 30,
+"p": "muxia"
+},
+{
+"id": "on6182281033",
+"n": "Parada de autobús",
+"t": "taxi",
+"c": "Parada de autobús",
+"x": [
+-9.21649,
+43.10747
+],
+"f": "O",
+"e": 6,
+"km": 30.7,
+"d": 50,
+"p": "muxia"
+},
+{
+"id": "on12532823353",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.27031,
+43.03728
+],
+"f": "O",
+"e": 7,
+"km": 15.3,
+"d": 370,
+"p": "tourinan"
+},
+{
+"id": "t241128000326",
+"n": "Luscofusco",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.28358,
+43.04217
+],
+"f": "T",
+"e": 7,
+"km": 21.2,
+"d": 10,
+"p": "tourinan"
+},
+{
+"id": "t210607000192",
+"n": "Apartamentos Touriñan Mar",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.27228,
+43.0375
+],
+"tel": [
+"616406431"
+],
+"web": "https://tourinanapartamentos.com/",
+"f": "T",
+"e": 7,
+"km": 15.4,
+"d": 310,
+"p": "tourinan",
+"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-curras-tourinan/"
+},
+{
+"id": "on6542336491",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.23271,
+43.0451
+],
+"f": "O",
+"e": 7,
+"km": 13.0,
+"d": 1990,
+"p": "nemina"
+},
+{
+"id": "on12084969369",
+"n": "Playa de Nemiña",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.26521,
+43.02013
+],
+"f": "O",
+"e": 8,
+"km": 0.3,
+"d": 760,
+"p": "nemina"
+},
+{
+"id": "t14435",
+"n": "Nemiñarea",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26869,
+43.0125
+],
+"tel": [
+"607634893",
+"981197231"
+],
+"web": "https://nemiñarea.es/",
+"f": "T",
+"e": 7,
+"km": 25.2,
+"d": 10,
+"p": "nemina",
+"of": "https://www.caminodosfaros.com/bares/bar-restaurante-neminarea/"
+},
+{
+"id": "on4366133789",
+"n": "Restaurante Saburil",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2687,
+43.01249
+],
+"tel": [
+"981748488"
+],
+"dir": "Playa Nemiña ( carretera Faro Touriñan) 57",
+"f": "O",
+"e": 7,
+"km": 25.2,
+"d": 10,
+"p": "nemina"
+},
+{
+"id": "on6636523375",
+"n": "As Camposas de Nemiña",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-9.2655,
+43.01305
+],
+"web": "https://www.ascamposas.com/",
+"dir": "Playa de Nemiña",
+"f": "O",
+"e": 8,
+"km": 0.3,
+"d": 20,
+"p": "nemina"
+},
+{
+"id": "t230206000079",
+"n": "Apartamentos Nemiña",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26737,
+43.01265
+],
+"tel": [
+"619373050",
+"689293380"
+],
+"web": "http://www.nemina.com",
+"dir": "Playa de Nemiña",
+"f": "TO",
+"e": 8,
+"km": 0.1,
+"d": 30,
+"p": "nemina"
+},
+{
+"id": "t210707000119",
+"n": "Aldea Surf Camp",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.27583,
+43.01753
+],
+"web": "https://www.aldeasurfcamp.com/",
+"f": "T",
+"e": 7,
+"km": 24.4,
+"d": 60,
+"p": "nemina"
+},
+{
+"id": "t230811000226",
+"n": "Campamento Turístico Playa de Nemiña",
+"t": "dormir",
+"c": "Camping",
+"x": [
+-9.26508,
+43.02006
+],
+"web": "https://www.nemina.com/",
+"f": "T",
+"e": 8,
+"km": 0.3,
+"d": 750,
+"p": "nemina"
+},
+{
+"id": "t210301000006",
+"n": "A Casa da Reina",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26192,
+43.02141
+],
+"web": "https://galitrips.es/accommodation/apartamento-duplex/",
+"f": "TO",
+"e": 8,
+"km": 0.5,
+"d": 910,
+"p": "nemina"
+},
+{
+"id": "t261467768",
+"n": "Casa Fontequeiroso",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26481,
+43.02847
+],
+"tel": [
+"981748946",
+"617490851"
+],
+"web": "http://www.casafontequeiroso.com",
+"f": "T",
+"e": 7,
+"km": 23.3,
+"d": 1190,
+"p": "nemina",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-rustico-fontequeiroso/"
+},
+{
+"id": "t160704000025",
+"n": "Casa das Fiadeiras de Nemiña",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.2645,
+43.02892
+],
+"tel": [
+"617490851"
+],
+"f": "T",
+"e": 7,
+"km": 23.3,
+"d": 1230,
+"p": "nemina"
+},
+{
+"id": "on5639650858",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.27098,
+42.95934
+],
+"f": "O",
+"e": 8,
+"km": 12.7,
+"d": 0,
+"p": "lires"
+},
+{
+"id": "on6542336181",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.24718,
+42.99699
+],
+"f": "O",
+"e": 8,
+"km": 5.2,
+"d": 0,
+"p": "lires"
+},
+{
+"id": "on6542329619",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.25715,
+42.96419
+],
+"f": "O",
+"e": 8,
+"km": 11.3,
+"d": 570,
+"p": "lires"
+},
+{
+"id": "on13440758056",
+"n": "Chiringuito Bruma du Rostro",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.25521,
+42.96643
+],
+"f": "O",
+"e": 8,
+"km": 11.1,
+"d": 490,
+"p": "lires"
+},
+{
+"id": "on8349606139",
+"n": "Liresca restaurante",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.24456,
+42.9978
+],
+"tel": [
+"981464395",
+"661464345"
+],
+"web": "https://www.liresca.com",
+"dir": "Lires 31",
+"f": "O",
+"e": 8,
+"km": 5.0,
+"d": 10,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-liresca-lires/"
+},
+{
+"id": "ow370388082",
+"n": "Bar praia Lires",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.25707,
+43.00156
+],
+"tel": [
+"664577085"
+],
+"f": "O",
+"e": 8,
+"km": 6.4,
+"d": 30,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/bares/bar-playa-praia-lires/"
+},
+{
+"id": "t190124000378",
+"n": "Restaurante & Bar A Braña",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.24482,
+42.99893
+],
+"tel": [
+"696029810"
+],
+"dir": "86",
+"f": "TO",
+"e": 8,
+"km": 4.8,
+"d": 60,
+"p": "lires"
+},
+{
+"id": "t190613000229",
+"n": "Bar As Eiras",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2432,
+42.99822
+],
+"tel": [
+"662261818"
+],
+"web": "https://ruralaseiras.com/restaurante",
+"f": "TO",
+"e": 8,
+"km": 4.9,
+"d": 90,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-as-eiras-lires/"
+},
+{
+"id": "on5001231024",
+"n": "O Recuncho de Lires",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2427,
+42.99773
+],
+"dir": "Lires, Lires 89",
+"f": "O",
+"e": 8,
+"km": 4.9,
+"d": 140,
+"p": "lires"
+},
+{
+"id": "t3829",
+"n": "Casa Lourido",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.24514,
+42.9976
+],
+"tel": [
+"981748203",
+"981748348"
+],
+"web": "http://www.casalourido.es/",
+"f": "TO",
+"e": 8,
+"km": 5.0,
+"d": 10,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-lourido/"
+},
+{
+"id": "t36367",
+"n": "Casa Luz",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.24436,
+42.99778
+],
+"tel": [
+"981748924"
+],
+"f": "TO",
+"e": 8,
+"km": 5.0,
+"d": 10,
+"p": "lires"
+},
+{
+"id": "t2072",
+"n": "Casa Raúl",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.2466,
+42.99723
+],
+"tel": [
+"981748156",
+"678420859"
+],
+"web": "http://www.casaraul.es",
+"f": "TO",
+"e": 8,
+"km": 5.2,
+"d": 10,
+"p": "lires"
+},
+{
+"id": "t190702000012",
+"n": "Liresca",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.24455,
+42.99789
+],
+"tel": [
+"981464395",
+"650269144",
+"661464345"
+],
+"web": "https://www.liresca.com/",
+"dir": "Lires 31",
+"f": "TO",
+"e": 8,
+"km": 5.0,
+"d": 10,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-rural-liresca/"
+},
+{
+"id": "t210625000634",
+"n": "Ría de Lires",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.24592,
+42.998
+],
+"tel": [
+"625270080"
+],
+"web": "http://aparthotelriadelires.com",
+"f": "T",
+"e": 8,
+"km": 5.1,
+"d": 50,
+"p": "lires"
+},
+{
+"id": "t181205000026",
+"n": "Cabanas da Ría",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.24494,
+42.99922
+],
+"tel": [
+"696029810"
+],
+"web": "http://www.cabanasdaria.com",
+"f": "T",
+"e": 8,
+"km": 4.8,
+"d": 60,
+"p": "lires"
+},
+{
+"id": "t35325",
+"n": "Pensión As Eiras",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.24307,
+42.99822
+],
+"tel": [
+"981748180",
+"662261818"
+],
+"web": "http://www.ruralaseiras.com/",
+"f": "TO",
+"e": 8,
+"km": 4.8,
+"d": 100,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-as-eiras-lires/"
+},
+{
+"id": "t7833",
+"n": "Casa Enrique",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.2425,
+42.99772
+],
+"f": "T",
+"e": 8,
+"km": 4.9,
+"d": 160,
+"p": "lires"
+},
+{
+"id": "t190531000583",
+"n": "Fragas da Canteira",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.24246,
+42.99739
+],
+"tel": [
+"981748997",
+"669033759"
+],
+"web": "https://www.fragasdacanteira.com/",
+"f": "TO",
+"e": 8,
+"km": 5.0,
+"d": 170,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/alojamientos/pension-fragas-da-canteira-lires/"
+},
+{
+"id": "t33283",
+"n": "Cabañas de Lires",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.24156,
+42.99703
+],
+"tel": [
+"696029810",
+"981748393"
+],
+"web": "http://www.cabanasdelires.com",
+"f": "T",
+"e": 8,
+"km": 5.0,
+"d": 250,
+"p": "lires"
+},
+{
+"id": "t3828",
+"n": "Casa Jesús",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.24157,
+42.99702
+],
+"tel": [
+"981748393",
+"696029810",
+"981748158"
+],
+"web": "http://www.turismoruralcasajesus.com",
+"dir": "Lires, Lires",
+"f": "TO",
+"e": 8,
+"km": 5.0,
+"d": 250,
+"p": "lires"
+},
+{
+"id": "on12953678401",
+"n": "Donativo Buxán",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26149,
+42.95625
+],
+"f": "O",
+"e": 8,
+"km": 12.7,
+"d": 840,
+"p": "lires"
+},
+{
+"id": "t266242841",
+"n": "Casa Ceferinos",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.22897,
+43.01092
+],
+"tel": [
+"722260493"
+],
+"web": "http://www.casaceferinos.com",
+"f": "T",
+"e": 8,
+"km": 3.8,
+"d": 1130,
+"p": "lires",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-ceferinos/"
+},
+{
+"id": "on6203607338",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.26341,
+42.90475
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 510,
+"p": "fisterra"
+},
+{
+"id": "on5772778306",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.26165,
+42.90182
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 690,
+"p": "fisterra"
+},
+{
+"id": "on5635307788",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.26108,
+42.90446
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 700,
+"p": "fisterra"
+},
+{
+"id": "on5633638172",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.26296,
+42.91137
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 870,
+"p": "fisterra"
+},
+{
+"id": "on5782054542",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.25456,
+42.9256
+],
+"f": "O",
+"e": 8,
+"km": 21.0,
+"d": 2110,
+"p": "fisterra"
+},
+{
+"id": "on5782054544",
+"n": "Fuente",
+"t": "agua",
+"c": "Fuente",
+"x": [
+-9.25212,
+42.92613
+],
+"f": "O",
+"e": 8,
+"km": 21.0,
+"d": 2320,
+"p": "fisterra"
+},
+{
+"id": "on297076679",
+"n": "Bar O Refuxio",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.27174,
+42.88338
+],
+"web": "https://www.hotelsemaforodefisterra.com/",
+"dir": "Carretera del Faro",
+"f": "O",
+"e": 8,
+"km": 26.6,
+"d": 10,
+"p": "fisterra"
+},
+{
+"id": "on12607128825",
+"n": "O Rincón",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.26258,
+42.90601
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 610,
+"p": "fisterra"
+},
+{
+"id": "on13190650592",
+"n": "Cafe Bar Canario",
+"t": "bar",
+"c": "Café",
+"x": [
+-9.26358,
+42.90773
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 630,
+"p": "fisterra"
+},
+{
+"id": "on11034441605",
+"n": "A Galeria Bibliotaberna",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.26277,
+42.9069
+],
+"dir": "Rúa Real 31",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 640,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/bares/bar-a-galeria-fisterra/"
+},
+{
+"id": "on4843703722",
+"n": "Mac Dous",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.26337,
+42.9079
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on12089349969",
+"n": "La Frontera",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.26312,
+42.90788
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 670,
+"p": "fisterra"
+},
+{
+"id": "on13073646502",
+"n": "La Razón",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.26864,
+42.93492
+],
+"f": "O",
+"e": 8,
+"km": 16.2,
+"d": 1050,
+"p": "fisterra"
+},
+{
+"id": "on5837742654",
+"n": "O Trebón",
+"t": "bar",
+"c": "Bar",
+"x": [
+-9.26229,
+42.92298
+],
+"dir": "11",
+"f": "O",
+"e": 8,
+"km": 21.0,
+"d": 1420,
+"p": "fisterra"
+},
+{
+"id": "t35152",
+"n": "A Lareira",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26494,
+42.90564
+],
+"tel": [
+"981740214"
+],
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 420,
+"p": "fisterra"
+},
+{
+"id": "t11461",
+"n": "Áncora",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26505,
+42.90587
+],
+"tel": [
+"981740791"
+],
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 420,
+"p": "fisterra"
+},
+{
+"id": "t220919000320",
+"n": "Brasserie La Fontana",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26447,
+42.90482
+],
+"tel": [
+"669325164"
+],
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 430,
+"p": "fisterra"
+},
+{
+"id": "on5219087841",
+"n": "Restaurante Airiños do Mar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.27532,
+42.94884
+],
+"tel": [
+"603581170"
+],
+"dir": "23",
+"f": "O",
+"e": 8,
+"km": 15.3,
+"d": 500,
+"p": "fisterra"
+},
+{
+"id": "on14507023429",
+"n": "Los Argentinos",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26326,
+42.90375
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 520,
+"p": "fisterra"
+},
+{
+"id": "on14024513529",
+"n": "Nuevo Prestigue Restaurante",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26455,
+42.90801
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 560,
+"p": "fisterra"
+},
+{
+"id": "on14507023433",
+"n": "Etel & pan",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26293,
+42.90599
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 580,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/bares/etel-pan-fisterra/"
+},
+{
+"id": "on3260282977",
+"n": "Fin do Camiño",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26393,
+42.90724
+],
+"tel": [
+"981712014"
+],
+"dir": "Rúa Federico Ávila 5",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 580,
+"p": "fisterra"
+},
+{
+"id": "on13190524903",
+"n": "Os Tres Golpes",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26297,
+42.90635
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 600,
+"p": "fisterra"
+},
+{
+"id": "on6203607504",
+"n": "Terra",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2624,
+42.9048
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 600,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-terra-fisterra/"
+},
+{
+"id": "on14507023432",
+"n": "Real",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26301,
+42.90668
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 610,
+"p": "fisterra"
+},
+{
+"id": "on4745234425",
+"n": "Lorca Calafigueira",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26272,
+42.9067
+],
+"dir": "Paseo da Ribeira",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 630,
+"p": "fisterra"
+},
+{
+"id": "on11034640705",
+"n": "Ali Kebab",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26223,
+42.90611
+],
+"dir": "Paseo da Ribeira 47",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 640,
+"p": "fisterra"
+},
+{
+"id": "t15888",
+"n": "Apalaxa",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26229,
+42.90615
+],
+"tel": [
+"678648048"
+],
+"dir": "Paseo da Ribeira 45",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 640,
+"p": "fisterra"
+},
+{
+"id": "t956",
+"n": "Don Percebe",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26384,
+42.90847
+],
+"tel": [
+"981740512"
+],
+"dir": "Rúa Alcalde Fernández 8",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 640,
+"p": "fisterra"
+},
+{
+"id": "t269830528",
+"n": "Restaurante El Puerto",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26236,
+42.9062
+],
+"tel": [
+"633267583"
+],
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 640,
+"p": "fisterra"
+},
+{
+"id": "t280381795",
+"n": "A Baleas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26255,
+42.9068
+],
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on4883806523",
+"n": "Mesón A Pedra",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26334,
+42.9079
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on12087660069",
+"n": "Miramar",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26257,
+42.90703
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 660,
+"p": "fisterra"
+},
+{
+"id": "on9947772418",
+"n": "Mamá Celia Seafood",
+"t": "comer",
+"c": "Comida rápida",
+"x": [
+-9.26264,
+42.9074
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 670,
+"p": "fisterra"
+},
+{
+"id": "on5041640932",
+"n": "Meson Arco da Vella",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2626,
+42.90721
+],
+"dir": "Paseo da Ribeira 21",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 670,
+"p": "fisterra"
+},
+{
+"id": "t151203000013",
+"n": "Ó Fragón",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2725,
+42.92352
+],
+"tel": [
+"981740429",
+"981740423"
+],
+"web": "https://www.ofragon.es/",
+"dir": "Lugar de San Martiño de arriba 22",
+"f": "TO",
+"e": 8,
+"km": 20.6,
+"d": 670,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-fragon-fisterra/"
+},
+{
+"id": "t265928971",
+"n": "Alara",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26167,
+42.90583
+],
+"tel": [
+"981712154",
+"607399708"
+],
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 680,
+"p": "fisterra"
+},
+{
+"id": "t954",
+"n": "O Centolo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26278,
+42.90777
+],
+"tel": [
+"981740452"
+],
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 690,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-centolo-fisterra/"
+},
+{
+"id": "on12090816169",
+"n": "Taberna do Carrexo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26267,
+42.9081
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 710,
+"p": "fisterra"
+},
+{
+"id": "on13185899809",
+"n": "A Loira",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26253,
+42.90836
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 730,
+"p": "fisterra"
+},
+{
+"id": "on14507023435",
+"n": "Asador",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26774,
+42.91543
+],
+"f": "O",
+"e": 8,
+"km": 22.0,
+"d": 730,
+"p": "fisterra"
+},
+{
+"id": "on14011098302",
+"n": "Casa da Villa",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26268,
+42.90984
+],
+"tel": [
+"881560924"
+],
+"web": "https://casadavilagb.com/",
+"dir": "Avenida da Coruña 24",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 790,
+"p": "fisterra"
+},
+{
+"id": "t13955",
+"n": "Doña Lubina",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26564,
+42.91444
+],
+"tel": [
+"981740311"
+],
+"f": "T",
+"e": 8,
+"km": 22.0,
+"d": 800,
+"p": "fisterra"
+},
+{
+"id": "on6356254787",
+"n": "The World Family",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26384,
+42.91126
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 810,
+"p": "fisterra"
+},
+{
+"id": "t200716000337",
+"n": "A Fonte do Raposo",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26451,
+42.91334
+],
+"tel": [
+"625485318"
+],
+"f": "TO",
+"e": 8,
+"km": 22.0,
+"d": 840,
+"p": "fisterra"
+},
+{
+"id": "on4194361089",
+"n": "Restaurante Tira do Cordel",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.2655,
+42.91489
+],
+"dir": "2",
+"f": "O",
+"e": 8,
+"km": 22.0,
+"d": 840,
+"p": "fisterra"
+},
+{
+"id": "on13866365401",
+"n": "Chiringuito As Dunas",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.26344,
+42.9212
+],
+"tel": [
+"687979442"
+],
+"dir": "Avenida da Anchoa",
+"f": "O",
+"e": 8,
+"km": 21.0,
+"d": 1260,
+"p": "fisterra"
+},
+{
+"id": "on2895077161",
+"n": "A Ría",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.25218,
+42.92647
+],
+"f": "O",
+"e": 8,
+"km": 20.9,
+"d": 2330,
+"p": "fisterra"
+},
+{
+"id": "t24656",
+"n": "Calcoba",
+"t": "comer",
+"c": "Restaurante",
+"x": [
+-9.25162,
+42.92656
+],
+"tel": [
+"981740839"
+],
+"f": "TO",
+"e": 8,
+"km": 21.0,
+"d": 2380,
+"p": "fisterra"
+},
+{
+"id": "on5959808764",
+"n": "Abanca",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.26311,
+42.9048
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 540,
+"p": "fisterra"
+},
+{
+"id": "on6204275619",
+"n": "Banco Santander",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.26292,
+42.90655
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 610,
+"p": "fisterra"
+},
+{
+"id": "on6204275599",
+"n": "Banesco",
+"t": "dinero",
+"c": "Banco",
+"x": [
+-9.26236,
+42.90579
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 620,
+"p": "fisterra"
+},
+{
+"id": "on4936837336",
+"n": "Cajero",
+"t": "dinero",
+"c": "Cajero",
+"x": [
+-9.26292,
+42.90726
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "t280377378",
+"n": "Finisterrae Faro",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26945,
+42.90426
+],
+"tel": [
+"678661085",
+"981712211"
+],
+"web": "https://www.finisterraealojamientos.com/finisterrae-faro",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 20,
+"p": "fisterra"
+},
+{
+"id": "t11534",
+"n": "O Semáforo de Fisterra",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.27192,
+42.88309
+],
+"tel": [
+"981110210",
+"607778240"
+],
+"web": "http://www.hotelsemaforodefisterra.com",
+"f": "TO",
+"e": 8,
+"km": 26.7,
+"d": 20,
+"p": "fisterra"
+},
+{
+"id": "ow529226564",
+"n": "Hotel Rústico Finisterrae",
+"t": "dormir",
+"c": "Hotel",
+"x": [
+-9.26918,
+42.90492
+],
+"tel": [
+"620638584"
+],
+"web": "https://hotelrusticofinisterrae.com/",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 90,
+"p": "fisterra"
+},
+{
+"id": "t280376350",
+"n": "Hotel Naturaleza Mar da Ardora",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26889,
+42.90766
+],
+"tel": [
+"981740590",
+"667641304"
+],
+"web": "http://hotelmardaardora.com",
+"dir": "Rúa da Potiña",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 240,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-mar-de-ardora/"
+},
+{
+"id": "ow1466533440",
+"n": "Vivenda de Uso Turístico Finisterrae Mar",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26745,
+42.90656
+],
+"f": "O",
+"e": 8,
+"km": 22.9,
+"d": 290,
+"p": "fisterra"
+},
+{
+"id": "ow1466190475",
+"n": "Albergue Mar de Fóra",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26649,
+42.90684
+],
+"tel": [
+"981740298"
+],
+"web": "https://www.alberguemardefora.com/",
+"f": "O",
+"e": 8,
+"km": 22.9,
+"d": 370,
+"p": "fisterra"
+},
+{
+"id": "t31835",
+"n": "Áncora",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.26506,
+42.90583
+],
+"tel": [
+"981740791"
+],
+"web": "http://www.hotelancorafinisterre.com",
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 420,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-ancora-finisterre/"
+},
+{
+"id": "t272508623",
+"n": "Albergue do Sol e da Lua",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26578,
+42.90711
+],
+"tel": [
+"881108710",
+"617568648"
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 430,
+"p": "fisterra"
+},
+{
+"id": "t150811000020",
+"n": "Albergue de Sonia Buen Camino",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.2661,
+42.90779
+],
+"tel": [
+"981740771",
+"640996600",
+"619529343"
+],
+"web": "https://www.buencaminofinisterre.com/",
+"dir": "Rúa da Atalaia 11",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 440,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/albergue-de-sonia-buen-camino/"
+},
+{
+"id": "t190611000170",
+"n": "Hotel Costa da Morte",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26445,
+42.90531
+],
+"tel": [
+"981192543",
+"682324341"
+],
+"web": "https://www.hotelcostadamorte.net/",
+"dir": "Rúa Alcalde Fernández 73",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 440,
+"p": "fisterra"
+},
+{
+"id": "t35302",
+"n": "Hostal Rivas",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.26485,
+42.90633
+],
+"tel": [
+"981740027"
+],
+"web": "http://www.hostalrivas.com",
+"dir": "Rúa Alcalde Fernández 53",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 460,
+"p": "fisterra"
+},
+{
+"id": "on13340577191",
+"n": "Albergue La Espiral",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26405,
+42.90587
+],
+"tel": [
+"678390928"
+],
+"web": "https://www.instagram.com/alberguelaespiral",
+"dir": "Rúa Fonte Vella 19",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 490,
+"p": "fisterra"
+},
+{
+"id": "t280377377",
+"n": "Albergue Por Fin",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26458,
+42.90655
+],
+"tel": [
+"636764726"
+],
+"dir": "Rúa Federico Ávila 19",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 490,
+"p": "fisterra"
+},
+{
+"id": "on2488161537",
+"n": "Albergue Mar de Rostro",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26501,
+42.90713
+],
+"tel": [
+"981740362",
+"637107765"
+],
+"web": "http://www.marderostro.com/",
+"dir": "Rúa Alcalde Fernández 45",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 500,
+"p": "fisterra"
+},
+{
+"id": "t269593567",
+"n": "Albergue O Encontro",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26385,
+42.9059
+],
+"tel": [
+"981740369",
+"696503363"
+],
+"dir": "Rúa do Campo 7",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 510,
+"p": "fisterra"
+},
+{
+"id": "t240520000435",
+"n": "Pensión Finisterrae Centro",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26328,
+42.90331
+],
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 530,
+"p": "fisterra"
+},
+{
+"id": "t280379737",
+"n": "Albergue Ara Solis",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26294,
+42.90538
+],
+"tel": [
+"617973684",
+"638326869",
+"981712143"
+],
+"dir": "Rúa Ara Solís 3",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 560,
+"p": "fisterra"
+},
+{
+"id": "t280377376",
+"n": "Albergue Finistellae",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26276,
+42.90402
+],
+"tel": [
+"637821296"
+],
+"web": "http://www.finistellae.com",
+"dir": "Rúa Manuel Lago Pais 7",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 560,
+"p": "fisterra"
+},
+{
+"id": "ow390026191",
+"n": "Hotel Rústico Prado da Viña",
+"t": "dormir",
+"c": "Hotel",
+"x": [
+-9.26544,
+42.90912
+],
+"dir": "Camiño Barcia 40",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 560,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-rustico-prado-da-vina-fisterra/"
+},
+{
+"id": "t2319",
+"n": "Vida Finisterre Centro",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26428,
+42.90732
+],
+"tel": [
+"981740000",
+"881098207"
+],
+"web": "https://vidahoteles.com/hotel-vida-finisterre-centro/",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 560,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-vida-finisterre-centro/"
+},
+{
+"id": "t221021000184",
+"n": "Hotel Faro de Finisterre",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26397,
+42.90761
+],
+"tel": [
+"648918929"
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 590,
+"p": "fisterra"
+},
+{
+"id": "on13020733444",
+"n": "Hotel Sempre Fisterra",
+"t": "dormir",
+"c": "Hotel",
+"x": [
+-9.26307,
+42.9066
+],
+"tel": [
+"613020430"
+],
+"web": "https://www.semprefisterra.com",
+"dir": "Rúa Real 42",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 600,
+"p": "fisterra"
+},
+{
+"id": "t180827000374",
+"n": "Hotel Semprefisterra",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.263,
+42.90653
+],
+"tel": [
+"981712268"
+],
+"web": "https://www.semprefisterra.com/",
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 600,
+"p": "fisterra"
+},
+{
+"id": "t21674",
+"n": "Casa Velay",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26217,
+42.90533
+],
+"tel": [
+"981740127"
+],
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 620,
+"p": "fisterra"
+},
+{
+"id": "t36103",
+"n": "Hcabosport",
+"t": "dormir",
+"c": "Pensión de 3 estrellas",
+"x": [
+-9.26358,
+42.9075
+],
+"web": "https://www.hcabosport.com",
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 620,
+"p": "fisterra"
+},
+{
+"id": "t230417000245",
+"n": "Hotel Porto Real",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.26275,
+42.90675
+],
+"web": "http://www.portorealhotel.com",
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 630,
+"p": "fisterra"
+},
+{
+"id": "t277282229",
+"n": "Mirador Fin da Terra",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.26439,
+42.90908
+],
+"tel": [
+"981712030",
+"648918929",
+"675361890"
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 630,
+"p": "fisterra"
+},
+{
+"id": "t259059886",
+"n": "Residencia Turística Mirador Fin da Terra",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26444,
+42.90909
+],
+"tel": [
+"981712030"
+],
+"dir": "Rúa do Montarón 15",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 630,
+"p": "fisterra"
+},
+{
+"id": "t180807000081",
+"n": "Cabañas Fisterra",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.27042,
+42.91867
+],
+"web": "https://cabanasfisterra.com/",
+"f": "T",
+"e": 8,
+"km": 21.0,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on831734272",
+"n": "Albergue da Paz",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26158,
+42.90429
+],
+"tel": [
+"981740332",
+"628903693"
+],
+"dir": "Rúa Víctor Cardalda 11",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 660,
+"p": "fisterra"
+},
+{
+"id": "t280380523",
+"n": "Albergue de Peregrinos Fisterra",
+"t": "dormir",
+"c": "Albergue público",
+"x": [
+-9.2631,
+42.90768
+],
+"tel": [
+"981740781"
+],
+"dir": "Rúa Real 2",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 660,
+"p": "fisterra"
+},
+{
+"id": "t150610000051",
+"n": "Hotel Temático do Banco Azul",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26182,
+42.90567
+],
+"tel": [
+"981712391"
+],
+"web": "http://hoteldobancoazul.com/",
+"f": "TO",
+"e": 8,
+"km": 23.1,
+"d": 660,
+"p": "fisterra"
+},
+{
+"id": "t35010",
+"n": "Mariquito",
+"t": "dormir",
+"c": "Pensión de 2 estrellas",
+"x": [
+-9.26317,
+42.90814
+],
+"tel": [
+"981740084",
+"680280402"
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 670,
+"p": "fisterra"
+},
+{
+"id": "t240611000284",
+"n": "Casa Felisa & Casa Pedro",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26644,
+42.91353
+],
+"tel": [
+"692594153"
+],
+"f": "T",
+"e": 8,
+"km": 22.0,
+"d": 700,
+"p": "fisterra"
+},
+{
+"id": "t250502000006",
+"n": "El Puerto",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26286,
+42.90844
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 710,
+"p": "fisterra"
+},
+{
+"id": "t278497914",
+"n": "Fin da Terra e do Camiño",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26086,
+42.90378
+],
+"tel": [
+"687155215"
+],
+"f": "T",
+"e": 8,
+"km": 23.1,
+"d": 720,
+"p": "fisterra"
+},
+{
+"id": "t220704000060",
+"n": "Apartamentos Playa de Finisterre",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26592,
+42.91364
+],
+"tel": [
+"667367620"
+],
+"web": "http://www.apartamentosplayadefinisterre.com",
+"f": "T",
+"e": 8,
+"km": 22.0,
+"d": 740,
+"p": "fisterra"
+},
+{
+"id": "t220610000067",
+"n": "Apartamentos Turísticos Vista Puerto de Finisterre",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.2625,
+42.90889
+],
+"tel": [
+"667204405"
+],
+"f": "T",
+"e": 8,
+"km": 22.8,
+"d": 750,
+"p": "fisterra"
+},
+{
+"id": "t34252",
+"n": "Pensión López",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26279,
+42.90918
+],
+"tel": [
+"981740449"
+],
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 750,
+"p": "fisterra"
+},
+{
+"id": "t280377072",
+"n": "Albergue Cabo da Vila",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26267,
+42.90955
+],
+"tel": [
+"981740454",
+"607735474"
+],
+"web": "http://alberguecabodavila.com",
+"dir": "Avenida da Coruña 13",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 770,
+"p": "fisterra"
+},
+{
+"id": "t280382311",
+"n": "Apartamentos Turísticos San Roque",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26575,
+42.91403
+],
+"tel": [
+"981740795"
+],
+"f": "T",
+"e": 8,
+"km": 22.0,
+"d": 770,
+"p": "fisterra"
+},
+{
+"id": "on6204275659",
+"n": "Hostel Albergue Oceanus",
+"t": "dormir",
+"c": "Albergue",
+"x": [
+-9.26311,
+42.91009
+],
+"tel": [
+"609821302"
+],
+"web": "https://oceanusfinisterre.es/",
+"dir": "Avenida da Coruña 33",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 780,
+"p": "fisterra"
+},
+{
+"id": "t266710224",
+"n": "Doña Lubina",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26558,
+42.91444
+],
+"tel": [
+"981740311"
+],
+"f": "T",
+"e": 8,
+"km": 22.0,
+"d": 800,
+"p": "fisterra"
+},
+{
+"id": "t2690",
+"n": "Langosteira",
+"t": "dormir",
+"c": "Hotel de 1 estrella",
+"x": [
+-9.26386,
+42.91138
+],
+"tel": [
+"981740543",
+"698138921"
+],
+"web": "http://www.hotellangosteira.com",
+"dir": "61",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 820,
+"p": "fisterra"
+},
+{
+"id": "t280379736",
+"n": "Mar de Fisterra",
+"t": "dormir",
+"c": "Hotel de 2 estrellas",
+"x": [
+-9.26473,
+42.91348
+],
+"tel": [
+"678711366",
+"981740204"
+],
+"web": "https://hotelmardefisterra.com/",
+"dir": "Rúa San Roque",
+"f": "TO",
+"e": 8,
+"km": 22.0,
+"d": 820,
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-mar-fisterra/"
+},
+{
+"id": "on12243710220",
+"n": "La Casa de Ana",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26563,
+42.91501
+],
+"tel": [
+"649933379"
+],
+"web": "https://lacasadeanafisterra.com/",
+"dir": "Rúa das Pardas 8",
+"f": "O",
+"e": 8,
+"km": 22.0,
+"d": 830,
+"p": "fisterra"
+},
+{
+"id": "t230523000549",
+"n": "Hospedaxe Memorias de Sophia",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26217,
+42.91015
+],
+"web": "http://www.memoriasdesophia.com",
+"f": "TO",
+"e": 8,
+"km": 22.8,
+"d": 840,
+"p": "fisterra"
+},
+{
+"id": "ow1466572518",
+"n": "Apartamentos O Almacén",
+"t": "dormir",
+"c": "Pensión o casa de huéspedes",
+"x": [
+-9.26238,
+42.91099
+],
+"web": "https://www.oalmacen.com/",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 880,
+"p": "fisterra"
+},
+{
+"id": "t280376510",
+"n": "Dugium",
+"t": "dormir",
+"c": "Casa rural",
+"x": [
+-9.26881,
+42.9369
+],
+"tel": [
+"683154254",
+"981740780",
+"606606480"
+],
+"web": "https://www.dugium.com/",
+"dir": "San Salvador 26",
+"f": "TO",
+"e": 8,
+"km": 16.0,
+"d": 930,
+"p": "fisterra"
+},
+{
+"id": "t250822000365",
+"n": "Apartamentos Turísticos el Cholo",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26578,
+42.92258
+],
+"tel": [
+"618844517"
+],
+"f": "T",
+"e": 8,
+"km": 20.9,
+"d": 1140,
+"p": "fisterra"
+},
+{
+"id": "t34550",
+"n": "Hotel Spa Playa Langosteira By Adeloló",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.26467,
+42.92208
+],
+"tel": [
+"981706830",
+"981706831"
+],
+"web": "http://www.hotelplayalangosteira.com",
+"f": "T",
+"e": 8,
+"km": 21.0,
+"d": 1200,
+"p": "fisterra"
+},
+{
+"id": "t250807000152",
+"n": "A Lubre",
+"t": "dormir",
+"c": "Pensión de 1 estrella",
+"x": [
+-9.26847,
+42.93208
+],
+"f": "T",
+"e": 8,
+"km": 16.2,
+"d": 1250,
+"p": "fisterra"
+},
+{
+"id": "t180628000577",
+"n": "Bela Fisterra",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.26308,
+42.92278
+],
+"tel": [
+"981110311"
+],
+"web": "http://belafisterra.com/",
+"f": "T",
+"e": 8,
+"km": 21.0,
+"d": 1350,
+"p": "fisterra"
+},
+{
+"id": "t280317409",
+"n": "Apartamentos Vida Finisterre",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.26006,
+42.92547
+],
+"tel": [
+"881098207"
+],
+"web": "http://www.vidahoteles.com/apartamentos-vida-finisterre/",
+"f": "T",
+"e": 8,
+"km": 20.8,
+"d": 1690,
+"p": "fisterra"
+},
+{
+"id": "t240221000359",
+"n": "Cabañas de Mallas",
+"t": "dormir",
+"c": "Apartamentos",
+"x": [
+-9.25528,
+42.93133
+],
+"tel": [
+"661589531"
+],
+"web": "https://cabanasdemallas.com/",
+"f": "T",
+"e": 8,
+"km": 16.0,
+"d": 2200,
+"p": "fisterra"
+},
+{
+"id": "t280376564",
+"n": "Alén do Mar",
+"t": "dormir",
+"c": "Hotel de 3 estrellas",
+"x": [
+-9.25181,
+42.92764
+],
+"tel": [
+"981740745",
+"981745746",
+"667916034"
+],
+"web": "http://www.hotelalendomar.com",
+"f": "T",
+"e": 8,
+"km": 20.8,
+"d": 2400,
+"p": "fisterra"
+},
+{
+"id": "ow1466155217",
+"n": "Supermercado",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.26961,
+42.90396
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 10,
+"p": "fisterra"
+},
+{
+"id": "on3664531200",
+"n": "Agustín",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.26408,
+42.90509
+],
+"dir": "Rúa Fonte Vella 10",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 470,
+"p": "fisterra"
+},
+{
+"id": "on3664528702",
+"n": "Velay",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.26523,
+42.90773
+],
+"dir": "30",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 500,
+"p": "fisterra"
+},
+{
+"id": "on6203607428",
+"n": "Froiz",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.26228,
+42.90466
+],
+"dir": "Paseo da Ribeira",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 600,
+"p": "fisterra"
+},
+{
+"id": "on12090061970",
+"n": "Batidor",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.26342,
+42.90779
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 640,
+"p": "fisterra"
+},
+{
+"id": "on4883373921",
+"n": "Familia",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-9.26311,
+42.90759
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on5033205290",
+"n": "Panadería Germán",
+"t": "pan",
+"c": "Panadería",
+"x": [
+-9.26311,
+42.90752
+],
+"dir": "Rúa Real 8",
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on1490436544",
+"n": "Covirán",
+"t": "pan",
+"c": "Supermercado",
+"x": [
+-9.26293,
+42.91033
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 800,
+"p": "fisterra"
+},
+{
+"id": "ow1251330663",
+"n": "Tienda",
+"t": "pan",
+"c": "Tienda",
+"x": [
+-9.26795,
+42.91655
+],
+"dir": "Estrada C-552 A Coruña-Fisterra KM. 107",
+"f": "O",
+"e": 8,
+"km": 22.0,
+"d": 810,
+"p": "fisterra"
+},
+{
+"id": "on2434573907",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.26292,
+42.90648
+],
+"f": "O",
+"e": 8,
+"km": 23.1,
+"d": 610,
+"p": "fisterra"
+},
+{
+"id": "on3664517422",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.26274,
+42.90845
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 720,
+"p": "fisterra"
+},
+{
+"id": "ow662665039",
+"n": "Casa do Mar de Fisterra",
+"t": "salud",
+"c": "Centro de salud",
+"x": [
+-9.262,
+42.90919
+],
+"dir": "Paseo de Calafigueira",
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 800,
+"p": "fisterra"
+},
+{
+"id": "on4101924130",
+"n": "Farmacia",
+"t": "salud",
+"c": "Farmacia",
+"x": [
+-9.26291,
+42.92367
+],
+"tel": [
+"981740354"
+],
+"dir": "Avenida da Anchoa 79",
+"f": "O",
+"e": 8,
+"km": 20.9,
+"d": 1400,
+"p": "fisterra"
+},
+{
+"id": "on4321835595",
+"n": "Parada de autobús",
+"t": "taxi",
+"c": "Parada de autobús",
+"x": [
+-9.2633,
+42.90779
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 650,
+"p": "fisterra"
+},
+{
+"id": "on2434576109",
+"n": "Parada de taxis",
+"t": "taxi",
+"c": "Parada de taxis",
+"x": [
+-9.26284,
+42.90797
+],
+"f": "O",
+"e": 8,
+"km": 22.8,
+"d": 690,
+"p": "fisterra"
+}
+],
+"solo": [
+{
+"n": "A Casa de Lelo",
+"t": "dormir",
+"p": "balares",
+"of": "https://www.caminodosfaros.com/alojamientos/a-casa-de-lelo/"
+},
+{
+"n": "Complejo Turístico A Torre de Laxe",
+"t": "dormir",
+"p": "traba",
+"of": "https://www.caminodosfaros.com/alojamientos/a-torre-de-laxe/"
+},
+{
+"n": "Casas Pereira",
+"t": "dormir",
+"p": "canduas",
+"of": "https://www.caminodosfaros.com/alojamientos/vt-casas-pereira-canduas/"
+},
+{
+"n": "Apartamento Alberto",
+"t": "dormir",
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-apartamento-alberto-camelle/"
+},
+{
+"n": "El Rincón de Alberto",
+"t": "dormir",
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-el-rincon-de-alberto-camelle/"
+},
+{
+"n": "Mary & Fernando",
+"t": "dormir",
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-mary-fernando-camelle/"
+},
+{
+"n": "Pé do Río",
+"t": "dormir",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/alojamientos/vut-pe-do-rio-ponteceso/"
+},
+{
+"n": "Bar Camping Lago-Mar",
+"t": "bar",
+"p": "lago",
+"of": "https://www.caminodosfaros.com/bares/bar-camping-lago-mar-praia-do-lago/"
+},
+{
+"n": "Bar da Insua",
+"t": "bar",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/bares/bar-da-insua-fisterra/"
+},
+{
+"n": "Bar O Semáforo",
+"t": "bar",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/bares/bar-o-semaforo-fisterra/"
+},
+{
+"n": "Café Bar JB",
+"t": "bar",
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/bares/cafe-bar-jb-malpica/"
+},
+{
+"n": "Pub A Eira",
+"t": "bar",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/bares/pub-a-eira-ponteceso/"
+},
+{
+"n": "A Taberna da Bouza",
+"t": "comer",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/restaurantes/a-taberna-da-bouza-ponteceso/"
+},
+{
+"n": "Bar O Cruce",
+"t": "comer",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/restaurantes/bar-o-cruce-ponteceso/"
+},
+{
+"n": "Bar O Pirata",
+"t": "comer",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/bar-o-pirata-fisterra/"
+},
+{
+"n": "Bar Ybarra",
+"t": "comer",
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/restaurantes/bar-ybarra-malpica/"
+},
+{
+"n": "La Tavernetta",
+"t": "comer",
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/restaurantes/la-tavernetta-ponte-do-porto/"
+},
+{
+"n": "Restaurante Playa do Lago",
+"t": "comer",
+"p": "lago",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-playa-do-lago/"
+},
+{
+"n": "Casa de Trillo",
+"t": "dormir",
+"p": "tourinan",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-de-trillo/"
+},
+{
+"n": "Casa Castiñeira",
+"t": "dormir",
+"p": "nemina",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-castineira/"
+}
+]
+}

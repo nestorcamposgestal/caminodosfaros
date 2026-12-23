@@ -2,7 +2,7 @@
 titulo: "Dormir y comer"
 seccion: preparar
 orden: 6
-resumen: "Cada etapa acaba en un pueblo o cerca de uno, pero albergues hay pocos y en verano hay que reservar. Dónde están las listas buenas."
+resumen: "Cada etapa acaba en un pueblo o cerca de uno, pero albergues hay pocos y en verano hay que reservar. Dónde está cada cosa y cómo no quedarte sin cama."
 fuentes:
   - titulo: "Alojamientos por etapa, web oficial"
     url: "https://www.caminodosfaros.com/alojamientos/"
@@ -21,7 +21,7 @@ Aquí no hay una cadena de albergues cada diez kilómetros. Hay hostales de puer
 
 ## Dormir
 
-La lista viva la llevan los trasnos en la web oficial, ordenada por zonas, y no la vamos a copiar: caducaría el primer mes. Lo que sí te contamos es cómo usarla.
+En [Dormir, comer y comprar](../servicios/) tienes lo que hay en cada pueblo, en orden de marcha, con teléfono y distancia al camino. Sale de datos abiertos, así que puede fallar. Los trasnos llevan su propia lista en la web oficial, con fotos de cada sitio. Antes de llamar, ten esto en cuenta:
 
 - **Reserva en julio y agosto.** Y en los puentes, y si hay fiesta en el pueblo.
 - **Niñóns y Nemiña no son villas.** Son finales de etapa con muy pocas camas. Muchos hacen noche en otro sitio y se mueven en taxi.
@@ -35,6 +35,8 @@ Si prefieres que te lo organicen, la web oficial enlaza a una agencia local que 
 Casi toda la ruta va por espacio protegido, y la web oficial lo resume sin vueltas: ni acampada ni vivac. La norma gallega de campings tampoco permite montar la tienda por libre. Si quieres dormir en tienda, usa un camping abierto. Llama antes, que en invierno puede estar cerrado.
 
 ## Comer
+
+En el [mapa](../mapa/) puedes encender restaurantes, bares, panaderías y fuentes desde el botón «Servicios».
 
 - **Desayuna fuerte y pronto.** Hay panaderías que abren muy temprano. El pan de aquí aguanta en la mochila mejor que tú.
 - **Lleva la comida del día.** Fuera de temporada no des por abierto ningún bar de playa.

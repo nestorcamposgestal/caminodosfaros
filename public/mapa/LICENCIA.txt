@@ -10,4 +10,9 @@ relieve/, grabado/, laminas/, mar.geojson
   Cambios: reproyección, suavizado, mar a cota 0, redondeo a 0,5 m y dibujo propio de tintas, rayado y líneas de agua.
   https://creativecommons.org/licenses/by/4.0/
 
+servicios.json (se genera al compilar)
+  © colaboradores de OpenStreetMap, ODbL 1.0, y Turismo de Galicia, CC BY-SA 4.0 (abertos.xunta.gal).
+  Cambios: cruce de las dos fuentes, distancia al camino y reparto por pueblos.
+  https://creativecommons.org/licenses/by-sa/4.0/deed.es
+
 La foto aérea no está aquí: la sirve el IGN (Sentinel-2 y PNOA, CC-BY 4.0 scne.es).

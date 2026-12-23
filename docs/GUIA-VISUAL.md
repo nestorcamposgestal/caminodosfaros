@@ -23,6 +23,9 @@ Germania One solo en títulos y números grandes.
 **Movimiento:** corto, uno a la vez y como respuesta a algo que ha hecho la persona. Nada en bucle ni apariciones
 al bajar por la página. Se respeta `prefers-reduced-motion`. Las reglas están en `src/styles/global.css`.
 
+**Mapa:** los lugares son discos y los servicios, placas cuadradas en `mar`. De lejos, un cartel por pueblo dice
+cuántos hay; de cerca sale cada uno. Encendido va en `lima`; apagado, en `mar-hondo`.
+
 **Faros:** cada uno sale de fotografías del edificio real. Antes de tocar uno, abre su foto y respeta lo que
 lo distingue (la lista está en `/marca/`). Las tintas minerales (`ocre`, `gris`…) son solo para los dibujos.
 

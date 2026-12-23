@@ -9,7 +9,7 @@ const todos = (await getCollection('lugares')).sort((a, b) => a.data.etapa - b.d
 const grupos = Object.keys(TIPOS).filter((t) => t !== 'faro').map((t) => ({ t, de: todos.filter((l) => l.data.tipo === t) })).filter((g) => g.de.length);
 ---
 <Base titulo="Lugares" descripcion="Playas, acantilados, miradores, rocas, ríos, aves, puertos, aldeas y arqueología a lo largo de O Camiño dos Faros.">
-  <Portadilla titulo="Un paisaje en cada paso" fondo="toxo" perfil={7}><p>Esto no es solo ir de un faro al siguiente. Entre medias hay playas sin carretera, bosques de ribera, castros y mares de piedra.</p></Portadilla>
+  <Portadilla titulo="Lo que hay entre faro y faro" fondo="toxo" perfil={7}><p>Esto no es solo ir de un faro al siguiente. Entre medias hay playas sin carretera, bosques de ribera, castros y mares de piedra.</p></Portadilla>
   <nav class="indice" aria-label="Tipos de lugar"><ul class="caja lista-limpia">{grupos.map((g) => <li><a href={`#${g.t}`}><Icono tipo={g.t} />{TIPOS[g.t].varios}</a></li>)}</ul></nav>
   {grupos.map((g) => (
     <section id={g.t} class="caja grupo"><h2>{TIPOS[g.t].varios}</h2><p class="entradilla">{TIPOS[g.t].lema}.</p><div class="rejilla">{g.de.map((l) => <Tarjeta id={l.id} {...l.data} />)}</div></section>

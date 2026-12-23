@@ -30,6 +30,7 @@ npm run dev
 | `src/content/guia` | Preparar el camino, naturaleza y Os Trasnos |
 | `src/ilustracion` | Generadores de los dibujos en SVG |
 | `src/assets/fotos` y `src/data/fotos.json` | Fotos de licencia libre, con autoría y licencia |
+| `src/data/servicios.json` | Dónde dormir, comer y comprar. Lo genera `scripts/servicios.py` |
 | `datos` | Traza de OpenStreetMap con altitudes |
 | `docs` | Normas de contenido, guía visual e investigación |
 
@@ -44,11 +45,22 @@ La web sale con `noindex`: no aparece en buscadores hasta que los autores del Ca
 
 Con dominio propio, cambia `SITE_URL` y pon `BASE_PATH=/`.
 
+## Actualizar los servicios
+
+Los hoteles y los bares abren y cierran. Para volver a bajar los datos, pasa una carpeta vacía para la descarga:
+
+```bash
+python3 scripts/servicios.py /tmp/servicios-nuevos
+```
+
+Los enlaces a la web oficial (`of` y `solo`) se ponen a mano y el script los conserva. Los textos de cada pueblo están en `src/lib/servicios.ts`.
+
 ## Licencias
 
 - **Traza:** © colaboradores de OpenStreetMap, ODbL 1.0.
 - **Altitudes:** MDT05, CC-BY 4.0 scne.es.
 - **Fotos:** cada una con la suya; están en la página de créditos.
+- **Servicios:** OpenStreetMap, ODbL 1.0, y Turismo de Galicia, CC BY-SA 4.0. El campo `f` dice de dónde sale cada uno (`O`, `T` o ambos).
 - **Tipografías:** Germania One y Atkinson Hyperlegible Next, SIL OFL.
 
 No hay textos, fotos ni ilustraciones de la web oficial. La mascota Traski es de sus autores y no se usa.

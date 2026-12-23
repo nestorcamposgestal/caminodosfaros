@@ -3,6 +3,8 @@
 // Con `etapa` encuadra esa etapa; sin ella muestra el Camiño entero con selector.
 import Icono from './Icono.astro';
 import { laminas, puntosDelMapa, trazas } from '../mapa/datos';
+import { TIPOS } from '../lib/web';
+import { CLASES, pueblos, servicios } from '../lib/servicios';
 import { areaPerfil, ejePerfil, laminaHTML, n0, n1, techo, unir } from '../mapa/geo';
 interface Props { etapa?: number }
 const { etapa = 0 } = Astro.props;
@@ -15,12 +17,18 @@ const nombres = ['O Camiño dos Faros, entero', ...trazas.map((e) => `${e.n}. ${
 const mios = etapa ? puntos.filter((p) => p.etapa === etapa || p.clase === 'faro' || p.clase === 'cabo') : puntos;
 const tipos = [...new Set(mios.map((p) => p.tipo))].filter((x) => x !== 'inicio' && x !== 'historia');
 const datos = JSON.stringify({ base, laminas: etapa ? { [etapa]: laminas[etapa] } : laminas, puntos: mios, nombres, completo }).replace(/</g, '\\u003c');
-const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia');
+const cerca = new Set(pueblos.filter((p) => !etapa || p.etapas.includes(etapa)).map((p) => p.id));
+const deLugar = [...Object.keys(TIPOS), 'historia'].filter((x) => mios.some((p) => (p.clase === 'lugar' || p.clase === 'historia') && p.tipo === x));
+const deServicio = Object.keys(CLASES).filter((x) => servicios.some((s) => s.t === x && cerca.has(s.p)));
+/** Grupos que se despliegan: al tocarlos salen debajo sus tipos, para quitar o poner. */
+const grupos = [
+  { g: 'lugar', nombre: 'Lugares', de: deLugar.map((x) => [x, { historia: 'Historias', roca: 'Granito', rio: 'Ríos' }[x] ?? TIPOS[x].varios]) },
+  { g: 'servicio', nombre: 'Servicios', de: deServicio.map((x) => [x, CLASES[x].corto]) },
+].filter((x) => x.de.length);
 ---
 <div class:list={['visor', completo && 'completo']} data-visor data-etapa={etapa} data-techo={techo(t)} data-estado="quieto">
   <svg width="0" height="0" class="sprite" aria-hidden="true">
-    {tipos.map((x) => <symbol id={`mapa-${x}`} viewBox="0 0 24 24"><Icono tipo={x} /></symbol>)}
-    <symbol id="mapa-historia" viewBox="0 0 24 24"><path d="M2 5c4-2 7-1.500 9.300.6V21C9 19 6 18.600 2 20zM22 5c-4-2-7-1.500-9.300.6V21c2.300-2 5.300-2.400 9.300-1z" fill="currentColor" /></symbol>
+    {[...tipos, 'historia', ...deServicio].map((x) => <symbol id={`mapa-${x}`} viewBox="0 0 24 24"><Icono tipo={x} /></symbol>)}
   </svg>
   {completo && <div class="etapas" role="group" aria-label="Qué parte del Camiño quieres ver">
     <button type="button" data-elige="0" aria-pressed="true">Entero</button>
@@ -34,10 +42,14 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
         <button type="button" data-aspecto="grabado" aria-pressed="true">Grabado</button>
         <button type="button" data-aspecto="foto" aria-pressed="false">Foto aérea</button>
       </div>
-      {completo && <div class="par sueltos" role="group" aria-label="Qué se ve en el mapa">
-        <button type="button" data-capa="faro" aria-pressed="true">Faros</button>
-        {hayLugares && <button type="button" data-capa="lugar" aria-pressed="true">Lugares</button>}
-      </div>}
+        <div class="par sueltos" role="group" aria-label="Qué se ve en el mapa">
+          {completo && <button type="button" data-capa="faro" aria-pressed="true">Faros</button>}
+          {grupos.map(({ g, nombre }) => <button type="button" data-grupo={g} class:list={{ encendido: g === 'lugar' }} aria-expanded="false" aria-controls={`ver-${g}`}>{nombre}<span class="oculto"></span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button>)}
+        </div>
+        {grupos.map(({ g, nombre, de }) => <div class="tipos" id={`ver-${g}`} role="group" aria-label={`Tipos de ${nombre.toLowerCase()}`} hidden>
+          {de.map(([x, n]) => <button type="button" data-tipo={x} aria-pressed={g === 'lugar'}><svg viewBox="0 0 24 24" aria-hidden="true"><use href={`#mapa-${x}`} /></svg>{n}</button>)}
+          <button type="button" class="todos" data-todos>Quitar todo</button>
+        </div>)}
     </div>
     <button type="button" class="boton toxo abrir" data-abrir hidden>Ver el relieve en 3D</button>
     <article class="ficha" hidden aria-label="Lugar elegido"></article>
@@ -50,7 +62,7 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
         <p data-cifras>{n1(t.km)} km · +{n0(t.sube)} m · −{n0(t.baja)} m</p>
         <button type="button" class="pliega" data-desnivel aria-expanded="true" aria-controls={`desnivel-${etapa}`}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M1 20 7.500 9l3.500 5L16 4l7 16z" fill="currentColor" /></svg><span>Ocultar desnivel</span></button>
       </div>
-      <p class="pista">Toca cualquier punto del mapa para ver su foto.</p>
+      <p class="pista">Toca cualquier punto para ver su foto. En «Servicios» tienes dónde dormir y comer.</p>
       <p class="ahora" data-ahora></p>
       <div class="mandos">
         <button type="button" class="boton lima" data-volar>{etapa ? 'Sobrevolar la etapa' : 'Sobrevolar el Camiño'}</button>
@@ -69,7 +81,7 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
       <div class="cursor" aria-hidden="true"><span class="lectura"></span></div>
       <input type="range" class="barra" min="0" max={Math.round(t.km * 1000)} step="100" value="0" disabled aria-label="Recorrer el perfil de altitud" />
     </div>
-    <p class="credito">Traza: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL). Relieve: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/" rel="noopener">scne.es</a> (IGN). Foto aérea: Sentinel-2 y PNOA CC-BY 4.0 scne.es (IGN). Mapa: <a href="https://maplibre.org/" rel="noopener">MapLibre</a>.</p>
+    <p class="credito">Traza: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL). Servicios: OpenStreetMap y Turismo de Galicia (CC BY-SA 4.0). Relieve: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/" rel="noopener">scne.es</a> (IGN). Foto aérea: Sentinel-2 y PNOA CC-BY 4.0 scne.es (IGN). Mapa: <a href="https://maplibre.org/" rel="noopener">MapLibre</a>.</p>
   </div>
   <script type="application/json" data-mapa set:html={datos} is:inline></script>
 </div>
@@ -111,23 +123,38 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor .marca:focus-visible { outline: none; } .visor .marca:focus-visible .disco { outline: 3px solid var(--espuma); outline-offset: 2px; }
   .visor .m-cabo { z-index: 2; width: 2.75rem; height: 2.75rem; } .visor .m-cabo::before { width: 0.85rem; height: 0.85rem; background: var(--lima); border: 3px solid var(--tinta); box-sizing: content-box; }
   .visor .m-cabo:is(:hover, :focus-visible, .elegida)::before, .visor .m-cabo:is(:hover, :focus-visible, .elegida) .nombre { background: var(--toxo); } .visor .m-cabo:focus-visible .nombre { outline: 3px solid var(--tinta); outline-offset: 2px; }
-  .visor .m-cabo .nombre { background: var(--espuma); color: var(--tinta); bottom: auto; top: 0.75rem; font: 400 1.1rem/1.1 var(--rotulo); border-radius: var(--r-s) var(--r-s) var(--r-s) 0.15rem; padding: 0.22em 0.6em 0.26em; }
+  .visor .m-cabo .nombre { background: var(--espuma); color: var(--tinta); bottom: auto; top: calc(50% + 0.75rem); font: 400 1.1rem/1.1 var(--rotulo); border-radius: var(--r-s) var(--r-s) var(--r-s) 0.15rem; padding: 0.22em 0.6em 0.26em; }
   /* El 3D recoloca los nombres para que no se pisen */
-  .visor .nombre[data-lado='abajo'] { bottom: auto; top: calc(100% + 0.35rem); } .visor .m-cabo .nombre[data-lado='abajo'] { top: 0.75rem; } .visor .m-cabo .nombre[data-lado='arriba'] { top: auto; bottom: 0.75rem; }
+  .visor .nombre[data-lado='abajo'] { bottom: auto; top: calc(100% + 0.35rem); } .visor .m-cabo .nombre[data-lado='abajo'] { top: calc(50% + 0.75rem); } .visor .m-cabo .nombre[data-lado='arriba'] { top: auto; bottom: calc(50% + 0.75rem); }
   .visor .nombre[data-lado='derecha'] { inset: 50% auto auto calc(100% + 0.35rem); translate: 0 -50%; } .visor .nombre[data-lado='izquierda'] { inset: 50% calc(100% + 0.35rem) auto auto; translate: 0 -50%; }
-  .visor .m-cabo .nombre[data-lado='derecha'] { left: 0.8rem; } .visor .m-cabo .nombre[data-lado='izquierda'] { right: 0.8rem; }
+  .visor .m-cabo .nombre[data-lado='derecha'] { left: calc(50% + 0.8rem); } .visor .m-cabo .nombre[data-lado='izquierda'] { right: calc(50% + 0.8rem); }
   .visor .nombre[data-lado='fuera'] { opacity: 0; } .visor .marca:is(:hover, :focus-visible) .nombre { opacity: 1; }
   .visor .de-lejos :is(.m-lugar, .m-historia) .disco { width: 0.95rem; height: 0.95rem; } .visor .de-lejos :is(.m-lugar, .m-historia) .disco svg { display: none; }
   .visor .muy-lejos :is(.m-lugar, .m-historia) .disco { width: 0.6rem; height: 0.6rem; border-width: 1.5px; } .visor .muy-lejos .m-faro .disco { width: 1.9rem; height: 1.9rem; border-width: 2px; } .visor .muy-lejos .destello { inset: -0.42rem; }
   .visor .caminante { position: absolute; z-index: 4; width: 1.35rem; height: 1.35rem; border-radius: 50%; background: var(--toxo); border: 4px solid var(--tinta); outline: 3px solid var(--espuma); pointer-events: none; } .visor .caminante[hidden] { display: none; }
-  .visor.sin-faro .m-faro, .visor.sin-lugar :is(.m-lugar, .m-historia) { display: none; }
+  .visor .marca.fuera { display: none; } .visor .marca.tapado { visibility: hidden; }
+  /* Servicios: placas cuadradas, para no confundirlas con los lugares. De lejos, un cartel por pueblo con cuántos hay */
+  .visor .m-pueblo { z-index: 4; } .visor .m-pueblo::before { display: none; } .visor .m-pueblo:is(:hover, :focus-visible) { z-index: 6; }
+  .visor .cartel { position: absolute; left: 0; bottom: 0.55rem; translate: -50% 0; display: flex; align-items: center; justify-content: center; gap: 0.25rem; min-width: 2.2rem; height: 2.2rem; padding: 0 0.5rem 0.08rem; border: 2px solid var(--espuma); border-radius: 0.65rem; background: var(--mar); color: var(--espuma); font: 700 1.02rem/1 var(--texto); }
+  .visor .cartel::before { content: ''; position: absolute; inset: -0.45rem -0.3rem -0.7rem; } .visor .cartel::after { content: ''; position: absolute; left: 50%; top: calc(100% - 1px); translate: -50% 0; border: 0.42rem solid transparent; border-top-color: var(--espuma); border-bottom: 0; }
+  .visor .cartel svg { width: 1.1rem; height: 1.1rem; } .visor .m-pueblo .nombre { bottom: 3.1rem; opacity: 0; } .visor .m-pueblo:is(:hover, :focus-visible, .elegida) .nombre { opacity: 1; }
+  .visor .m-pueblo:is(:hover, :focus-visible, .elegida) .cartel { background: var(--toxo); color: var(--tinta); } .visor .m-pueblo:focus-visible .cartel { outline: 3px solid var(--tinta); }
+  .visor .de-cerca .m-pueblo { display: none; }
+  .visor .m-servicio { z-index: 8; pointer-events: none; } .visor .m-servicio::before { display: none; } .visor .m-servicio .disco { border-radius: 0.55rem; border-color: var(--espuma); background: var(--mar); color: var(--espuma); } .visor .m-servicio.elegida .disco { width: 2.2rem; height: 2.2rem; border-color: var(--tinta); }
+  .visor .marca.sale :is(.disco, .cartel) { animation: marca-sale 0.26s cubic-bezier(0.2, 0.9, 0.3, 1.2) backwards; } @keyframes marca-sale { from { opacity: 0; scale: 0.4; } }
 
-  .visor .capas { position: absolute; z-index: 6; left: 1rem; top: 1rem; right: 1rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.6rem; pointer-events: none; }
+  .visor .capas { position: absolute; z-index: 6; left: 1rem; top: 1rem; right: 1rem; display: grid; grid-template-columns: auto auto; justify-content: space-between; align-items: start; gap: 0.45rem 0.6rem; pointer-events: none; }
   .visor .par { display: flex; gap: 0.2rem; padding: 0.28rem; border-radius: 999px; background: var(--tinta); pointer-events: auto; }
   .visor .par button { min-height: 2.5rem; padding: 0.2em 1.05em 0.25em; border: 0; border-radius: 999px; background: none; color: var(--espuma); font: 700 1rem/1.1 var(--texto); cursor: pointer; }
   .visor .par button:hover { background: var(--mar-hondo); } .visor .par button[aria-pressed='true'] { background: var(--lima); color: var(--tinta); }
   .visor .sueltos button[aria-pressed='false'] { text-decoration: line-through; }
-  .visor :is(.par, .barra, .etapas button):focus-visible, .visor .par button:focus-visible { outline: 3px solid var(--toxo); outline-offset: 2px; border-radius: 999px; }
+  .visor .sueltos button { display: inline-flex; align-items: center; gap: 0.35em; } .visor .sueltos svg { transition: rotate 0.2s; } .visor .sueltos [aria-expanded='true'] svg { rotate: 180deg; } .visor .sueltos .encendido { background: var(--lima); color: var(--tinta); }
+  .visor .sueltos .encendido:hover { background: var(--lima-palida); } .visor .capas .par { justify-self: start; } .visor .capas .sueltos { grid-area: 1 / 2; justify-self: end; }
+  .visor .tipos { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; grid-area: 2 / 1 / auto / -1; justify-self: end; padding: 0.4rem; border-radius: 1.4rem; background: var(--tinta); pointer-events: auto; } .visor .tipos[hidden] { display: none; }
+  .visor .tipos button { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; min-height: 2.5rem; padding: 0.2em 0.95em 0.26em 0.75em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 650 0.97rem/1.1 var(--texto); cursor: pointer; transition: background-color 0.15s; }
+  .visor .tipos button:hover { background: var(--mar); } .visor .tipos button[aria-pressed='true'] { background: var(--lima); color: var(--tinta); } .visor .tipos button[aria-pressed='true']:hover { background: var(--lima-palida); } .visor .tipos svg { width: 1.2rem; height: 1.2rem; }
+  .visor .tipos .todos { padding-inline: 0.95em; background: none; text-decoration: underline; text-underline-offset: 0.2em; }
+  .visor :is(.par, .barra, .etapas button):focus-visible, .visor :is(.par, .tipos) button:focus-visible { outline: 3px solid var(--toxo); outline-offset: 2px; border-radius: 999px; }
   .visor:not(.con-3d) .solo-3d { display: none; }
   /* Sin JavaScript o sin WebGL no se enseñan mandos que no harían nada */
   .visor:not(.viva) :is(.capas, .etapas, .mandos, .pliega, .pista), .visor.sin-3d [data-volar] { display: none; }
@@ -145,6 +172,7 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   .visor .ficha li:first-child { background: var(--tinta); color: var(--espuma); }
   .visor .ficha ul { display: flex; flex-wrap: wrap; gap: 0.3rem; margin: 0 0 0.75rem; padding: 0; list-style: none; } .visor .ficha li { margin: 0; padding: 0.22em 0.75em 0.28em; border-radius: 999px; background: var(--lima-palida); font-size: 0.9rem; font-weight: 650; line-height: 1.3; }
   .visor .ficha .ojo { padding: 0.55rem 0.8rem 0.6rem; border-radius: var(--r-s); background: var(--toxo-palido); font-size: 0.93rem; }
+  .visor .enlaces { display: flex; flex-wrap: wrap; gap: 0.4rem 1.1rem; margin: 0.9rem 0 0 !important; } .visor .enlaces a { font-weight: 650; }
   .visor .cerrar { position: absolute; right: 0.6rem; top: 0.6rem; width: 2.75rem; height: 2.75rem; border: 0; border-radius: 50%; background: var(--granito); font-weight: 700; cursor: pointer; } .visor .cerrar:hover { background: var(--toxo); } .visor .ficha:not(:has(figure)) h2 { padding-right: 2.6rem; }
   /* Mapa bajo: la foto se pone al lado del texto */
   @container (max-height: 33rem) and (min-width: 36rem) {
@@ -185,15 +213,21 @@ const hayLugares = mios.some((p) => p.clase === 'lugar' || p.clase === 'historia
   @media (max-width: 48rem) {
     .visor .escena { height: 62svh; } .visor.sin-desnivel .escena { height: 74svh; } .visor.sin-desnivel .mandos { margin-left: 0; }
     .visor .lamina :is(.m-lugar, .m-historia) .disco { width: 0.95rem; height: 0.95rem; } .visor .lamina :is(.m-lugar, .m-historia) .disco svg { display: none; }
+    /* Los filtros van en su propia franja, encima de la lámina, y la empujan al desplegarse */
+    .visor { --m: 0rem; } .visor.viva:not(.abriendo, .completo) { --m: 4rem; } .visor.viva:not(.abriendo, .completo):has(.tipos:not([hidden])) { --m: 7.6rem; }
     /* Antes del 3D la lámina se ve entera y el botón va debajo, sin tapar la traza */
-    .visor:not(.abriendo, .completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + 5rem); background: var(--tinta); } .visor.sin-3d:not(.completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + 7.6rem); }
-    .visor:not(.abriendo, .completo) .lamina { left: 0; top: 0; translate: none; width: 100%; } .visor:not(.abriendo, .completo) .abrir { bottom: 0.9rem; }
+    .visor:not(.abriendo, .completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + var(--m) + 5rem); background: var(--tinta); } .visor.sin-3d:not(.completo) .escena { height: calc((100vw - 2 * var(--borde)) * 0.75 + var(--m) + 7.6rem); }
+    .visor:not(.abriendo, .completo) .lamina { left: 0; top: var(--m); translate: none; width: 100%; } .visor:not(.abriendo, .completo) .abrir { bottom: 0.9rem; }
     .visor .en-vuelo { gap: 0.4rem; } .visor .en-vuelo .boton { padding-inline: 1.15rem; } .visor .en-vuelo select { padding-inline: 0.9rem 0.6rem; }
     .visor.completo .escena { height: 58svh; } .visor.completo.sin-desnivel .escena { height: 70svh; } .visor .capas { left: 0.6rem; right: 0.6rem; top: 0.6rem; }
-    .visor .par button { padding-inline: 0.85em; font-size: 0.95rem; } .visor .etapas { justify-content: flex-start; padding-inline: 0.7rem; }
+    .visor .par button { padding-inline: 0.85em; font-size: 0.95rem; }
+    /* En el móvil los tipos van en una tira que se arrastra: así no tapan el mapa */
+    .visor .capas { bottom: 0.6rem; grid-template: auto auto 1fr / minmax(0, 1fr); } .visor .capas .sueltos { grid-area: 1 / 1; justify-self: start; } .visor .solo-3d { grid-area: 3 / 1; align-self: end; }
+    .visor .tipos { grid-area: 2 / 1; justify-self: start; flex-wrap: nowrap; justify-content: flex-start; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }
+    .visor .etapas { justify-content: flex-start; padding-inline: 0.7rem; }
     .visor .ficha { left: 0.6rem; bottom: 0.6rem; width: calc(100% - 1.2rem); max-height: 74cqh; } .visor .ficha img { height: clamp(8rem, 27cqh, 11rem); } .visor .cuerpo-f { padding: 0.8rem 1rem 0.95rem; } .visor .ficha li { font-size: 0.86rem; padding-inline: 0.65em; } .visor .ficha figcaption { font-size: 0.75rem; }
     /* Con la lámina, la ficha se despliega debajo y así se ven a la vez el punto y su foto */
-    .visor:not(.abriendo, .completo) .escena:has(.ficha:not([hidden])) { height: calc((100vw - 2 * var(--borde)) * 0.75 + 30.4rem); } .visor:not(.abriendo, .completo) .ficha { bottom: auto; top: calc((100vw - 2 * var(--borde)) * 0.75 + 0.6rem); max-height: 29.3rem; scroll-margin: 1rem; } .visor:not(.abriendo, .completo) .ficha img { height: 12.5rem; } .visor .escena:has(.ficha:not([hidden])) :is(.capas, .abrir) { visibility: hidden; }
+    .visor:not(.abriendo, .completo) .escena:has(.ficha:not([hidden])) { height: calc((100vw - 2 * var(--borde)) * 0.75 + var(--m) + 30.4rem); } .visor:not(.abriendo, .completo) .ficha { bottom: auto; top: calc((100vw - 2 * var(--borde)) * 0.75 + var(--m) + 0.6rem); max-height: 29.3rem; scroll-margin: 1rem; } .visor:not(.abriendo, .completo) .ficha img { height: 12.5rem; } .visor .escena:has(.ficha:not([hidden])) :is(.capas, .abrir) { visibility: hidden; } .visor:not(.abriendo, .completo) .escena .capas { visibility: visible !important; }
     .visor .eje .km-u { display: none; } .visor .marca { font-size: 0.88rem; } .visor .m-faro .disco { width: 2.2rem; height: 2.2rem; } .visor .maplibregl-ctrl-group { margin: 0 0.6rem 0.6rem 0; }
   }
   @media print { .visor .capas, .visor .abrir, .visor .mandos { display: none !important; } }

@@ -1,7 +1,8 @@
 // Cálculos y dibujo compartidos entre el servidor (HTML sin JavaScript) y el navegador.
+import type { Servicio } from './servicio';
 export interface Traza { n: number; km: number; sube: number; baja: number; max: number; linea: [number, number, number][]; perfil: [number, number][] }
 export interface FotoMapa { src: string; alt: string; autor: string; licencia: string; licenciaUrl?: string; origen: string; nota?: string }
-export interface Punto { id: string; nombre: string; tipo: string; clase: 'faro' | 'lugar' | 'historia' | 'cabo'; etapa: number; coords: [number, number]; texto?: string; url?: string; ms?: number[]; /** Datos sueltos que salen como etiquetas en la ficha. */ datos?: string[]; aviso?: string; fotos?: FotoMapa[] }
+export interface Punto { id: string; nombre: string; tipo: string; clase: 'faro' | 'lugar' | 'historia' | 'cabo' | 'pueblo' | 'servicio'; etapa: number; /** etapas de un pueblo, que puede ser final de una y principio de otra */ etapas?: number[]; coords: [number, number]; texto?: string; url?: string; ms?: number[]; /** Datos sueltos que salen como etiquetas en la ficha. */ datos?: string[]; aviso?: string; fotos?: FotoMapa[]; servicio?: Servicio }
 export type Lamina = [x: number, y: number, ancho: number, alto: number];
 
 export const mercator = ([lon, lat]: number[]): [number, number] => [(lon + 180) / 360, (1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2];
@@ -55,24 +56,25 @@ export function ejePerfil(t: Traza, puntos: Punto[], trazas: Traza[]) {
 }
 
 /* ---------- marcas y lámina estática ---------- */
-export const TIPO: Record<string, string> = { faro: 'Faro', playa: 'Playa', acantilado: 'Acantilado', mirador: 'Mirador', roca: 'Rocas', rio: 'Río', ave: 'Aves', puerto: 'Puerto', aldea: 'Aldea', arqueologia: 'Arqueología', historia: 'Historia', inicio: 'Cambio de etapa' };
-export const interiorMarca = (p: Punto) => p.clase === 'cabo' ? `<span class="nombre">${esc(p.nombre)}</span>`
+export const TIPO: Record<string, string> = { faro: 'Faro', playa: 'Playa', acantilado: 'Acantilado', mirador: 'Mirador', roca: 'Rocas', rio: 'Río', ave: 'Aves', puerto: 'Puerto', aldea: 'Aldea', arqueologia: 'Arqueología', historia: 'Historia', inicio: 'Cambio de etapa', pueblo: 'Servicios' };
+export const interiorMarca = (p: Punto) => p.clase === 'pueblo' ? `<span class="cartel"></span><span class="nombre">${esc(p.nombre)}</span>` : p.clase === 'cabo' ? `<span class="nombre">${esc(p.nombre)}</span>`
   : `<span class="disco">${p.ms ? '<span class="destello"></span>' : ''}<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mapa-${p.tipo}"/></svg></span><span class="nombre">${esc(p.nombre)}</span>`;
 /** Entre puntos muy juntos, el que de verdad queda bajo el dedo. Con el teclado no hay duda: es el que tiene el foco. */
 export const bajoElDedo = (e: MouseEvent, el: HTMLElement, todas: Iterable<HTMLElement>) => {
   if (!e.detail) return el;
-  const lejos = (x: HTMLElement) => { const r = x.getBoundingClientRect(); return r.width ? Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY) : Infinity; };
+  const lejos = (x: HTMLElement) => { const r = (x.querySelector('.cartel') ?? x).getBoundingClientRect(); return r.width ? Math.hypot(r.left + r.width / 2 - e.clientX, r.top + r.height / 2 - e.clientY) : Infinity; };
   return [...todas].reduce((a, b) => (lejos(b) < lejos(a) ? b : a), el);
 };
-export const verPunto = (p: Punto, n: number) => p.clase === 'cabo' ? (n ? p.etapa === n || p.etapa === n + 1 : p.etapa === 1 || p.etapa === 9) : !n || p.etapa === n;
+export const verPunto = (p: Punto, n: number) => p.clase === 'cabo' ? (n ? p.etapa === n || p.etapa === n + 1 : p.etapa === 1 || p.etapa === 9) : !n || (p.etapas ? p.etapas.includes(n) : p.etapa === n);
 
+/** Sitio de unas coordenadas en la lámina, en porcentaje. */
+export const enLamina = ([x0, y0, w, h]: Lamina, c: number[]) => { const [x, y] = mercator(c); return [((x - x0) / w) * 100, ((y - y0) / h) * 100]; };
 export function laminaHTML(n: number, t: Traza, trazas: Traza[], puntos: Punto[], caja: Lamina, base: string) {
-  const [x0, y0, w, h] = caja;
-  const pc = (c: number[]) => { const [x, y] = mercator(c); return [((x - x0) / w) * 100, ((y - y0) / h) * 100]; };
+  const pc = (c: number[]) => enLamina(caja, c);
   const d = (l: Traza['linea']) => 'M' + l.map((c) => { const [x, y] = pc(c); return `${(x * 16).toFixed(1)} ${(y * 12).toFixed(1)}`; }).join('L');
   const otras = n ? trazas.filter((e) => Math.abs(e.n - n) === 1).map((e) => d(e.linea)).join('') : '';
   const marcas = puntos.filter((p) => verPunto(p, n)).map((p) => { const [x, y] = pc(p.coords), pos = `left:${x.toFixed(2)}%;top:${y.toFixed(2)}%`;
-    return p.url ? `<a class="marca m-${p.clase}" style="${pos}" href="${p.url}" data-punto="${p.id}" title="${esc(p.nombre)}">${interiorMarca(p)}</a>` : `<span class="marca m-${p.clase}" style="${pos}">${interiorMarca(p)}</span>`; }).join('');
+    return p.url ? `<a class="marca m-${p.clase}" style="${pos}" href="${p.url}" data-punto="${p.id}" data-tipo="${p.tipo}" title="${esc(p.nombre)}">${interiorMarca(p)}</a>` : `<span class="marca m-${p.clase}" style="${pos}">${interiorMarca(p)}</span>`; }).join('');
   const img = `${base}/mapa/laminas/lamina-${n}`;
   return `<img src="${img}.webp" srcset="${img}-900.webp 900w, ${img}.webp 1600w" sizes="(max-width: 48rem) 150vw, 100vw" width="1600" height="1200" alt="" loading="lazy" decoding="async">
 <svg viewBox="0 0 1600 1200" role="img" aria-label="${n ? `Traza de la etapa ${n} sobre el relieve de la costa` : 'Traza del Camiño entero sobre el relieve de la costa'}">${otras ? `<path class="t-otra" d="${otras}"/>` : ''}<path class="t-borde" d="${d(t.linea)}"/><path class="t-linea" d="${d(t.linea)}"/></svg>${marcas}<span class="caminante" hidden></span>`;
@@ -85,7 +87,11 @@ export function rotular(marcas: { el: HTMLElement; x: number; y: number }[], anc
     return { n, x, y, cabo, w: n.offsetWidth, h: n.offsetHeight, r: cabo ? 11 : el.offsetWidth / 2 + 4 };
   });
   const cajas = vivas.map(({ x, y, r }) => [x - r, y - r, x + r, y + r]);
+  // Carteles de servicios: van encima de su punto y, si dos se pisan, se queda el que tiene más. Al acercarse salen todos.
+  const carteles = marcas.filter(({ el }) => el.classList.contains('m-pueblo') && !el.classList.contains('fuera')).sort((a, b) => +b.el.dataset.n! - +a.el.dataset.n!), puestos: number[][] = [];
+  for (const { el, x, y } of carteles) { const w = el.querySelector<HTMLElement>('.cartel')!.offsetWidth / 2 + 1, b = [x - w, y - 46, x + w, y - 8], libre = !puestos.some((k) => b[0] < k[2] && b[2] > k[0] && b[1] < k[3] && b[3] > k[1]); el.classList.toggle('tapado', !libre); if (libre) puestos.push(b); }
   // Los demás puntos también se tocan: el rótulo los esquiva si puede
+  cajas.push(...puestos);
   const puntos = marcas.filter(({ el }) => /m-(lugar|historia)/.test(el.className)).map(({ el, x, y }) => { const r = (el.querySelector<HTMLElement>('.disco')?.offsetWidth ?? 20) / 2; return [x - r, y - r, x + r, y + r]; });
   for (const { n, x, y, cabo, w, h, r } of vivas) {
     const g = r + 3;

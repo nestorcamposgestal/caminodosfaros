@@ -91,7 +91,7 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
           <li><Icono tipo="luz" /><p><b>Acaba de día.</b> Varias etapas terminan por zona de cantil, y en invierno anochece pronto.</p></li>
           <li><Icono tipo="agua" /><p><b>Carga agua y comida.</b> Hay tramos largos sin un solo bar. Mira dónde están las fuentes en cada etapa.</p></li>
         </ul>
-        <a class="boton" href={ruta('/preparar/')}>Preparar el camino</a>
+        <p class="dos"><a class="boton" href={ruta('/preparar/')}>Preparar el camino</a><a class="boton lima" href={ruta('/servicios/')}>Dónde dormir y comer</a></p>
       </div>
     </div>
   </section>
@@ -110,6 +110,7 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
   .hero img { width: 100%; height: clamp(34rem, 56.25vw, min(56rem, 100dvh - 4.4rem)); object-fit: cover; object-position: 50% 100%; }
   .letrero { z-index: 1; position: absolute; inset: clamp(1.6rem, 4.2vw, 4rem) 0 auto; }
   .letrero p { max-width: 31rem; font-size: var(--t-1); line-height: 1.38; margin-top: 1.1rem; font-weight: 500; }
+  .dos { display: flex; flex-wrap: wrap; gap: 0.6rem; margin: 0; }
   .letrero .botones { display: none; }
   @media (min-width: 48.01rem) { .letrero .botones { display: flex; gap: 0.8rem; flex-wrap: wrap; max-width: 36rem; } }
   .camino { position: relative; z-index: 1; padding-block: calc(var(--aire) * 0.7) calc(var(--aire) * 0.8); margin-top: -3px; }

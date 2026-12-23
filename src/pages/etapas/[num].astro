@@ -9,6 +9,7 @@ import KmAKm from '../../components/KmAKm.astro';
 import Mapa3D from '../../components/Mapa3D.astro';
 import { perfiles, area } from '../../lib/perfiles';
 import { ruta, num, horas, DIFICULTAD } from '../../lib/web';
+import { CLASES, cuantos, pueblos } from '../../lib/servicios';
 export async function getStaticPaths() {
   const e = (await getCollection('etapas')).sort((a, b) => a.data.num - b.data.num);
   return e.map((etapa, i) => ({ params: { num: String(etapa.data.num) }, props: { etapa, antes: e[i - 1]?.data, luego: e[i + 1]?.data } }));
@@ -19,6 +20,7 @@ const { Content } = await render(etapa);
 const faros = (await getEntries(d.faros)).filter(Boolean);
 const lugares = (await getCollection('lugares')).filter((l) => l.data.etapa === d.num && l.data.tipo !== 'faro').sort((a, b) => Number(b.data.destacado) - Number(a.data.destacado));
 const historias = (await getCollection('historias')).filter((h) => h.data.etapa === d.num);
+const paradas = pueblos.filter((x) => x.etapas.includes(d.num)).map((x) => ({ ...x, hay: ['dormir', 'comer', 'bar', 'pan', 'salud'].map((t) => ({ t, n: cuantos(x.id, t) })).filter((y) => y.n) }));
 const desvios = d.avisos.some((a) => a.tipo === 'ambiental' && /Xunta/.test(a.texto));
 const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', luz: 'Luz', ambiental: 'Espacio protegido', agua: 'Agua y comida', carretera: 'Carretera' };
 ---
@@ -58,6 +60,10 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
 
   <section class="fondo-espuma banda"><div class="caja seccion"><h2>Kilómetro a kilómetro</h2><p class="entradilla sub">Flecha verde al empezar cada tramo, punto verde en cada paso, gota azul donde hay fuente. Como en el sendero.</p><KmAKm etapa={d} /></div></section>
 
+  <section class="caja seccion servicios" id="servicios"><h2>Dormir, comer y comprar</h2><p class="entradilla sub">En orden de marcha. Toca un pueblo para ver nombres y teléfonos.</p>
+    <ul class="paradas lista-limpia">{paradas.map((x) => <li><a href={ruta(`/servicios#${x.id}`)}><h3>{x.nombre}</h3><p>{x.hay.map(({ t, n }) => <span><Icono tipo={t} />{n}<span class="oculto"> {CLASES[t].nombre.toLowerCase()}</span></span>)}</p></a></li>)}</ul>
+  </section>
+
   {lugares.length > 0 && <section class="caja seccion"><h2>Lo que vas a ver</h2><div class="rejilla">{lugares.map((l) => <Tarjeta id={l.id} {...l.data} />)}</div></section>}
 
   {historias.length > 0 && <section class="fondo-mar banda"><div class="caja seccion"><h2>Lo que pasó aquí</h2><ul class="hist lista-limpia">{historias.map((h) => <li><a href={ruta(`/historias/${h.id}`)}><h3>{h.data.titulo}</h3></a><p>{h.data.entradilla}</p></li>)}</ul></div></section>}
@@ -86,6 +92,9 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
   .nota { margin: 0.7rem 0 0; padding: 1.05rem 1.3rem 1.15rem; background: var(--lima-palida); border-radius: var(--ficha); line-height: 1.5; }
   .faro { display: block; width: 15rem; margin: 2rem auto 0; }
   .sub { margin: 0.8rem 0 2.4rem; }
+  .servicios { padding-bottom: 0; } .servicios .sub { margin-bottom: 1.6rem; } .paradas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 0.7rem; }
+  .paradas a { display: block; height: 100%; padding: 1.1rem 1.3rem 1.2rem; border-radius: var(--ficha); background: var(--espuma); color: var(--tinta); text-decoration: none; transition: background-color 0.2s; } .paradas a:hover { background: var(--lima-palida); }
+  .paradas h3 { font-size: var(--t-1); } .paradas p { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin: 0.6rem 0 0; font-weight: 700; } .paradas p > span { display: inline-flex; align-items: center; gap: 0.35rem; } .paradas :global(svg) { width: 1.35rem; height: 1.35rem; color: var(--mar-hondo); }
   .rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr)); gap: 1rem; margin-top: 2rem; }
   .hist { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 2rem 3rem; margin-top: 1.8rem; } .hist h3 { font-size: var(--t-1); margin-bottom: 0.5rem; } .hist p { margin: 0; }
   .saltos { display: flex; justify-content: space-between; gap: 0.7rem; padding-top: var(--aire); }
