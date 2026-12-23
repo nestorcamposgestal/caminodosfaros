@@ -81,7 +81,7 @@ const grupos = [
       <div class="cursor" aria-hidden="true"><span class="lectura"></span></div>
       <input type="range" class="barra" min="0" max={Math.round(t.km * 1000)} step="100" value="0" disabled aria-label="Recorrer el perfil de altitud" />
     </div>
-    <p class="credito">Traza: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL). Servicios: OpenStreetMap y Turismo de Galicia (CC BY-SA 4.0). Relieve: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/" rel="noopener">scne.es</a> (IGN). Foto aérea: Sentinel-2 y PNOA CC-BY 4.0 scne.es (IGN). Mapa: <a href="https://maplibre.org/" rel="noopener">MapLibre</a>.</p>
+    <p class="credito">Traza: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL). Servicios: OSM y Turismo de Galicia (CC BY-SA 4.0). Relieve: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/" rel="noopener">scne.es</a> (IGN). Foto aérea: Sentinel-2 y PNOA CC-BY 4.0 scne.es (IGN). Mapa: <a href="https://maplibre.org/" rel="noopener">MapLibre</a>.</p>
   </div>
   <script type="application/json" data-mapa set:html={datos} is:inline></script>
 </div>
@@ -151,9 +151,9 @@ const grupos = [
   .visor .sueltos button { display: inline-flex; align-items: center; gap: 0.35em; } .visor .sueltos svg { transition: rotate 0.2s; } .visor .sueltos [aria-expanded='true'] svg { rotate: 180deg; } .visor .sueltos .encendido { background: var(--lima); color: var(--tinta); }
   .visor .sueltos .encendido:hover { background: var(--lima-palida); } .visor .capas .par { justify-self: start; } .visor .capas .sueltos { grid-area: 1 / 2; justify-self: end; }
   .visor .tipos { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; grid-area: 2 / 1 / auto / -1; justify-self: end; padding: 0.4rem; border-radius: 1.4rem; background: var(--tinta); pointer-events: auto; } .visor .tipos[hidden] { display: none; }
-  .visor .tipos button { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; min-height: 2.5rem; padding: 0.2em 0.95em 0.26em 0.75em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 650 0.97rem/1.1 var(--texto); cursor: pointer; transition: background-color 0.15s; }
+  .visor .tipos button { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; min-height: 2.5rem; padding: 0.2em 0.78em 0.26em 0.62em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 650 0.97rem/1.1 var(--texto); cursor: pointer; transition: background-color 0.15s; }
   .visor .tipos button:hover { background: var(--mar); } .visor .tipos button[aria-pressed='true'] { background: var(--lima); color: var(--tinta); } .visor .tipos button[aria-pressed='true']:hover { background: var(--lima-palida); } .visor .tipos svg { width: 1.2rem; height: 1.2rem; }
-  .visor .tipos .todos { padding-inline: 0.95em; background: none; text-decoration: underline; text-underline-offset: 0.2em; }
+  .visor .tipos .todos { padding-inline: 0.8em; background: none; text-decoration: underline; text-underline-offset: 0.2em; }
   .visor :is(.par, .barra, .etapas button):focus-visible, .visor :is(.par, .tipos) button:focus-visible { outline: 3px solid var(--toxo); outline-offset: 2px; border-radius: 999px; }
   .visor:not(.con-3d) .solo-3d { display: none; }
   /* Sin JavaScript o sin WebGL no se enseñan mandos que no harían nada */
