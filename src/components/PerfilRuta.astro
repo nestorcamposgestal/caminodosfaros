@@ -27,7 +27,8 @@ const COL = ['var(--lima)', 'var(--toxo)'];
   a { display: flex; flex-direction: column; height: 100%; color: var(--espuma) !important; text-decoration: none; }
   .monte { display: block; height: clamp(8rem, 15vw, 14rem); }
   svg { width: 100%; height: 100%; display: block; }
-  path { fill: var(--c); transition: fill 0.2s; }
+  path { fill: var(--c); transition: fill 0.2s; } .monte svg { transform-origin: bottom; transition: scale 0.35s cubic-bezier(0.2, 0.8, 0.25, 1); }
+  @media (min-width: 62.01rem) { a:is(:hover, :focus-visible) .monte svg { scale: 1 1.07; } }
   a:hover path, a:focus-visible path { fill: var(--espuma); }
   .n { font: 400 clamp(2.4rem, 4vw, 3.8rem)/1 var(--rotulo); color: var(--tinta); background: var(--c); padding: 0 0.22em 0.12em; margin-top: -1px; border-radius: 0 0 var(--r-s) 0.2rem; transition: background-color 0.2s; }
   a:hover .n, a:focus-visible .n { background: var(--espuma); }

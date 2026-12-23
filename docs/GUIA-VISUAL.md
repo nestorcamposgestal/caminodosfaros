@@ -20,6 +20,9 @@ Germania One solo en títulos y números grandes.
 | Emblema | `src/ilustracion/logo.mjs` |
 | Iconos | `src/components/Icono.astro` |
 
+**Movimiento:** corto, uno a la vez y como respuesta a algo que ha hecho la persona. Nada en bucle ni apariciones
+al bajar por la página. Se respeta `prefers-reduced-motion`. Las reglas están en `src/styles/global.css`.
+
 **Faros:** cada uno sale de fotografías del edificio real. Antes de tocar uno, abre su foto y respeta lo que
 lo distingue (la lista está en `/marca/`). Las tintas minerales (`ocre`, `gris`…) son solo para los dibujos.
 

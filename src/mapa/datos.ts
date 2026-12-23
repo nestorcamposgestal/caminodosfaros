@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 import { getCollection } from 'astro:content';
 import { getImage } from 'astro:assets';
-import { foto } from '../lib/fotos';
+import { foto, otrasFotos } from '../lib/fotos';
 import { horas, num, ruta } from '../lib/web';
 import luces from '../data/luces.json';
 import { n0, type FotoMapa, type Lamina, type Punto, type Traza } from './geo';
@@ -25,9 +25,9 @@ const FAROS: Record<string, [string, number, [number, number]]> = {
 /** Foto de cada principio de etapa: la del pueblo o la playa donde se sale. */
 const SALIDA = ['malpica', 'praia-de-ninons', 'etapa-3', 'laxe', 'arou', 'camarinas', 'muxia', 'praia-de-nemina'];
 
-/** La foto pedida y sus hermanas (`id-2`, `id-3`), en el tamaño justo para la ficha. */
+/** La foto pedida y sus hermanas (`id-2`, `id-3`…), en el tamaño justo para la ficha. */
 async function fotosDe(principal: string | undefined, id: string): Promise<FotoMapa[] | undefined> {
-  const f = [...new Set([principal, id, `${id}-2`, `${id}-3`])].map((x) => foto(x)).filter((x) => !!x);
+  const f = [...new Set([principal, id, ...otrasFotos(id)])].map((x) => foto(x)).filter((x) => !!x);
   const r = await Promise.all(f.map(async ({ src, alt, autor, licencia, licenciaUrl, origen, nota }) => ({ src: (await getImage({ src, width: Math.min(760, src.width), format: 'webp', quality: 68 })).src, alt, autor, licencia, licenciaUrl, origen, nota })));
   return r.length ? r : undefined;
 }

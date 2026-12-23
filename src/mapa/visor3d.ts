@@ -63,11 +63,16 @@ const filtro = (n: number) => (n ? ['==', ['get', 'n'], n] : ['>', ['get', 'n'],
 export function marcar(el: HTMLElement, p: Punto, quieto: boolean) {
   const d = el.querySelector<HTMLElement>('.destello');
   if (!d || !p.ms || quieto) return;
-  // Cadencia real de la luz: encendida, apagada, encendida…
+  // Cadencia real de la luz: encendida, apagada, encendida… Solo mientras alguien se fija en el faro.
   const total = p.ms.reduce((a, b) => a + b, 0), k: Keyframe[] = [];
   let t = 0;
   p.ms.forEach((m, i) => { const o = i % 2 ? 0 : 1; k.push({ offset: t / total, opacity: o }, { offset: Math.min(1, (t + Math.max(m, i % 2 ? 0 : 160) - 1) / total), opacity: o }); t += m; });
-  d.animate(k.sort((a, b) => a.offset! - b.offset!), { duration: total, iterations: Infinity });
+  k.sort((a, b) => a.offset! - b.offset!);
+  let luz: Animation | undefined;
+  const lucir = (iterations: number) => { luz?.cancel(); luz = d.animate(k, { duration: total, iterations }); };
+  el.addEventListener('pointerenter', (e) => { if (e.pointerType === 'mouse') lucir(Infinity); });
+  el.addEventListener('pointerleave', () => { if (!el.classList.contains('elegida')) luz?.cancel(); });
+  el.addEventListener('elegida', () => lucir(2));
 }
 
 export async function crear(o: Opciones) {

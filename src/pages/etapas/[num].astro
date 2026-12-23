@@ -24,8 +24,8 @@ const NOMBRE = { marea: 'Marea', acantilado: 'Cantil', rio: 'Río que vadear', l
 ---
 <Base titulo={`Etapa ${d.num}: ${d.inicio}–${d.fin}`} descripcion={d.resumen}>
   <header class="hero">
-    <Foto id={d.foto} tipo="mirador" sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito />
-    <svg class="perfil" viewBox="0 0 1600 170" preserveAspectRatio="none" aria-hidden="true"><path d={area(p, 1600, 170, Math.max(150, p.max * 1.08), 14)} fill="var(--lima)" /></svg>
+    <Foto class="foto-grande" id={d.foto} tipo="mirador" sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito />
+    <svg class="perfil sobre-foto" viewBox="0 0 1600 170" preserveAspectRatio="none" aria-hidden="true"><path d={area(p, 1600, 170, Math.max(150, p.max * 1.08), 14)} fill="var(--lima)" /></svg>
   </header>
   <section class="fondo-lima titulo">
     <div class="caja">

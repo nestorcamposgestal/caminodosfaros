@@ -7,7 +7,7 @@ import Icono from '../../components/Icono.astro';
 import Fuentes from '../../components/Fuentes.astro';
 import Tarjeta from '../../components/Tarjeta.astro';
 import luces from '../../data/luces.json';
-import { foto } from '../../lib/fotos';
+import { otrasFotos } from '../../lib/fotos';
 import { ruta, num, TIPOS } from '../../lib/web';
 export async function getStaticPaths() { return (await getCollection('lugares')).map((l) => ({ params: { id: l.id }, props: { l } })); }
 const { l } = Astro.props; const d = l.data, f = d.faro;
@@ -15,11 +15,11 @@ const { Content } = await render(l);
 const luz = (luces as Record<string, { frase: string; aviso?: string }>)[l.id];
 const cerca = (await getCollection('lugares')).filter((x) => x.id !== l.id && (d.tipo === 'faro' ? x.data.tipo === 'faro' : x.data.etapa === d.etapa && x.data.tipo !== 'faro')).slice(0, 3);
 const historias = (await getCollection('historias')).filter((h) => h.data.lugar?.id === l.id);
-const extra = [`${l.id}-2`, `${l.id}-3`].filter((x) => foto(x));
+const extra = otrasFotos(l.id);
 ---
 <Base titulo={d.nombre} descripcion={d.resumen}>
-  <div class="hero"><Foto id={d.foto} tipo={d.tipo} sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito /></div>
-  <div class="caja cabeza"><div class="placa fondo-lima">
+  <div class="hero foto-grande"><Foto id={d.foto} tipo={d.tipo} sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito /></div>
+  <div class="caja cabeza"><div class="placa fondo-lima sobre-foto">
     <p class="que"><Icono tipo={d.tipo} />{TIPOS[d.tipo].uno} · {d.concello} · <a href={ruta(`/etapas/${d.etapa}`)}>Etapa {d.etapa}</a></p>
     <h1>{d.nombre}</h1>
   </div></div>
@@ -30,7 +30,7 @@ const extra = [`${l.id}-2`, `${l.id}-3`].filter((x) => foto(x));
       <Fuentes fuentes={d.fuentes} oficial={d.urlOficial} />
     </div>
     {f && <aside>
-      <Sello id={l.id} nombre={d.nombre} pie={`Desde ${f.anio}`} />
+      <Sello id={l.id} nombre={d.nombre} pie={`Desde ${f.anio}`} encendido />
       <dl>
         <div><dt>Encendido</dt><dd>{f.anio}</dd></div>
         {f.autor && <div><dt>Proyecto</dt><dd>{f.autor}</dd></div>}
@@ -39,7 +39,7 @@ const extra = [`${l.id}-2`, `${l.id}-3`].filter((x) => foto(x));
         {f.alcanceMillas && <div><dt>Alcance</dt><dd>{num(f.alcanceMillas, 0)} millas</dd></div>}
         {f.caracteristica && <div><dt>Señal</dt><dd>{f.caracteristica}</dd></div>}
       </dl>
-      {luz && <p class="nota"><b>Cómo reconocerlo de noche.</b> {luz.frase} El sello parpadea igual. {luz.aviso}</p>}
+      {luz && <p class="nota"><b>Cómo reconocerlo de noche.</b> {luz.frase} Al abrir esta página, el sello lo hace dos veces; pasa por encima y seguirá. {luz.aviso}</p>}
     </aside>}
   </div>
   {cerca.length > 0 && <section class="caja seccion"><h2>{d.tipo === 'faro' ? 'Otras luces' : 'En la misma etapa'}</h2><div class="rejilla">{cerca.map((x) => <Tarjeta id={x.id} {...x.data} />)}</div></section>}

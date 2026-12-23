@@ -103,7 +103,20 @@ a.boton:hover::after { translate: 0.25em 0; }
 @media (max-width: 40rem) { .prosa table { display: block; overflow-x: auto; font-size: 0.93em; } .prosa th, .prosa td { min-width: 6.5rem; } }
 .prosa th, .prosa td { text-align: left; vertical-align: top; padding: 0.55em 0.8em 0.55em 0; border-bottom: 2px solid var(--piedra); }
 
+/* Movimiento: corto, una sola cosa a la vez y siempre como respuesta a algo que ha hecho la persona. Nada en bucle. */
 @view-transition { navigation: auto; }
+/* La foto que tocas en una tarjeta crece hasta ser la cabecera de la página siguiente (script en Base.astro) */
+.foto-grande { view-transition-name: foto-grande; view-transition-class: foto; }
+.saliendo .foto-grande { view-transition-name: none; }
+.saliendo .foto-que-viaja { view-transition-name: foto-grande; view-transition-class: foto; }
+.sobre-foto { view-transition-name: sobre-foto; }
+.saliendo .sobre-foto { view-transition-name: none; }
+.cabecera { view-transition-name: cabecera; }
+::view-transition-group(*) { animation-duration: 0.38s; animation-timing-function: cubic-bezier(0.3, 0.7, 0.2, 1); }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: 0.22s; }
+::view-transition-group(.foto) { overflow: clip; }
+::view-transition-old(.foto), ::view-transition-new(.foto) { height: 100%; object-fit: cover; }
+::view-transition-group(cabecera) { z-index: 2; }
 
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }

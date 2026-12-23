@@ -1,8 +1,8 @@
 ---
 import { sello } from '../ilustracion/faros.mjs';
 import luces from '../data/luces.json';
-interface Props { id: string; nombre?: string; pie?: string; anillo?: boolean; class?: string }
-const { id, nombre = '', pie = '', anillo = true, class: c } = Astro.props;
+interface Props { id: string; nombre?: string; pie?: string; anillo?: boolean; class?: string; /** Da dos vueltas de su cadencia al cargar la página. */ encendido?: boolean }
+const { id, nombre = '', pie = '', anillo = true, class: c, encendido = false } = Astro.props;
 const svg = sello(id, { nombre, pie, anillo });
 // Cadencia real de cada luz (Libro de Faros del IHM): luz, oscuridad, luz… en milisegundos.
 const ms = (luces as Record<string, { ms: number[] }>)[id]?.ms;
@@ -18,9 +18,12 @@ const cuadros = (min: number) => {
   p(total, 1);
   return k.join('');
 };
-const css = ms && `@keyframes luz-${id}{${cuadros(0.12)}}@keyframes rayo-${id}{${cuadros(0.4)}}.luz-${id} .luz{animation:luz-${id} ${ms.reduce((a, b) => a + b, 0)}ms linear infinite}.luz-${id} .rayos{animation:rayo-${id} ${ms.reduce((a, b) => a + b, 0)}ms linear infinite}`;
+// Ocho luces parpadeando a la vez cansan: cada una se enciende solo cuando alguien se fija en ella.
+const total = ms?.reduce((a, b) => a + b, 0), S = `.luz-${id}`;
+const luce = (donde: string, veces: string) => `${donde} .luz{animation:luz-${id} ${total}ms linear ${veces}}${donde} .rayos{animation:rayo-${id} ${total}ms linear ${veces}}`;
+const css = ms && `@keyframes luz-${id}{${cuadros(0.12)}}@keyframes rayo-${id}{${cuadros(0.4)}}${luce(`${S}.encendido`, '2')}${luce(`:is(${S}:hover,a:is(:hover,:focus-visible) ${S})`, 'infinite')}`;
 ---
-<div class:list={['sello-caja', css && `luz-${id}`, c]} role={nombre ? 'img' : undefined} aria-label={nombre ? `Sello de ${nombre}` : undefined} aria-hidden={nombre ? undefined : 'true'} set:html={svg} />
+<div class:list={['sello-caja', css && `luz-${id}`, encendido && 'encendido', c]} role={nombre ? 'img' : undefined} aria-label={nombre ? `Sello de ${nombre}` : undefined} aria-hidden={nombre ? undefined : 'true'} set:html={svg} />
 {css && <style is:inline set:html={css} />}
 <style is:global>
   .sello-caja svg { display: block; width: 100%; height: auto; }

@@ -9,3 +9,5 @@ export function foto(id?: string) {
   return f ? { id, src: f.default, ...fichas[id] } : undefined;
 }
 export const todasLasFotos = () => Object.keys(fichas).sort().map((id) => foto(id)!).filter(Boolean);
+/** Las demás fotos de un lugar o una historia: `id-2`, `id-3`… hasta `id-6`. */
+export const otrasFotos = (id: string) => [2, 3, 4, 5, 6].map((n) => `${id}-${n}`).filter((x) => foto(x));

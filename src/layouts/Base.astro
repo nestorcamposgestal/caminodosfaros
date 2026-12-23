@@ -31,6 +31,18 @@ const indexar = import.meta.env.PUBLIC_INDEXAR === '1';
     <Cabecera />
     <main id="contenido"><slot /></main>
     <Pie />
+    <script>
+      // Marca la foto de la tarjeta pulsada para que viaje a la página siguiente. Sin soporte, no pasa nada.
+      const raiz = document.documentElement;
+      const limpiar = () => { raiz.classList.remove('saliendo'); document.querySelector('.foto-que-viaja')?.classList.remove('foto-que-viaja'); };
+      document.addEventListener('click', (e) => {
+        const a = (e.target as Element).closest?.('a');
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.origin !== location.origin || !/\/(lugares|historias|etapas)\/[^/]+\/$/.test(a.pathname)) return;
+        const f = a.querySelector('.foto') ?? a.closest('article, li, .ficha')?.querySelector('.foto, figure');
+        if (f) { limpiar(); f.classList.add('foto-que-viaja'); raiz.classList.add('saliendo'); }
+      });
+      addEventListener('pageshow', limpiar);
+    </script>
   </body>
 </html>
 <style>

@@ -60,7 +60,7 @@ function iniciar(raiz: HTMLElement) {
   function mostrar(p: Punto, el: HTMLElement) {
     if (estado === 'vuelo') pausar();
     cerrar(false);
-    foco = el; el.classList.add('elegida');
+    foco = el; el.classList.add('elegida'); el.dispatchEvent(new Event('elegida'));
     const f = p.fotos ?? [], aqui = p.url === location.pathname;
     ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="Foto anterior">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="Foto siguiente">›</button></div>' : ''}</figure>` : ''}
 <button type="button" class="cerrar" aria-label="Cerrar la ficha">✕</button>
@@ -73,6 +73,7 @@ ${p.url && !aqui ? `<a class="boton" href="${esc(p.url)}">${p.clase === 'histori
       const pinta = () => {
         const x = f[i];
         img.src = x.src; img.alt = x.alt;
+        if (!quieto.matches) img.decode().then(() => img.animate({ opacity: [0, 1] }, { duration: 260, easing: 'ease-out' }), () => {});
         pie.innerHTML = `${x.nota ? `${esc(x.nota)}. ` : ''}<a href="${esc(x.origen)}" rel="noopener">Foto: ${esc(x.autor)}</a>, ${x.licenciaUrl ? `<a href="${esc(x.licenciaUrl)}" rel="noopener license">${esc(x.licencia)}</a>` : esc(x.licencia)}`;
         if (cuenta) cuenta.textContent = `${i + 1} de ${f.length}`;
       };
@@ -106,7 +107,7 @@ ${p.url && !aqui ? `<a class="boton" href="${esc(p.url)}">${p.clase === 'histori
   }
   // Se recuerda de una etapa a otra
   try { if (localStorage.getItem('desnivel') === 'no') plegar(true); } catch { /* sin almacenamiento, sale siempre */ }
-  pliega.addEventListener('click', () => { const si = !raiz.classList.contains('sin-desnivel'); plegar(si); try { localStorage.setItem('desnivel', si ? 'no' : 'si'); } catch { /* nada que guardar */ } });
+  pliega.addEventListener('click', () => { const si = !raiz.classList.contains('sin-desnivel'); plegar(si); raiz.classList.toggle('desplegado', !si); try { localStorage.setItem('desnivel', si ? 'no' : 'si'); } catch { /* nada que guardar */ } });
 
   /* ---------- 3D, solo cuando hace falta ---------- */
   const webgl = (exigente: boolean) => { try { const g = document.createElement('canvas').getContext('webgl2', { failIfMajorPerformanceCaveat: exigente }); g?.getExtension('WEBGL_lose_context')?.loseContext(); return !!g; } catch { return false; } };
