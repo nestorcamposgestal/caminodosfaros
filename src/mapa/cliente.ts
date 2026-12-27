@@ -6,6 +6,8 @@ import type { Visor3D } from './visor3d';
 interface Datos { base: string; laminas: Record<string, Lamina>; puntos: Punto[]; nombres: string[]; completo: boolean }
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const estrecho = matchMedia('(max-width: 48rem)');
+/** Con el dedo, el mapa responde como en una app: uno mueve y dos acercan, giran e inclinan. */
+const tactil = matchMedia('(pointer: coarse)');
 let pedido: Promise<Traza[]> | undefined;
 /** Pueblos con sus servicios; se descarga una vez, cuando alguien los enciende. */
 interface Red { pueblos: Punto[]; servicios: Punto[] }
@@ -143,7 +145,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
         raiz.classList.add('abriendo'); // el recuadro toma ya su tamaño final: el encuadre depende de él
         lienzo.hidden = false;
         const pedida = etapa;
-        const v = await crear({ lienzo, base: D.base, trazas, todas, puntos: D.puntos, etapa, quieto: quieto.matches, dosDedos: !D.completo || estrecho.matches, ve, alPulsar: mostrar, alTocar: () => { if (estado === 'vuelo') pausar(); if (estrecho.matches) plegarTipos(); } });
+        const v = await crear({ lienzo, base: D.base, trazas, todas, puntos: D.puntos, etapa, quieto: quieto.matches, conCtrl: !D.completo && !tactil.matches, ve, alPulsar: mostrar, alTocar: () => { if (estado === 'vuelo') pausar(); if (estrecho.matches) plegarTipos(); } });
         visor = v; raiz.classList.add('con-3d'); abrir.hidden = true;
         lamina.inert = true;
         if (red) { v.servicios(red.pueblos, red.servicios); aplicar(); }

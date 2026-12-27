@@ -10,7 +10,7 @@ const EXAGERACION = 1.35; // La misma que lleva calculada la altura de cámara d
 /** Rumbo de cada encuadre. El Camiño entero se mira desde el mar en apaisado y desde el sur en vertical. */
 const RUMBO = [132, 0, 20, 0, 30, 25, 60, 75, 80];
 interface Vuelo { paso: number; total: number; v: number[][] }
-export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; quieto: boolean; dosDedos: boolean; /** Qué puntos quiere ver la persona. */ ve(p: Punto): boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
+export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; quieto: boolean; /** Con ratón, en medio de una página: la rueda sigue bajando la página salvo que se pulse Ctrl. */ conCtrl: boolean; /** Qué puntos quiere ver la persona. */ ve(p: Punto): boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
 
 let registrado = false;
 function teselas(base: string, indices: Record<string, Record<string, Record<string, number[]>>>) {
@@ -101,9 +101,19 @@ export async function crear(o: Opciones) {
 
   const mapa = new Mapa({
     container: o.lienzo, style: estilo(o.base, o.trazas, etapa), bounds: limites(etapa), fitBoundsOptions: { padding: 40, pitch: vista(etapa).pitch, bearing: vista(etapa).bearing },
-    minZoom: 8.2, maxZoom: 16.5, maxPitch: 78, maxBounds: [-9.95, 42.5, -8.05, 43.72], pixelRatio: dpr, attributionControl: false, cooperativeGestures: o.dosDedos,
+    minZoom: 8.2, maxZoom: 16.5, maxPitch: 78, maxBounds: [-9.95, 42.5, -8.05, 43.72], pixelRatio: dpr, attributionControl: false, cooperativeGestures: o.conCtrl,
     locale: { 'CooperativeGesturesHandler.MobileHelpText': 'Usa dos dedos para mover el mapa', 'CooperativeGesturesHandler.WindowsHelpText': 'Usa Ctrl y la rueda para acercar', 'CooperativeGesturesHandler.MacHelpText': 'Usa ⌘ y la rueda para acercar', 'NavigationControl.ZoomIn': 'Acercar', 'NavigationControl.ZoomOut': 'Alejar', 'NavigationControl.ResetBearing': 'Girar al norte', 'Map.Title': 'Mapa 3D' },
   });
+  // Dos dedos arriba o abajo inclinan el mapa. La librería exige ponerlos en horizontal y un arranque casi perfecto;
+  // aquí basta con que vayan a la par y más en vertical que de lado. Si se separan o giran, es acercar o rotar.
+  let inclina: boolean | undefined;
+  o.lienzo.addEventListener('touchstart', () => { inclina = undefined; }, { passive: true, capture: true });
+  mapa.touchPitch.gestureBeginsVertically = (a, b) => {
+    if (inclina !== undefined) return inclina;
+    const x = Math.abs(a.x + b.x) / 2, y = Math.abs(a.y + b.y) / 2, abre = Math.hypot(a.x - b.x, a.y - b.y), lento = Math.min(a.mag(), b.mag()), veloz = Math.max(a.mag(), b.mag());
+    if (Math.max(x, y, abre) < 7 || (lento < 2 && veloz < 18)) return undefined; // aún no se sabe
+    return (inclina = y > x && y > abre);
+  };
   /** Cámara que llena el hueco libre con la traza. Se calcula proyectando los puntos: la caja del mapa, girada, dejaría mucho mar vacío. */
   const camaraDe = (n: number): CameraOptions => {
     const { hueco, pitch, bearing } = vista(n), W = o.lienzo.clientWidth, H = o.lienzo.clientHeight, l = o.todas[n].linea, salto = Math.ceil(l.length / 160);

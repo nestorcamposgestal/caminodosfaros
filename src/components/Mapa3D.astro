@@ -63,6 +63,7 @@ const grupos = [
         <button type="button" class="pliega" data-desnivel aria-expanded="true" aria-controls={`desnivel-${etapa}`}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M1 20 7.500 9l3.500 5L16 4l7 16z" fill="currentColor" /></svg><span>Ocultar desnivel</span></button>
       </div>
       <p class="pista">Toca cualquier punto para ver su foto. En «Servicios» tienes dónde dormir y comer.</p>
+      <p class="pista gestos">Un dedo mueve el mapa. Con dos lo acercas, lo giras y, si los deslizas arriba o abajo, lo inclinas.</p>
       <p class="ahora" data-ahora></p>
       <div class="mandos">
         <button type="button" class="boton lima" data-volar>{etapa ? 'Sobrevolar la etapa' : 'Sobrevolar el Camiño'}</button>
@@ -185,6 +186,7 @@ const grupos = [
   .visor .pliega { display: inline-flex; align-items: center; gap: 0.45em; min-height: 2.4rem; padding: 0.2em 1em 0.25em 0.8em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 700 0.95rem/1.1 var(--texto); cursor: pointer; } .visor .pliega:hover { background: var(--mar); } .visor .pliega svg { color: var(--lima); }
   /* Sin el desnivel, el tablero se queda en una franja y el mapa gana ese sitio */
   .visor.sin-desnivel .grafico { display: none; } .visor.sin-desnivel .tablero { grid-template-columns: minmax(0, 1fr); padding-top: 1rem; }
+  .visor .datos .gestos { display: none; } @media (pointer: coarse) { .visor.con-3d:not(.sin-desnivel) .datos .gestos { display: block; margin-top: -0.5rem; } }
   .visor.sin-desnivel .datos { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 1.6rem; } .visor.sin-desnivel .linea { margin-top: 0; } .visor.sin-desnivel .datos .pista { display: none; } .visor.sin-desnivel .mandos { margin-left: auto; }
   .visor.sin-desnivel:not([data-estado='quieto']) .ahora { display: block; }
   .visor.sin-desnivel .escena { height: clamp(24rem, 78vh, 54rem); }
