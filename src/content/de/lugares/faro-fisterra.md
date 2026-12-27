@@ -4,7 +4,7 @@ resumen: "Ende des Camiño, bei km 200. Er leuchtet seit 1853, geplant von Féli
 autor: "Félix Uhagón"
 ---
 
-Das war’s. Zweihundert Kilometer seit dem Licht auf der Mole von Malpica, und hier ist kein Land mehr übrig, über das man gehen könnte. Tu, was du tun musst: den Stein berühren, ein bisschen weinen, die Stiefel ausziehen. Verbrennen nicht, das hier ist Buschland, und das brennt.
+Das war’s. Zweihundert Kilometer seit dem Licht auf der Mole von Malpica, und hier ist kein Land mehr übrig, über das man gehen könnte. Tu, was du tun musst: den Stein berühren, ein bisschen weinen, die Schuhe ausziehen. Verbrennen nicht, das hier ist Buschland, und das brennt.
 
 Der Leuchtturm ist der älteste der Route. Zum ersten Mal leuchtete er 1853, einen Monat vor dem auf den Sisargas, nach Plänen von Félix Uhagón: ein rechteckiges Haus für drei Wärter und ein achteckiger Turm aus Quadersteinen, 17 Meter hoch. Er ist niedrig, weil er nicht mehr braucht. Den Rest erledigt das Kap, und so steht das Licht 143 Meter über dem Meer. Alle fünf Sekunden gibt er einen Blitz, und der reicht laut Hydrografischem Institut 23 Seemeilen weit, auch wenn in manchem Prospekt dreißig steht.
 

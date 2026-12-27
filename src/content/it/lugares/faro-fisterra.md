@@ -20,4 +20,4 @@ Nell’ottobre del 1596 una tempesta distrusse davanti a questo capo una flotta 
 
 Questo non è il punto più occidentale dell’Europa continentale, che è al Cabo da Roca, in Portogallo. E nemmeno quello della Galizia, che è Touriñán, dove hai già messo piede ieri. È un’altra cosa: il posto dove da secoli un sacco di gente decide che il cammino finisce. Noi pure.
 
-Ci si arriva dal Monte do Facho e si torna per la strada, tre chilometri in discesa fino al paese. Al tramonto c’è molta gente e ci sono molte auto: gilet catarifrangente o frontale, e sul lato sinistro.
+Ci si arriva dal monte do Facho e si torna per la strada, tre chilometri in discesa fino al paese. Al tramonto c’è molta gente e ci sono molte auto: gilet catarifrangente o frontale, e sul lato sinistro.

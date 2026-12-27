@@ -1,6 +1,6 @@
 ---
 nombre: "Praia de Barizo"
-resumen: "Die letzte Gelegenheit zum Essen, Trinken und Flaschefüllen vor dem Monte Nariga. Von hier bis Niñóns hat nichts mehr offen."
+resumen: "Die letzte Gelegenheit, vor dem Monte Nariga zu essen, zu trinken und die Flasche zu füllen. Von hier bis Niñóns hat nichts mehr offen."
 ---
 
 Barizo ist ein kleiner Strand mit einer Dusche, einem Brunnen und einer gewaltigen Tugend: Die Bars sind gleich nebenan. An der Asphaltgeraden, die herführt, kannst du dich an mehreren Stellen hinsetzen, und eine davon, As Garzas, hat laut offizieller Website einen Michelin-Stern. Du musst da nicht mit Wanderstiefeln hinein. Es gibt auch welche, bei denen eher belegte Brote auf den Tisch kommen.

@@ -4,7 +4,7 @@ entradilla: "Unterhalb des Leuchtturms Roncudo holt man die begehrtesten Entenmu
 epoca: "20. Jahrhundert und heute"
 ---
 
-Vom Pfad aus sehen sie aus wie Verrückte. Drei oder vier Gestalten in Neopren am Rand der Gischt, eine davon mit dem Gesicht zum Meer, und die tut scheinbar gar nichts. Das ist die, die am meisten arbeitet. Sie passt auf die Welle auf.
+Vom Pfad aus sehen sie aus wie Verrückte. Drei oder vier Gestalten in Neopren am Rand der Gischt, eine davon mit dem Gesicht zum Meer, und die tut scheinbar gar nichts. Das ist die, die am meisten arbeitet. Sie behält die Welle im Auge.
 
 ## Zweieinhalb Stunden
 

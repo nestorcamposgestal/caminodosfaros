@@ -6,7 +6,7 @@ epoca: "Legende; Santuario aus dem 18. Jahrhundert"
 
 Der Apostel Jakobus predigte in Galicien, und es lief schlecht. Er stand an der windigsten Spitze von Muxía, schaute aufs Meer und dachte ans Aufhören, da sah er ein Boot kommen. Es war aus Stein. Darin saß die Jungfrau Maria und wollte ihm Mut machen.
 
-Das Boot ist geblieben. Es sind die Felsen, die du vor der Wallfahrtskirche siehst, und mit ein wenig gutem Willen erkennt man die Teile: Der Rumpf ist die *pedra de Abalar* (Wackelstein), das Segel ist die *pedra dos Cadrís* (Kreuzstein, fürs Kreuz im Rücken), und ein Stück weiter liegt das Ruder. Nicht alle Quellen verteilen die Rollen gleich. Die offizielle Website des Camiño zum Beispiel vertauscht Segel und Rumpf. Bei einem Boot aus Granit macht das auch nichts mehr.
+Das Boot ist geblieben. Es sind die Felsen, die du vor der Wallfahrtskirche siehst, und mit ein wenig gutem Willen erkennt man die Teile: Der Rumpf ist die *pedra de Abalar* (Wackelstein), das Segel ist die *pedra dos Cadrís* (Lendenstein), und ein Stück weiter liegt das Ruder. Nicht alle Quellen verteilen die Rollen gleich. Die offizielle Website des Camiño zum Beispiel vertauscht Segel und Rumpf. Bei einem Boot aus Granit macht das auch nichts mehr.
 
 ## Was die Steine können
 
@@ -22,7 +22,7 @@ Dass man hier schon vor dem Christentum Steine verehrte, haben viele Autoren ver
 
 Die Kirche, die du siehst, ist barock und vom Anfang des 18. Jahrhunderts. Am 25. Dezember 2013 schlug ein Blitz ein, und sie brannte. Verloren ging der Hochaltar, geschnitzt von Miguel de Romay, und mit ihm ein guter Teil von dem, was drinnen war, zum Beispiel die Schiffsmodelle, die Seeleute dagelassen hatten, wenn sie heil zurückgekommen waren.
 
-Ein paar Tage später stand das, was übrig war, beim Dreikönigssturm 2014 mitten im Wasser. Man hat die Kirche restauriert, und 2015 ging sie wieder auf. Seit 2017 hängt dort, wo der Altar war, eine bedruckte Folie, die ihn in voller Größe zeigt. Von Weitem merkt man nichts.
+Ein paar Tage später stand das, was übrig war, beim Dreikönigssturm 2014 mitten im Wasser. Man hat die Kirche restauriert, und seit 2015 ist sie wieder offen. Seit 2017 hängt dort, wo der Altar war, eine bedruckte Folie, die ihn in voller Größe zeigt. Von Weitem merkt man nichts.
 
 ## Die Romería
 

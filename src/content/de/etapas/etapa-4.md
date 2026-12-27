@@ -4,7 +4,7 @@ resumen: "Wenn du nur eine Etappe ausprobierst, dann diese. Leuchtturm Laxe, der
 avisos:
   - "Der Abstieg vom Peñón do Castro nach Soesto (km 4,3 bis 5,1) führt über glatten Fels. Nass ist er richtig rutschig. Das ist die heikelste Stelle an einem sonst freundlichen Tag. Wenn es regnet, setz dich hin und rutsch auf dem Hintern runter, die Würde trocknet wieder."
   - "Geh vorsichtig an der Brandungshöhle Furna da Espuma (km 2,4) vorbei: Das Meer schlägt mit Wucht hinein und spritzt hoch. Schau sie dir vom Pfad aus an, und nimm Kinder an die Hand."
-  - "In Soesto querst du am Strand einen Bach. Führt er viel Wasser oder ist im Meer gerade Hochwasser, nimm den Holzsteg. Vor Soesto und Traba liegt offenes Meer mit Strömung: etwas zum Anschauen und für Leute, die surfen können."
+  - "In Soesto querst du am Strand einen Bach. Führt er viel Wasser oder ist gerade Flut, nimm den Holzsteg. Vor Soesto und Traba liegt offenes Meer mit Strömung: etwas zum Anschauen und für Leute, die surfen können."
   - "Soesto: Im März 2025 forderte die Xunta (die galicische Regierung) eine andere Route, zum Schutz von Omphalodes littoralis subsp. gallaecica und des Seeregenpfeifers (píllara das dunas). Der Abschnitt deckt sich mit dem PR-G 114, der offiziell anerkannt ist. Der Verein rechnet mit 5,8 km Asphalt, um ihn zu umgehen."
   - "Traba: Hier nennt die Xunta die vom Aussterben bedrohte Linaria aguillonensis, dazu den Triel und die Rohrammer (escribenta das canaveiras), und fordert auch dort eine Alternative. Bis es so weit ist: den Weg nicht verlassen und nicht ins Schilf hinuntergehen."
 tramos:
@@ -85,7 +85,7 @@ Hinter dem Bach Rego da Albariza bist du in Vimianzo, einer Gemeinde, die rund v
 
 ## Man
 
-Am Kai von Camelle machte ein großer, hagerer Deutscher im Lendenschurz aus seinem Zuhause ein Freilichtmuseum. Manfred Gnädinger kam 1962 auf dem Weg nach Muxía hier vorbei und ging nicht mehr weiter. Rund um seine Hütte ließ er einen Garten aus runden Steinen, Knochen und Crebas wachsen. So nennen wir, was das Meer anspült. Das Öl der Prestige färbte den Garten im November 2002 schwarz, und am 28. Dezember starb er selbst. Was übrig ist, hält den Stürmen stand, so gut es kann; im Ort bewahrt ein Museum seine Hefte auf.
+Am Kai von Camelle machte ein großer, hagerer Deutscher im Lendenschurz aus seinem Zuhause ein Freilichtmuseum. Manfred Gnädinger kam 1962 auf dem Weg nach Muxía hier vorbei und ging nicht mehr weiter. Rund um seine Hütte ließ er einen Garten aus runden Steinen, Knochen und Crebas wachsen. So nennen wir, was das Meer anspült. Das Öl der *Prestige* färbte den Garten im November 2002 schwarz, und am 28. Dezember starb er selbst. Was übrig ist, hält den Stürmen stand, so gut es kann; im Ort bewahrt ein Museum seine Hefte auf.
 
 Von Camelle nach Arou ist es ein Spaziergang zwischen Steinmauern, mit dem Wasser zur Rechten und wenig Lust anzukommen. Arou, das sind ein Strand, ein paar Boote und zwei Bars. Morgen wird es wild.
 

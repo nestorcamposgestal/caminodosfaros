@@ -12,7 +12,7 @@ As fontes non se poñen de acordo na data. O edificio aparece rematado en 1995, 
 
 Na punta que mira ao océano colocouse un bronce de Manolo Coia, *O Atlante*, datado en 1994: metade persoa, metade gaivota, a piques de botarse a voar. A web oficial conta que o roubaron e que ninguén o repuxo. Se non o atopas, non é que esteas buscando mal.
 
-Arredor, o granito do monte fai de escultor pola súa conta e sen cobrar. Verás tamén unha alfombra carnosa de flor rechamante: é unlla de gato, unha planta invasora que lles come o sitio ás de aquí. Bonita, si. Benvida, non.
+Arredor, o granito do monte fai de escultor pola súa conta e sen cobrar. Verás tamén unha alfombra carnosa de flor rechamante: é uña de gato, unha planta invasora que lles come o sitio ás de aquí. Bonita, si. Benvida, non.
 
 ## Antes de seguir
 

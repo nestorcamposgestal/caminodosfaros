@@ -10,7 +10,7 @@ Eine Gruppe von Freunden beschloss, etwas zu tun. Sie suchten sich zwei Orte aus
 
 ## Neun von zehn
 
-Am Ende wurde daraus ein Verein, Mar de Fábula, mit eigenen Räumen am Ende des Strands von Camelle. 2018, nach fünf Wintern Arbeit, erzählten sie *El Independiente*, dass 90 % von dem, was sie aufsammelten, Plastik war. Netzreste sind dabei, Kisten, Bojen, Gummihandschuhe, die nie ein Paar ergeben, und händeweise Wattestäbchen. Die Wattestäbchen wirft kein Schiff über Bord. Die kommen durchs Klo.
+Am Ende wurde daraus ein Verein, Mar de Fábula, mit eigenen Räumen am Ende des Strands von Camelle. 2018, nach fünf Wintern Arbeit, erzählten sie der Zeitung *El Independiente*, dass 90 % von dem, was sie aufsammelten, Plastik war. Netzreste sind dabei, Kisten, Bojen, Gummihandschuhe, die nie ein Paar ergeben, und händeweise Wattestäbchen. Die Wattestäbchen wirft kein Schiff über Bord. Die kommen durchs Klo.
 
 Die Costa da Morte hat Pech mit der Geografie. Sie liegt an einer Ecke des Atlantiks, und die Stürme aus Westen treiben alles, was schwimmt, zu ihr hin. Außerdem kommen auf der Schifffahrtsroute vor Fisterra mehr als vierzigtausend Schiffe im Jahr vorbei, so steht es in einer Präsentation des Vereins.
 

@@ -4,7 +4,7 @@ resumen: "Er leuchtet seit dem 29. Juni 1853 auf einer Insel ohne Nachbarn, und 
 autor: "Celedonio de Uribe; Umbau von 1915, Salvador López Miño"
 ---
 
-Diesen Leuchtturm erreichst du nicht zu Fuß. Er steht auf der Illa Grande, der größten der drei Sisargas (die anderen heißen Pequena und Malante), und der Kanal zwischen ihnen und dem Cabo de San Adrián ist an der schmalsten Stelle rund 750 Meter breit. Ein Linienschiff gibt es nicht. Fast die ganze erste Etappe hast du ihn an deiner Seite, und irgendwann gewinnst du ihn lieb, aus purer Beharrlichkeit seinerseits.
+Diesen Leuchtturm erreichst du nicht zu Fuß. Er steht auf der Illa Grande, der größten der drei Sisargas (die anderen heißen Pequena und Malante), und der Kanal zwischen ihnen und dem Cabo de San Adrián ist an der schmalsten Stelle rund 750 Meter breit. Eine feste Bootsverbindung gibt es nicht. Fast die ganze erste Etappe hast du ihn an deiner Seite, und irgendwann gewinnst du ihn lieb, einfach weil er nicht lockerlässt.
 
 Zum ersten Mal leuchtete er am 29. Juni 1853, einen Monat nach dem von Fisterra, und damit steht er auf Platz zwei der alten Leuchttürme der Costa da Morte. Geplant hat ihn Celedonio de Uribe, gekostet hat er 117.953 Reales. Das heutige Licht, drei Blitze und eine lange Pause, läuft seit dem 1. Oktober 1915, als Salvador López Miño mit dem Umbau fertig war. Im April desselben Jahres hatte schon das Nebelhorn angefangen, in einem eigenen Gebäude zweihundert Meter vom Turm entfernt.
 

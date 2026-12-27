@@ -69,7 +69,7 @@ puntos:
 
 ## Leite condensado nas paredes
 
-As casas de Arou acábanse axiña e o Camiño bótase á dereita, cara a Xan Ferreiro. Aquí embarrancou en 1927 o Nil, un vapor francés cargado de sedas, coches e champaña. A tripulación salvouse enteira e a carga acabou repartida polas casas de media comarca. Cóntase que alguén confundiu as latas de leite condensado con pintura e encalou a fachada. Coa primeira visita das moscas soubo o que fixera.
+As casas de Arou acábanse axiña e o Camiño bótase á dereita, cara a Xan Ferreiro. Aquí embarrancou en 1927 o *Nil*, un vapor francés cargado de sedas, coches e champaña. A tripulación salvouse enteira e a carga acabou repartida polas casas de media comarca. Cóntase que alguén confundiu as latas de leite condensado con pintura e encalou a fachada. Coa primeira visita das moscas soubo o que fixera.
 
 É a historia amable do día. As outras veñen despois.
 
@@ -83,13 +83,13 @@ Ao darlle a volta á punta sae o Trece enteiro, con Punta Boi ao fondo. Levas ce
 
 ## Cento setenta e dous
 
-O Cemiterio dos Ingleses é un recinto de pedra pequeno e baixo, chantado diante do mar que o encheu. O Serpent, da armada británica, bateu contra Punta Boi a noite do 10 de novembro de 1890. Ían a bordo 175 homes e salváronse tres. Os veciños de Xaviña e de Camariñas fóronos recollendo da praia durante días. Antes caera alí o Iris Hull e tres anos máis tarde caería o Trinacria. A partir de entón os mariños ingleses empezaron a chamarlle a esta beira a costa da morte.
+O Cemiterio dos Ingleses é un recinto de pedra pequeno e baixo, chantado diante do mar que o encheu. O *Serpent*, da armada británica, bateu contra Punta Boi a noite do 10 de novembro de 1890. Ían a bordo 175 homes e salváronse tres. Os veciños de Xaviña e de Camariñas fóronos recollendo da praia durante días. Antes caera alí o *Iris Hull* e tres anos máis tarde caería o *Trinacria*. A partir de entón os mariños ingleses empezaron a chamarlle a esta beira a costa da morte.
 
 Os muros quitan o vento e todo o mundo come ao seu abrigo. Pódese facer sen lle faltar ao respecto a ninguén: fálase baixo e recóllese ata a última miga.
 
 ## O faro que non chega
 
-Desde o cemiterio xa ves Vilán, e vas seguir véndoo dúas horas. A pista é boa e a paisaxe enorme, así que o truco é mirar outra cousa. A carón da urbanización de Reira está a áncora do Prima, unha gabarra que encallou en 2014. Máis adiante, a Pedra do Oso, que en 2002 desapareceu e volveu aparecer nunha obra da Coruña, para onde a levaran cun guindastre.
+Desde o cemiterio xa ves Vilán, e vas seguir véndoo dúas horas. A pista é boa e a paisaxe enorme, así que o truco é mirar outra cousa. A carón da urbanización de Reira está a áncora do *Prima*, unha gabarra que encallou en 2014. Máis adiante, a Pedra do Oso, que en 2002 desapareceu e volveu aparecer nunha obra da Coruña, para onde a levaran cun guindastre.
 
 O faro Vilán, por fin, érguese sobre o seu penedo desde 1896 e foi o primeiro eléctrico de España. Dentro hai exposición e cafetaría. Fóra, vento. Senta un pouco: quedan case oito quilómetros, aínda que ningún malo.
 

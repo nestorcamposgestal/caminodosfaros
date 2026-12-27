@@ -3,7 +3,7 @@ lema: "Malpica verabschiedet dich mit Möwen, Niñóns empfängt dich ohne Empfa
 resumen: "Los geht es am Hafenlicht von Malpica, dann reiht sich ein halbes Dutzend Strände aneinander, die Sisargas immer gegenüber, und in Seiruga heißt es Schuhe aus. Am Hafen von Barizo hört der Spaß auf: Monte Nariga, der Leuchtturm in Form eines Schiffsbugs und ein Schlussstück, das du bei Tageslicht gehen musst."
 division: "Barizo (km 13), mit Bars, Landhaus und Hütten direkt am Weg. So bleibt der ganze Monte Nariga für den zweiten Tag, mit frischen Beinen und reichlich Zeit."
 avisos:
-  - "In Seiruga (km 10,2) geht es barfuß durch den Bach Rego do Esteiro. Bei Niedrigwasser im Meer ist das in zwei Minuten erledigt. Bei Hochwasser im Meer und angeschwollenem Bach, vor allem von Januar bis März, kann dir das Wasser über die Hüfte reichen. Sieht es nicht gut aus, beginnt die Alternative in Beo: durchs Dorf und auf einer Straße ohne Seitenstreifen."
+  - "In Seiruga (km 10,2) geht es barfuß durch den Bach Rego do Esteiro. Bei Ebbe ist das in zwei Minuten erledigt. Bei Flut und angeschwollenem Bach, vor allem von Januar bis März, kann dir das Wasser über die Hüfte reichen. Sieht es nicht gut aus, beginnt die Alternative in Beo: durchs Dorf und auf einer Straße ohne Seitenstreifen."
   - "Vom Hafen von Barizo bis zum Leuchtturm Punta Nariga (km 14,4 bis 17,6) ist der Pfad schmal, uneben und stellenweise sehr steil. Bei Regen oder starkem Wind lass es bleiben. Am Alto do Cabalo, km 15,2, gibt es einen Notausstieg."
   - "Vom Leuchtturm nach Niñóns nur bei Tageslicht: Du gehst an der Steilküste, und laut offizieller Website hat das Handy dort keinen Empfang. Wer um 10:00 Uhr startet, kommt gegen 18:15 Uhr an, und da ist im Dezember die Sonne schon weg. Im Winter heißt es früh raus."
   - "Der Brunnen an der Praia de Barizo (km 13,6, 150 Meter abseits vom Weg) ist der letzte des Tages. Zwischen Malpica und San Adrián gibt es mehrere, aber die offizielle Website rät von dem Brunnen vor der Fonte dos Romeiros ab, den die Leute hier „a fonte da gripe“ (Grippebrunnen) nennen. Geh mit vollen Flaschen los."
@@ -76,7 +76,7 @@ Es folgen der Anstieg vom Hafen, der Paseo do Caldeirón und Area Maior, für ei
 
 Oben stehen die Kapelle und der Aussichtspunkt, und davor, eine Meile entfernt, liegen die Inseln. Die hast du jetzt die halbe Etappe lang vor Augen. Das Kap ist der nördlichste Punkt des Camiño, und bis Beo geht es auf einem Fischerpfad außen um den Berg herum. Es geht auch oben bei den Antennen vorbei, bequemer und deutlich reizloser.
 
-Der Pfad ist schmal und geht sich gut, bis auf ein paar Stellen direkt neben dem Abgrund, an denen der Blick auf den Boden gehört. Willst du die Insel anschauen, bleib stehen. Dann taucht unten Beo auf, eingeklemmt zwischen Felswänden und geschützt vor dem Nordostwind, mit Steintischen, die dastehen wie bestellt. Bei Niedrigwasser kommst du über den Sand wieder heraus, sonst über die Holztreppe und durchs Dorf.
+Der Pfad ist schmal und geht sich gut, bis auf ein paar Stellen direkt neben dem Abgrund, an denen der Blick auf den Boden gehört. Willst du die Insel anschauen, bleib stehen. Dann taucht unten Beo auf, eingeklemmt zwischen Felswänden und geschützt vor dem Nordostwind, mit Steintischen, die dastehen wie bestellt. Bei Ebbe kommst du über den Sand wieder heraus, sonst über die Holztreppe und durchs Dorf.
 
 ## Schuhe aus in Seiruga
 

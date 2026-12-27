@@ -3,7 +3,7 @@ lema: "Mountains at sea level, and not one fountain in 25 kilometres."
 resumen: "The toughest. Ten kilometres of up and down between Lourido and Moreira, with Monte Cachelmo, Punta Buitra, Cuño, O Pedrouzo and a 25% descent. After that it’s nearly all flat: the loop round Touriñán, the westernmost point of mainland Spain, and Nemiña."
 division: "Praia de Moreira (km 13.6), right where the bad part ends. The beach has no services: there are rural guesthouses in nearby villages such as Morpeguite and Buiturón. Arrange beforehand for someone to pick you up."
 avisos:
-  - "The official table doesn’t show a single fountain or bar on the whole stage. All there is is the stream at Cuño (km 9.6), and that’s for your feet. Leave Muxía with three litres of water and your lunch packed."
+  - "The official table doesn’t show a single fountain or bar on the whole stage. There’s only the stream at Cuño (km 9.6), and that’s for your feet. Leave Muxía with three litres of water and your lunch packed."
   - "Neither Monte Cachelmo nor the Cuño cliffs can be got round on the sea side. At Cuño, from the stream, you climb inland; following the coast doesn’t lead anywhere good. Trust the arrows, not the paths that wander off towards the edge."
   - "The descent to Moreira (km 12.9) is six hundred metres at an average gradient of 25%, on loose ground. In the rain it’s a slide. Poles, short steps and patience: it’s the steepest slope on the Camiño."
   - "Set off at 10:00 and you’ll reach Nemiña at around 19:15. In autumn and winter, leave at first light or split it at Moreira. The hard half can’t be done in the dark, and in the afternoon you’ve got the sun in your face."
@@ -92,5 +92,5 @@ The rest is a bit of quiet tarmac, the village of Talón and the way down to Nem
 - **Water.** Three litres. Muxía is the last tap of the day.
 - **Grip.** Boots with a good tread, and poles. The descents at Lourido, Cachelmo and Moreira punish anyone with smooth soles.
 - **Long trousers.** There’s gorse along nearly all of the first half.
-- **Weather.** In fog or a storm, leave it for another day. Between Lourido and Moreira the only ways out are along lengthy tracks.
+- **Weather.** In fog or a storm, leave it for another day. Between Lourido and Moreira the only ways out are long tracks.
 - **The end.** There aren’t many beds in Nemiña. Lires, which is already on the next stage, has a good few more. You get back to Muxía by taxi; book it well ahead.

@@ -10,7 +10,7 @@ Wenn du spät am Tag auf den Monte do Facho steigst und zwischen den Felsen etwa
 
 1583 erschien in Paris ein Buch mit dem Titel *La silva curiosa*, geschrieben von einem Mann aus Navarra namens Julián Íñiguez de Medrano. Er erzählt darin, wie er auf Pilgerfahrt nach Fisterra war und ihm ein Hirte von einer Frau berichtete, wild, alt und hässlich, die zur Zeit des Krieges gegen die Mauren nach Galicien gekommen war.
 
-Das war Orcavella. Ihr genügte ein Blick, um dich zu töten, oder deine Hand zu streifen. Sie konnte sich unsichtbar machen. Sie aß Kinder, und zwar mit so viel Appetit, dass das halbe Königreich am Ende leer war. Zeit hatte sie reichlich, denn sie wurde 176 Jahre alt.
+Das war Orcavella. Sie tötete mit einem Blick oder indem sie nur deine Hand streifte. Sie konnte sich unsichtbar machen. Sie aß Kinder, und zwar mit so viel Appetit, dass das halbe Königreich am Ende leer war. Zeit hatte sie reichlich, denn sie wurde 176 Jahre alt.
 
 ## Zu zweit in einem Grab
 
@@ -22,7 +22,7 @@ Wie lange er geschrien hat, sagt die Geschichte nicht. Besser so.
 
 ## Was unter der Geschichte liegt
 
-Das eine muss man vom anderen trennen. **Dass es das Buch gibt und aus welchem Jahr es ist, steht fest.** Ob Medrano die Geschichte so wiedergab, wie er sie gehört hatte, oder ob er sie zu Hause vor dem Tintenfass ausgeschmückt hat, lässt sich nicht herausfinden.
+Das muss man auseinanderhalten. **Dass es das Buch gibt und aus welchem Jahr es ist, steht fest.** Ob Medrano die Geschichte so wiedergab, wie er sie gehört hatte, oder ob er sie zu Hause vor dem Tintenfass ausgeschmückt hat, lässt sich nicht herausfinden.
 
 Die Gelehrten haben sich vor allem den Namen angesehen. Er kann von *arca* kommen, und das heißt Grab; dann wäre sie die Alte vom Dolmen. Oder es steckt eine *orca* darin, im Sinn von Menschenfresserin, und das passt recht gut zum Speiseplan. Allein ist sie nicht: In Schottland, in Irland und auf der Isle of Man gibt es ganz ähnliche furchtbare Greisinnen, die mit dem Winter und den Steinen zu tun haben, und auch dort heißen sie „die Alte“. Der Atlantik hat, wie es aussieht, eine gemeinsame Großmutter, und Bonbons verteilt sie nicht.
 

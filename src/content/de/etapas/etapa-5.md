@@ -3,7 +3,7 @@ lema: "Hier hat sich die Costa da Morte ihren Namen verdient."
 resumen: "Offenes Meer, kein einziges Dorf und viele Schiffbrüche. Von Arou durch ein Felsenchaos nach Santa Mariña, dann die Düne von Monte Branco, die Praia do Trece, der Cemiterio dos Ingleses (Friedhof der Engländer) und Reira bis zum Leuchtturm Vilán. Hier liegt die Mitte des Camiño, und das hier fällt einem später als Erstes wieder ein."
 avisos:
   - "Zwischen dem Brunnen von Arou (km 0,5) und dem Café im Leuchtturm Vilán (km 15,9) verzeichnet die offizielle Tabelle keinen Brunnen und keine Bar. Geh mit zwei Litern pro Person los, bei Hitze mit mehr: Schatten gibt es den ganzen Tag kaum."
-  - "Ist Hochwasser, musst du auf den letzten Metern vor dem Hafen Santa Mariña und am Kiesstrand gleich dahinter über die großen runden Steine. Das geht, aber langsam und mit beiden Händen frei."
+  - "Bei Flut musst du auf den letzten Metern vor dem Hafen Santa Mariña und am Kiesstrand gleich dahinter über die großen runden Steine. Das geht, aber langsam und mit beiden Händen frei."
   - "Felsiger Abschnitt von Lobeiras bis zum Cabo Veo, mit Stechginster und unbequemen Stellen. An der Punta Boi und in Reira bricht das Meer mit großer Wucht: Genieß es vom Pfad aus, steig nicht zu den Felsen hinunter und rechne nicht mit einem Bad."
   - "Wer um 10:00 Uhr startet, ist um 19:00 Uhr in Camariñas. Im Winter heißt es früh raus: Es sind fünfzehn Kilometer, ohne dass du irgendwo unterkommst, und durch die Felsen kannst du nicht mit Stirnlampe gehen."
   - "Praia do Trece und Düne von Monte Branco, laut dem Verein selbst das empfindlichste Gebiet der ganzen Route. Im März 2025 forderte die Xunta (die galicische Regierung) eine Alternative, wegen des Seeregenpfeifers (píllara das dunas) und zweier bedrohter Pflanzen, Linaria aguillonensis und Omphalodes. Der Verein rechnet mit 6,3 km Feldweg und Asphalt, um das Gebiet zu umgehen."
@@ -14,7 +14,7 @@ tramos:
     texto: "Bohlenweg, die letzten Häuser und dann rechts ab durch die Enseada de Xan Ferreiro. Der Brunnen von Arou ist der letzte bis Vilán, und dorthin sind es fünfzehn Kilometer. Am Aussichtspunkt noch ein Blick zurück und tschüss, Zivilisation."
   - desde: "Praia de Lobeiras"
     hasta: "Porto de Santa Mariña"
-    texto: "Zwei Kilometer, die eine Stunde dauern. Der Pfad sucht sich einen Durchschlupf zwischen Felsen und Stechginster und findet ihn nicht immer auf Anhieb; halt dich an die grünen Punkte. Bei Hochwasser wird der Schluss zur Gleichgewichtsübung auf runden Steinen."
+    texto: "Zwei Kilometer, die eine Stunde dauern. Der Pfad sucht sich einen Durchschlupf zwischen Felsen und Stechginster und findet ihn nicht immer auf Anhieb; halt dich an die grünen Punkte. Bei Flut wird der Schluss zur Gleichgewichtsübung auf runden Steinen."
   - desde: "Porto de Santa Mariña"
     hasta: "Cemiterio dos Ingleses"
     texto: "Runde Blöcke, ein Sandpfad um die Punta Veo und danach die Buchten von O Trece, eine nach der anderen. An der Düne geht man hintereinander und tritt nicht auf die Pflanzen. Sand macht müde: Nimm dir die guten anderthalb Stunden, die er verlangt."
@@ -69,7 +69,7 @@ puntos:
 
 ## Kondensmilch an den Wänden
 
-Die Häuser von Arou sind schnell zu Ende, und der Camiño schlägt sich nach rechts, Richtung Xan Ferreiro. Hier lief 1927 die Nil auf, ein französischer Dampfer voller Seide, Autos und Champagner. Die ganze Besatzung wurde gerettet, und die Ladung verteilte sich auf die Häuser der halben Gegend. Man erzählt, jemand habe die Dosen mit Kondensmilch für Farbe gehalten und damit die Fassade gestrichen. Als die ersten Fliegen zu Besuch kamen, wusste er, was er getan hatte.
+Die Häuser von Arou sind schnell zu Ende, und der Camiño schlägt sich nach rechts, Richtung Xan Ferreiro. Hier lief 1927 die *Nil* auf, ein französischer Dampfer voller Seide, Autos und Champagner. Die ganze Besatzung wurde gerettet, und die Ladung verteilte sich auf die Häuser der halben Gegend. Man erzählt, jemand habe die Dosen mit Kondensmilch für Farbe gehalten und damit die Fassade gestrichen. Als die ersten Fliegen zu Besuch kamen, wusste er, was er getan hatte.
 
 Das ist die nette Geschichte des Tages. Die anderen kommen später.
 
@@ -83,13 +83,13 @@ Hinter der Landspitze liegt auf einmal ganz O Trece vor dir, mit der Punta Boi i
 
 ## Hundertzweiundsiebzig
 
-Der Cemiterio dos Ingleses ist ein kleines, niedriges Geviert aus Stein, direkt vor dem Meer, das es gefüllt hat. Die Serpent der britischen Marine lief in der Nacht des 10. November 1890 auf die Punta Boi. An Bord waren 175 Männer, drei überlebten. Tagelang sammelten die Leute aus Xaviña und Camariñas die Toten am Strand ein. Vorher war hier schon die Iris Hull untergegangen, und drei Jahre später sollte es die Trinacria treffen. Von da an nannten die englischen Seeleute dieses Ufer die Küste des Todes.
+Der Cemiterio dos Ingleses ist ein kleines, niedriges Geviert aus Stein, direkt vor dem Meer, das es gefüllt hat. Die *Serpent* der britischen Marine lief in der Nacht des 10. November 1890 auf die Punta Boi. An Bord waren 175 Männer, drei überlebten. Tagelang sammelten die Leute aus Xaviña und Camariñas die Toten am Strand ein. Vorher war hier schon die *Iris Hull* untergegangen, und drei Jahre später sollte es die *Trinacria* treffen. Von da an nannten die englischen Seeleute dieses Ufer die Küste des Todes.
 
 Die Mauern halten den Wind ab, und alle essen in ihrem Schutz. Das geht, ohne jemandem den Respekt zu versagen: Man spricht leise und nimmt alles wieder mit, bis zum letzten Krümel.
 
 ## Der Leuchtturm, der nicht näher kommt
 
-Schon vom Friedhof aus siehst du Vilán, und das wird zwei Stunden so bleiben. Der Weg ist gut und die Landschaft riesig, der Trick ist also, woanders hinzuschauen. Bei der Siedlung von Reira liegt der Anker der Prima, eines Lastkahns, der 2014 strandete. Weiter vorn kommt die Pedra do Oso (Bärenstein). Sie verschwand 2002 und tauchte auf einer Baustelle in A Coruña wieder auf, wohin man sie mit einem Kran geschafft hatte.
+Schon vom Friedhof aus siehst du Vilán, und das wird zwei Stunden so bleiben. Der Weg ist gut und die Landschaft riesig, der Trick ist also, woanders hinzuschauen. Bei der Siedlung von Reira liegt der Anker der *Prima*, eines Lastkahns, der 2014 strandete. Weiter vorn kommt die Pedra do Oso (Bärenstein). Sie verschwand 2002 und tauchte auf einer Baustelle in A Coruña wieder auf, wohin man sie mit einem Kran geschafft hatte.
 
 Der Leuchtturm Vilán, endlich, steht seit 1896 auf seinem Felsklotz und war der erste elektrische in Spanien. Drinnen gibt es eine Ausstellung und ein Café. Draußen Wind. Setz dich eine Weile hin: Fast acht Kilometer sind es noch, aber kein schlimmer dabei.
 

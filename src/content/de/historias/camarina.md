@@ -18,7 +18,7 @@ Auch die Geschichte der Botaniker hat ihr Drama. Der Strauch wächst an der Atla
 
 Die Beeren hat man gegessen. Sie sind süßsauer und erfrischen, und die Seeleute sollen sie gegen den Durst mitgenommen haben. In schlechten Jahren war das ein Essen für Arme: *hierba del hambre* sagte man dazu, Hungerkraut. Aus den Zweigen machte man Besen.
 
-Früher wuchs die Camariña an fast der ganzen galicischen Küste. Camariñas hat seinen Namen von ihr und, wie man annimmt, auch A Pobra do Caramiñal. Dann kamen die Häuser in der ersten Reihe, die Anpflanzungen, die Akazien, die Mittagsblume, die Autos auf der Düne und die Spaziergänge ohne Weg. Heute kann man die Bestände abzählen: die Illas Cíes, die Gegend um die Praia do Trece und das Cabo Vilán und nicht viel mehr. Die Nordgrenze der Art liegt bei Pantín in Ferrolterra.
+Früher wuchs die Camariña an fast der ganzen galicischen Küste. Camariñas hat seinen Namen von ihr und, wie man annimmt, auch A Pobra do Caramiñal. Dann kamen die Häuser in erster Reihe am Meer, die Anpflanzungen, die Akazien, die Mittagsblume, die Autos auf der Düne und die Spaziergänge abseits der Wege. Heute kann man die Bestände abzählen: die Illas Cíes, die Gegend um die Praia do Trece und das Cabo Vilán und nicht viel mehr. Die Nordgrenze der Art liegt bei Pantín in Ferrolterra.
 
 ## Warum ein Busch wichtig ist
 

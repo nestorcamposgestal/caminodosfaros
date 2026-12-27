@@ -5,7 +5,7 @@ resumen: "Flaches Ende der zweiten Etappe zwischen Binsen und Wasser, mit einem 
 
 Nach einem ganzen Tag, der in die Beine ging, vier flache Kilometer. Der Pfad läuft direkt am Wasser entlang, erst zwischen Dünen und dann zwischen Binsen, bis zum Malecón do Couto (Uferdamm). Genau das richtige Stück, damit die Beine weich werden und die Augen bei den Vögeln hängen bleiben.
 
-Der Anllóns fließt 54 Kilometer durch Bergantiños und öffnet sich hier zu einer geschützten Mündung, seit 2014 besonderes Schutzgebiet. Bei Niedrigwasser liegt ein Meer aus Schlick frei. Dir sagt das nichts, für einen Strandläufer ist es ein All-you-can-eat-Buffet. Es gibt Enten, Reiher und Watvögel aller Art und ab und zu einen Irrgast, der aus Amerika kam.
+Der Anllóns fließt 54 Kilometer durch Bergantiños und öffnet sich hier zu einer geschützten Mündung, seit 2014 besonderes Schutzgebiet. Bei Ebbe liegt ein Meer aus Schlick frei. Dir sagt das nichts, für einen Strandläufer ist es ein All-you-can-eat-Buffet. Es gibt Enten, Reiher und Watvögel aller Art und ab und zu einen Irrgast, der aus Amerika kam.
 
 Bei km 24,9 steht eine Beobachtungshütte. Geh hinein, ohne die Tür zu knallen.
 

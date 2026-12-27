@@ -9,4 +9,4 @@ Eine Treppe führt hinauf zur Kirche Santiago aus der zweiten Hälfte des 12. Ja
 
 Daneben stehen die Torres de Cereixo, die in Privatbesitz sind, und auf dem Platz ein riesiger Carballo (Eiche), womöglich älter als sie. In seinem Schatten isst es sich sehr gut.
 
-**Achtung am Ortsausgang.** Es kommen rund zweihundert Meter Straße ohne Seitenstreifen. Geht hintereinander, auf der linken Straßenseite, und achtet auf die Autos. Die rechnen nicht mit euch.
+**Achtung am Ortsausgang.** Es kommen rund zweihundert Meter Straße ohne Seitenstreifen. Geh auf der linken Straßenseite, alle hintereinander, und achte auf die Autos. Die rechnen nicht mit dir.

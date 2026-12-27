@@ -8,7 +8,7 @@ Die Soldaten kommen ans Ende der Erde, sehen die Sonne im Meer versinken, und ih
 
 ## Der Text
 
-Er stammt von Florus, einem römischen Historiker des 2. Jahrhunderts, der ältere Autoren zusammenfasste. Es geht um den Feldzug des Decimus Iunius Brutus durch den Nordwesten, im Jahr 137 vor Christus oder so ungefähr. Der Feldherr, heißt es da, zog siegreich am Ufer des Ozeans entlang und kehrte erst um, als er sah, wie die Sonne ins Wasser fiel, und ein wenig Angst hatte er dabei schon, einen Frevel zu begehen.
+Er stammt von Florus, einem römischen Historiker des 2. Jahrhunderts, der ältere Autoren zusammenfasste. Es geht um den Feldzug des Decimus Iunius Brutus durch den Nordwesten, im Jahr 137 vor Christus oder so ungefähr. Der Feldherr, heißt es da, zog siegreich am Ufer des Ozeans entlang und kehrte erst um, als er sah, wie die Sonne ins Wasser fiel, nicht ohne die leise Angst, damit einen Frevel zu begehen.
 
 Achte auf das, was da nicht steht. Fisterra kommt nicht vor. Ein Altar auch nicht.
 
@@ -30,6 +30,6 @@ Also: Altar, Fehlanzeige. Aber Leute, die auf diesem Berg nach der Sonne schaute
 
 ## Die Probe
 
-Die kannst du selbst machen, ohne Grabungsgenehmigung. Sei auf dem Gipfel, wenn es noch eine Stunde hell ist, setz dich mit Blick nach Westen hin und warte. Wenn die Sonne das Wasser berührt, wird die Gruppe still werden. Darum gebeten hat dann niemand.
+Die kannst du selbst machen, ohne Grabungsgenehmigung. Sei auf dem Gipfel, wenn es noch eine Stunde hell ist, setz dich mit Blick nach Westen hin und warte. Wenn die Sonne das Wasser berührt, wird die Gruppe still, ohne dass jemand darum gebeten hat.
 
 Vielleicht war der Ara Solis genau das. Danach schalte die Stirnlampe ein, denn zum Leuchtturm hinunter geht es auf der Straße, und da fahren Autos.

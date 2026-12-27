@@ -71,7 +71,7 @@ Crúzase pola area mollada, séguese por unha senda entre milleirais e no coído
 
 A seguinte praia chámase Arnela e non se baixa a ela. Séguese polo piñeiral ata a pista de Punta Buitra, e desde o alto enténdese o que queda: Cuño, O Pedrouzo, Moreira e, moi ao fondo, a lingua longa de Touriñán.
 
-O que hai polo medio son os cantís de Cuño, que se percorren por arriba. O sendeiro sobe e baixa sen parar, e as pernas aprenden a non fiarse dos treitos chans. Ao final está o coído, unha acumulación de bolos enormes aos que se agarrou durante anos o fuel do Prestige; algún resto negro aínda se ve. O regato do lado baixa en fervenzas pequenas, do tamaño xusto dun pé. Quita as botas aínda que só pares un cuarto de hora. De todos os consellos desta páxina, é o único que ninguén discutiu nunca.
+O que hai polo medio son os cantís de Cuño, que se percorren por arriba. O sendeiro sobe e baixa sen parar, e as pernas aprenden a non fiarse dos treitos chans. Ao final está o coído, unha acumulación de bolos enormes aos que se agarrou durante anos o fuel do *Prestige*; algún resto negro aínda se ve. O regato do lado baixa en fervenzas pequenas, do tamaño xusto dun pé. Quita as botas aínda que só pares un cuarto de hora. De todos os consellos desta páxina, é o único que ninguén discutiu nunca.
 
 ## Subir para baixar
 

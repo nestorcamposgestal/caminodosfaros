@@ -9,4 +9,4 @@ Si passa bene. Il fondo è solido e non c’è da arrampicarsi. Però guardare g
 
 Nella prima metà vai tra le rocce e servono le gambe; la seconda continua a salire, ma è più facile. Dall’alto, Punta Longa sembra un coccodrillo che entra in acqua. Le uniche a muoversi con naturalezza da queste parti sono le capre.
 
-In cima ci sono delle antenne bruttissime e una vista bellissima: Mar de Fóra, il Monte do Facho e, nascosto dietro, il faro. È il secondo capo più occidentale della Spagna peninsulare, dopo Touriñán. Qui un sacco di gente scoppia a piangere e dà la colpa al vento.
+In cima ci sono delle antenne bruttissime e una vista bellissima: Mar de Fóra, il monte do Facho e, nascosto dietro, il faro. È il secondo capo più occidentale della Spagna peninsulare, dopo Touriñán. Qui un sacco di gente scoppia a piangere e dà la colpa al vento.

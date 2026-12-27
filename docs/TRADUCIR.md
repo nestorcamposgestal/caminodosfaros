@@ -80,6 +80,10 @@ Muxía, Laxe, A Coruña. No se traducen ni se castellanizan. Nunca Finisterre ni
 común que los acompaña («Vado do rego do Esteiro», «Bares de Barizo», «Illas Sisargas, enfrente», «a 150 m») y los
 nombres genéricos en minúscula («la playa de Traba» → *the beach at Traba*).
 
+Cuando un sitio aparece escrito de varias maneras por ahí, aquí va siempre igual: Mar de Fóra (con acento), San Adrián,
+Santo Estevo, Penas do Rubio. Los barcos, en cursiva y con su nombre real: *Serpent*, *Cason*, *Prestige*. En gallego, «en
+fronte» en dos palabras, como el diccionario de la Academia.
+
 Estos nombres de ficha cambian en cada idioma; **los demás se dejan igual**:
 
 | Original | gl | en | de | it |
@@ -118,8 +122,8 @@ Estos nombres de ficha cambian en cada idioma; **los demás se dejan igual**:
 | acantilado, cantil | cantil | cliff | Steilküste, Klippe | scogliera |
 | sendero · pista · arcén | sendeiro · pista · beiravía | path · track · verge | Pfad · Feldweg · Seitenstreifen | sentiero · sterrata · banchina |
 | vado · vadear | vao · vadear | ford · wade across | Furt · durchwaten | guado · guadare |
-| marea baja, bajamar | marea baixa, baixamar | low tide | Niedrigwasser | bassa marea |
-| marea alta, pleamar | marea alta, preamar | high tide | Hochwasser | alta marea |
+| marea baja, bajamar | marea baixa, baixamar | low tide | Ebbe; *Niedrigwasser* solo con horas («eine Stunde vor Niedrigwasser») | bassa marea |
+| marea alta, pleamar | marea alta, preamar | high tide | Flut. Nunca *Hochwasser* al hablar de cruzar un río: se lee como riada | alta marea |
 | mareas vivas · tabla de mareas | mareas vivas · táboa de mareas | spring tides · tide table | Springtiden · Gezeitentabelle | maree vive · tavola delle maree |
 | coído | coído | coído (pebble beach) | Coído (Kiesstrand) | coído (spiaggia di ciottoli) |
 | toxo · monte bajo | toxo · monte baixo | gorse · scrub | Stechginster · Buschwerk | ginestrone · macchia bassa |

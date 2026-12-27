@@ -4,13 +4,13 @@ entradilla: "Cristina Fernández bestand mit zweiundzwanzig die Prüfung zur Leu
 epoca: "Seit 1972"
 ---
 
-Ein Gewitter schickt Hunderte Blitze auf die Küste, und danach hat der Leuchtturm Vilán keine Elektrik mehr. Zwei Monate lang muss von Hand ein- und ausgeschaltet werden, jeden Abend und jeden Morgen, wie im 19. Jahrhundert. Die das übernimmt, heißt Cristina Fernández Pasantes. Als Hintergrundbild hat sie auf dem Computer das Foto von einem Blitz, der durch den Turm fährt.
+Ein Gewitter schickt Hunderte Blitze auf die Küste, und danach ist die Elektrik im Leuchtturm Vilán hinüber. Zwei Monate lang muss von Hand ein- und ausgeschaltet werden, jeden Abend und jeden Morgen, wie im 19. Jahrhundert. Die das übernimmt, heißt Cristina Fernández Pasantes. Als Hintergrundbild hat sie auf dem Computer das Foto von einem Blitz, der durch den Turm fährt.
 
 ## Ein seltener Vogel
 
 Sie ist aus Camariñas. Als ihr der Leuchtturm zum ersten Mal auffiel, war sie noch ein Kind, und hergelockt hatte sie ein Schiffbruch mit Gewinn: Die Küste lag voller Kisten mit Orangen.
 
-Mit vierzehn arbeitete sie schon als Stenografin. Später kam sie mit Antonio Alonso zusammen, dem Sohn des Leuchtturmwärters von Vilán, und er schlug ihr vor, gemeinsam zur Prüfung für den Staatsdienst anzutreten. Das war 1972. Sie war zweiundzwanzig und bestand. Im ganzen Land gab es zu der Zeit eine einzige andere Frau in diesem Beruf.
+Mit vierzehn arbeitete sie schon als Stenografin. Später kam sie mit Antonio Alonso zusammen, dem Sohn des Leuchtturmwärters von Vilán, und er schlug ihr vor, gemeinsam zur Prüfung für den Staatsdienst anzutreten. Das war 1972. Sie war zweiundzwanzig und bestand. Im ganzen Land gab es zu der Zeit nur eine andere Frau in diesem Beruf.
 
 Zu Hause kam die Nachricht nicht gut an. Der Zeitschrift *Vice* erzählte sie, ihr Vater habe gesagt, sie werde den Männern die Arbeit wegnehmen, und sie sei verrückt. Die Kollegen haben sie gut behandelt. Zum Rest sagt sie lieber nichts.
 
@@ -26,7 +26,7 @@ Bei den Legenden macht sie ein anderes Gesicht: die Akkordeons eines Schiffbruch
 
 ## Die letzte Generation
 
-1992 war Schluss mit den Prüfungen. Die Leuchttürme wurden nun aus der Ferne gesteuert, und die Häuser leerten sich nach und nach. Dreiundzwanzig Leuchtturmwärterinnen gab es in Spanien, als es am meisten waren.
+1992 war Schluss mit den Prüfungen. Die Leuchttürme wurden nun aus der Ferne gesteuert, und die Häuser leerten sich nach und nach. Zeitweise gab es in Spanien bis zu dreiundzwanzig Leuchtturmwärterinnen.
 
 Antonio starb im Oktober 2010. Sie versuchte es mit einem Umzug in den Ort und hielt eine Nacht durch. Dann ging sie zurück zum Leuchtturm. Man fragt sie oft nach der Einsamkeit, und die Antwort klingt immer ähnlich: Einsamkeit heißt für sie Freiheit.
 

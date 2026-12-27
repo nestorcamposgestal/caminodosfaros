@@ -10,7 +10,7 @@ Dombate entstand in der ersten Hälfte des vierten Jahrtausends vor Christus. Di
 
 ## Was drinnen war
 
-Die Platten waren von oben bis unten bemalt. Auf einen weißen Grund zogen sie Zickzacklinien, Bänder und Punkte, in Rot, das sie aus Eisenoxid machten, und in Schwarz, das sie aus Kohle machten. Vor dem Gang kamen zwanzig Götzenfiguren aus Stein zum Vorschein, ordentlich in einer Reihe. Was sie dort zu suchen hatten, ist eine dieser Fragen, auf die es mehr Antworten als Beweise gibt.
+Die Platten waren von oben bis unten bemalt. Auf einen weißen Grund zogen sie Zickzacklinien, Bänder und Punkte, in Rot aus Eisenoxid und in Schwarz aus Kohle. Vor dem Gang kamen zwanzig Götzenfiguren aus Stein zum Vorschein, ordentlich in einer Reihe. Was sie dort zu suchen hatten, ist eine dieser Fragen, auf die es mehr Antworten als Beweise gibt.
 
 Unter dem Dolmen wartete noch eine Überraschung: ein zweiter Dolmen, kleiner und älter. Wer den großen baute, wusste ganz genau, dass dieser Ort anderen heilig war, und setzte seinen obendrauf.
 

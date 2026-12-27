@@ -80,7 +80,7 @@ Arriba agarda o castro da Cibdá, en Borneiro. Aquí viviu xente desde o século
 
 ## A sesta de Dombate
 
-O dolmen está a cuberto, debaixo dunha estrutura de madeira, con centro de interpretación ao lado. Ten sete lousas, restos de pintura negra e vermella e outro sepulcro máis antigo debaixo. Pondal escribiulle versos cando era unha pedra máis no medio dun campo.
+O dolmen está a cuberto, debaixo dunha estrutura de madeira, con centro de interpretación ao lado. Ten sete laxes, restos de pintura negra e vermella e outro sepulcro máis antigo debaixo. Pondal escribiulle versos cando era unha pedra máis no medio dun campo.
 
 Un detalle con consecuencias: Dombate pecha ao mediodía, de 14:00 a 16:00. Co horario de saída habitual plántaste na porta á unha e media, ou sexa, que ou boles en Borneiro ou ves a cámara ás carreiras. Con quince minutos de marxe nos muíños arránxase.
 

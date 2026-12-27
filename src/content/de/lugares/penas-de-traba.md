@@ -9,4 +9,4 @@ Der berühmteste Platz ist der Cuello da Señora (Hals der Dame). Hinter der Pun
 
 Landeinwärts geht derselbe Granit in den Penedos de Pasarela e Traba weiter, die unter Landschaftsschutz stehen. 1997 fing ein illegaler Steinbruch an, sie bei A Cachucha aufzufressen. Anwohner und Umweltschützer haben ihn gestoppt.
 
-Die Coídos bestehen aus losen, runden Steinen. Schau, wo du hintrittst, und geh bei Hochwasser und Wellengang nicht nah ans Wasser, so sehr die Kleinen auch betteln.
+Die Coídos bestehen aus losen, runden Steinen. Schau, wo du hintrittst, und geh bei Flut und Wellengang nicht nah ans Wasser, so sehr die Kleinen auch betteln.

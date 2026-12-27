@@ -71,7 +71,7 @@ Du gehst über den nassen Sand, dann auf einem Pfad zwischen Maisfeldern, und am
 
 Der nächste Strand heißt Arnela, und hinunter geht es da nicht. Du bleibst im Kiefernwald bis zum Feldweg an der Punta Buitra, und von der Anhöhe begreifst du, was noch kommt: Cuño, O Pedrouzo, Moreira und ganz hinten die lange Zunge von Touriñán.
 
-Dazwischen liegen die Klippen von Cuño, an denen du oben entlanggehst. Der Pfad steigt und fällt ohne Pause, und die Beine lernen, flachen Stücken zu misstrauen. Am Ende liegt der Coído, eine Ansammlung riesiger runder Blöcke, an denen das Öl der Prestige jahrelang klebte; den einen oder anderen schwarzen Rest sieht man noch. Der Bach daneben kommt in kleinen Kaskaden herunter, genau in Fußgröße. Zieh die Schuhe aus, auch wenn du nur eine Viertelstunde bleibst. Von allen Ratschlägen auf dieser Seite ist das der einzige, dem noch nie jemand widersprochen hat.
+Dazwischen liegen die Klippen von Cuño, an denen du oben entlanggehst. Der Pfad steigt und fällt ohne Pause, und die Beine lernen, flachen Stücken zu misstrauen. Am Ende liegt der Coído, eine Ansammlung riesiger runder Blöcke, an denen das Öl der *Prestige* jahrelang klebte; den einen oder anderen schwarzen Rest sieht man noch. Der Bach daneben kommt in kleinen Kaskaden herunter, genau in Fußgröße. Zieh die Schuhe aus, auch wenn du nur eine Viertelstunde bleibst. Von allen Ratschlägen auf dieser Seite ist das der einzige, dem noch nie jemand widersprochen hat.
 
 ## Hinauf, um wieder hinunterzugehen
 

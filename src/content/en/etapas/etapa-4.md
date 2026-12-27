@@ -4,7 +4,7 @@ resumen: "If you’re only going to try one stage, make it this one. Laxe lighth
 avisos:
   - "The descent from Peñón do Castro to Soesto (km 4.3 to 5.1) is on smooth slab. When it’s wet it’s properly slippery. It’s the most delicate spot of an otherwise gentle day; if it’s raining, sit down and do it on your backside. Dignity dries."
   - "Take care as you pass Furna da Espuma (km 2.4), a sea cave: the sea hits it hard inside and leaps out. Look at it from the path, and hold children by the hand."
-  - "At Soesto you cross a stream on the beach. If it’s running high or the tide is in, use the wooden walkway. The sea at Soesto and at Traba is open, with currents: it’s for looking at, and for people who know how to surf."
+  - "At Soesto you cross a stream on the beach. If it’s running high or the tide is in, use the boardwalk. The sea at Soesto and at Traba is open, with currents: it’s for looking at, and for people who know how to surf."
   - "Soesto: in March 2025 the Xunta (the Galician government) asked for an alternative route because of a plant, Omphalodes littoralis subsp. gallaecica, and the Kentish plover (píllara das dunas). This section is shared with the PR-G 114, which is officially approved. The trail association reckons on 5.8 km of tarmac to go round it."
   - "Traba: here the Xunta points to Linaria aguillonensis, an endangered plant, and also to the stone-curlew and the reed bunting (escribenta das canaveiras), and asks for another alternative. In the meantime, don’t leave the path and don’t go down into the reed bed."
 tramos:
@@ -67,7 +67,7 @@ puntos:
 
 You leave Laxe by the top, past Santa María da Atalaia, which has been keeping an eye on the harbour for centuries. The path goes round Monte da Insua with no hills worth mentioning, and in half an hour you’re at the lighthouse, brother to the one at O Roncudo and lit the same year, 1920. Across the water is the other shore of the ría (sea inlet), where you were walking the day before yesterday.
 
-Beside the tower, a bronze figure looks out at the horizon. It’s called *A Espera* (the wait), and nobody needs to explain who for. A few metres further on, Furna da Espuma froths at the mouth when the sea is in a temper, and next to the cemetery is Praia dos Cristais (the beach of glass). There used to be a rubbish tip here; the sea kept the glass and gave it back polished, in green, white and blue pieces. Souvenirs are forbidden. If every visitor takes one, in ten years we’ll have a stony beach like any other.
+Beside the tower, a bronze figure looks out at the horizon. It’s called *A Espera* (the wait), and nobody needs to explain who for. A few metres further on, Furna da Espuma froths at the mouth when the sea is in a temper, and next to the cemetery is Praia dos Cristais (the beach of glass). There used to be a rubbish tip here; the sea kept the glass and gave it back polished, in green, white and blue pieces. Taking souvenirs is forbidden. If every visitor pockets one, in ten years we’ll have a stony beach like any other.
 
 ## Soesto from the crag
 

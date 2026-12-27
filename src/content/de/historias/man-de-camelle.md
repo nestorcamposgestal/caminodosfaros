@@ -1,6 +1,6 @@
 ---
 titulo: "Man, der Deutsche von Camelle"
-entradilla: "Manfred Gnädinger kam 1962 gut gekleidet nach Camelle, blieb vierzig Jahre und baute im Lendenschurz einen Garten aus Steinen. Er starb sechs Wochen nachdem ihn das Öl der Prestige erreicht hatte."
+entradilla: "Manfred Gnädinger kam 1962 gut gekleidet nach Camelle, blieb vierzig Jahre und baute im Lendenschurz einen Garten aus Steinen. Er starb sechs Wochen, nachdem ihn das Öl der Prestige erreicht hatte."
 epoca: "1962 bis 2002"
 ---
 

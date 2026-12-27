@@ -4,7 +4,7 @@ resumen: "Der erste elektrische Leuchtturm Spaniens. Am 15. Januar 1896 ging er 
 autor: "Adolfo Pequeño, Antonio Cruzado und Francisco Lizárraga"
 ---
 
-Vor diesem gab es schon einen. Er leuchtete ab dem 10. Juli 1854, mit Öl, auf einem niedrigen Turm, und den verdeckte der Fels des Kaps selbst: ein toter Winkel von 34 Grad. Man versuchte es mit Dynamit und kam auf 21. Die Reste des Faro Vello (alter Leuchtturm) kannst du noch sehen, hundert Meter neben dem neuen.
+Vor diesem hier gab es schon einen anderen. Er leuchtete ab dem 10. Juli 1854, mit Öl, auf einem niedrigen Turm, und den verdeckte der Fels des Kaps selbst: ein toter Winkel von 34 Grad. Man versuchte es mit Dynamit und kam auf 21. Die Reste des Faro Vello (alter Leuchtturm) kannst du noch sehen, hundert Meter neben dem neuen.
 
 1884 unterschrieb der Ingenieur Adolfo Pequeño den Entwurf für einen Leuchtturm erster Ordnung mit elektrischem Licht. Antonio Cruzado überarbeitete ihn 1888, Francisco Lizárraga 1891, und da war die *Serpent* schon verloren, mit 172 Mann, ein paar Kilometer weiter an der Punta Boi. 1893 traf es die *Trinacria*. Am 15. Januar 1896 ging der neue Leuchtturm endlich an, als erster in Spanien mit Strom.
 

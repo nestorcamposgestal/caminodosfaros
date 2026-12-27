@@ -1,0 +1,925 @@
+{
+  "aldea-do-roncudo": {
+    "alt": "Il villaggio del Roncudo visto dall’alto: una manciata di case lungo la strada, tra macchia bassa e campi.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "ara-solis": {
+    "alt": "Il sole scende sul mare al Cabo Fisterra, accanto all’isolotto O Centolo."
+  },
+  "ara-solis-2": {
+    "alt": "Il sole sparisce nel mare di Fisterra, con l’isolotto O Centolo a sinistra."
+  },
+  "ara-solis-3": {
+    "alt": "Una coppia di spalle aspetta il tramonto al Cabo Fisterra."
+  },
+  "arou": {
+    "alt": "Arou e le sue spiagge visti tra i pini, con la costa verso Camelle sullo sfondo."
+  },
+  "arou-2": {
+    "alt": "Un hórreo (granaio) di pietra con il tetto rosso accanto alla spiaggia di Arou."
+  },
+  "arou-3": {
+    "alt": "Le case colorate di Arou ai piedi del monte, con un muro di pietra davanti."
+  },
+  "arou-4": {
+    "alt": "Un hórreo (granaio) di pietra ad Arou, tra l’erba alta, con il mare dietro."
+  },
+  "bolboreta": {
+    "alt": "Una farfalla macaone su fiori bianchi vicino alla Praia de Soesto."
+  },
+  "cabo-da-nave": {
+    "alt": "Il Cabo da Nave e il suo isolotto tra le onde, visti dalla Praia de Mar de Fóra."
+  },
+  "cabo-da-nave-2": {
+    "alt": "Il pendio verde e la scogliera del Cabo da Nave dall’altra parte della Praia de Mar de Fóra."
+  },
+  "cabo-da-nave-3": {
+    "alt": "La sagoma del Cabo da Nave sul mare, nella luce arancione della sera."
+  },
+  "cabo-san-adrian": {
+    "alt": "La cappella di San Adrián, bianca, tra il ginestrone in fiore, con le Sisargas che spuntano dietro."
+  },
+  "cabo-san-adrian-2": {
+    "alt": "Le Illas Sisargas viste dal pendio del Cabo San Adrián, con le onde a riva."
+  },
+  "cabo-san-adrian-3": {
+    "alt": "La sagoma del campanile a vela della cappella di San Adrián, con il sole tra le nuvole sopra il mare."
+  },
+  "cabo-san-adrian-4": {
+    "alt": "Malpica dall’altra parte dell’acqua, vista dal lato del Cabo San Adrián."
+  },
+  "camarina": {
+    "alt": "Bacche bianche di camariña (Corema album) tra le foglie verdi e sottili."
+  },
+  "camarina-2": {
+    "alt": "Un cespuglio di camariña sulla sabbia, vicino al Cemiterio dos Ingleses."
+  },
+  "camarina-3": {
+    "alt": "Fiore maschile di camariña visto da vicino, con gli stami rossi.",
+    "nota": "Foto scattata in Portogallo"
+  },
+  "camarinas": {
+    "alt": "Pescherecci nel porto di Camariñas, con le case dietro."
+  },
+  "camarinas-2": {
+    "alt": "La riva di Camariñas con le alghe allo scoperto e il porto dall’altra parte dell’acqua."
+  },
+  "camarinas-3": {
+    "alt": "Barche in secca con la bassa marea nel porto di Camariñas, accanto a un muro di pietra."
+  },
+  "camarinas-4": {
+    "alt": "Nasse impilate nel porto di Camariñas, con i pontili e il paese dietro."
+  },
+  "camelle": {
+    "alt": "Il porto di Camelle, con barche all’ancora e case colorate ai piedi del monte."
+  },
+  "camelle-2": {
+    "alt": "Barchette di legno nell’acqua verde del porto di Camelle."
+  },
+  "camelle-3": {
+    "alt": "Costa di ciottoli e rocce rosate a Camelle, con la nebbia sui monti."
+  },
+  "canduas": {
+    "alt": "Canduas e l’estuario dell’Anllóns visti da Semonte, con case su tutte e due le rive."
+  },
+  "canduas-2": {
+    "alt": "La ría e la barra di sabbia dell’Anllóns viste dal belvedere di As Grelas, con il Monte Branco di fronte.",
+    "nota": "Dal belvedere di As Grelas"
+  },
+  "canduas-3": {
+    "alt": "Il cartello del belvedere di As Grelas, con panchine sull’erba e la ría dietro.",
+    "nota": "Al belvedere di As Grelas"
+  },
+  "castelo-de-lourido": {
+    "alt": "Pineta e macchia bassa del Castelo de Lourido viste dall’alto, con una sterrata che attraversa la cima.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "castro-de-borneiro": {
+    "alt": "Muri circolari delle case del castro (villaggio fortificato) di Borneiro, tra l’erba."
+  },
+  "castro-de-borneiro-2": {
+    "alt": "Muro circolare di una delle abitazioni del castro di Borneiro."
+  },
+  "castro-de-borneiro-3": {
+    "alt": "Muri di case circolari e allungate nel castro di Borneiro, con il bosco dietro."
+  },
+  "castro-de-borneiro-4": {
+    "alt": "Una lastra di pietra piantata tra i muri nel castro di Borneiro, parte di una costruzione con forno."
+  },
+  "castro-de-castrominan": {
+    "alt": "Il promontorio del castro (villaggio fortificato) di Castromiñán, circondato dal mare quasi da ogni lato."
+  },
+  "castro-de-castrominan-2": {
+    "alt": "Il castro di Castromiñán visto dall’alto: il promontorio erboso, i sentieri e il mare che si rompe tutt’intorno.",
+    "nota": "Vista aerea di ottobre 2023"
+  },
+  "castro-de-castrominan-3": {
+    "alt": "La Praia de Arnela con la bassa marea, alghe sulla sabbia e un monte per lato.",
+    "nota": "Alla Praia de Arnela, a sud del castro"
+  },
+  "cemiterio-dos-ingleses": {
+    "alt": "Passerella verso il Cemiterio dos Ingleses (il cimitero degli inglesi), un basso recinto di pietra isolato davanti al mare."
+  },
+  "cemiterio-dos-ingleses-2": {
+    "alt": "Mucchi di pietre in equilibrio al tramonto, accanto al Cemiterio dos Ingleses."
+  },
+  "cemiterio-dos-ingleses-3": {
+    "alt": "L’ingresso di pietra del Cemiterio dos Ingleses, con una croce in cima e piccole offerte all’interno."
+  },
+  "cemiterio-dos-ingleses-4": {
+    "alt": "Il cancello aperto del Cemiterio dos Ingleses e la targa dell’itinerario europeo dei cimiteri."
+  },
+  "cereixo": {
+    "alt": "Il mulino a marea di Cereixo, un grosso edificio di pietra in riva all’acqua, con una delle torri del pazo (palazzo di campagna) dietro."
+  },
+  "cereixo-2": {
+    "alt": "Le Torres de Cereixo, un pazo (palazzo di campagna) di granito con i merli, dietro un muro sormontato da croci."
+  },
+  "cereixo-3": {
+    "alt": "La chiesa romanica di Santiago de Cereixo, con il suo campanile a vela."
+  },
+  "cereixo-4": {
+    "alt": "Rilievo della chiesa di Cereixo che raffigura il trasporto in barca dell’apostolo Giacomo."
+  },
+  "corme": {
+    "alt": "Barche e un peschereccio nel porto di Corme in una giornata nuvolosa."
+  },
+  "corme-2": {
+    "alt": "Il porto di Corme con il mare calmo e decine di barche accanto al molo."
+  },
+  "corme-3": {
+    "alt": "La Furna do Osmo, una grotta che si apre nella scogliera, con sabbia bianca davanti.",
+    "nota": "Alla Praia da Furna do Osmo, a Corme"
+  },
+  "corme-4": {
+    "alt": "Barche a vela all’ancora a Corme, in bianco e nero, con nuvole basse sul monte."
+  },
+  "cormoran": {
+    "alt": "Un marangone dal ciuffo, con il piumaggio nero verdastro, posato su una roccia coperta di licheni.",
+    "nota": "Foto scattata in Bretagna"
+  },
+  "cormoran-2": {
+    "alt": "Due marangoni dal ciuffo su una roccia delle Illas Cíes.",
+    "nota": "Foto scattata alle Illas Cíes"
+  },
+  "costa-da-tremosa": {
+    "alt": "Costa di roccia a nord di Punta Roncudo, in direzione di A Tremosa, con il mare che batte in una caletta.",
+    "nota": "Vista dal Roncudo verso A Tremosa"
+  },
+  "costa-da-tremosa-2": {
+    "alt": "Acqua bianca tra due dorsi di roccia, con il cielo scuro sul mare.",
+    "nota": "Accanto a Punta Roncudo"
+  },
+  "costa-da-tremosa-3": {
+    "alt": "La Costa da Tremosa vista dall’alto: cespugli, scogliera scura e schiuma sul bordo.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "costa-de-nariga": {
+    "alt": "Rocce arrotondate di Punta Nariga che scendono fino al mare, con il sole riflesso nell’acqua."
+  },
+  "costa-de-nariga-2": {
+    "alt": "Roccia di granito di circa quattro metri a Punta Nariga, scavata dall’erosione come se aprisse la bocca."
+  },
+  "costa-de-nariga-3": {
+    "alt": "La costa di Nariga vista dall’alto: granito e cespugli fino al bordo e onde nelle calette.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "dolmen-de-dombate": {
+    "alt": "Il dolmen di Dombate dentro l’edificio di legno e vetro che lo protegge."
+  },
+  "dolmen-de-dombate-2": {
+    "alt": "Pitture rosse e nere su una lastra a Dombate."
+  },
+  "dolmen-de-dombate-3": {
+    "alt": "Il dolmen di Dombate visto di fronte, con la fila di piccoli idoli di pietra davanti all’ingresso."
+  },
+  "dolmen-de-dombate-4": {
+    "alt": "Il dolmen di Dombate all’aperto durante gli scavi, con il rivestimento di pietre in vista.",
+    "nota": "Foto del 2009, prima dell’edificio che oggi lo copre"
+  },
+  "dombate": {
+    "alt": "Il dolmen di Dombate illuminato su sfondo nero, con la camera e il corridoio di lastre."
+  },
+  "dombate-2": {
+    "alt": "Alcuni dei piccoli idoli di pietra trovati all’ingresso del dolmen di Dombate.",
+    "nota": "Al museo del castello di San Antón, ad A Coruña"
+  },
+  "dombate-3": {
+    "alt": "Una lastra dipinta del dolmen di Dombate, con triangoli e linee rosse su fondo bianco."
+  },
+  "duna-de-monte-branco": {
+    "alt": "La duna di Monte Branco, a Camariñas: una lingua di sabbia che si arrampica sul pendio."
+  },
+  "duna-de-monte-branco-2": {
+    "alt": "La duna di Monte Branco da lontano, una macchia chiara sul pendio sopra la Praia do Trece."
+  },
+  "duna-de-monte-branco-3": {
+    "alt": "La duna di Monte Branco vista dall’alto: la lingua di sabbia bianca risale il pendio fino alla pineta.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "encaixe": {
+    "alt": "Cuscino da merletto di Camariñas con i fuselli di legno, gli spilli colorati e il merletto a metà lavoro."
+  },
+  "encaixe-2": {
+    "alt": "Campioni di merletto di Camariñas su un pannello rosso al Museo do Encaixe (il museo del merletto)."
+  },
+  "encaixe-3": {
+    "alt": "Merletto a metà lavoro fermato con spilli colorati, con i fili tesi verso i fuselli."
+  },
+  "enseada-da-basa": {
+    "alt": "L’Enseada da Basa, con sabbia chiara, alghe a riva e pineta tutt’intorno."
+  },
+  "enseada-da-basa-2": {
+    "alt": "La pineta dell’Enseada da Basa, con il suolo coperto di aghi e la spiaggia tra i tronchi."
+  },
+  "enseada-da-basa-3": {
+    "alt": "Riva dell’Enseada da Basa con la bassa marea, pini fino all’acqua e l’altra sponda sullo sfondo."
+  },
+  "estuario-do-anllons": {
+    "alt": "L’estuario dell’Anllóns con Ponteceso sullo sfondo, visto da un pendio di pini."
+  },
+  "estuario-do-anllons-2": {
+    "alt": "Riva dell’Anllóns vicino alla foce, con giunchi e rami di eucalipto."
+  },
+  "estuario-do-anllons-3": {
+    "alt": "L’estuario con la bassa marea, banchi di sabbia e case sul pendio tra la nebbia.",
+    "nota": "Foto del 1992"
+  },
+  "etapa-1": {
+    "alt": "Strada che serpeggia tra ginestroni in fiore e rocce di granito fino al faro di Punta Nariga."
+  },
+  "etapa-2": {
+    "alt": "Praia de Balarés, con l’acqua turchese e una pineta dietro, vista da un pendio di ginestrone in fiore."
+  },
+  "etapa-3": {
+    "alt": "Il fiume Anllóns disegna curve tra le paludi accanto a Ponteceso, visto dall’alto tra i pini."
+  },
+  "etapa-4": {
+    "alt": "Erica viola e ginestrone giallo coprono la costa tra Camelle e la Praia de Traba, con rocce sullo sfondo."
+  },
+  "etapa-5": {
+    "alt": "Il faro Vilán e gli isolotti di Vilán de Fóra nella foschia, con onde e rocce rossastre davanti."
+  },
+  "etapa-6": {
+    "alt": "Una barchetta rossa e bianca all’ancora nella ría de Camariñas, con il paese riflesso nell’acqua ferma."
+  },
+  "etapa-7": {
+    "alt": "L’Illa do Castelo, un isolotto unito alla terra da una pietraia, circondato di schiuma al Cabo Touriñán."
+  },
+  "etapa-8": {
+    "alt": "Il Cabo Fisterra visto dall’alto dopo il tramonto, con il faro in cima e le onde ai piedi della scogliera."
+  },
+  "farera-de-vilan": {
+    "alt": "Il faro Vilán in cima alla roccia e, in basso, l’edificio bianco unito alla torre da un tunnel."
+  },
+  "farera-de-vilan-2": {
+    "alt": "L’edificio del faro Vilán, bianco con la porta e le finestre rosse, e la torre che spunta dietro."
+  },
+  "farera-de-vilan-3": {
+    "alt": "La macchina che dava elettricità al faro Vilán, nella mostra allestita nell’edificio del faro."
+  },
+  "farera-de-vilan-4": {
+    "alt": "La porta rossa dell’edificio del faro, con la scritta «Faro de Cabo Villano»."
+  },
+  "faro-fisterra": {
+    "alt": "Facciata del faro di Fisterra, un edificio bianco di tre piani con la lanterna in cima."
+  },
+  "faro-fisterra-2": {
+    "alt": "Il Cabo Fisterra visto dall’alto, verde e circondato di schiuma, con il faro in cima."
+  },
+  "faro-fisterra-3": {
+    "alt": "La torre ottagonale di granito del faro di Fisterra vista dal basso."
+  },
+  "faro-fisterra-4": {
+    "alt": "Il faro di Fisterra in fondo al capo, visto dalla cima del monte, con il mare da tutti e due i lati."
+  },
+  "faro-fisterra-5": {
+    "alt": "La lanterna del faro di Fisterra da vicino, con le lenti dell’ottica dietro i vetri a rombi."
+  },
+  "faro-fisterra-6": {
+    "alt": "La luce del faro di Fisterra illumina la nebbia dietro un pino piegato dal vento."
+  },
+  "faro-laxe": {
+    "alt": "Il faro di Laxe, una torre bianca e cilindrica, con le onde che si infrangono sulle rocce accanto."
+  },
+  "faro-laxe-2": {
+    "alt": "Il faro di Laxe tra l’erba, con il mare increspato dietro e la costa in lontananza."
+  },
+  "faro-laxe-3": {
+    "alt": "La torre del faro di Laxe illuminata dal sole basso, con una piccola barca in lontananza."
+  },
+  "faro-laxe-4": {
+    "alt": "Il faro di Laxe in cima a un pendio di erica, con il sentiero che ci arriva."
+  },
+  "faro-laxe-5": {
+    "alt": "Il faro di Laxe da vicino, con la sua lanterna, e una nave arancione in mare."
+  },
+  "faro-muxia": {
+    "alt": "Il faro di Muxía nella luce della sera, con il Cabo Vilán all’orizzonte."
+  },
+  "faro-muxia-2": {
+    "alt": "Il faro di Muxía sopra le rocce e il mare mosso, con il Cabo Vilán sullo sfondo."
+  },
+  "faro-muxia-3": {
+    "alt": "Il faro di Muxía in fondo a una distesa di pietre arrotondate, sotto un cielo di nuvole sottili."
+  },
+  "faro-muxia-4": {
+    "alt": "Il faro di Muxía da vicino, con macchie di ruggine, e le onde che si infrangono dietro."
+  },
+  "faro-muxia-5": {
+    "alt": "La sagoma del faro di Muxía mentre il sole tramonta tra nuvole arancioni."
+  },
+  "faro-muxia-6": {
+    "alt": "Il faro di Muxía spunta da dietro il muro del santuario di A Barca, con il campanile a vela a destra."
+  },
+  "faro-punta-nariga": {
+    "alt": "Il faro di Punta Nariga incorniciato dall’apertura di una grande roccia in ombra."
+  },
+  "faro-punta-nariga-2": {
+    "alt": "Il faro di Punta Nariga sulla sua base di pietra, tra le rocce e con il mare sullo sfondo."
+  },
+  "faro-punta-nariga-3": {
+    "alt": "Il faro di Punta Nariga da lontano, bianco su uno sperone di granito dorato."
+  },
+  "faro-punta-nariga-4": {
+    "alt": "Il faro di Punta Nariga acceso, con il cielo blu scuro della notte."
+  },
+  "faro-punta-nariga-5": {
+    "alt": "La torre di Punta Nariga dal basso e, sulla prua dell’edificio, la figura di bronzo che guarda il mare."
+  },
+  "faro-punta-nariga-6": {
+    "alt": "Punta Nariga in lontananza con il mare in burrasca e raggi di sole che filtrano tra le nuvole."
+  },
+  "faro-roncudo": {
+    "alt": "Il faro Roncudo, piccolo e bianco, sulle rocce e sotto un cielo di nuvole dorate."
+  },
+  "faro-roncudo-2": {
+    "alt": "Due croci bianche sulle rocce e, sullo sfondo, il faro Roncudo davanti al mare."
+  },
+  "faro-roncudo-3": {
+    "alt": "Il faro Roncudo su un promontorio di roccia, con nuvole bianche dietro."
+  },
+  "faro-roncudo-4": {
+    "alt": "Stradina che sale al faro Roncudo nella nebbia, con una croce bianca sulle rocce."
+  },
+  "faro-roncudo-5": {
+    "alt": "Il faro Roncudo in controluce, con la sterrata che arriva all’ingresso e nuvole a ventaglio."
+  },
+  "faro-roncudo-6": {
+    "alt": "Il faro Roncudo su un piedistallo di rocce grigie, con il cielo azzurro."
+  },
+  "faro-sisargas": {
+    "alt": "Gabbiani in volo sopra il faro delle Illas Sisargas, un edificio di pietra con la torre in cima."
+  },
+  "faro-sisargas-2": {
+    "alt": "Una barca rossa attraversa l’acqua turchese tra le rocce delle Illas Sisargas."
+  },
+  "faro-sisargas-3": {
+    "alt": "La Sisarga Grande, verde e con le scogliere chiare, vista dalla costa di Malpica."
+  },
+  "faro-sisargas-4": {
+    "alt": "Il faro delle Sisargas in cima all’isola, circondato da erba e roccia."
+  },
+  "faro-sisargas-5": {
+    "alt": "La sagoma delle Sisargas sotto un cielo di tempesta, con il faro al centro."
+  },
+  "faro-sisargas-6": {
+    "alt": "Edificio abbandonato alle Illas Sisargas, con i muri scrostati e un gabbiano in volo."
+  },
+  "faro-tourinan": {
+    "alt": "Il faro nuovo e il faro vecchio del Cabo Touriñán in cima a un pendio di roccia."
+  },
+  "faro-tourinan-2": {
+    "alt": "La torre bianca del faro Touriñán accanto al faro antico, una casa bassa con la lanterna."
+  },
+  "faro-tourinan-3": {
+    "alt": "I due fari di Touriñán in controluce nel tardo pomeriggio."
+  },
+  "faro-tourinan-4": {
+    "alt": "Il faro Touriñán acceso all’imbrunire sopra un mare calmo."
+  },
+  "faro-tourinan-5": {
+    "alt": "I due fari di Touriñán da lontano, su una scogliera scura, con il mare pieno di schiuma."
+  },
+  "faro-tourinan-6": {
+    "alt": "La torre bianca di Touriñán vista dalla base, con la ruggine che spunta sul balcone."
+  },
+  "faro-vilan": {
+    "alt": "Il faro Vilán, una torre ottagonale di pietra, in cima a una rupe di granito color arancio."
+  },
+  "faro-vilan-2": {
+    "alt": "La sagoma del faro Vilán all’imbrunire, con la strada che fa delle curve sul pendio."
+  },
+  "faro-vilan-3": {
+    "alt": "Il faro Vilán con l’edificio bianco in basso e il tunnel che sale lungo la roccia fino alla torre."
+  },
+  "faro-vilan-4": {
+    "alt": "Il faro Vilán in una giornata grigia di burrasca, con le onde che si infrangono ai piedi della rupe."
+  },
+  "faro-vilan-5": {
+    "alt": "L’antica ottica del faro Vilán, una torre di lenti di vetro esposta nell’edificio del faro."
+  },
+  "faro-vilan-6": {
+    "alt": "Un gabbiano posato su una roccia, con il Cabo Vilán e il suo faro sfocati sullo sfondo."
+  },
+  "fisterra": {
+    "alt": "Barchette di legno colorate all’ancora nel porto di Fisterra."
+  },
+  "fisterra-2": {
+    "alt": "Il porto di Fisterra con i pescherecci ormeggiati e i monti dietro."
+  },
+  "fisterra-3": {
+    "alt": "Il porto di Fisterra all’imbrunire, con i lampioni accesi e le barche ai pontili."
+  },
+  "fisterra-4": {
+    "alt": "Un mucchio di nasse e cime nel porto di Fisterra, con le case dietro."
+  },
+  "herba-de-namorar": {
+    "alt": "Fiori rosa di herba de namorar (genere Armeria).",
+    "nota": "Foto scattata in Scozia"
+  },
+  "lagarto-arnal": {
+    "alt": "Una lucertola ocellata, verde con macchie azzurre sui fianchi, a Fisterra."
+  },
+  "lagoa-de-traba": {
+    "alt": "Passerella di legno tra le dune e la Lagoa de Traba (la laguna)."
+  },
+  "lagoa-de-traba-2": {
+    "alt": "Tre persone di spalle sulla passerella che attraversa il canneto della Lagoa de Traba."
+  },
+  "lagoa-de-traba-3": {
+    "alt": "La Lagoa de Traba vista dall’alto, tra le dune della spiaggia e i campi coltivati della valle.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "laxe": {
+    "alt": "Il paese di Laxe dall’alto, con i tetti rossi, il porto e la spiaggia."
+  },
+  "laxe-2": {
+    "alt": "Reti da pesca ammucchiate nel porto di Laxe, con le barche in controluce."
+  },
+  "laxe-3": {
+    "alt": "Barche rosse e blu all’ancora nel porto di Laxe."
+  },
+  "laxe-4": {
+    "alt": "Laxe vista dall’alto, tra la sua spiaggia bianca e una caletta di roccia scura."
+  },
+  "lires": {
+    "alt": "Lires con la torre della chiesa, vista dall’altro lato dei prati del fiume."
+  },
+  "lires-2": {
+    "alt": "La Pontella Vella, un passaggio di lastre di pietra sul fiume Castro a Lires."
+  },
+  "lires-3": {
+    "alt": "La chiesa di Santo Estevo de Lires, di granito, con il suo campanile a vela."
+  },
+  "malpica": {
+    "alt": "Il porto di Malpica con barche all’ancora e le case strette una all’altra in cima alla penisola."
+  },
+  "malpica-2": {
+    "alt": "Case colorate che salgono lungo il pendio sopra il porto di Malpica."
+  },
+  "malpica-3": {
+    "alt": "La spiaggia grande di Malpica con la bassa marea e il paese affacciato sopra."
+  },
+  "malpica-4": {
+    "alt": "Un peschereccio con decine di gabbiani intorno, nel mare di Malpica."
+  },
+  "man-de-camelle": {
+    "alt": "La casetta dipinta di Man e le sue torri di ciottoli, a Camelle."
+  },
+  "man-de-camelle-2": {
+    "alt": "Scultura di Man fatta con pietre unite insieme, davanti al mare di Camelle."
+  },
+  "man-de-camelle-3": {
+    "alt": "Cumulo di ciottoli e piccole torri del giardino di Man, a Camelle."
+  },
+  "mar-de-fabula": {
+    "alt": "Un’onda esplode contro la diga sulla costa di Camelle."
+  },
+  "mar-de-fabula-2": {
+    "alt": "Blocchi di granito rosato sulla costa di Camelle, con il mare calmo e la nebbia."
+  },
+  "merexo": {
+    "alt": "Il villaggio di Merexo visto dall’alto: case con il tetto di tegole, addossate tra orti, prati e bosco.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "monte-branco": {
+    "alt": "Dal Monte Branco, la barra di sabbia che chiude la foce dell’Anllóns."
+  },
+  "monte-branco-2": {
+    "alt": "La ría de Corme e Laxe dal Monte Branco, con il mare aperto a destra."
+  },
+  "monte-branco-3": {
+    "alt": "Ponteceso e le curve dell’Anllóns visti dal Monte Branco, tra i pini."
+  },
+  "monte-corpino": {
+    "alt": "Muxía tra due mari, vista dalle rocce del monte Corpiño."
+  },
+  "monte-corpino-2": {
+    "alt": "Le luci di Muxía di notte dal monte Corpiño, con la luna in alto."
+  },
+  "monte-corpino-3": {
+    "alt": "I tetti e il porto di Muxía dalle rocce del monte Corpiño, con una croce di pietra in primo piano."
+  },
+  "monte-corpino-4": {
+    "alt": "Sentiero lastricato che sale in curva sul monte Corpiño, in bianco e nero."
+  },
+  "monte-da-facha": {
+    "alt": "Il monte da Facha visto dall’alto, con cespugli, pini e sterrate.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "monte-do-facho": {
+    "alt": "Fisterra e la Praia de Langosteira viste dalle rocce del monte do Facho."
+  },
+  "monte-do-facho-2": {
+    "alt": "Resti dell’eremo di San Guillerme, con a terra una lastra incavata, ai piedi di una grande roccia."
+  },
+  "monte-do-facho-3": {
+    "alt": "Il capo e il faro di Fisterra visti da una sterrata del monte do Facho."
+  },
+  "monte-nariga": {
+    "alt": "Pendii di granito di Nariga, con la strada che scende verso il faro."
+  },
+  "monte-nariga-2": {
+    "alt": "Il monte di Nariga visto dall’alto, con cespugli, granito affiorante, sterrate e una pala eolica con la sua ombra.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "muxia": {
+    "alt": "Muxía ai piedi del monte Corpiño, con barche nell’insenatura."
+  },
+  "muxia-2": {
+    "alt": "Il porto di Muxía, con la spiaggia e le case ai piedi del monte Corpiño."
+  },
+  "muxia-3": {
+    "alt": "Un essiccatoio di gronghi a Muxía, una struttura di pali di legno davanti al mare."
+  },
+  "muxia-4": {
+    "alt": "Decine di barche colorate all’ancora nella ría, a Muxía.",
+    "nota": "Foto del 1996"
+  },
+  "orcavella": {
+    "alt": "Sterrata sul monte do Facho tra erica e ginestrone, sotto un cielo di nuvole grigie."
+  },
+  "orcavella-2": {
+    "alt": "I muri bassi dell’eremo di San Guillerme, sul monte do Facho, con la ría dietro."
+  },
+  "orcavella-3": {
+    "alt": "Nuvole basse e fitte sulla ría, viste dal monte di San Guillerme."
+  },
+  "os-muinos": {
+    "alt": "La spiaggia di Os Muíños, con Camariñas dall’altra parte della ría."
+  },
+  "os-muinos-2": {
+    "alt": "La spiaggia di Os Muíños dall’alto, con dune, ginestrone in fiore e una pineta sull’altro pendio."
+  },
+  "os-muinos-3": {
+    "alt": "La chiesa di San Xulián de Moraime, di pietra, con la sua torre e la casa parrocchiale accanto.",
+    "nota": "A Moraime, accanto a Os Muíños"
+  },
+  "os-trasnos-de-aqui": {
+    "alt": "Le case di Malpica sotto un cielo dorato di tempesta, con uccelli che ci volano sopra."
+  },
+  "os-trasnos-de-aqui-2": {
+    "alt": "La sagoma di una mucca in cima a un’altura, con il cielo rosa della sera.",
+    "nota": "A Corme"
+  },
+  "os-trasnos-de-aqui-3": {
+    "alt": "La sagoma di una croce di pietra davanti al mare, con nuvole di tempesta.",
+    "nota": "A Malpica"
+  },
+  "penas-de-traba": {
+    "alt": "Le Penas de Traba, una cresta di granito frastagliata, sopra la spiaggia e le onde."
+  },
+  "penas-de-traba-2": {
+    "alt": "Un grande blocco di granito spaccato in colonne accanto a una pozza d’acqua trasparente.",
+    "nota": "Sulla costa tra Camelle e la Praia de Traba"
+  },
+  "penas-de-traba-3": {
+    "alt": "La cresta di Traba e la spiaggia con la bassa marea, dietro un campo di felci secche."
+  },
+  "percebeiros": {
+    "alt": "Due croci bianche su una roccia del Roncudo ricordano chi è morto in mare."
+  },
+  "percebeiros-2": {
+    "alt": "Cassette piene di percebes (lepadi) del Roncudo."
+  },
+  "percebeiros-3": {
+    "alt": "Percebes (lepadi) e cozze ammassati in una fessura della roccia.",
+    "nota": "Percebes delle Illas Cíes"
+  },
+  "pillara": {
+    "alt": "Un fratino (píllara das dunas, Charadrius alexandrinus) sulla sabbia, tra le alghe.",
+    "nota": "Foto scattata in Tunisia"
+  },
+  "pillara-2": {
+    "alt": "Un fratino (píllara das dunas) da vicino, con il collare scuro aperto davanti.",
+    "nota": "Foto scattata in Turchia"
+  },
+  "ponte-do-porto": {
+    "alt": "Il ponte di pietra di A Ponte do Porto sul fiume."
+  },
+  "ponte-do-porto-2": {
+    "alt": "Passeggiata lungo il fiume ad A Ponte do Porto, con le case in fila dall’altro lato della strada."
+  },
+  "ponte-do-porto-3": {
+    "alt": "La fontana dei leoni, di pietra bianca, in una piazza con aiuole ad A Ponte do Porto."
+  },
+  "ponte-do-porto-4": {
+    "alt": "Il campanile imbiancato a calce di A Ponte do Porto, con la cima di tegole."
+  },
+  "portada-1": {
+    "alt": "Il faro Vilán sulla sua rupe, con l’edificio bianco più in basso e il mare che si infrange ai piedi."
+  },
+  "portada-2": {
+    "alt": "Vista aerea del Cabo Fisterra all’imbrunire, con il faro acceso sulla scogliera e la schiuma intorno."
+  },
+  "portada-3": {
+    "alt": "Tramonto a Muxía: il faro a sinistra, il santuario di A Barca a destra e le rocce in ombra."
+  },
+  "portada-4": {
+    "alt": "Tre sagome guardano la burrasca dal molo di Malpica, con i massi del frangiflutti e il mare agitato davanti."
+  },
+  "portada-5": {
+    "alt": "Un’onda si infila tra due rocce del Cabo Touriñán con il sole che sta per tramontare."
+  },
+  "portada-6": {
+    "alt": "Sentiero di terra che sale sul pendio verso il faro Vilán, con il mare a sinistra."
+  },
+  "praia-de-balares": {
+    "alt": "La sabbia bagnata della Praia de Balarés, con la pineta sul pendio."
+  },
+  "praia-de-balares-2": {
+    "alt": "La Praia de Balarés nella luce bassa della sera, con il ruscello sulla sabbia e il monte dietro."
+  },
+  "praia-de-balares-3": {
+    "alt": "La pineta di Balarés, con tavoli di pietra tra i tronchi."
+  },
+  "praia-de-balares-4": {
+    "alt": "Fiori viola di violaciocca di mare (Matthiola sinuata) sulla sabbia di Balarés."
+  },
+  "praia-de-barizo": {
+    "alt": "La curva di sabbia chiara della Praia de Barizo, con case sul pendio."
+  },
+  "praia-de-barizo-2": {
+    "alt": "Barche all’ancora davanti alla Praia de Barizo, al riparo del monte."
+  },
+  "praia-de-barizo-3": {
+    "alt": "Il piccolo molo di Barizo al riparo del monte, con l’acqua calma."
+  },
+  "praia-de-barizo-4": {
+    "alt": "Il villaggio di Barizo tra campi di mais e pini, con le Sisargas all’orizzonte."
+  },
+  "praia-de-beo": {
+    "alt": "La Praia de Beo, ampia e di sabbia chiara, chiusa in fondo da una scogliera."
+  },
+  "praia-de-beo-2": {
+    "alt": "Rocce nere e onde alla Praia de Beo, con le scogliere dietro."
+  },
+  "praia-de-beo-3": {
+    "alt": "Pozze e rocce sulla sabbia della Praia de Beo con la bassa marea."
+  },
+  "praia-de-beo-4": {
+    "alt": "L’area picnic della Praia de Beo, con una passerella di legno, tavoli di pietra e prato."
+  },
+  "praia-de-laxe": {
+    "alt": "La Praia de Laxe con le case del paese dietro e alcune barche all’ancora."
+  },
+  "praia-de-laxe-2": {
+    "alt": "La Praia de Laxe dallo scivolo del porto, con l’acqua limpida e i monti dietro."
+  },
+  "praia-de-laxe-3": {
+    "alt": "Le case di Laxe in fila dietro la sabbia, sotto un cielo nuvoloso."
+  },
+  "praia-de-laxe-4": {
+    "alt": "La Praia de Laxe in bianco e nero, con impronte sulla sabbia, una sedia da bagnino e due persone in lontananza."
+  },
+  "praia-de-lobeiras": {
+    "alt": "La Praia de Lobeiras vista dall’alto: una caletta di sabbia, con secche e rocce isolate nell’acqua.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "praia-de-mar-de-fora": {
+    "alt": "La Praia de Mar de Fóra, incassata ai piedi del monte, vista dal monte do Facho."
+  },
+  "praia-de-mar-de-fora-2": {
+    "alt": "Sentiero lastricato che scende verso la Praia de Mar de Fóra nella luce della sera."
+  },
+  "praia-de-mar-de-fora-3": {
+    "alt": "La riva di Mar de Fóra con il mare calmo e il monte sullo sfondo."
+  },
+  "praia-de-nemina": {
+    "alt": "Due persone di spalle camminano sulla sabbia bianca della Praia de Nemiña."
+  },
+  "praia-de-nemina-2": {
+    "alt": "Il sole basso si riflette nell’Enseada de Nemiña."
+  },
+  "praia-de-nemina-3": {
+    "alt": "La Praia de Nemiña nel tardo pomeriggio, con onde leggere e il monte sullo sfondo."
+  },
+  "praia-de-ninons": {
+    "alt": "La Praia de Niñóns, una caletta bianca tra le pinete con un isolotto di roccia davanti."
+  },
+  "praia-de-ninons-2": {
+    "alt": "L’acqua turchese dell’Enseada de Niñóns vista tra le felci."
+  },
+  "praia-de-ninons-3": {
+    "alt": "Un rigagnolo di acqua verde costeggia la sabbia bianca della Praia de Niñóns."
+  },
+  "praia-de-ninons-4": {
+    "alt": "Una grotta aperta nella roccia di Niñóns, con la sabbia dentro e il mare davanti."
+  },
+  "praia-de-reira": {
+    "alt": "La Pedra dos Namorados (la pietra degli innamorati) e la costa di Reira, con il Cabo Vilán dietro."
+  },
+  "praia-de-reira-2": {
+    "alt": "La Pedra do Oso (la pietra dell’orso), una roccia a forma di orso coperta di licheni, con il Cabo Vilán sullo sfondo."
+  },
+  "praia-de-reira-3": {
+    "alt": "Il Cabo Vilán e i suoi isolotti in controluce dall’altra parte di un’insenatura.",
+    "nota": "All’Enseada de Arneliña"
+  },
+  "praia-de-seaia": {
+    "alt": "La Praia de Seaia vista dall’alto, una mezzaluna di sabbia chiara e acqua turchese tra le rocce.",
+    "nota": "Vista aerea di settembre 2023"
+  },
+  "praia-de-seiruga": {
+    "alt": "La Praia de Seiruga vista dall’alto: il fiume fa un’ultima curva sulla sabbia prima di arrivare al mare."
+  },
+  "praia-de-seiruga-2": {
+    "alt": "L’acqua dell’insenatura e, in fondo, la Praia de Seiruga, viste dalle scogliere."
+  },
+  "praia-de-soesto": {
+    "alt": "La Praia de Soesto, a mezzaluna, con il mare azzurro e un’altura rocciosa sullo sfondo."
+  },
+  "praia-de-soesto-2": {
+    "alt": "Sabbia bagnata alla Praia de Soesto, con l’altura in ombra dietro."
+  },
+  "praia-de-soesto-3": {
+    "alt": "Passerella di legno che attraversa le dune di Soesto."
+  },
+  "praia-de-soesto-4": {
+    "alt": "La Praia de Soesto in controluce, con nuvole sottili e onde a riva."
+  },
+  "praia-de-traba": {
+    "alt": "La Praia de Traba, lunga e bianca, sotto le Penas de Traba, vista dalle scogliere."
+  },
+  "praia-de-traba-2": {
+    "alt": "La Praia de Traba e le case della valle ai piedi delle Penas de Traba."
+  },
+  "praia-de-traba-3": {
+    "alt": "Erba delle dune sulla sabbia bianca della Praia de Traba, con la cresta di granito sullo sfondo."
+  },
+  "praia-de-traba-4": {
+    "alt": "Una persona cammina da sola sulla Praia de Traba, in bianco e nero."
+  },
+  "praia-do-lago": {
+    "alt": "La Praia do Lago, di sabbia liscia, con la pineta e un fanale bianco sullo sfondo."
+  },
+  "praia-do-lago-2": {
+    "alt": "Pini e una passerella di legno alla Praia do Lago, con Camariñas sull’altra riva."
+  },
+  "praia-do-lago-3": {
+    "alt": "La laguna della Praia do Lago tra i pini, con la barra di sabbia che la separa dal mare."
+  },
+  "praia-do-rostro": {
+    "alt": "La Praia do Rostro, ampia e con le dune, e un velo d’acqua ferma sulla sabbia."
+  },
+  "praia-do-rostro-2": {
+    "alt": "La Praia do Rostro si perde in lontananza dietro l’erba delle dune."
+  },
+  "praia-do-rostro-3": {
+    "alt": "Un ciuffo di calcatreppola marittima, una pianta spinosa, sulla sabbia della Praia do Rostro."
+  },
+  "praia-do-rostro-4": {
+    "alt": "Uno stormo di gabbiani si alza in volo sopra l’acqua ferma della Praia do Rostro."
+  },
+  "praia-do-trece": {
+    "alt": "La Praia do Trece e il suo campo di dune, con il Monte Branco sullo sfondo e la duna che ci si arrampica."
+  },
+  "praia-do-trece-2": {
+    "alt": "Burrasca alla Praia do Trece, con il cielo nero e le onde bianche."
+  },
+  "praia-do-trece-3": {
+    "alt": "La Praia do Trece dal monte, con cespugli e piccole calette fino alla punta."
+  },
+  "praia-do-trece-4": {
+    "alt": "Pozze tra le rocce alla Praia do Trece, con il bordo bianco di alghe e sale."
+  },
+  "praia-dos-cristais": {
+    "alt": "Migliaia di vetri levigati dal mare, verdi, bianchi e marroni, coprono la Praia dos Cristais."
+  },
+  "praia-dos-cristais-2": {
+    "alt": "Vetri arrotondati della Praia dos Cristais visti da vicino, con le rocce dietro."
+  },
+  "praia-dos-cristais-3": {
+    "alt": "Mosaico fatto con vetri colorati su un muro di pietra accanto alla Praia dos Cristais."
+  },
+  "praia-dos-cristais-4": {
+    "alt": "Le rocce della Praia dos Cristais viste dall’alto, tra la schiuma, con la rampa che scende alla caletta."
+  },
+  "prestige": {
+    "alt": "Volontari in tuta bianca e mascherina raccolgono l’olio combustibile della Prestige su una spiaggia galiziana.",
+    "nota": "Foto scattata a Lariño (Carnota), a sud di Fisterra"
+  },
+  "prestige-2": {
+    "alt": "Rocce coperte dall’olio combustibile della Prestige a Muxía e una persona che pulisce sulla sabbia."
+  },
+  "prestige-3": {
+    "alt": "A Ferida, il monolito spaccato che a Muxía ricorda la marea nera della Prestige."
+  },
+  "punta-buitra": {
+    "alt": "Punta Buitra vista dall’alto: il mare si infrange contro la scogliera e un sentiero arriva quasi fino al bordo.",
+    "nota": "Vista aerea di ottobre 2023"
+  },
+  "punta-do-rostro": {
+    "alt": "Scogliere verdi che cadono in mare accanto alla Punta do Rostro."
+  },
+  "punta-do-rostro-2": {
+    "alt": "Costa di roccia scura con il mare che batte tra Arnela e O Rostro."
+  },
+  "punta-do-rostro-3": {
+    "alt": "La Punta do Rostro vista dall’alto, con la scogliera in ombra e l’inizio della spiaggia a destra.",
+    "nota": "Vista aerea di ottobre 2023"
+  },
+  "rego-dos-muinos": {
+    "alt": "Uno dei mulini del Rego dos Muíños, a Borneiro, con i muri di pietra e il tetto di lastre."
+  },
+  "rego-dos-muinos-2": {
+    "alt": "Passerella di legno che segue il Rego dos Muíños tra erba e alberi."
+  },
+  "rego-dos-muinos-3": {
+    "alt": "Il Muíño de Ferreiro, uno dei mulini del Rego dos Muíños, con l’acqua che cade dal canale."
+  },
+  "ria-de-lires": {
+    "alt": "Il fiume Castro si apre nella ría de Lires tra giunchi ed eucalipti."
+  },
+  "ria-de-lires-2": {
+    "alt": "La bocca della ría de Lires, con l’acqua verde tra banchi di sabbia."
+  },
+  "ria-de-lires-3": {
+    "alt": "Il sole tramonta alla bocca della ría de Lires, tra banchi di sabbia."
+  },
+  "ria-de-lires-4": {
+    "alt": "Palude della ría de Lires, con giunchi e acqua poco profonda."
+  },
+  "ribeira-de-viseo": {
+    "alt": "Pendii verdi che cadono su una caletta vicino a Moreira e al Cabo Touriñán.",
+    "nota": "Una caletta vicina, accanto al Cabo Touriñán"
+  },
+  "rocas-de-santa-marina": {
+    "alt": "Due rocce scolpite dall’erosione a Santa Mariña: chi ha fatto la foto ci ha visto un delfino che chiacchiera con uno squalo."
+  },
+  "rocas-de-santa-marina-2": {
+    "alt": "Due persone di spalle tra le rocce lisce dell’Enseada do Colludo, vicino a Santa Mariña."
+  },
+  "rocas-de-santa-marina-3": {
+    "alt": "Gabbiani posati su rocce con licheni arancioni, davanti a un isolotto di granito."
+  },
+  "santa-marina": {
+    "alt": "Il piccolo porto di Santa Mariña, con le barche al riparo tra le rocce."
+  },
+  "santa-marina-2": {
+    "alt": "Fiori gialli tra l’erba e rocce di granito a Santa Mariña."
+  },
+  "santa-marina-3": {
+    "alt": "Barche da pesca in secca sui rimorchi a Santa Mariña."
+  },
+  "santa-marina-4": {
+    "alt": "Una caletta di sabbia vicino a Santa Mariña, con una persona seduta su una roccia."
+  },
+  "senda-do-anllons": {
+    "alt": "Una barchetta verde ormeggiata tra le canne sulla riva del fiume Anllóns."
+  },
+  "senda-do-anllons-2": {
+    "alt": "Palude dell’Anllóns con l’acqua ferma e macchie di giunchi."
+  },
+  "senda-do-anllons-3": {
+    "alt": "Passeggiata lastricata lungo l’estuario dell’Anllóns, con il monte e la sabbia sullo sfondo."
+  },
+  "senda-do-anllons-4": {
+    "alt": "Il fiume Anllóns con l’alta marea a Ponteceso, con una barca bianca e l’erba fino alla riva."
+  },
+  "toxo": {
+    "alt": "Fiori gialli di ginestrone (Ulex europaeus) visti da vicino.",
+    "nota": "Foto scattata in Inghilterra"
+  },
+  "toxo-2": {
+    "alt": "Ginestrone ed erica in fiore davanti al mare, vicino a O Grove.",
+    "nota": "Foto scattata a O Grove"
+  },
+  "virxe-da-barca": {
+    "alt": "Il santuario della Virxe da Barca nell’ultima luce del giorno, con gente sparsa sulle rocce."
+  },
+  "virxe-da-barca-2": {
+    "alt": "La Pedra dos Cadrís in controluce mentre il sole tramonta a Muxía."
+  },
+  "virxe-da-barca-3": {
+    "alt": "La Pedra dos Cadrís, a forma di rene, sulle lastre di granito di A Barca."
+  },
+  "virxe-do-monte": {
+    "alt": "Il santuario di A Barca e il faro di Muxía dall’altra parte della ría, visti dall’altura della Virxe do Monte."
+  },
+  "virxe-do-monte-2": {
+    "alt": "La cappella della Virxe do Monte vista dall’alto, sola tra la pineta e le rocce dove si infrange il mare.",
+    "nota": "Vista aerea di settembre 2023"
+  }
+}

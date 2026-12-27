@@ -1,5 +1,5 @@
 ---
-titulo: "O cemiterio dos ingleses"
+titulo: "O cemiterio dos ingleses, il cimitero degli inglesi"
 entradilla: "La notte del 10 novembre 1890 l’HMS Serpent si schiantò contro Punta Boi. Dell’equipaggio si salvarono solo in tre. Gli altri sono sepolti qui, davanti al mare che li uccise."
 epoca: "1883-1893"
 ---

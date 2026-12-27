@@ -18,7 +18,7 @@ Der dritte gilt als der seriöseste. Im 17. Jahrhundert kamen mehrere Herren aus
 
 Was man sicher weiß: Gearbeitet wurde in Gesellschaft. Die Palilladas, bei denen sich die Frauen zum Klöppeln vor der Haustür treffen, gibt es seit dem 18. Jahrhundert, und es gibt sie noch. Man kommt genauso gut voran und erfährt alles.
 
-Am Werkzeug hat sich nichts geändert. Ein Kissen, ein Muster aus gelochtem Karton, Stecknadeln, die jede Kreuzung festhalten, und die Klöppel, immer zu zweit, die den Faden oben drüber und unten durch führen. Bei einem großen Stück können es Hunderte sein.
+Am Werkzeug hat sich nichts geändert. Ein Kissen, ein Muster aus gelochtem Karton, Stecknadeln, die jede Kreuzung festhalten, und die Klöppel, immer paarweise, mit denen der Faden mal drüber und mal drunter läuft. Bei einem großen Stück können es Hunderte sein.
 
 Um 1900 wurde das Geschäft groß. Die Spitze kam auf dem Markt von A Ponte do Porto zusammen und ging per Schiff nach Amerika. Die Kriege schnitten diesen Handel ab, und es dauerte, bis er sich erholte. Heute ist von mehr als zweitausend Palilleiras (Klöpplerinnen) in der Gegend die Rede. Die Spitze ist von den Zierdeckchen weggekommen und in die Mode gegangen.
 

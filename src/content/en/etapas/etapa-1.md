@@ -1,6 +1,6 @@
 ---
 lema: "Malpica sees you off with gulls; Niñóns greets you with no signal."
-resumen: "It sets off from the harbour light in Malpica, strings together half a dozen beaches with the Sisargas islands always across the water, and takes its boots off at Seiruga. At Barizo harbour the joking stops: Monte Nariga, the lighthouse shaped like a ship’s bow, and a finish that has to be done in daylight."
+resumen: "It sets off from the harbour light in Malpica, strings together half a dozen beaches with the Sisargas islands always across the water, and takes its boots off at Seiruga. At Barizo harbour the joking stops: Monte Nariga, the lighthouse shaped like a ship’s prow, and a finish that has to be done in daylight."
 division: "Barizo (km 13): bars, a rural guesthouse and cabins right on the route. That leaves the whole of Monte Nariga for day two, with fresh legs and time to spare."
 avisos:
   - "At Seiruga (km 10.2) you wade a stream, the Rego do Esteiro, barefoot. At low tide it takes two minutes; at high tide and with the stream in spate, especially from January to March, the water can come above your waist. If it looks bad, the alternative starts from Beo: through the village and along a road with no verge."
@@ -8,11 +8,11 @@ avisos:
   - "From the lighthouse to Niñóns, always in daylight: there are cliffs, and the official website warns that there’s no phone signal. Set off at 10:00 and you’ll get there at around 18:15, and in December the sun has gone by then. In winter, start early."
   - "The fountain at Praia de Barizo (km 13.6, 150 metres off the route) is the last of the day. There are several between Malpica and San Adrián, but the official website advises against the one before the Fonte dos Romeiros, which the locals call “a fonte da gripe” (the flu fountain). Set out with your bottles full."
   - "Seiruga: in March 2025 the Xunta (the Galician government) asked for a different route that doesn’t cross the river mouth or the dune, potential habitat of the Kentish plover (píllara das dunas), a species listed as vulnerable. According to the trail association, going round from Beo means 2.8 km of tarmac."
-  - "Barizo: the Xunta also asks for the route not to cross the beach, because of the plover; and where you leave the sand there’s Linaria aguillonensis, an endangered plant. The association replies that you go straight across and only on sand, and puts the way round at 1.1 km."
+  - "Barizo: the Xunta also asks for the route not to cross the beach, because of the plover; and where you leave the sand there’s Linaria aguillonensis, an endangered plant. The association replies that you go straight across, on the sand, and puts the way round at 1.1 km."
 tramos:
   - desde: "Porto de Malpica"
     hasta: "San Adrián"
-    texto: "Town, promenade and sand as far as Canido; then a path, and a track that climbs from Seaia without pushing it. Good for warming up and for finding out whether your boots are laced properly. The viewpoint by the chapel is the natural first stop."
+    texto: "Town, promenade and sand as far as Canido; then a path, and a track that climbs gently from Seaia. Good for warming up and for finding out whether your boots are laced properly. The viewpoint by the chapel is the natural first stop."
   - desde: "San Adrián"
     hasta: "Praia de Beo"
     texto: "A fishermen’s path halfway up the slope, facing the Sisargas. It’s easy walking, but the edge is close in places, and if you’re not good with heights you’ll notice. There are stone picnic tables at Beo."
@@ -82,13 +82,13 @@ The path is narrow but well behaved, apart from the odd spot where the cliff is 
 
 At Seiruga you have to get wet. The Rego do Esteiro runs out to sea across the beach and the Camiño crosses it right at the mouth: boots round your neck, trousers rolled up, and look for the shallowest spot. Before you carry on, dry your feet properly and get rid of every last grain of sand. There are eleven kilometres to go, and sand charges interest.
 
-After Punta Cherpa and Pedra das Garzas, where on bad days the sea breaks almost on top of the path, comes a straight stretch of tarmac with every bar on the stage. Rush through Barizo and you’ll remember it half an hour later, because the hard part starts right behind the harbour.
+After Punta Cherpa and Pedra das Garzas, where on bad days the sea breaks almost on top of the path, comes a straight stretch of tarmac with every bar on the stage. Rush through Barizo and you’ll regret it half an hour later, because the hard part starts right behind the harbour.
 
 ## Monte Nariga asks for both hands
 
 The path starts on the breakwater itself, and the first thing it does is scramble upwards. It’s a little over three kilometres to the lighthouse: narrow, broken, with gorse on both sides and the odd spot where you end up using your hands. The granite on Nariga comes in shapes that everyone reads as best they can, and the more tired you are, the better you get at it.
 
-From Alto da Barreira you finally see the lighthouse, the work of César Portela, planted on the point like the bow of a ship. Behind you is everything you’ve walked; ahead, the Roncudo coast is already showing its nose, but that’s tomorrow’s business.
+From Alto da Barreira you finally see the lighthouse, the work of César Portela, planted on the point like the prow of a ship. Behind you is everything you’ve walked; ahead, the Roncudo coast is already showing its nose, but that’s tomorrow’s business.
 
 The 3.7 kilometres still to go are no formality. Take care on the way down Penas do Rubio, and don’t expect any decent flat ground before Enseada do Lago. That’s where the municipality of Malpica ends and Ponteceso begins. Round Punta Queimada and there’s Niñóns, a beach among the pines that you have to know how to get to. Now you do.
 

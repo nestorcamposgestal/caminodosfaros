@@ -3,7 +3,7 @@ nombre: "Ribeira de Viseo"
 resumen: "La discesa più dura del Camiño: dai 269 metri di O Pedrouzo al livello del mare, con 600 metri al 25% prima di Moreira."
 ---
 
-Hai conquistato il Monte do Pedrouzo, 269 metri, e ne vai molto fiero. Adesso restituiscili tutti.
+Hai conquistato il monte do Pedrouzo, 269 metri, e ne vai molto fiero. Adesso restituiscili tutti.
 
 La Ribeira de Viseo è un lungo pendio di ginestrone che cala verso la Praia de Moreira. All’inizio scende con educazione. Poi arriva il tratto che la gente ricorda per anni: seicento metri con una pendenza media del 25%, terra smossa e sassolini che rotolano. Di norma ci si siede senza volerlo almeno una volta.
 

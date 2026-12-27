@@ -85,7 +85,7 @@ Ao cruzares o rego da Albariza entras en Vimianzo, concello que ten uns catrocen
 
 ## Man
 
-No peirao de Camelle, un alemán alto, fraco e en taparrabos fixo da súa casa un museo ao aire libre. Manfred Gnädinger chegou en 1962 camiño de Muxía e non pasou de aquí. Arredor da súa caseta foi erguendo un xardín de pedras redondas, ósos e crebas, que é como lle chamamos ao que trae o mar. O fuel do Prestige tinguiuno de negro en novembro de 2002, e el morreu o 28 de decembro. O que queda aguanta como pode os temporais; na vila, un museo garda os seus cadernos.
+No peirao de Camelle, un alemán alto, fraco e en taparrabos fixo da súa casa un museo ao aire libre. Manfred Gnädinger chegou en 1962 camiño de Muxía e non pasou de aquí. Arredor da súa caseta foi erguendo un xardín de pedras redondas, ósos e crebas, que é como lle chamamos ao que trae o mar. O fuel do *Prestige* tinguiuno de negro en novembro de 2002, e el morreu o 28 de decembro. O que queda aguanta como pode os temporais; na vila, un museo garda os seus cadernos.
 
 De Camelle a Arou hai un paseo por valados de pedra, coa auga á dereita e poucas ganas de chegar. Arou é unha praia, unhas barcas e dous bares. Mañá toca o bravo.
 

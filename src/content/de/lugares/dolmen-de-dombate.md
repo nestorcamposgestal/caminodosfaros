@@ -9,4 +9,4 @@ Sieben Platten bilden eine Kammer, die größte misst über viereinhalb Meter. O
 
 **Schau auf die Uhr.** Mittags ist zwei Stunden geschlossen, von zwei bis vier, und bei normalem Tempo bist du gegen halb zwei hier. Entweder legst du ab Borneiro einen Zahn zu, oder du setzt dich hin, isst und wartest. Mach nicht den Fehler, einfach vorbeizulaufen. Prüf die Öffnungszeiten, bevor du losgehst, sie können sich ändern.
 
-Eduardo Pondal hat ihm 1885 ein paar Verse geschrieben. Die ganze Geschichte, mit ihren kleinen Götzenfiguren und ihrem Pech, erzählen wir gesondert.
+Eduardo Pondal hat ihm 1885 ein paar Verse geschrieben. Die ganze Geschichte, samt Götzenfiguren und Pech, erzählen wir gesondert.

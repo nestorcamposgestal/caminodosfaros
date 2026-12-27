@@ -16,7 +16,7 @@ Es gab zwei Möglichkeiten, und keine war gut: sie in einen Hafen bringen und de
 
 ## Schwarz
 
-Am 16. erreichte das Öl die Costa da Morte. Es war eine dicke Paste, die an den Felsen kleben blieb. Die Praia do Coído in Muxía wurde zum Ground Zero. Fischen und Muschelnsammeln wurden verboten, und die Boote blieben im Hafen. Vögel kamen an, mit Öl verklebt, lebende und tote. Die wenigen Ölsperren, die es gab, mussten die Fischer selbst auslegen.
+Am 16. erreichte das Öl die Costa da Morte. Es war eine dicke Paste, die an den Felsen kleben blieb. Die Praia do Coído in Muxía wurde zum Ground Zero. Fischen und Muschelsammeln wurden verboten, und die Boote blieben im Hafen. Vögel kamen an, mit Öl verklebt, lebende und tote. Die wenigen Ölsperren, die es gab, mussten die Fischer selbst auslegen.
 
 Die Wut hatte einen Namen, *Nunca Máis* (Nie wieder), und eine schwarze Fahne mit blauem Streifen, die monatelang von den Balkonen hing.
 
@@ -24,7 +24,7 @@ Die Wut hatte einen Namen, *Nunca Máis* (Nie wieder), und eine schwarze Fahne m
 
 Und dann kamen auf einmal Leute. Im Auto, mit dem Zug, in Bussen, von überallher. Das spanische Umweltministerium datiert die Arbeit der Freiwilligen auf die Zeit von Dezember 2002 bis Juli 2003 und nennt sie entscheidend.
 
-Aus Vitoria im Baskenland zum Beispiel fuhren zwischen Februar und April 2003 Busse nach Muxía. Sie fuhren die Nacht von Donnerstag auf Freitag durch, frühstückten nach der Ankunft und gingen auf die Felsen. Zwanzig Jahre später erzählten zwei dieser Freiwilligen der Zeitung *Gasteiz Hoy*, wie es war: fünf Stunden am Tag, denn länger durften sie nicht, mit weißem Overall, Eimer und Maurerkelle, und zum Schlafen in die Sporthalle. Zwischendurch hatten sie das Gefühl, dass es zu nichts nütze war. Die nächste Flut brachte neues Öl. Aber die Leute im Ort gaben ihnen alles, was sie hatten, und sie kamen wieder.
+Aus Vitoria im Baskenland zum Beispiel fuhren zwischen Februar und April 2003 Busse nach Muxía. Sie fuhren die Nacht von Donnerstag auf Freitag durch, frühstückten nach der Ankunft und gingen auf die Felsen. Zwanzig Jahre später erzählten zwei dieser Freiwilligen der Zeitung *Gasteiz Hoy*, wie es war: fünf Stunden am Tag, denn länger durften sie nicht, mit weißem Overall, Eimer und Maurerkelle, und zum Schlafen in die Sporthalle. Zwischendurch hatten sie das Gefühl, dass das alles nichts nützte. Die nächste Flut brachte neues Öl. Aber die Leute im Ort gaben ihnen alles, was sie hatten, und sie kamen wieder.
 
 Mit Kapuze und Stiefeln konnte man von Weitem einen Professor nicht von einem Arbeitslosen unterscheiden.
 

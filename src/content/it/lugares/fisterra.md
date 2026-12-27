@@ -1,6 +1,6 @@
 ---
 nombre: "Porto de Fisterra"
-resumen: "Il paese, a tre chilometri dal faro. Porto con mercato del pesce, il castello di San Carlos, una chiesa del XII secolo e il miscuglio di lingue di ogni fine del cammino."
+resumen: "Il paese, a tre chilometri dal faro. Porto con mercato del pesce, il castello di San Carlos, una chiesa del XII secolo e il miscuglio di lingue che c’è alla fine di ogni cammino."
 ---
 
 Il Camiño finisce al faro, ma la vita è qui. Ai tavolini del porto si mescolano coreani, italiani e gente di Corcubión, e hanno tutti la stessa faccia di chi non sa che fare domani. Alcuni vengono da Santiago, altri da Roncisvalle. Tu vieni da Malpica, lungo la costa. Raccontalo: capiranno a metà e ti offriranno da bere lo stesso.

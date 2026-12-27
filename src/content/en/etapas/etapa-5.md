@@ -91,7 +91,7 @@ The walls keep the wind off, and everyone eats in the shelter of them. You can d
 
 From the cemetery you can already see Vilán, and you’ll go on seeing it for two hours. The track is good and the landscape is enormous, so the trick is to look at something else. Beside the housing development at Reira is the anchor of the *Prima*, a barge that ran aground in 2014. Further on is Pedra do Oso (the bear stone), which vanished in 2002 and turned up again on a building site in A Coruña, where somebody had taken it with a crane.
 
-Vilán lighthouse, at last, has stood on its crag since 1896, and it was the first electric one in Spain. Inside there’s an exhibition and a café. Outside, wind. Sit down for a while: there are almost eight kilometres to go, though none of them is bad.
+At last, Vilán lighthouse. It’s stood on its crag since 1896, and it was the first electric one in Spain. Inside there’s an exhibition and a café. Outside, wind. Sit down for a while: there are almost eight kilometres to go, though none of them is bad.
 
 Punta Esperillo gives you the lighthouse back, seen from below, which is more impressive. Then the coast bends round into the ría, the water calms down and all that’s left is the detour to Virxe do Monte. Sailors’ wives used to go up to that chapel to turn the roof tiles round, so that the wind would turn too and bring their men home. From there you can see Muxía. It looks close. Tomorrow you’ll find out that it isn’t.
 

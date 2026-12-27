@@ -6,7 +6,7 @@ avisos:
   - "Zehn Stunden mit Pausen: Wer um 10:00 Uhr startet, kommt um 20:00 Uhr an. Von Oktober bis März musst du bei Tagesanbruch los oder die Etappe teilen. Den Schluss, über die Felsen an der Barca und den Monte Corpiño, gehst du besser bei Licht."
   - "Am Ortsausgang von Cereixo (km 15,1) kommen rund zweihundert Meter Straße ohne Seitenstreifen, Gefahrenstufe 3: Das ist das Riskanteste des Tages. Nie im Dunkeln und nie bei Nebel. Hintereinander, auf der linken Straßenseite und mit etwas Reflektierendem. Zwischen Merexo und Os Muíños (km 23,5) gibt es einen Seitenstreifen. Und Autos."
   - "Auf den Holzstegen bei den Mühlen am Río Negro (km 25,5) setzt sich ein grüner Belag an, bei Regen sind sie eine Eisbahn. Die Stufen hinunter zur Praia dos Muíños verzeihen auch nichts."
-  - "In A Basa und A Insua kannst du bei Niedrigwasser über den Sand gehen, bei Hochwasser auf dem Feldweg. Zwischen der Praia de Leis und dem Leuchtturm Punta do Lago bleib auf dem Pfad und versuch es nicht über die Felsen."
+  - "In A Basa und A Insua kannst du bei Ebbe über den Sand gehen, bei Flut auf dem Feldweg. Zwischen der Praia de Leis und dem Leuchtturm Punta do Lago bleib auf dem Pfad und versuch es nicht über die Felsen."
   - "Praia de Ariño: Im März 2025 forderte die Xunta (die galicische Regierung), nicht mehr durch die Mündung zu gehen, einen möglichen Lebensraum des Seeregenpfeifers (píllara das dunas). Die Alternative beträgt laut Verein 0,9 km auf Asphalt."
 tramos:
   - desde: "Camariñas"
@@ -77,7 +77,7 @@ puntos:
 
 Luftlinie ist es von Camariñas nach Muxía eine kleine Bootsfahrt. Zu Fuß sind es zweiunddreißig Kilometer und sechshundert Meter, denn die Ría reicht weit ins Land, und der Camiño folgt ihr, ohne eine Kurve auszulassen.
 
-Der erste Teil geht wie von selbst. Nach zwei Tagen wildem Meer ist das Wasser hier nicht einmal zu hören. In der Bucht Enseada da Basa siehst du bei Niedrigwasser die Muschelsammlerinnen, gebeugt über die Herzmuscheln, und um sie herum die Seidenreiher, jeder mit sich selbst beschäftigt. Ein Feldweg zwischen Kiefern umrundet A Insua, wo es einmal eine Wolframmine gab, und endet in Ariño mit Brunnen, Schatten und Steintischen. Genau gegenüber, fast in Rufweite, liegt ein sehr schöner Strand. Das ist Area Grande. Da kommst du in rund acht Kilometern vorbei.
+Der erste Teil geht wie von selbst. Nach zwei Tagen wildem Meer ist das Wasser hier nicht einmal zu hören. In der Bucht Enseada da Basa siehst du bei Ebbe die Muschelsammlerinnen, gebeugt über die Herzmuscheln, und um sie herum die Seidenreiher, jeder mit sich selbst beschäftigt. Ein Feldweg zwischen Kiefern umrundet A Insua, wo es einmal eine Wolframmine gab, und endet in Ariño mit Brunnen, Schatten und Steintischen. Genau gegenüber, fast in Rufweite, liegt ein sehr schöner Strand. Das ist Area Grande. Da kommst du in rund acht Kilometern vorbei.
 
 ## Dörfer, Klöppelspitze und eine Brücke
 
@@ -95,7 +95,7 @@ Die anderen gehen über die Brücke, durch Merexo und ertragen anderthalb Kilome
 
 Nach Muxía kommst du von hinten. Hinein geht es durch den Hafen, dann zur Kirche Santa María, deren Glockenturm abseits auf einem Felsen steht, und hinauf auf den Monte Corpiño. Von oben siehst du den Ort, ganz schmal zwischen zwei Meeren, und unten die Wallfahrtskirche, dicht an den Wellen.
 
-An der Spitze liegen die Steine. Die Pedra de Abalar (Wackelstein) bewegte sich, wann sie Lust hatte; heute wackelt sie nicht mehr. Unter der Pedra dos Cadrís kriecht man gebückt hindurch, um den Rücken zu kurieren, und mit 31 Kilometern in den Beinen kommt das Mittel genau zur rechten Zeit. Die Kirche brannte am Weihnachtstag 2013 und wurde wieder aufgebaut. Daneben erinnert ein in zwei Teile gespaltener Granitblock, A Ferida (die Wunde), an die Freiwilligen der Prestige-Katastrophe.
+An der Spitze liegen die Steine. Die Pedra de Abalar (Wackelstein) bewegte sich, wann sie Lust hatte; heute wackelt sie nicht mehr. Unter der Pedra dos Cadrís kriecht man gebückt hindurch, um den Rücken zu kurieren, und mit 31 Kilometern in den Beinen kommt das Mittel genau zur rechten Zeit. Die Kirche brannte am Weihnachtstag 2013 und wurde wieder aufgebaut. Daneben erinnert ein in zwei Teile gespaltener Granitblock, A Ferida (die Wunde), an die Freiwilligen der *Prestige*-Katastrophe.
 
 Es fehlt noch ein Kilometer auf der äußeren Promenade, der nach Westen hin. O Coído war im November 2002 der Brennpunkt dieser Ölpest. Heute ist es eine Bucht mit sauberen Steinen. Halt die Füße ins Wasser: Etwas Besseres kannst du heute nicht mehr mit ihnen anfangen.
 

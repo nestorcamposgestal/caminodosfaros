@@ -4,7 +4,7 @@ entradilla: "In der Nacht des 10. November 1890 zerschellte die HMS Serpent an d
 epoca: "1883 bis 1893"
 ---
 
-Ein Rechteck aus niedrigen Mauern mitten im Nichts. Darin liegen ein zweites, kleineres, ein paar Grabplatten und Gras. Es gibt keine Bäume und keine Häuser. Das Meer ist ein paar Meter entfernt, und du hörst es die ganze Zeit.
+Ein Rechteck aus niedrigen Mauern mitten im Nichts. Darin ein zweites, kleineres, ein paar Grabplatten und Gras. Es gibt keine Bäume und keine Häuser. Das Meer ist ein paar Meter entfernt, und du hörst es die ganze Zeit.
 
 ## Die Nacht des 10. November
 

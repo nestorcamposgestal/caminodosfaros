@@ -3,7 +3,7 @@ lema: "Thirteen kilometres of cliff and then, at last, the ría."
 resumen: "Wild cliffs all the way to Roncudo lighthouse, with the Costa da Tremosa as the main course, and then the Ría de Corme e Laxe (a sea inlet): coves, the balcony on Monte da Facha and the dunes of the Anllóns. It’s 27 kilometres, and a lot of people split it at Corme. They’ve got a point."
 division: "Corme (km 16.3): a fountain, bars, restaurants and apartments by Praia do Osmo. On day one you get through all the cliffs; day two is ría, pinewood and sand, with hardly a hill after Balarés."
 avisos:
-  - "Between Niñóns and Santa Mariña, stay on the path: the edges are bad as soon as you go for a look. Once you’re past the harbour, when you reach the cross, the Camiño turns left, inland. There’s no way through along the coast."
+  - "Between Niñóns and Santa Mariña, stay on the path: there are some nasty edges the moment you step off it for a look. Once you’re past the harbour, when you reach the cross, the Camiño turns left, inland. There’s no way through along the coast."
   - "The Costa da Tremosa (km 4.9 to 9.5) and the descent to O Roncudo from the wind turbines are technical and very exposed to the wind. If the day looks ugly, the wind farm track joins A Barda to Aldea do Roncudo in the same distance and with no complications."
   - "It’s almost ten hours with stops: set off at 10:00 and you’ll get in at around 19:45. On winter time, from late October to late March, it’s dark by then. Start at dawn or split it at Corme."
   - "The first bar is in Corme, km 16.3. Until then the only water is at A Barda (km 4.9) and Aldea do Roncudo (km 9.5)."
@@ -96,7 +96,7 @@ Once you’re round the headland everything softens. Corme has a fountain, bars,
 
 If you carry on, next come O Osmo, A Ermida and Río Covo, and then Monte da Facha: seventy metres of ramp at 22.7% up to A Parede, a rock that does duty as a balcony over the entire ría. To the right, Corme; straight ahead, Laxe; to the left, what you’ve still got to do. The descent ends at the quay at Balarés, a beach whose sand was dug for titanium from the thirties to the sixties. The quay was built for the ore; when that ran out, the tobacco smugglers found a use for it.
 
-From here on there are no more hills. Monte Branco, Illa da Tiñosa and the Anllóns wandering about among the dunes before it makes up its mind to leave. With binoculars and a half tide, the bird hide can hold you up longer than A Tremosa did. The Malecón do Couto, a dyke, is long and straight, with the bridge at the far end taking its time to arrive. Right beside it is where Eduardo Pondal was born, the man who wrote the words of the Galician anthem, so if you hear “os rumorosos” (the murmuring ones), it may be the pines. Or your knees.
+From here on there are no more hills. Monte Branco, Illa da Tiñosa and the Anllóns wandering about among the dunes before it makes up its mind to leave. With binoculars and the tide half out, the bird hide can hold you up longer than A Tremosa did. The Malecón do Couto, a dyke, is long and straight, with the bridge at the far end taking its time to arrive. Right beside it is where Eduardo Pondal was born, the man who wrote the words of the Galician anthem, so if you hear “os rumorosos” (the murmuring ones), it may be the pines. Or your knees.
 
 ## Before you set off
 

@@ -88,7 +88,7 @@ Fontefría (cold spring) lives up to its name. Drink, fill up and climb Monte Ca
 
 ## Back to the salt
 
-The way down to Canduas has the most popular mistake of the day. The firebreak carries straight on, wide and tempting; the Camiño leaves it and turns off to the right soon after the start. If you’ve been going down in a straight line for ten minutes, turn round.
+The way down to Canduas has the most popular mistake of the day. The firebreak carries straight on, wide and tempting; the Camiño leaves it and turns off to the right soon after the start. If you’ve been going down in a straight line for ten minutes, turn back.
 
 After twelve kilometres with no coast, the sea turns up again beyond Taboído. The Cabana shore is less wild than the Roncudo one, and it has its moments: furnas (sea caves), a dirt path that clings to every point, and the cove at Rebordelo, sheltered from the southerlies, where your body asks for half an hour. In winter a waterfall comes down there. San Pedro you look at from above and save for another day.
 

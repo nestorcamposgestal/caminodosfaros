@@ -95,7 +95,7 @@ Os demais cruzan a ponte, atravesan Merexo e aguantan quilómetro e medio de bei
 
 Muxía aparece por detrás. Éntrase polo porto, búscase a igrexa de Santa María, que ten o campanario separado e subido a unha rocha, e coróase o monte Corpiño. Desde arriba ves a vila estreitísima entre dous mares e, abaixo, o santuario pegado ás ondas.
 
-Na punta están as pedras. A de Abalar movíase cando lle daba a gana; hoxe xa non abala. Por debaixo da dos Cadrís pásase agachado para curar os riles, e con 31 quilómetros enriba o remedio chega no seu momento. O santuario ardeu o día de Nadal de 2013 e volveu erguerse. Ao lado, unha mole de granito partida en dous, A Ferida, lembra os voluntarios do Prestige.
+Na punta están as pedras. A de Abalar movíase cando lle daba a gana; hoxe xa non abala. Por debaixo da dos Cadrís pásase agachado para curar os riles, e con 31 quilómetros enriba o remedio chega no seu momento. O santuario ardeu o día de Nadal de 2013 e volveu erguerse. Ao lado, unha mole de granito partida en dous, A Ferida, lembra os voluntarios do *Prestige*.
 
 Falta un quilómetro polo paseo de fóra, o que dá ao oeste. O Coído foi a zona cero daquela marea negra, en novembro de 2002. Hoxe é unha cala de pedras limpas. Molla os pés: hoxe non hai nada mellor que facer con eles.
 

@@ -3,7 +3,7 @@ nombre: "Praia de Mar de Fóra"
 resumen: "Fünfhundert Meter Sand hinter dem Rücken von Fisterra. Der letzte Strand des Camiño und zum Baden einer der schlechtesten."
 ---
 
-Der letzte. Fisterra dreht ihm den Rücken zu, und das mit Recht: Der Ort schaut auf die Ría (Meeresarm), wo man lebt, und dieser Strand schaut auf den Ozean, wo man sich fürchtet. Der Name lügt nicht: Es ist das Meer da draußen.
+Der letzte Strand. Fisterra dreht ihm den Rücken zu, und das mit Recht: Der Ort schaut auf die Ría (Meeresarm), wo man lebt, und dieser Strand schaut auf den Ozean, wo man sich fürchtet. Der Name lügt nicht: Es ist das Meer da draußen.
 
 Er ist einen halben Kilometer lang und klemmt zwischen den Klippen von Corticeiras und dem Berg. Die Sonne geht genau gegenüber unter, und an vielen Abenden kommen Leute nur dafür zu Fuß aus dem Ort. **Baden ist hier nie eine gute Idee.** Es gibt starke Strömungen, und vom Ufer aus sieht man sie nicht.
 
