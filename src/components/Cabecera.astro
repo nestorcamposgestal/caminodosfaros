@@ -45,6 +45,7 @@ const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
   #menu-movil b { font: 400 1.5rem/1.05 var(--rotulo); color: var(--lima); }
   #menu-movil a[aria-current] { background: var(--mar-hondo); }
   @media (max-width: 78rem) { .ancha { display: none; } .abrir { display: inline-flex; } }
+  @media (max-width: 23rem) { .barra { gap: 0.6rem; } .inicio { font-size: 1.2rem; } .abrir { flex: none; padding: 0 0.95rem; } }
 </style>
 <script>
   const b = document.querySelector<HTMLButtonElement>('.abrir')!, m = document.getElementById('menu-movil')!;
