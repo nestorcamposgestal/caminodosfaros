@@ -1,13 +1,13 @@
 ---
 import Foto from './Foto.astro';
 import Icono from './Icono.astro';
-import { ruta, TIPOS } from '../lib/web';
-interface Props { id: string; nombre: string; tipo: string; etapa: number; resumen: string; foto?: string; nivel?: 'h3' | 'h4' }
-const { id, nombre, tipo, etapa, resumen, foto, nivel: H = 'h3' } = Astro.props;
+import { pon, usar } from '../i18n';
+interface Props { id: string; nombre: string; tipo: keyof ReturnType<typeof usar>['t']['tipos']; etapa: number; resumen: string; foto?: string; nivel?: 'h3' | 'h4' }
+const { id, nombre, tipo, etapa, resumen, foto, nivel: H = 'h3' } = Astro.props, { t, ruta } = usar(Astro.url);
 ---
 <article class="tarjeta"><a href={ruta(`/lugares/${id}`)}>
   <div class="marco"><Foto id={foto} tipo={tipo} decorativa sizes="(min-width: 60rem) 24rem, 90vw" anchos={[400, 800]} /></div>
-  <p class="que"><Icono tipo={tipo} />{TIPOS[tipo].uno} · Etapa {etapa}</p>
+  <p class="que"><Icono tipo={tipo} />{t.tipos[tipo].uno} · {pon(t.comun.etapa, { n: etapa })}</p>
   <H>{nombre}</H>
   <p>{resumen}</p>
 </a></article>

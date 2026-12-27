@@ -1,18 +1,19 @@
 ---
-import { getCollection, render } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import Portadilla from './Portadilla.astro';
 import Foto from './Foto.astro';
 import Fuentes from './Fuentes.astro';
 import { foto } from '../lib/fotos';
-interface Props { seccion: string; titulo: string; fondo: 'lima' | 'toxo' | 'mar' | 'tinta'; perfil: number; intro: string; descripcion: string }
-const { seccion, titulo, fondo, perfil, intro, descripcion } = Astro.props;
-const piezas = await Promise.all((await getCollection('guia')).filter((g) => g.data.seccion === seccion).sort((a, b) => a.data.orden - b.data.orden).map(async (g) => ({ id: g.id, d: g.data, C: (await render(g)).Content })));
+import { fichas } from '../lib/contenido';
+import { usar } from '../i18n';
+interface Props { seccion: 'preparar' | 'naturaleza' | 'trasnos'; fondo: 'lima' | 'toxo' | 'mar' | 'tinta'; perfil: number }
+const { seccion, fondo, perfil } = Astro.props, { idioma, t: { guia: t } } = usar(Astro.url), { titulo, entrada, descripcion } = t[seccion];
+const piezas = await Promise.all((await fichas('guia', idioma)).filter((g) => g.data.seccion === seccion).sort((a, b) => a.data.orden - b.data.orden).map(async (g) => ({ id: g.id, d: g.data, C: await g.cuerpo() })));
 ---
 <Base titulo={titulo} descripcion={descripcion}>
-  <Portadilla titulo={titulo} fondo={fondo} perfil={perfil}><p>{intro}</p></Portadilla>
+  <Portadilla titulo={titulo} fondo={fondo} perfil={perfil}><p>{entrada}</p></Portadilla>
   <div class="caja guia">
-    <nav aria-label="En esta página"><ol class="lista-limpia">{piezas.map((p) => <li><a href={`#${p.id}`}>{p.d.titulo}</a></li>)}</ol></nav>
+    <nav aria-label={t.enEsta}><ol class="lista-limpia">{piezas.map((p) => <li><a href={`#${p.id}`}>{p.d.titulo}</a></li>)}</ol></nav>
     <div>{piezas.map(({ id, d, C }, i) => (
       <section id={id} class:list={{ primera: seccion === 'preparar' && i === 0 }}><h2>{d.titulo}</h2><p class="entradilla">{d.resumen}</p>{foto(d.foto) && <div class="marco"><Foto id={d.foto} credito sizes="(min-width: 60rem) 46rem, 100vw" /></div>}<div class="prosa"><C /></div>{d.galeria.length > 0 && <ul class="galeria lista-limpia">{d.galeria.map((g) => <li><Foto id={g.foto} credito anchos={[400, 800]} sizes="(min-width: 60rem) 16rem, 90vw" /><b>{g.nombre}</b></li>)}</ul>}<Fuentes fuentes={d.fuentes} oficial={d.urlOficial} /></section>
     ))}</div>

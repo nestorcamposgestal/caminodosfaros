@@ -15,6 +15,8 @@ escrito. Hasta tenerlo, esta versión se rige por estas reglas:
 5. **Fotos** solo de licencia libre y con autoría en `src/data/fotos.json`.
 6. Cada ficha enlaza a su página en la web oficial con `urlOficial`.
 
+El español es el original; las otras lenguas salen de él y siguen `docs/TRADUCIR.md`.
+
 Los esquemas de cada tipo de ficha están en `src/content.config.ts`; `npm run check` y
 `npm run build` fallan si una ficha no los cumple.
 

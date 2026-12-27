@@ -1,9 +1,10 @@
 // Comportamiento del mapa en la página: perfil, ficha, etapas y carga diferida del 3D.
-import { altura, areaPerfil, bajoElDedo, ejePerfil, enLamina, enTraza, esc, interiorMarca, laminaHTML, mercator, n0, n1, rotular, TIPO, unir, verPunto, type Lamina, type Punto, type Traza } from './geo';
-import { AVISO_AGUA, CLASES, lejania, telefono, type Servicio } from './servicio';
+import { cifras, pon } from '../i18n/idiomas';
+import { altura, areaPerfil, bajoElDedo, ejePerfil, enLamina, enTraza, esc, interiorMarca, laminaHTML, mercator, rotular, unir, verPunto, type Habla, type Lamina, type Punto, type Traza } from './geo';
+import { lejania, telefono, type Servicio } from './servicio';
 import type { Visor3D } from './visor3d';
 
-interface Datos { base: string; laminas: Record<string, Lamina>; puntos: Punto[]; nombres: string[]; completo: boolean }
+interface Datos { base: string; /** dirección de las etapas, sin el número */ etapas: string; laminas: Record<string, Lamina>; puntos: Punto[]; nombres: string[]; completo: boolean; habla: Habla }
 const quieto = matchMedia('(prefers-reduced-motion: reduce)');
 const estrecho = matchMedia('(max-width: 48rem)');
 /** Con el dedo, el mapa responde como en una app: uno mueve y dos acercan, giran e inclinan. */
@@ -15,7 +16,7 @@ let pedidaRed: Promise<Red> | undefined;
 
 function iniciar(raiz: HTMLElement) {
   const $ = <T extends HTMLElement>(s: string) => raiz.querySelector<T>(s)!;
-  const D = JSON.parse($('[data-mapa]').textContent!) as Datos;
+  const D = JSON.parse($('[data-mapa]').textContent!) as Datos, H = D.habla, T = H.visor, { num } = cifras(H.idioma), n0 = (v: number) => num(v, 0), n1 = (v: number) => num(v, 1);
   const lamina = $('.lamina'), lienzo = $('.lienzo'), aviso = $('.aviso'), ficha = $('.ficha'), barra = $<HTMLInputElement>('.barra'), abrir = $<HTMLButtonElement>('[data-abrir]');
   const volarB = $<HTMLButtonElement>('[data-volar]'), vuelo = $('.en-vuelo'), pausa = $<HTMLButtonElement>('[data-pausa]'), ritmo = $<HTMLSelectElement>('[data-ritmo]');
   let etapa = +raiz.dataset.etapa!, trazas: Traza[] = [], todas: Traza[] = [], t: Traza, m = 0, visor: Visor3D | null = null, cargando: Promise<Visor3D | null> | null = null;
@@ -30,7 +31,7 @@ function iniciar(raiz: HTMLElement) {
     t = todas[etapa];
     barra.disabled = false;
   })();
-  listo.catch(() => { decir('No se han podido cargar los datos del recorrido. Revisa la conexión y vuelve a cargar la página.'); });
+  listo.catch(() => { decir(T.fallaTraza); });
 
   // Nombres de la lámina 2D
   const rotulos2d = () => {
@@ -47,7 +48,7 @@ function iniciar(raiz: HTMLElement) {
   /* ---------- posición en el perfil y en el mapa ---------- */
   function poner(metros: number, desdeBarra = false) {
     m = Math.max(0, Math.min(t.km * 1000, metros));
-    const x = m / 10 / t.km, texto = `Kilómetro ${n1(m / 1000)}, a ${n0(altura(t, m))} metros de altitud`;
+    const x = m / 10 / t.km, texto = pon(T.altitud, { km: n1(m / 1000), m: n0(altura(t, m)) });
     raiz.style.setProperty('--x', `${x}%`);
     raiz.style.setProperty('--y', `${(altura(t, m) / +raiz.dataset.techo!) * 100}%`);
     $('.lectura').innerHTML = `<b>km ${n1(m / 1000)}</b> ${n0(altura(t, m))} m`;
@@ -66,10 +67,10 @@ function iniciar(raiz: HTMLElement) {
   /* ---------- ficha de un punto ---------- */
   function cerrar(devolver = true) { if (ficha.hidden) return; ficha.hidden = true; abierta = null; visor?.senalar(null); lamina.querySelector('.m-servicio')?.remove(); raiz.querySelectorAll('.elegida').forEach((x) => x.classList.remove('elegida')); if (devolver) foco?.focus({ preventScroll: true }); foco = null; }
   const cuantos = (pueblo: string, t?: string) => red!.servicios.filter((s) => `pueblo-${s.servicio!.p}` === pueblo && (t ? s.tipo === t : encendidos.has(s.tipo))).length;
-  const cuentas = (p: Punto) => [...encendidos].map((t) => [t, cuantos(p.id, t)] as const).filter(([, n]) => n).map(([t, n]) => `${CLASES[t].nombre}: ${n}`);
+  const cuentas = (p: Punto) => [...encendidos].map((t) => [t, cuantos(p.id, t)] as const).filter(([, n]) => n).map(([t, n]) => `${H.clases[t]}: ${n}`);
   const contacto = (s: Servicio, lista: string) => {
-    const enlaces = [s.of && `<a href="${esc(s.of)}" rel="noopener">Fotos en la web oficial</a>`, s.web && `<a href="${esc(s.web)}" rel="noopener nofollow">Su web</a>`, `<a href="${esc(lista)}">Todo lo que hay cerca</a>`].filter(Boolean);
-    return `${s.tel ? `<a class="boton llamar" href="tel:+34${s.tel[0]}">Llamar al ${telefono(s.tel[0])}</a>` : ''}<p class="enlaces">${enlaces.join('')}</p>`;
+    const enlaces = [s.of && `<a href="${esc(s.of)}" rel="noopener">${T.fotosOficial}</a>`, s.web && `<a href="${esc(s.web)}" rel="noopener nofollow">${T.suWeb}</a>`, `<a href="${esc(lista)}">${T.cerca}</a>`].filter(Boolean);
+    return `${s.tel ? `<a class="boton llamar" href="tel:+34${s.tel[0]}">${pon(T.llamar, { tel: telefono(s.tel[0], H.idioma) })}</a>` : ''}<p class="enlaces">${enlaces.join('')}</p>`;
   };
   function mostrar(p: Punto, el: HTMLElement) {
     if (estado === 'vuelo') pausar();
@@ -77,11 +78,11 @@ function iniciar(raiz: HTMLElement) {
     if (p.servicio) el = senalar(p);
     abierta = p; foco = p.servicio ? $('[data-grupo=servicio]') : el; el.classList.add('elegida'); el.dispatchEvent(new Event('elegida'));
     const f = p.fotos ?? [], aqui = p.url === location.pathname;
-    ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="Foto anterior">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="Foto siguiente">›</button></div>' : ''}</figure>` : ''}
-<button type="button" class="cerrar" aria-label="Cerrar la ficha">✕</button>
+    ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="${T.fotoAnterior}">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="${T.fotoSiguiente}">›</button></div>' : ''}</figure>` : ''}
+<button type="button" class="cerrar" aria-label="${T.cerrar}">✕</button>
 <div class="cuerpo-f"><h2 tabindex="-1">${esc(p.nombre)}</h2>
-<ul>${(p.servicio ? p.datos! : p.clase === 'pueblo' ? [...p.datos!, ...cuentas(p)] : [TIPO[p.tipo] ?? 'Lugar', ...(p.datos ?? [])]).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${p.texto ? `<p>${esc(p.texto)}</p>` : ''}${p.aviso ? `<p class="ojo">${esc(p.aviso)}</p>` : ''}
-${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio ? `<a class="boton" href="${esc(p.clase === 'pueblo' && encendidos.size === 1 ? p.url.replace('#', `?ver=${[...encendidos][0]}#`) : p.url)}">${p.clase === 'historia' ? 'Leer la historia' : p.clase === 'pueblo' ? 'Ver la lista completa' : p.clase === 'faro' ? 'Ver el faro' : p.clase === 'cabo' ? `Ver la etapa ${p.etapa}` : 'Ver el lugar'}</a>` : ''}</div>`;
+<ul>${(p.servicio ? p.datos! : p.clase === 'pueblo' ? [...p.datos!, ...cuentas(p)] : [H.tipos[p.tipo] ?? T.tipos.otro, ...(p.datos ?? [])]).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${p.texto ? `<p>${esc(p.texto)}</p>` : ''}${p.aviso ? `<p class="ojo">${esc(p.aviso)}</p>` : ''}
+${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio ? `<a class="boton" href="${esc(p.clase === 'pueblo' && encendidos.size === 1 ? p.url.replace('#', `?ver=${[...encendidos][0]}#`) : p.url)}">${p.clase === 'historia' ? T.leerHistoria : p.clase === 'pueblo' ? T.verLista : p.clase === 'faro' ? T.verFaro : p.clase === 'cabo' ? pon(T.verEtapa, { n: p.etapa }) : T.verLugar}</a>` : ''}</div>`;
     if (f.length) {
       const fig = ficha.querySelector('figure')!, img = fig.querySelector('img')!, pie = fig.querySelector('figcaption')!, cuenta = fig.querySelector('.pase span');
       let i = 0;
@@ -89,8 +90,8 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
         const x = f[i];
         img.src = x.src; img.alt = x.alt;
         if (!quieto.matches) img.decode().then(() => img.animate({ opacity: [0, 1] }, { duration: 260, easing: 'ease-out' }), () => {});
-        pie.innerHTML = `${x.nota ? `${esc(x.nota)}. ` : ''}<a href="${esc(x.origen)}" rel="noopener">Foto: ${esc(x.autor)}</a>, ${x.licenciaUrl ? `<a href="${esc(x.licenciaUrl)}" rel="noopener license">${esc(x.licencia)}</a>` : esc(x.licencia)}`;
-        if (cuenta) cuenta.textContent = `${i + 1} de ${f.length}`;
+        pie.innerHTML = `${x.nota ? `${esc(x.nota)}. ` : ''}<a href="${esc(x.origen)}" rel="noopener">${pon(T.foto, { autor: esc(x.autor) })}</a>, ${x.licenciaUrl ? `<a href="${esc(x.licenciaUrl)}" rel="noopener license">${esc(x.licencia)}</a>` : esc(x.licencia)}`;
+        if (cuenta) cuenta.textContent = pon(T.cuenta, { i: i + 1, n: f.length });
       };
       img.addEventListener('error', () => fig.remove());
       fig.addEventListener('click', (e) => { const b = (e.target as HTMLElement).closest<HTMLElement>('[data-foto]'); if (b) { i = (i + +b.dataset.foto! + f.length) % f.length; pinta(); } });
@@ -127,7 +128,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
   function plegar(si: boolean) {
     raiz.classList.toggle('sin-desnivel', si);
     pliega.setAttribute('aria-expanded', String(!si));
-    pliega.querySelector('span')!.textContent = si ? 'Mostrar desnivel' : 'Ocultar desnivel';
+    pliega.querySelector('span')!.textContent = si ? T.mostrar : T.ocultar;
   }
   // Se recuerda de una etapa a otra
   try { if (localStorage.getItem('desnivel') === 'no') plegar(true); } catch { /* sin almacenamiento, sale siempre */ }
@@ -138,14 +139,14 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
   function sin3d(texto: string) { abrir.hidden = true; raiz.classList.add('sin-3d'); decir(texto); }
   function abrir3d() {
     cargando ??= (async () => {
-      abrir.disabled = true; abrir.textContent = 'Preparando el relieve…';
+      abrir.disabled = true; abrir.textContent = T.preparando;
       try {
         await listo;
         const { crear } = await import('./visor3d');
         raiz.classList.add('abriendo'); // el recuadro toma ya su tamaño final: el encuadre depende de él
         lienzo.hidden = false;
         const pedida = etapa;
-        const v = await crear({ lienzo, base: D.base, trazas, todas, puntos: D.puntos, etapa, quieto: quieto.matches, conCtrl: !D.completo && !tactil.matches, ve, alPulsar: mostrar, alTocar: () => { if (estado === 'vuelo') pausar(); if (estrecho.matches) plegarTipos(); } });
+        const v = await crear({ lienzo, base: D.base, trazas, todas, puntos: D.puntos, etapa, habla: H, quieto: quieto.matches, conCtrl: !D.completo && !tactil.matches, ve, alPulsar: mostrar, alTocar: () => { if (estado === 'vuelo') pausar(); if (estrecho.matches) plegarTipos(); } });
         visor = v; raiz.classList.add('con-3d'); abrir.hidden = true;
         lamina.inert = true;
         if (red) { v.servicios(red.pueblos, red.servicios); aplicar(); }
@@ -154,7 +155,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
         // Si la ficha se abrió sobre la lámina, el relieve arranca ya en ese punto
         if (abierta) { const p: Punto = abierta; (p.servicio ? v.senalar(p) : v.elemento(p.id))?.classList.add('elegida'); acercar(p); }
         return v;
-      } catch (e) { console.warn(e); lienzo.hidden = true; raiz.classList.remove('abriendo'); sin3d('El mapa 3D no ha podido abrirse. Aquí tienes el mapa y el perfil de siempre.'); return null; }
+      } catch (e) { console.warn(e); lienzo.hidden = true; raiz.classList.remove('abriendo'); sin3d(T.falla3d); return null; }
     })();
     return cargando;
   }
@@ -163,7 +164,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
   /* ---------- vuelo ---------- */
   function pintarEstado(e: typeof estado) {
     estado = e; raiz.dataset.estado = e; volarB.hidden = e !== 'quieto'; vuelo.hidden = e === 'quieto';
-    pausa.textContent = e === 'vuelo' ? 'Pausar' : 'Seguir';
+    pausa.textContent = e === 'vuelo' ? T.pausar : T.seguir;
   }
   async function volar(entrar: boolean) {
     volarB.disabled = true;
@@ -207,7 +208,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
           a.className = 'marca m-pueblo fuera'; a.href = p.url!; a.dataset.punto = p.id; a.style.cssText = `left:${x}%;top:${y}%`; a.innerHTML = interiorMarca(p);
           lamina.append(a); enL = a;
         }
-        for (const el of [enL, visor?.elemento(p.id)]) if (el) { el.dataset.n = String(n); el.querySelector('.cartel')!.innerHTML = `${uno}${n}`; el.setAttribute('aria-label', `${p.nombre}: ${n} ${n === 1 ? 'servicio' : 'servicios'}`); }
+        for (const el of [enL, visor?.elemento(p.id)]) if (el) { el.dataset.n = String(n); el.querySelector('.cartel')!.innerHTML = `${uno}${n}`; el.setAttribute('aria-label', `${p.nombre}: ${pon(n === 1 ? T.servicio : T.servicios, { n })}`); }
       }
     }
     const todos = new Map([...D.puntos, ...(red?.pueblos ?? [])].map((p) => [p.id, p]));
@@ -225,8 +226,8 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
     for (const b of grupos) {
       const g = b.dataset.grupo!, chips = [...panel(b).querySelectorAll<HTMLElement>('[data-tipo]')], si = chips.filter((c) => esta(g, c.dataset.tipo!));
       chips.forEach((c) => c.setAttribute('aria-pressed', String(si.includes(c))));
-      b.classList.toggle('encendido', si.length > 0); b.querySelector('.oculto')!.textContent = `, ${si.length} de ${chips.length} a la vista`;
-      panel(b).querySelector('[data-todos]')!.textContent = si.length ? 'Quitar todo' : 'Poner todo';
+      b.classList.toggle('encendido', si.length > 0); b.querySelector('.oculto')!.textContent = `, ${pon(T.aLaVista, { n: si.length, total: chips.length })}`;
+      panel(b).querySelector('[data-todos]')!.textContent = si.length ? T.quitar : T.poner;
     }
   }
   function desplegar(b: HTMLButtonElement, si: boolean) {
@@ -243,12 +244,12 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
   const plegarTipos = () => grupos.forEach((b) => desplegar(b, false));
   /** Descarga los servicios la primera vez que hacen falta. */
   async function traer() {
-    pedidaRed ??= fetch(`${D.base}/mapa/servicios.json`).then(async (r) => {
+    pedidaRed ??= fetch(`${D.base}/mapa/servicios-${H.idioma}.json`).then(async (r) => {
       if (!r.ok) throw new Error('servicios');
       const { pueblos, servicios } = (await r.json()) as { pueblos: Punto[]; servicios: Servicio[] }, de = new Map(pueblos.map((p) => [p.id, p]));
-      return { pueblos, servicios: servicios.map((s): Punto => { const p = de.get(`pueblo-${s.p}`)!; return { id: `s-${s.id}`, nombre: s.n, tipo: s.t, clase: 'servicio', etapa: s.e, etapas: p.etapas, coords: s.x, url: p.url, servicio: s, datos: [...(s.c === s.n ? [] : [s.c]), lejania(s.d), `Km ${n1(s.km)} de la etapa ${s.e}`], texto: s.dir ? `${s.dir}, ${p.nombre}.` : undefined, aviso: s.t === 'agua' ? AVISO_AGUA : undefined }; }) };
+      return { pueblos, servicios: servicios.map((s): Punto => { const p = de.get(`pueblo-${s.p}`)!; return { id: `s-${s.id}`, nombre: s.n, tipo: s.t, clase: 'servicio', etapa: s.e, etapas: p.etapas, coords: s.x, url: p.url, servicio: s, datos: [...(s.c === s.n ? [] : [s.c]), lejania(s.d, H.distancia, H.idioma), pon(T.kmEtapa, { km: n1(s.km), n: s.e })], texto: s.dir ? `${s.dir}, ${p.nombre}.` : undefined, aviso: s.t === 'agua' ? H.distancia.agua : undefined }; }) };
     });
-    try { red ??= await pedidaRed; visor?.servicios(red.pueblos, red.servicios); return true; } catch { pedidaRed = undefined; decir('No se han podido cargar los servicios. Vuelve a intentarlo en un momento.'); return false; }
+    try { red ??= await pedidaRed; visor?.servicios(red.pueblos, red.servicios); return true; } catch { pedidaRed = undefined; decir(T.fallaServicios); return false; }
   }
   async function encender(tipos: string[]) {
     tipos.forEach((t) => encendidos.add(t)); pintarTipos();
@@ -277,16 +278,16 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
     cerrar(false);
     etapa = n; t = todas[n]; raiz.dataset.etapa = String(n);
     raiz.querySelectorAll<HTMLElement>('[data-elige]').forEach((b) => b.setAttribute('aria-pressed', String(+b.dataset.elige! === n)));
-    lamina.innerHTML = laminaHTML(n, t, trazas, D.puntos, D.laminas[n], D.base); lamina.classList.toggle('muy-lejos', !n); lamina.classList.toggle('de-lejos', !n); aplicar();
+    lamina.innerHTML = laminaHTML(n, t, trazas, D.puntos, D.laminas[n], D.base, T); lamina.classList.toggle('muy-lejos', !n); lamina.classList.toggle('de-lejos', !n); aplicar();
     const te = Math.max(100, Math.ceil((t.max * 1.04) / 50) * 50); raiz.dataset.techo = String(te);
     raiz.querySelectorAll('.grafico path').forEach((p) => p.setAttribute('d', areaPerfil(t)));
     $('.eje').innerHTML = ejePerfil(t, D.puntos, trazas);
     barra.max = String(Math.round(t.km * 1000));
     $('[data-titulo]').textContent = D.nombres[n];
     $('[data-cifras]').textContent = `${n1(t.km)} km · +${n0(t.sube)} m · −${n0(t.baja)} m`;
-    volarB.textContent = n ? 'Sobrevolar la etapa' : 'Sobrevolar el Camiño';
+    volarB.textContent = n ? T.volarEtapa : T.volarTodo;
     const ir = raiz.querySelector<HTMLAnchorElement>('[data-ir]');
-    if (ir) { ir.hidden = !n; ir.href = `${D.base}/etapas/${n}/`; }
+    if (ir) { ir.hidden = !n; ir.href = `${D.etapas}${n}/`; }
     poner(0); visor?.encuadrar(n);
   }
   raiz.querySelectorAll<HTMLButtonElement>('[data-elige]').forEach((b) => b.addEventListener('click', async () => { await listo; const n = +b.dataset.elige!; elegir(n); history.replaceState(null, '', n ? `#etapa-${n}` : location.pathname); }));
@@ -305,7 +306,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
 
   /* ---------- cuándo se abre solo ---------- */
   const con = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-  if (!webgl(false)) sin3d('Este navegador no puede mostrar el relieve en 3D. El mapa y el perfil funcionan igual.');
+  if (!webgl(false)) sin3d(T.sin3d);
   else {
     const solo = webgl(true) && !con?.saveData && (D.completo || !estrecho.matches);
     abrir.hidden = false;

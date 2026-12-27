@@ -4,9 +4,11 @@ import { foto } from '../lib/fotos';
 import Icono from './Icono.astro';
 import { FAROS } from '../ilustracion/faros.mjs';
 import { fichero } from '../lib/web';
+import { pon, usar } from '../i18n';
 interface Props { id?: string; tipo?: string; sizes?: string; prioridad?: boolean; credito?: boolean; class?: string; decorativa?: boolean; anchos?: number[] }
 const { id, tipo = 'faro', sizes = '(min-width: 60rem) 33vw, 100vw', prioridad = false, credito = false, class: c, decorativa = false, anchos = [480, 800, 1200] } = Astro.props;
-const f = foto(id);
+const { idioma, t: { comun: t } } = usar(Astro.url);
+const f = foto(id, idioma);
 const dibujo = !f && id && id in FAROS;
 const w = f ? [...new Set(anchos.map((a) => Math.min(a, f.src.width)))] : [];
 ---
@@ -14,11 +16,11 @@ const w = f ? [...new Set(anchos.map((a) => Math.min(a, f.src.width)))] : [];
   {f ? (
     <Image src={f.src} alt={decorativa ? '' : f.alt} widths={w} sizes={sizes} quality={72} loading={prioridad ? 'eager' : 'lazy'} fetchpriority={prioridad ? 'high' : 'auto'} style={`object-position:${f.foco ?? '50% 50%'}`} />
   ) : dibujo ? (
-    <img src={fichero(`ilustracion/${id}-escena.svg`)} width="800" height="450" alt={decorativa ? '' : 'Ilustración del faro'} loading={prioridad ? 'eager' : 'lazy'} />
+    <img src={fichero(`ilustracion/${id}-escena.svg`)} width="800" height="450" alt={decorativa ? '' : t.dibujo} loading={prioridad ? 'eager' : 'lazy'} />
   ) : (
     <Icono tipo={tipo} />
   )}
-  {f && credito && <figcaption>{f.nota && `${f.nota}. `}<a href={f.origen} rel="noopener">Foto: {f.autor}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</figcaption>}
+  {f && credito && <figcaption>{f.nota && `${f.nota}. `}<a href={f.origen} rel="noopener">{pon(t.foto, { autor: f.autor })}</a>, {f.licenciaUrl ? <a href={f.licenciaUrl} rel="noopener license">{f.licencia}</a> : f.licencia}</figcaption>}
 </figure>
 <style>
   .foto { margin: 0; position: relative; overflow: hidden; background: var(--mar); height: 100%; }

@@ -1,42 +1,44 @@
 ---
 import Marca from './Marca.astro';
-import { ruta } from '../lib/web';
-const menu = [
-  ['Etapas', '/etapas/', 'Las ocho, kilómetro a kilómetro'],
-  ['Mapa 3D', '/mapa/', 'Sobrevuela la costa'],
-  ['Faros', '/faros/', 'Ocho luces con historia'],
-  ['Lugares', '/lugares/', 'Playas, cantiles, castros y puertos'],
-  ['Historias', '/historias/', 'Naufragios, leyendas y gente'],
-  ['Preparar', '/preparar/', 'Lo que hay que saber antes'],
-  ['Servicios', '/servicios/', 'Dormir, comer, compra y taxi'],
-  ['Naturaleza', '/naturaleza/', 'Por dónde pisas'],
-  ['Os Trasnos', '/os-trasnos/', 'Quién abrió el camino'],
-];
-const aqui = Astro.url.pathname;
-const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
+import { alternas, NOMBRES, partes, usar } from '../i18n';
+const { idioma, t, ruta } = usar(Astro.url), m = t.menu;
+const menu = (['etapas', 'mapa', 'faros', 'lugares', 'historias', 'preparar', 'servicios', 'naturaleza', 'os-trasnos'] as const).map((k) => ({ k, url: ruta(`/${k}`), nombre: m[k][0], que: m[k][1] }));
+const { seccion } = partes(Astro.url.pathname);
+const aqui = (k: string) => (k === seccion ? 'page' : undefined);
 ---
 <header class="cabecera">
   <div class="caja barra">
-    <a href={ruta('/')} class="inicio" aria-label="O Camiño dos Faros, portada"><Marca /></a>
-    <nav aria-label="Principal" class="ancha">
-      <ul class="lista-limpia">{menu.map(([t, r]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}>{t}</a></li>)}</ul>
+    <a href={ruta('/')} class="inicio" aria-label={m.portada}><Marca /></a>
+    <nav aria-label={m.principal} class="ancha">
+      <ul class="lista-limpia">{menu.map(({ k, url, nombre }) => <li><a href={url} aria-current={aqui(k)}>{nombre}</a></li>)}</ul>
     </nav>
-    <button type="button" class="abrir" aria-expanded="false" aria-controls="menu-movil"><span>Menú</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h12" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" /></svg></button>
+    <details class="idiomas">
+      <summary><span class="oculto">{t.idioma.elegir}: </span><span aria-hidden="true">{idioma.toUpperCase()}</span><span class="oculto">{NOMBRES[idioma]}</span><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" /></svg></summary>
+      <ul class="lista-limpia">{alternas(Astro.url.pathname).map(({ l, url }) => <li><a href={url} lang={l} hreflang={l} data-idioma={l} aria-current={l === idioma ? 'true' : undefined}>{NOMBRES[l]}</a></li>)}</ul>
+    </details>
+    <button type="button" class="abrir" aria-expanded="false" aria-controls="menu-movil" data-cerrar={m.cerrar}><span>{m.abrir}</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M3 7h18M3 12h18M3 17h12" /><path d="M5 5l14 14M19 5L5 19" /></svg></button>
   </div>
-  <nav id="menu-movil" aria-label="Menú" hidden>
-    <ul class="lista-limpia caja">{menu.map(([t, r, d]) => <li><a href={ruta(r)} aria-current={activo(r) && 'page'}><b>{t}</b><span>{d}</span></a></li>)}</ul>
+  <nav id="menu-movil" aria-label={m.abrir} hidden>
+    <ul class="lista-limpia caja">{menu.map(({ k, url, nombre, que }) => <li><a href={url} aria-current={aqui(k)}><b>{nombre}</b><span>{que}</span></a></li>)}</ul>
   </nav>
 </header>
 <style>
   .cabecera { position: sticky; top: 0; z-index: 50; background: var(--lima); }
-  .barra { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; min-height: 4.4rem; }
-  .inicio { display: flex; align-items: center; line-height: 1; color: var(--tinta); text-decoration: none; font-size: clamp(1.4rem, 1.1rem + 1.1vw, 2rem); }
+  .barra { display: flex; align-items: center; gap: 0.5rem; min-height: 4.4rem; }
+  .inicio { margin-right: auto; display: flex; align-items: center; line-height: 1; color: var(--tinta); text-decoration: none; font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.75rem); }
   .ancha ul { display: flex; gap: 0.2rem; }
   .ancha ul { background: color-mix(in srgb, var(--espuma) 34%, var(--lima)); border-radius: 999px; padding: 0.28rem; }
-  .ancha a { display: block; padding: 0.42em 0.85em 0.48em; border-radius: 999px; color: var(--tinta); font-weight: 650; font-size: 0.98rem; line-height: 1.3; text-decoration: none; white-space: nowrap; transition: background-color 0.15s; }
+  .ancha a { display: block; padding: 0.42em 0.75em 0.48em; border-radius: 999px; color: var(--tinta); font-weight: 650; font-size: 0.98rem; line-height: 1.3; text-decoration: none; white-space: nowrap; transition: background-color 0.15s; }
   .ancha a:hover { background: var(--espuma); }
   .ancha a[aria-current] { background: var(--tinta); color: var(--espuma); }
-  .abrir { display: none; align-items: center; gap: 0.5em; min-height: 2.8rem; background: var(--tinta); color: var(--espuma); border: 0; border-radius: 999px; font: 700 1rem/1 var(--texto); cursor: pointer; padding: 0 1.1rem; }
+  .idiomas { position: relative; z-index: 1; flex: none; }
+  .idiomas summary { display: flex; align-items: center; justify-content: center; gap: 0.35em; min-height: 2.8rem; padding: 0 0.85rem; border-radius: 999px; background: color-mix(in srgb, var(--espuma) 34%, var(--lima)); font: 700 1rem/1 var(--texto); cursor: pointer; list-style: none; transition: background-color 0.15s; }
+  .idiomas summary::-webkit-details-marker { display: none; } .idiomas summary:hover, .idiomas[open] summary { background: var(--espuma); } .idiomas[open] svg { rotate: 180deg; }
+  .idiomas ul { position: absolute; right: 0; top: calc(100% + 0.5rem); min-width: 11rem; padding: 0.4rem; border-radius: var(--r-m); background: var(--tinta); }
+  .idiomas[open] ul { transition: opacity 0.18s ease-out, translate 0.18s ease-out; @starting-style { opacity: 0; translate: 0 -0.4rem; } }
+  .idiomas a { display: flex; align-items: center; min-height: 2.8rem; padding: 0 1rem; border-radius: var(--r-s); color: var(--espuma); text-decoration: none; font-weight: 650; } .idiomas a:hover { background: var(--mar); } .idiomas a[aria-current] { background: var(--lima); color: var(--tinta); }
+  .abrir { display: none; flex: none; align-items: center; justify-content: center; gap: 0.5em; min-height: 2.8rem; background: var(--tinta); color: var(--espuma); border: 0; border-radius: 999px; font: 700 1rem/1 var(--texto); cursor: pointer; padding: 0 1.1rem; }
+  .abrir[aria-expanded='false'] path:last-child, .abrir[aria-expanded='true'] path:first-child { display: none; }
   #menu-movil { background: var(--lima); max-height: calc(100dvh - 4.4rem); overflow: auto; padding-bottom: 1.2rem; }
   #menu-movil:not([hidden]) { transition: opacity 0.22s ease-out, translate 0.22s ease-out; @starting-style { opacity: 0; translate: 0 -0.6rem; } }
   #menu-movil ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem; }
@@ -45,11 +47,25 @@ const activo = (r: string) => aqui.startsWith(ruta(r)) || undefined;
   #menu-movil b { font: 400 1.5rem/1.05 var(--rotulo); color: var(--lima); }
   #menu-movil a[aria-current] { background: var(--mar-hondo); }
   @media (max-width: 78rem) { .ancha { display: none; } .abrir { display: inline-flex; } }
-  @media (max-width: 23rem) { .barra { gap: 0.6rem; } .inicio { font-size: 1.2rem; } .abrir { flex: none; padding: 0 0.95rem; } }
+  /* El alemán es más ancho: menos aire entre palabras y paso antes al menú plegado */
+  .ancha:lang(de) a { padding-inline: 0.65em; }
+  @media (max-width: 82rem) { .ancha:lang(de) { display: none; } .ancha:lang(de) ~ .abrir { display: inline-flex; } }
+  /* En el móvil no caben palabra e icono: cerrado, la palabra; abierto, el aspa */
+  @media (max-width: 27.5rem) {
+    .barra { gap: 0.35rem; } .inicio { font-size: clamp(1rem, 5.1vw, 1.35rem); } .idiomas summary { padding: 0 0.75rem; }
+    .abrir { min-width: 4.4rem; padding: 0 0.9rem; } .abrir[aria-expanded='false'] svg { display: none; }
+    .abrir[aria-expanded='true'] span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  }
+  @media (max-width: 22rem) { .idiomas summary { padding: 0 0.55rem; } .abrir { min-width: 0; padding: 0 0.75rem; } }
 </style>
 <script>
-  const b = document.querySelector<HTMLButtonElement>('.abrir')!, m = document.getElementById('menu-movil')!;
-  const poner = (v: boolean) => { m.hidden = !v; b.setAttribute('aria-expanded', String(v)); b.querySelector('span')!.textContent = v ? 'Cerrar' : 'Menú'; };
+  const b = document.querySelector<HTMLButtonElement>('.abrir')!, m = document.getElementById('menu-movil')!, rotulo = b.querySelector('span')!, abrir = rotulo.textContent!;
+  const poner = (v: boolean) => { m.hidden = !v; b.setAttribute('aria-expanded', String(v)); rotulo.textContent = v ? b.dataset.cerrar! : abrir; };
   b.addEventListener('click', () => poner(m.hidden));
-  addEventListener('keydown', (e) => { if (e.key === 'Escape' && !m.hidden) { poner(false); b.focus(); } });
+  const idiomas = document.querySelector<HTMLDetailsElement>('.idiomas')!;
+  document.addEventListener('click', (e) => { if (!idiomas.contains(e.target as Node)) idiomas.open = false; });
+  addEventListener('keydown', (e) => {
+    if (e.key !== 'Escape') return;
+    if (idiomas.open) { idiomas.open = false; idiomas.querySelector('summary')!.focus(); } else if (!m.hidden) { poner(false); b.focus(); }
+  });
 </script>

@@ -1,26 +1,27 @@
 ---
-import { getCollection, render } from 'astro:content';
-import Base from '../../layouts/Base.astro';
-import Foto from '../../components/Foto.astro';
-import Sello from '../../components/Sello.astro';
-import Icono from '../../components/Icono.astro';
-import Fuentes from '../../components/Fuentes.astro';
-import Tarjeta from '../../components/Tarjeta.astro';
-import luces from '../../data/luces.json';
-import { otrasFotos } from '../../lib/fotos';
-import { ruta, num, TIPOS } from '../../lib/web';
-export async function getStaticPaths() { return (await getCollection('lugares')).map((l) => ({ params: { id: l.id }, props: { l } })); }
-const { l } = Astro.props; const d = l.data, f = d.faro;
-const { Content } = await render(l);
-const luz = (luces as Record<string, { frase: string; aviso?: string }>)[l.id];
-const cerca = (await getCollection('lugares')).filter((x) => x.id !== l.id && (d.tipo === 'faro' ? x.data.tipo === 'faro' : x.data.etapa === d.etapa && x.data.tipo !== 'faro')).slice(0, 3);
-const historias = (await getCollection('historias')).filter((h) => h.data.lugar?.id === l.id);
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import Foto from '../../../components/Foto.astro';
+import Sello from '../../../components/Sello.astro';
+import Icono from '../../../components/Icono.astro';
+import Fuentes from '../../../components/Fuentes.astro';
+import Tarjeta from '../../../components/Tarjeta.astro';
+import { otrasFotos } from '../../../lib/fotos';
+import { fichas } from '../../../lib/contenido';
+import { enCadaIdioma, pon, usar } from '../../../i18n';
+export const getStaticPaths = async () => enCadaIdioma('lugares', (await getCollection('lugares')).map(({ id }) => ({ params: { id }, props: { id } })));
+const { idioma, t: tx, ruta, num } = usar(Astro.url), t = tx.lugar, millas = (n: number) => pon(tx.comun.millas, { n: num(n, 0) });
+const todos = await fichas('lugares', idioma), l = todos.find((x) => x.id === Astro.props.id)!, d = l.data, f = d.faro;
+const Content = await l.cuerpo();
+const luz = (tx.luces as Record<string, string>)[l.id], aviso = (tx.lucesAviso as Record<string, string>)[l.id];
+const cerca = todos.filter((x) => x.id !== l.id && (d.tipo === 'faro' ? x.data.tipo === 'faro' : x.data.etapa === d.etapa && x.data.tipo !== 'faro')).slice(0, 3);
+const historias = (await fichas('historias', idioma)).filter((h) => h.data.lugar?.id === l.id);
 const extra = otrasFotos(l.id);
 ---
 <Base titulo={d.nombre} descripcion={d.resumen}>
   <div class="hero foto-grande"><Foto id={d.foto} tipo={d.tipo} sizes="100vw" anchos={[800, 1400, 2000]} prioridad credito /></div>
   <div class="caja cabeza"><div class="placa fondo-lima sobre-foto">
-    <p class="que"><Icono tipo={d.tipo} />{TIPOS[d.tipo].uno} · {d.concello} · <a href={ruta(`/etapas/${d.etapa}`)}>Etapa {d.etapa}</a></p>
+    <p class="que"><Icono tipo={d.tipo} />{tx.tipos[d.tipo].uno} · {d.concello} · <a href={ruta(`/etapas/${d.etapa}`)}>{pon(tx.comun.etapa, { n: d.etapa })}</a></p>
     <h1>{d.nombre}</h1>
   </div></div>
   <div class="caja cuerpo">
@@ -30,19 +31,19 @@ const extra = otrasFotos(l.id);
       <Fuentes fuentes={d.fuentes} oficial={d.urlOficial} />
     </div>
     {f && <aside>
-      <Sello id={l.id} nombre={d.nombre} pie={`Desde ${f.anio}`} encendido />
+      <Sello id={l.id} nombre={d.nombre} pie={pon(t.desde, { anio: f.anio })} encendido />
       <dl>
-        <div><dt>Encendido</dt><dd>{f.anio}</dd></div>
-        {f.autor && <div><dt>Proyecto</dt><dd>{f.autor}</dd></div>}
-        {f.alturaTorre && <div><dt>Torre</dt><dd>{num(f.alturaTorre, 0)} m</dd></div>}
-        {f.planoFocal && <div><dt>Luz sobre el mar</dt><dd>{num(f.planoFocal, 0)} m</dd></div>}
-        {f.alcanceMillas && <div><dt>Alcance</dt><dd>{num(f.alcanceMillas, 0)} millas</dd></div>}
-        {f.caracteristica && <div><dt>Señal</dt><dd>{f.caracteristica}</dd></div>}
+        <div><dt>{t.encendido}</dt><dd>{f.anio}</dd></div>
+        {f.autor && <div><dt>{t.proyecto}</dt><dd>{f.autor}</dd></div>}
+        {f.alturaTorre && <div><dt>{t.torre}</dt><dd>{num(f.alturaTorre, 0)} m</dd></div>}
+        {f.planoFocal && <div><dt>{t.plano}</dt><dd>{num(f.planoFocal, 0)} m</dd></div>}
+        {f.alcanceMillas && <div><dt>{t.alcance}</dt><dd>{millas(f.alcanceMillas)}</dd></div>}
+        {f.caracteristica && <div><dt>{t.senal}</dt><dd>{f.caracteristica}</dd></div>}
       </dl>
-      {luz && <p class="nota"><b>Cómo reconocerlo de noche.</b> {luz.frase} Al abrir esta página, el sello lo hace dos veces; pasa por encima y seguirá. {luz.aviso}</p>}
+      {luz && <p class="nota" set:html={[pon(t.deNoche, { luz }), aviso].filter(Boolean).join(' ')} />}
     </aside>}
   </div>
-  {cerca.length > 0 && <section class="caja seccion"><h2>{d.tipo === 'faro' ? 'Otras luces' : 'En la misma etapa'}</h2><div class="rejilla">{cerca.map((x) => <Tarjeta id={x.id} {...x.data} />)}</div></section>}
+  {cerca.length > 0 && <section class="caja seccion"><h2>{d.tipo === 'faro' ? t.otrasLuces : t.mismaEtapa}</h2><div class="rejilla">{cerca.map((x) => <Tarjeta id={x.id} {...x.data} />)}</div></section>}
 </Base>
 <style>
   .hero { height: clamp(18rem, 48vw, 40rem); } .hero :global(figcaption) { top: 0; bottom: auto; }

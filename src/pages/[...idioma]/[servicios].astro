@@ -1,43 +1,47 @@
 ---
 // Dormir, comer y demás, pueblo a pueblo. Sin JavaScript se ve la lista entera; con él, cada tipo se abre al tocarlo.
-import Base from '../layouts/Base.astro';
-import Portadilla from '../components/Portadilla.astro';
-import Foto from '../components/Foto.astro';
-import Icono from '../components/Icono.astro';
-import { ruta } from '../lib/web';
-import { AVISO_AGUA, CLASES, FECHA, lejania, OFICIAL, pueblos, servicios, soloOficial, telefono, type Servicio } from '../lib/servicios';
-const tipos = Object.keys(CLASES);
+import Base from '../../layouts/Base.astro';
+import Portadilla from '../../components/Portadilla.astro';
+import Foto from '../../components/Foto.astro';
+import Icono from '../../components/Icono.astro';
+import { enCadaIdioma, enlaza, pon, usar } from '../../i18n';
+import { CLASES as tipos, fecha, lejania, OFICIAL, pueblosEn, serviciosEn, soloOficial, telefono } from '../../lib/servicios';
+export const getStaticPaths = () => enCadaIdioma('servicios');
+const { idioma, t: tx, ruta, corto, min } = usar(Astro.url), t = tx.servicios, CLASES = tx.clases, servicios = serviciosEn(tx);
+type Sitio = (typeof servicios)[number];
 /** En los pueblos con muchas camas la lista se parte por clase de alojamiento. */
-const FAMILIAS: [string, RegExp][] = [['Albergues', /albergue/i], ['Hoteles', /^hotel/i], ['Pensiones y hostales', /^pensi/i], ['Apartamentos', /^apart/i], ['Casas rurales', /^casa/i], ['Campings', /camping/i]];
-const partes = (l: Servicio[]): [string, Servicio[]][] => l.length < 11 || l[0].t !== 'dormir' ? [['', l]]
-  : FAMILIAS.map(([n, r]) => [n, l.filter((s) => FAMILIAS.find(([, q]) => q.test(s.c))?.[1] === r)] as [string, Servicio[]]).filter(([, x]) => x.length);
-const lista = pueblos.map((p) => {
+const FAMILIAS: [keyof typeof t.familias, RegExp][] = [['albergue', /albergue/i], ['hotel', /^hotel/i], ['pension', /^pensi/i], ['apartamento', /^apart/i], ['casa', /^casa/i], ['camping', /camping/i]];
+const partes = (l: Sitio[]): [string, Sitio[]][] => l.length < 11 || l[0].t !== 'dormir' ? [['', l]]
+  : FAMILIAS.map(([n, r]) => [t.familias[n], l.filter((s) => FAMILIAS.find(([, q]) => q.test(s.clase))?.[1] === r)] as [string, Sitio[]]).filter(([, x]) => x.length);
+const lista = pueblosEn(tx).map((p) => {
   const suyos = servicios.filter((s) => s.p === p.id);
-  return { ...p, grupos: tipos.map((t) => ({ t, de: suyos.filter((s) => s.t === t).sort((a, b) => (t === 'agua' ? a.e - b.e || a.km - b.km : 0)), solo: soloOficial.filter((s) => s.p === p.id && s.t === t) })).filter((g) => g.de.length + g.solo.length) };
+  return { ...p, grupos: tipos.map((k) => ({ t: k, de: suyos.filter((s) => s.t === k).sort((a, b) => (k === 'agua' ? a.e - b.e || a.km - b.km : 0)), solo: soloOficial.filter((s) => s.p === p.id && s.t === k) })).filter((g) => g.de.length + g.solo.length) };
 });
 const mapa = (a: string) => `${ruta('/mapa')}#${a}`;
-const km = (v: number) => v.toLocaleString('es-ES', { maximumFractionDigits: 1 });
+const aCuanto = (d: number) => lejania(d, tx.distancia, idioma), [taxis, buses, agencia] = [t.moverseTaxis, t.moverseBuses, t.moverseAgencia];
+/** Lo que el filtro del navegador tiene que decir. */
+const dichos = JSON.stringify({ sitio: t.sitio, sitios: t.sitios, parada: t.parada, paradas: t.paradas, cuenta: t.cuenta, cuentaEtapa: t.cuentaEtapa, nada: Object.fromEntries(tipos.map((k) => [k, CLASES[k].nada])) });
 ---
-<Base titulo="Dormir, comer y comprar" descripcion="Alojamientos, restaurantes, bares, panaderías, fuentes, farmacias y taxis de O Camiño dos Faros, pueblo a pueblo y en orden de marcha.">
-  <Portadilla titulo="Dormir, comer y comprar" fondo="lima" perfil={3}><p>Lo que hay a pie de camino, pueblo a pueblo y en el orden en que vas a pasar. Di qué buscas y en qué etapa.</p></Portadilla>
+<Base titulo={t.titulo} descripcion={t.descripcion}>
+  <Portadilla titulo={t.titulo} fondo="lima" perfil={3}><p>{t.entrada}</p></Portadilla>
   <script is:inline>document.documentElement.classList.add('js');</script>
   <noscript><style is:inline>.grupo[hidden] { content-visibility: visible !important; display: block !important; }</style></noscript>
 
-  <svg width="0" height="0" class="sprite" aria-hidden="true">{[...tipos, 'telefono', 'foto', 'web', 'mapa'].map((t) => <symbol id={`i-${t}`} viewBox="0 0 24 24"><Icono tipo={t} /></symbol>)}</svg>
+  <svg width="0" height="0" class="sprite" aria-hidden="true">{[...tipos, 'telefono', 'foto', 'web', 'mapa'].map((x) => <symbol id={`i-${x}`} viewBox="0 0 24 24"><Icono tipo={x} /></symbol>)}</svg>
   <div class="mandos">
     <div class="caja">
-      <div class="tipos" role="group" aria-label="Qué buscas">
-        <button type="button" data-tipo="" aria-pressed="true">Todo</button>
-        {tipos.map((t) => <button type="button" data-tipo={t} aria-pressed="false"><Icono tipo={t} />{CLASES[t].corto}</button>)}
+      <div class="tipos" role="group" aria-label={t.queBuscas}>
+        <button type="button" data-tipo="" aria-pressed="true">{t.todo}</button>
+        {tipos.map((k) => <button type="button" data-tipo={k} aria-pressed="false"><Icono tipo={k} />{CLASES[k].corto}</button>)}
       </div>
-      <label class="donde"><span class="oculto">Etapa</span><select data-etapa><option value="0">Todo el Camiño</option>{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={n}>Etapa {n}</option>)}</select></label>
+      <label class="donde"><span class="oculto">{t.dondeBuscas}</span><select data-etapa><option value="0">{t.todoCamino}</option>{[1, 2, 3, 4, 5, 6, 7, 8].map((n) => <option value={n}>{pon(tx.comun.etapa, { n })}</option>)}</select></label>
     </div>
   </div>
 
   <div class="caja cuerpo">
-    <nav class="indice" aria-label="Pueblos"><ol class="lista-limpia">{lista.map((p) => <li data-pueblo={p.id}><a href={`#${p.id}`}>{p.nombre}<i data-cuantos></i></a></li>)}</ol></nav>
+    <nav class="indice" aria-label={t.pueblos}><ol class="lista-limpia">{lista.map((p) => <li data-pueblo={p.id}><a href={`#${p.id}`}>{p.nombre}<i data-cuantos></i></a></li>)}</ol></nav>
     <div class="pueblos">
-      <p class="cuenta" role="status" data-cuenta>{servicios.length + soloOficial.length} sitios en {lista.length} paradas. Datos de {FECHA}: llama antes de contar con ellos, sobre todo fuera del verano.</p>
+      <p class="cuenta" role="status" data-cuenta data-dichos={dichos}>{pon(t.total, { sitios: servicios.length + soloOficial.length, paradas: lista.length, fecha: fecha(idioma) })}</p>
       {lista.map((p) => (
         <article class="pueblo" id={p.id} data-pueblo={p.id} data-etapas={p.etapas.join(' ')}>
           <div class="cabeza">
@@ -47,60 +51,60 @@ const km = (v: number) => v.toLocaleString('es-ES', { maximumFractionDigits: 1 }
               <h2>{p.nombre}</h2>
               <p class="nota">{p.nota}</p>
               <ul class="saltos lista-limpia">
-                <li><a href={mapa(`pueblo-${p.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>Ver en el mapa<span class="oculto"> los servicios de {p.nombre}</span></a></li>
-                {p.taxi && <li><a href={`tel:+34${p.taxi}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-taxi" /></svg>Taxis: {telefono(p.taxi)}</a></li>}
+                <li><a href={mapa(`pueblo-${p.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>{t.verMapa}<span class="oculto">: {p.nombre}</span></a></li>
+                {p.taxi && <li><a href={`tel:+34${p.taxi}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-taxi" /></svg>{pon(t.taxis, { tel: telefono(p.taxi, idioma) })}</a></li>}
               </ul>
             </div>
           </div>
           <ul class="pildoras lista-limpia">{p.grupos.map((g) => <li><a href={`#${p.id}-${g.t}`} data-abre={g.t}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href={`#i-${g.t}`} /></svg>{CLASES[g.t].nombre}<b>{g.de.length + g.solo.length}</b></a></li>)}</ul>
           <p class="nada" data-nada hidden></p>
           {p.grupos.map((g) => (
-            <section class="grupo" id={`${p.id}-${g.t}`} data-tipo={g.t} hidden="until-found" aria-label={`${CLASES[g.t].nombre} en ${p.nombre}`}>
+            <section class="grupo" id={`${p.id}-${g.t}`} data-tipo={g.t} hidden="until-found" aria-label={`${CLASES[g.t].nombre}: ${p.nombre}`}>
               <div class="dentro">
                 <h3>{CLASES[g.t].nombre}</h3>
-                {g.t === 'agua' && <p class="ojo">{AVISO_AGUA}</p>}
+                {g.t === 'agua' && <p class="ojo">{tx.distancia.agua}</p>}
                 {g.t === 'agua' || g.t === 'dinero' ? (
-                  <ul class="cortos lista-limpia">{g.de.map((s) => <li><a href={mapa(`s-${s.id}`)}><b>{s.n}</b> km {km(s.km)} · {lejania(s.d).toLowerCase()}<span class="oculto">, ver en el mapa</span></a></li>)}</ul>
+                  <ul class="cortos lista-limpia">{g.de.map((s) => <li><a href={mapa(`s-${s.id}`)}><b>{s.n}</b> km {corto(s.km)} · {min(aCuanto(s.d))}<span class="oculto">, {min(t.verMapa)}</span></a></li>)}</ul>
                 ) : partes(g.de).map(([titulo, de]) => (
                   <>
                     {titulo && <h4>{titulo}</h4>}
                     <ul class="sitios lista-limpia">{de.map((s) => (
                       <li>
                         <p class="n">{s.n}</p>
-                        <p class="c">{s.c !== s.n && <b>{s.c}</b>}{lejania(s.d)}{s.dir && `. ${s.dir}`}</p>
+                        <p class="c">{s.c !== s.n && <b>{s.c}</b>}{aCuanto(s.d)}{s.dir && `. ${s.dir}`}</p>
                         <p class="acc">
-                          {s.tel && <a class="tel" href={`tel:+34${s.tel[0]}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-telefono" /></svg><span class="oculto">Llamar a {s.n}: </span>{telefono(s.tel[0])}</a>}
-                          {s.of && <a href={s.of} rel="noopener"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-foto" /></svg>Fotos<span class="oculto"> de {s.n} en la web oficial</span></a>}
-                          {s.web && <a href={s.web} rel="noopener nofollow"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-web" /></svg>Web<span class="oculto"> de {s.n}</span></a>}
-                          <a href={mapa(`s-${s.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>Mapa<span class="oculto">: {s.n}</span></a>
+                          {s.tel && <a class="tel" href={`tel:+34${s.tel[0]}`}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-telefono" /></svg><span class="oculto">{pon(t.llamar, { nombre: s.n })}: </span>{telefono(s.tel[0], idioma)}</a>}
+                          {s.of && <a href={s.of} rel="noopener"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-foto" /></svg>{t.fotos}<span class="oculto">: {s.n}, {tx.comun.webOficial}</span></a>}
+                          {s.web && <a href={s.web} rel="noopener nofollow"><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-web" /></svg>{t.web}<span class="oculto">: {s.n}</span></a>}
+                          <a href={mapa(`s-${s.id}`)}><svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><use href="#i-mapa" /></svg>{t.mapa}<span class="oculto">: {s.n}</span></a>
                         </p>
                       </li>
                     ))}</ul>
                   </>
                 ))}
-                {g.solo.length > 0 && <p class="solo">También en la web oficial, con fotos y teléfono: {g.solo.map((s, i) => <>{i > 0 && ', '}<a href={s.of} rel="noopener">{s.n}</a></>)}.</p>}
+                {g.solo.length > 0 && <p class="solo">{t.solo} {g.solo.map((s, i) => <>{i > 0 && ', '}<a href={s.of} rel="noopener">{s.n}</a></>)}.</p>}
               </div>
             </section>
           ))}
         </article>
       ))}
       <aside class="panel-marca fondo-mar resto">
-        <h2>Moverse y organizarse</h2>
+        <h2>{t.moverse}</h2>
         <dl>
-          <div><dt>Taxis</dt><dd>Son los que resuelven el final de cada etapa. Los trasnos mantienen <a href={`${OFICIAL}/taxis/`} rel="noopener">una lista con teléfonos y precios orientativos</a>. Reserva la víspera.</dd></div>
-          <div><dt>Autobuses</dt><dd>Mira tu día concreto en <a href="https://www.bus.gal/" rel="noopener">bus.gal</a>, <a href="https://www.monbus.es/" rel="noopener">Monbus</a> y <a href="https://www.arriva.gal/" rel="noopener">Arriva</a>. Te contamos cómo encajarlos en <a href={ruta('/preparar#como-llegar-y-volver')}>cómo llegar y volver</a>.</dd></div>
-          <div><dt>Que te lo organicen</dt><dd>La web oficial recomienda <a href={`${OFICIAL}/agencia/`} rel="noopener">una agencia local</a> que se ocupa de camas, traslados y mochilas.</dd></div>
+          <div><dt>{taxis[0]}</dt><dd set:html={enlaza(taxis[1], `${OFICIAL}/taxis/`)} /></div>
+          <div><dt>{buses[0]}</dt><dd set:html={enlaza(buses[1], 'https://www.bus.gal/', 'https://www.monbus.es/', 'https://www.arriva.gal/', ruta('/preparar#como-llegar-y-volver'))} /></div>
+          <div><dt>{agencia[0]}</dt><dd set:html={enlaza(agencia[1], `${OFICIAL}/agencia/`)} /></div>
         </dl>
       </aside>
-      <p class="fuente">Fuentes: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL) y <a href="https://abertos.xunta.gal/" rel="noopener">Turismo de Galicia, datos abiertos</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es" rel="noopener license">CC BY-SA 4.0</a>), cruzados por nosotros. Salir aquí no es una recomendación. ¿Falta uno o ha cerrado? Corrígelo en OpenStreetMap y entrará en la próxima actualización.</p>
+      <p class="fuente" set:html={enlaza(t.fuente, 'https://www.openstreetmap.org/copyright', 'https://abertos.xunta.gal/', `https://creativecommons.org/licenses/by-sa/4.0/deed.${idioma}`)} />
     </div>
   </div>
 </Base>
 <script>
-  import { CLASES } from '../mapa/servicio';
+  import { pon } from '../../i18n/idiomas';
   const $$ = <T extends HTMLElement>(s: string, d: ParentNode = document) => [...d.querySelectorAll<T>(s)];
   const quieto = matchMedia('(prefers-reduced-motion: reduce)');
-  const articulos = $$('article.pueblo'), cuenta = document.querySelector<HTMLElement>('[data-cuenta]')!, dato = cuenta.textContent!;
+  const articulos = $$('article.pueblo'), cuenta = document.querySelector<HTMLElement>('[data-cuenta]')!, dato = cuenta.textContent!, T = JSON.parse(cuenta.dataset.dichos!) as Record<string, string> & { nada: Record<string, string> };
   const botones = $$<HTMLButtonElement>('.tipos [data-tipo]'), etapaS = document.querySelector<HTMLSelectElement>('[data-etapa]')!;
   let tipo = '', etapa = 0;
   const grupos = (a: HTMLElement) => $$('.grupo', a);
@@ -128,11 +132,11 @@ const km = (v: number) => v.toLocaleString('es-ES', { maximumFractionDigits: 1 }
       let n = 0;
       for (const p of $$<HTMLAnchorElement>('[data-abre]', a)) if (!tipo || p.dataset.abre === tipo) n += +p.querySelector('b')!.textContent!;
       grupos(a).forEach((g) => poner(g, !!tipo && g.dataset.tipo === tipo));
-      nada.hidden = !tipo || n > 0; nada.textContent = tipo ? `Aquí no hay ${CLASES[tipo].nada} que nos conste.` : '';
+      nada.hidden = !tipo || n > 0; nada.textContent = tipo ? T.nada[tipo] : '';
       li.classList.toggle('vacio', !n); li.querySelector('[data-cuantos]')!.textContent = tipo ? String(n) : '';
       if (dentro) { sitios += n; if (n) paradas++; }
     }
-    cuenta.textContent = tipo || etapa ? `${sitios} ${sitios === 1 ? 'sitio' : 'sitios'} en ${paradas} ${paradas === 1 ? 'parada' : 'paradas'}${etapa ? ` de la etapa ${etapa}` : ''}. Llama antes de contar con ellos.` : dato;
+    cuenta.textContent = tipo || etapa ? pon(etapa ? T.cuentaEtapa : T.cuenta, { sitios: pon(sitios === 1 ? T.sitio : T.sitios, { n: sitios }), paradas: pon(paradas === 1 ? T.parada : T.paradas, { n: paradas }), n: etapa }) : dato;
     botones.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.tipo === tipo)));
     etapaS.value = String(etapa);
     const q = new URLSearchParams([...(tipo ? [['ver', tipo]] : []), ...(etapa ? [['etapa', String(etapa)]] : [])]).toString();
@@ -143,7 +147,7 @@ const km = (v: number) => v.toLocaleString('es-ES', { maximumFractionDigits: 1 }
   botones.forEach((b) => b.addEventListener('click', () => { tipo = b.dataset.tipo!; filtrar(); arriba(); if (!quieto.matches) document.querySelector('.pueblos')!.animate({ opacity: [0.35, 1] }, { duration: 220, easing: 'ease-out' }); b.scrollIntoView({ block: 'nearest', inline: 'center', behavior: quieto.matches ? 'auto' : 'smooth' }); }));
   etapaS.addEventListener('change', () => { etapa = +etapaS.value; filtrar(); arriba(); });
   const q = new URLSearchParams(location.search);
-  tipo = CLASES[q.get('ver') ?? ''] ? q.get('ver')! : ''; etapa = /^[1-8]$/.test(q.get('etapa') ?? '') ? +q.get('etapa')! : 0;
+  tipo = (q.get('ver') ?? '') in T.nada ? q.get('ver')! : ''; etapa = /^[1-8]$/.test(q.get('etapa') ?? '') ? +q.get('etapa')! : 0;
   if (tipo || etapa) filtrar();
   const deAqui = document.getElementById(location.hash.slice(1));
   if (deAqui?.classList.contains('grupo')) poner(deAqui, true);

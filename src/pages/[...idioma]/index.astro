@@ -1,40 +1,43 @@
 ---
-import { getCollection } from 'astro:content';
-import Base from '../layouts/Base.astro';
-import Foto from '../components/Foto.astro';
-import Sello from '../components/Sello.astro';
-import Icono from '../components/Icono.astro';
-import PerfilRuta from '../components/PerfilRuta.astro';
-import { trasno } from '../ilustracion/trasno.mjs';
-import { foto } from '../lib/fotos';
-import { ruta, fichero, TIPOS, ORDEN_FAROS } from '../lib/web';
-const lugares = await getCollection('lugares');
+import Base from '../../layouts/Base.astro';
+import Foto from '../../components/Foto.astro';
+import Sello from '../../components/Sello.astro';
+import Icono from '../../components/Icono.astro';
+import PerfilRuta from '../../components/PerfilRuta.astro';
+import { trasno } from '../../ilustracion/trasno.mjs';
+import { foto } from '../../lib/fotos';
+import { fichas } from '../../lib/contenido';
+import { fichero, NOMBRE_FARO, ORDEN_FAROS } from '../../lib/web';
+import { enCadaIdioma, enlaza, pon, usar } from '../../i18n';
+export const getStaticPaths = () => enCadaIdioma(null);
+const { idioma, t: tx, ruta } = usar(Astro.url), t = tx.portada;
+const lugares = await fichas('lugares', idioma);
 const faros = lugares.filter((l) => l.data.tipo === 'faro').sort((a, b) => ORDEN_FAROS.indexOf(a.id) - ORDEN_FAROS.indexOf(b.id));
-const historias = (await getCollection('historias')).sort((a, b) => a.data.orden - b.data.orden);
-const tipos = Object.keys(TIPOS).filter((t) => t !== 'faro').map((t) => {
-  const de = lugares.filter((l) => l.data.tipo === t);
+const historias = (await fichas('historias', idioma)).sort((a, b) => a.data.orden - b.data.orden);
+const tipos = (Object.keys(tx.tipos) as (keyof typeof tx.tipos)[]).filter((k) => k !== 'faro').map((k) => {
+  const de = lugares.filter((l) => l.data.tipo === k);
   const mejor = de.find((l) => l.data.destacado && foto(l.data.foto)) ?? de.find((l) => foto(l.data.foto)) ?? de[0];
-  return { t, n: de.length, foto: mejor?.data.foto };
+  return { k, n: de.length, foto: mejor?.data.foto };
 }).filter((x) => x.n);
 const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
 ---
-<Base descripcion="Ocho etapas a pie por el borde del mar, de Malpica a Fisterra, por la Costa da Morte. Etapas con mapa 3D, faros, historias y todo lo que hay que saber antes de salir.">
+<Base descripcion={t.descripcion}>
   <section class="hero">
     <div class="caja letrero">
-      <h1>Un paisaje<br />en cada paso</h1>
-      <p>Doscientos kilómetros a pie por el borde del mar, de Malpica a Fisterra. Ocho etapas, ocho faros y el oeste siempre delante.</p>
-      <p class="botones"><a class="boton" href={ruta('/etapas/')}>Ver las ocho etapas</a><a class="boton toxo" href={ruta('/mapa/')}>Sobrevolar en 3D</a></p>
+      <h1 set:html={t.titulo} />
+      <p>{t.entrada}</p>
+      <p class="botones"><a class="boton" href={ruta('/etapas')}>{t.verEtapas}</a><a class="boton toxo" href={ruta('/mapa')}>{t.sobrevolar}</a></p>
     </div>
-    <picture><source media="(max-width: 48rem)" srcset={fichero('ilustracion/costa-alta.svg')} width="700" height="900" /><img src={fichero('ilustracion/costa-ancha.svg')} width="1600" height="900" alt="Ilustración: un trasno con farol camina por el cantil; enfrente, los ocho faros de la Costa da Morte, de las Sisargas a Fisterra." fetchpriority="high" /></picture>
+    <picture><source media="(max-width: 48rem)" srcset={fichero('ilustracion/costa-alta.svg')} width="700" height="900" /><img src={fichero('ilustracion/costa-ancha.svg')} width="1600" height="900" alt={t.lamina} fetchpriority="high" /></picture>
   </section>
 
   <section class="fondo-tinta camino">
     <div class="caja">
-      <h2>El camino entero, de este a oeste</h2>
-      <p class="entradilla">Dicen que es una ruta por la orilla. Y lo es, pero la orilla aquí sube y baja sin preguntar: unos cinco mil metros de subida en total. Va de menos a más, así que lo suyo es empezar por la primera y dejar que las piernas aprendan.</p>
+      <h2>{t.camino}</h2>
+      <p class="entradilla">{t.caminoTexto}</p>
     </div>
     <div class="caja"><PerfilRuta />
-      <p class="estado"><Icono tipo="ambiental" /><span><b>Antes de elegir etapa:</b> la ruta no está homologada, nadie responde oficialmente de ella y hay desvíos pedidos por la Xunta en varias playas. <a href={ruta('/preparar/#seguridad-y-estado')}>Mira cómo está hoy</a></span></p>
+      <p class="estado"><Icono tipo="ambiental" /><span set:html={enlaza(t.estado, ruta('/preparar#seguridad-y-estado'))} /></p>
     </div>
   </section>
 
@@ -42,33 +45,33 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
     <section class="vuelo">
       <Foto id={portada[0]} sizes="100vw" anchos={[800, 1400, 2200]} credito />
       <div class="caja"><div class="panel fondo-lima">
-        <h2>Míralo antes desde el aire</h2>
-        <p>La costa en tres dimensiones, con la traza de cada etapa, los faros y los puntos de paso. Elige una etapa, dale a volar y sigue el sendero como lo haría una gaviota con prisa.</p>
-        <a class="boton" href={ruta('/mapa/')}>Abrir el mapa 3D</a>
+        <h2>{t.aire}</h2>
+        <p>{t.aireTexto}</p>
+        <a class="boton" href={ruta('/mapa')}>{t.aireBoton}</a>
       </div></div>
     </section>
   )}
 
   <section class="seccion caja">
-    <h2>Todo lo que cabe en doscientos kilómetros</h2>
+    <h2>{t.mosaico}</h2>
     <ul class="mosaico lista-limpia">
-      {tipos.map(({ t, foto: f }) => (
-        <li><a href={ruta(`/lugares/#${t}`)}><Foto id={f} tipo={t} decorativa sizes="(min-width: 60rem) 30vw, 50vw" /><span><Icono tipo={t} /><b>{TIPOS[t].varios}</b></span></a></li>
+      {tipos.map(({ k, foto: f }) => (
+        <li><a href={ruta(`/lugares#${k}`)}><Foto id={f} tipo={k} decorativa sizes="(min-width: 60rem) 30vw, 50vw" /><span><Icono tipo={k} /><b>{tx.tipos[k].varios}</b></span></a></li>
       ))}
     </ul>
   </section>
 
   <section class="fondo-mar faros banda">
     <div class="caja seccion">
-      <div class="cabeza"><h2>Cada faro habla a su ritmo</h2><p class="entradilla">De noche, un barco sabe qué faro mira contando destellos. Pasa por encima de cada sello y su linterna parpadeará con su cadencia real.</p></div>
+      <div class="cabeza"><h2>{t.faros}</h2><p class="entradilla">{t.farosTexto}</p></div>
       <ul class="sellos lista-limpia">
-        {faros.map((f) => <li><a href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={f.data.nombre.replace(/^Faro d[aeo]s? (Cabo|Punta|Illas)/, '$1')} pie={`Etapa ${f.data.etapa}`} /></a></li>)}
+        {faros.map((f) => <li><a href={ruta(`/lugares/${f.id}`)}><Sello id={f.id} nombre={NOMBRE_FARO[f.id] ?? f.data.nombre} pie={pon(tx.comun.etapa, { n: f.data.etapa })} /></a></li>)}
       </ul>
     </div>
   </section>
 
   <section class="seccion caja relatos">
-    <h2>Historias que se cuentan andando</h2>
+    <h2>{t.historias}</h2>
     <div class="trio">
       {historias.filter((h) => foto(h.data.foto)).slice(0, 5).map((h, i) => (
         <article class:list={{ grande: i === 0 }}><a href={ruta(`/historias/${h.id}`)}>
@@ -77,30 +80,27 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
         </a></article>
       ))}
     </div>
-    <p><a class="boton lima" href={ruta('/historias/')}>Todas las historias</a></p>
+    <p><a class="boton lima" href={ruta('/historias')}>{t.historiasTodas}</a></p>
   </section>
 
   <section class="fondo-toxo antes banda">
     <div class="caja seccion">
       <div class="muneco" aria-hidden="true"><svg viewBox="0 -4 206 300" set:html={trasno()} /></div>
       <div>
-        <h2>Antes de atarte las botas</h2>
+        <h2>{t.antes}</h2>
         <ul class="claves lista-limpia">
-          <li><Icono tipo="ambiental" /><p><b>No está homologada.</b> Nadie responde oficialmente del sendero. Lleva el track y criterio propio.</p></li>
-          <li><Icono tipo="marea" /><p><b>Mira la tabla de mareas.</b> Hay ríos y playas que cambian mucho entre bajamar y pleamar.</p></li>
-          <li><Icono tipo="luz" /><p><b>Acaba de día.</b> Varias etapas terminan por zona de cantil, y en invierno anochece pronto.</p></li>
-          <li><Icono tipo="agua" /><p><b>Carga agua y comida.</b> Hay tramos largos sin un solo bar. Mira dónde están las fuentes en cada etapa.</p></li>
+          {['ambiental', 'marea', 'luz', 'agua'].map((x, i) => <li><Icono tipo={x} /><p set:html={t.claves[i]} /></li>)}
         </ul>
-        <p class="dos"><a class="boton" href={ruta('/preparar/')}>Preparar el camino</a><a class="boton lima" href={ruta('/servicios/')}>Dónde dormir y comer</a></p>
+        <p class="dos"><a class="boton" href={ruta('/preparar')}>{t.preparar}</a><a class="boton lima" href={ruta('/servicios')}>{t.dormir}</a></p>
       </div>
     </div>
   </section>
 
   <section class="seccion caja trasnos">
     <div>
-      <h2>Lo abrieron unos amigos, no un ministerio</h2>
-      <p class="entradilla">En diciembre de 2012 un grupo de amigos y dos perros salió de Malpica con una sola norma: llegar a Fisterra sin separarse del mar. Tardaron varios fines de semana. Luego lo contaron, y ya no hubo quien lo parara.</p>
-      <a class="boton lima" href={ruta('/os-trasnos/')}>Conocer a los trasnos</a>
+      <h2>{t.trasnos}</h2>
+      <p class="entradilla">{t.trasnosTexto}</p>
+      <a class="boton lima" href={ruta('/os-trasnos')}>{t.trasnosBoton}</a>
     </div>
     <div class="marco"><Foto id={portada[1] ?? 'etapa-8'} credito sizes="(min-width: 60rem) 45vw, 100vw" /></div>
   </section>
@@ -151,7 +151,7 @@ const portada = ['portada-1', 'portada-2', 'portada-3'].filter((p) => foto(p));
   .claves { display: grid; grid-template-columns: 1fr 1fr; gap: 1.2rem 2rem; margin: 1.6rem 0 1.8rem; }
   .claves li { display: grid; grid-template-columns: 2.4rem 1fr; gap: 0.8rem; }
   .claves :global(svg) { width: 2.4rem; height: 2.4rem; color: var(--percebe); }
-  .claves p { margin: 0; line-height: 1.45; } .claves b { display: block; font: 400 1.25rem/1.15 var(--rotulo); margin-bottom: 0.2rem; }
+  .claves p { margin: 0; line-height: 1.45; } .claves :global(b) { display: block; font: 400 1.25rem/1.15 var(--rotulo); margin-bottom: 0.2rem; }
   .trasnos { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; }
   .trasnos .marco { height: clamp(17rem, 32vw, 26rem); } .trasnos .entradilla { margin: 1.2rem 0 1.6rem; }
   @media (max-width: 60rem) { .trio { grid-template-columns: 1fr 1fr; } .grande { grid-column: 1 / -1; grid-row: auto; } .grande .marco { height: 20rem; } .cabeza, .antes .caja, .trasnos { grid-template-columns: 1fr; } .muneco { max-width: 15rem; } }

@@ -2,46 +2,61 @@
 import '../styles/global.css';
 import Cabecera from '../components/Cabecera.astro';
 import Pie from '../components/Pie.astro';
-interface Props { titulo?: string; descripcion: string; imagen?: string }
-const { titulo, descripcion, imagen } = Astro.props;
-const t = titulo ? `${titulo} · O Camiño dos Faros` : 'O Camiño dos Faros · Un paisaje en cada paso';
+import Sugerencia from '../components/Sugerencia.astro';
+import { alternas, LOCALE, usar } from '../i18n';
+interface Props { titulo?: string; descripcion: string; imagen?: string; /** La página existe en los cinco idiomas. */ traducida?: boolean }
+const { titulo, descripcion, imagen, traducida = true } = Astro.props;
+const { idioma, t } = usar(Astro.url);
+const nombre = titulo ? `${titulo} · O Camiño dos Faros` : `O Camiño dos Faros · ${t.comun.lema}`;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const og = new URL(imagen ?? `${base}/og.png`, Astro.site);
+const og = new URL(imagen ?? `${base}/og${idioma === 'es' ? '' : `-${idioma}`}.png`, Astro.site);
+const versiones = traducida ? alternas(Astro.url.pathname) : [];
 // Mientras sea una propuesta sin el visto bueno de los autores, no se indexa. PUBLIC_INDEXAR=1 lo activa.
 const indexar = import.meta.env.PUBLIC_INDEXAR === '1';
 ---
 <!doctype html>
-<html lang="es">
+<html lang={idioma}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>{t}</title>
+    <title>{nombre}</title>
     <meta name="description" content={descripcion} />
     {!indexar && <meta name="robots" content="noindex" />}
     <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site)} />
+    {versiones.map(({ l, url }) => <link rel="alternate" hreflang={l} href={new URL(url, Astro.site)} />)}
+    {traducida && <link rel="alternate" hreflang="x-default" href={new URL(versiones[0].url, Astro.site)} />}
     <link rel="icon" type="image/svg+xml" href={`${base}/favicon.svg`} />
     <meta name="theme-color" content="#b4cb32" />
-    <meta property="og:title" content={t} /><meta property="og:description" content={descripcion} />
-    <meta property="og:image" content={og} /><meta property="og:type" content="website" /><meta property="og:locale" content="es_ES" />
+    <meta property="og:title" content={nombre} /><meta property="og:description" content={descripcion} />
+    <meta property="og:image" content={og} /><meta property="og:type" content="website" /><meta property="og:locale" content={LOCALE[idioma][0].replace('-', '_')} />
     <meta name="twitter:card" content="summary_large_image" />
     <slot name="cabeza" />
   </head>
   <body>
-    <a class="salto" href="#contenido">Saltar al contenido</a>
+    <a class="salto" href="#contenido">{t.comun.saltar}</a>
+    {traducida && <Sugerencia />}
     <Cabecera />
     <main id="contenido"><slot /></main>
     <Pie />
     <script>
+      import { partes } from '../i18n/idiomas';
       // Marca la foto de la tarjeta pulsada para que viaje a la página siguiente. Sin soporte, no pasa nada.
-      const raiz = document.documentElement;
+      const raiz = document.documentElement, conFoto = ['lugares', 'historias', 'etapas'];
       const limpiar = () => { raiz.classList.remove('saliendo'); document.querySelector('.foto-que-viaja')?.classList.remove('foto-que-viaja'); };
       document.addEventListener('click', (e) => {
         const a = (e.target as Element).closest?.('a');
-        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.origin !== location.origin || !/\/(lugares|historias|etapas)\/[^/]+\/$/.test(a.pathname)) return;
+        if (!a || e.metaKey || e.ctrlKey || e.shiftKey || a.origin !== location.origin || a.dataset.idioma) return;
+        const { seccion, resto } = partes(a.pathname);
+        if (!resto.length || !conFoto.includes(seccion!)) return;
         const f = a.querySelector('.foto') ?? a.closest('article, li, .ficha')?.querySelector('.foto, figure');
         if (f) { limpiar(); f.classList.add('foto-que-viaja'); raiz.classList.add('saliendo'); }
       });
       addEventListener('pageshow', limpiar);
+      // Al cambiar de idioma se sigue en el mismo sitio y con los mismos filtros, y la web se acuerda de lo elegido
+      document.querySelectorAll<HTMLAnchorElement>('a[data-idioma]').forEach((a) => a.addEventListener('click', () => {
+        a.href = a.pathname + location.search + location.hash;
+        try { localStorage.setItem('idioma', a.dataset.idioma!); } catch { /* sin almacenamiento, se vuelve a preguntar */ }
+      }));
     </script>
   </body>
 </html>

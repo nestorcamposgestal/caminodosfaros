@@ -1,9 +1,10 @@
 ---
 // El camino entero en un perfil: cada etapa es un tramo que se puede pulsar.
-import { getCollection } from 'astro:content';
 import { perfiles, area } from '../lib/perfiles';
-import { ruta, num, horas, DIFICULTAD } from '../lib/web';
-const etapas = (await getCollection('etapas')).sort((a, b) => a.data.num - b.data.num);
+import { fichas } from '../lib/contenido';
+import { pon, usar } from '../i18n';
+const { idioma, t, ruta, num, horas } = usar(Astro.url);
+const etapas = (await fichas('etapas', idioma)).sort((a, b) => a.data.num - b.data.num);
 const total = Object.values(perfiles).reduce((a, p) => a + p.km, 0);
 const COL = ['var(--lima)', 'var(--toxo)'];
 ---
@@ -15,7 +16,7 @@ const COL = ['var(--lima)', 'var(--toxo)'];
         <a href={ruta(`/etapas/${e.num}`)}>
           <span class="monte"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><path d={area(p, 300, 150, 310, 14)} /></svg></span>
           <span class="n" aria-hidden="true">{e.num}</span>
-          <span class="t"><b><span class="oculto">Etapa {e.num}: </span>{e.inicio} <i aria-label="a">→</i> {e.fin}</b><small>{num(e.km)} km · {horas(e.horasTotal)} · {DIFICULTAD[e.dificultad]}</small></span>
+          <span class="t"><b><span class="oculto">{pon(t.comun.etapa, { n: e.num })}: </span>{e.inicio} <i role="img" aria-label={t.comun.a}>→</i> {e.fin}</b><small>{num(e.km)} km · {horas(e.horasTotal)} · {t.dificultad[e.dificultad]}</small></span>
         </a>
       </li>
     );

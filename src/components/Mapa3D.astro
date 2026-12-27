@@ -3,86 +3,88 @@
 // Con `etapa` encuadra esa etapa; sin ella muestra el Camiño entero con selector.
 import Icono from './Icono.astro';
 import { laminas, puntosDelMapa, trazas } from '../mapa/datos';
-import { TIPOS } from '../lib/web';
 import { CLASES, pueblos, servicios } from '../lib/servicios';
-import { areaPerfil, ejePerfil, laminaHTML, n0, n1, techo, unir } from '../mapa/geo';
+import { areaPerfil, ejePerfil, laminaHTML, techo, unir, type Habla } from '../mapa/geo';
+import { enlaza, pon, usar } from '../i18n';
 interface Props { etapa?: number }
 const { etapa = 0 } = Astro.props;
 const completo = !etapa;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const puntos = await puntosDelMapa();
+const { idioma, t: tx, ruta, num } = usar(Astro.url), { mapa: m, visor: v } = tx;
+const puntos = await puntosDelMapa(idioma);
 const t = etapa ? trazas[etapa - 1] : unir(trazas);
 const ini = (n: number) => puntos.find((p) => p.clase === 'cabo' && p.etapa === n)?.nombre ?? '';
-const nombres = ['O Camiño dos Faros, entero', ...trazas.map((e) => `${e.n}. ${ini(e.n)} → ${e.n === 8 ? 'Cabo Fisterra' : ini(e.n + 1)}`)];
+const nombres = [m.todo, ...trazas.map((e) => `${e.n}. ${ini(e.n)} → ${e.n === 8 ? 'Cabo Fisterra' : ini(e.n + 1)}`)];
 const mios = etapa ? puntos.filter((p) => p.etapa === etapa || p.clase === 'faro' || p.clase === 'cabo') : puntos;
 const tipos = [...new Set(mios.map((p) => p.tipo))].filter((x) => x !== 'inicio' && x !== 'historia');
-const datos = JSON.stringify({ base, laminas: etapa ? { [etapa]: laminas[etapa] } : laminas, puntos: mios, nombres, completo }).replace(/</g, '\\u003c');
+const habla: Habla = { idioma, visor: v, distancia: tx.distancia, tipos: { ...Object.fromEntries(Object.entries(tx.tipos).map(([k, x]) => [k, x.uno])), ...v.tipos }, clases: Object.fromEntries(CLASES.map((k) => [k, tx.clases[k].nombre])) };
+const datos = JSON.stringify({ base, etapas: ruta('/etapas'), habla, laminas: etapa ? { [etapa]: laminas[etapa] } : laminas, puntos: mios, nombres, completo }).replace(/</g, '\\u003c');
 const cerca = new Set(pueblos.filter((p) => !etapa || p.etapas.includes(etapa)).map((p) => p.id));
-const deLugar = [...Object.keys(TIPOS), 'historia'].filter((x) => mios.some((p) => (p.clase === 'lugar' || p.clase === 'historia') && p.tipo === x));
-const deServicio = Object.keys(CLASES).filter((x) => servicios.some((s) => s.t === x && cerca.has(s.p)));
+const deLugar = [...Object.keys(tx.tipos), 'historia'].filter((x) => mios.some((p) => (p.clase === 'lugar' || p.clase === 'historia') && p.tipo === x));
+const deServicio = CLASES.filter((x) => servicios.some((s) => s.t === x && cerca.has(s.p)));
 /** Grupos que se despliegan: al tocarlos salen debajo sus tipos, para quitar o poner. */
 const grupos = [
-  { g: 'lugar', nombre: 'Lugares', de: deLugar.map((x) => [x, { historia: 'Historias', roca: 'Granito', rio: 'Ríos' }[x] ?? TIPOS[x].varios]) },
-  { g: 'servicio', nombre: 'Servicios', de: deServicio.map((x) => [x, CLASES[x].corto]) },
+  { g: 'lugar', nombre: m.lugares, tipos: m.tiposLugar, de: deLugar.map((x) => [x, (m.filtros as Record<string, string>)[x] ?? tx.tipos[x as keyof typeof tx.tipos].varios]) },
+  { g: 'servicio', nombre: m.servicios, tipos: m.tiposServicio, de: deServicio.map((x) => [x, tx.clases[x].corto]) },
 ].filter((x) => x.de.length);
 ---
 <div class:list={['visor', completo && 'completo']} data-visor data-etapa={etapa} data-techo={techo(t)} data-estado="quieto">
   <svg width="0" height="0" class="sprite" aria-hidden="true">
     {[...tipos, 'historia', ...deServicio].map((x) => <symbol id={`mapa-${x}`} viewBox="0 0 24 24"><Icono tipo={x} /></symbol>)}
   </svg>
-  {completo && <div class="etapas" role="group" aria-label="Qué parte del Camiño quieres ver">
-    <button type="button" data-elige="0" aria-pressed="true">Entero</button>
-    {trazas.map((e) => <button type="button" data-elige={e.n} aria-pressed="false" aria-label={`Etapa ${nombres[e.n]}`} title={nombres[e.n]}>{e.n}</button>)}
+  {completo && <div class="etapas" role="group" aria-label={m.queParte}>
+    <button type="button" data-elige="0" aria-pressed="true">{m.entero}</button>
+    {trazas.map((e) => <button type="button" data-elige={e.n} aria-pressed="false" aria-label={pon(tx.comun.etapa, { n: nombres[e.n] })} title={nombres[e.n]}>{e.n}</button>)}
   </div>}
   <div class="escena">
-    <div class:list={["lamina", completo && "de-lejos muy-lejos"]} set:html={laminaHTML(etapa, t, trazas, mios, laminas[etapa], base)} />
+    <div class:list={["lamina", completo && "de-lejos muy-lejos"]} set:html={laminaHTML(etapa, t, trazas, mios, laminas[etapa], base, v)} />
     <div class="lienzo" hidden></div>
     <div class="capas">
-      <div class="par solo-3d" role="group" aria-label="Aspecto del mapa">
-        <button type="button" data-aspecto="grabado" aria-pressed="true">Grabado</button>
-        <button type="button" data-aspecto="foto" aria-pressed="false">Foto aérea</button>
+      <div class="par solo-3d" role="group" aria-label={m.aspecto}>
+        <button type="button" data-aspecto="grabado" aria-pressed="true">{m.grabado}</button>
+        <button type="button" data-aspecto="foto" aria-pressed="false">{m.foto}</button>
       </div>
-        <div class="par sueltos" role="group" aria-label="Qué se ve en el mapa">
-          {completo && <button type="button" data-capa="faro" aria-pressed="true">Faros</button>}
+        <div class="par sueltos" role="group" aria-label={m.queSeVe}>
+          {completo && <button type="button" data-capa="faro" aria-pressed="true">{m.faros}</button>}
           {grupos.map(({ g, nombre }) => <button type="button" data-grupo={g} class:list={{ encendido: g === 'lugar' }} aria-expanded="false" aria-controls={`ver-${g}`}>{nombre}<span class="oculto"></span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round" /></svg></button>)}
         </div>
-        {grupos.map(({ g, nombre, de }) => <div class="tipos" id={`ver-${g}`} role="group" aria-label={`Tipos de ${nombre.toLowerCase()}`} hidden>
+        {grupos.map(({ g, tipos, de }) => <div class="tipos" id={`ver-${g}`} role="group" aria-label={tipos} hidden>
           {de.map(([x, n]) => <button type="button" data-tipo={x} aria-pressed={g === 'lugar'}><svg viewBox="0 0 24 24" aria-hidden="true"><use href={`#mapa-${x}`} /></svg>{n}</button>)}
-          <button type="button" class="todos" data-todos>Quitar todo</button>
+          <button type="button" class="todos" data-todos>{v.quitar}</button>
         </div>)}
     </div>
-    <button type="button" class="boton toxo abrir" data-abrir hidden>Ver el relieve en 3D</button>
-    <article class="ficha" hidden aria-label="Lugar elegido"></article>
+    <button type="button" class="boton toxo abrir" data-abrir hidden>{m.abrir}</button>
+    <article class="ficha" hidden aria-label={m.elegido}></article>
     <p class="aviso" role="status" hidden></p>
   </div>
   <div class="tablero fondo-tinta">
     <div class="datos">
       <h2 data-titulo>{nombres[etapa]}</h2>
       <div class="linea">
-        <p data-cifras>{n1(t.km)} km · +{n0(t.sube)} m · −{n0(t.baja)} m</p>
-        <button type="button" class="pliega" data-desnivel aria-expanded="true" aria-controls={`desnivel-${etapa}`}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M1 20 7.500 9l3.500 5L16 4l7 16z" fill="currentColor" /></svg><span>Ocultar desnivel</span></button>
+        <p data-cifras>{num(t.km)} km · +{num(t.sube, 0)} m · −{num(t.baja, 0)} m</p>
+        <button type="button" class="pliega" data-desnivel aria-expanded="true" aria-controls={`desnivel-${etapa}`}><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M1 20 7.500 9l3.500 5L16 4l7 16z" fill="currentColor" /></svg><span>{v.ocultar}</span></button>
       </div>
-      <p class="pista">Toca cualquier punto para ver su foto. En «Servicios» tienes dónde dormir y comer.</p>
-      <p class="pista gestos">Un dedo mueve el mapa. Con dos lo acercas, lo giras y, si los deslizas arriba o abajo, lo inclinas.</p>
+      <p class="pista">{m.pista}</p>
+      <p class="pista gestos">{m.gestos}</p>
       <p class="ahora" data-ahora></p>
       <div class="mandos">
-        <button type="button" class="boton lima" data-volar>{etapa ? 'Sobrevolar la etapa' : 'Sobrevolar el Camiño'}</button>
+        <button type="button" class="boton lima" data-volar>{etapa ? v.volarEtapa : v.volarTodo}</button>
         <div class="en-vuelo" hidden>
-          <button type="button" class="boton lima" data-pausa>Pausar</button>
-          <label><span class="oculto">Velocidad del vuelo</span><select data-ritmo><option value="0.5">Despacio</option><option value="1" selected>Normal</option><option value="2">Deprisa</option></select></label>
-          <span class="pasos" hidden><button type="button" class="boton lima" data-paso="-1">Atrás</button><button type="button" class="boton lima" data-paso="1">Avanzar</button></span>
-          <button type="button" class="boton salir" data-salir>Salir</button>
+          <button type="button" class="boton lima" data-pausa>{v.pausar}</button>
+          <label><span class="oculto">{m.velocidad}</span><select data-ritmo><option value="0.5">{m.despacio}</option><option value="1" selected>{m.normal}</option><option value="2">{m.deprisa}</option></select></label>
+          <span class="pasos" hidden><button type="button" class="boton lima" data-paso="-1">{m.atras}</button><button type="button" class="boton lima" data-paso="1">{m.avanzar}</button></span>
+          <button type="button" class="boton salir" data-salir>{m.salir}</button>
         </div>
-        {completo && <a class="ir" data-ir href={`${base}/etapas/1/`} hidden>Ver la etapa</a>}
+        {completo && <a class="ir" data-ir href={ruta('/etapas/1')} hidden>{m.verEtapa}</a>}
       </div>
     </div>
     <div class="grafico" id={`desnivel-${etapa}`}>
       <svg viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"><path d={areaPerfil(t)} fill="var(--lima)" /><path class="hecho" d={areaPerfil(t)} fill="var(--toxo)" /></svg>
       <div class="eje" aria-hidden="true" set:html={ejePerfil(t, mios, trazas)} />
       <div class="cursor" aria-hidden="true"><span class="lectura"></span></div>
-      <input type="range" class="barra" min="0" max={Math.round(t.km * 1000)} step="100" value="0" disabled aria-label="Recorrer el perfil de altitud" />
+      <input type="range" class="barra" min="0" max={Math.round(t.km * 1000)} step="100" value="0" disabled aria-label={m.barra} />
     </div>
-    <p class="credito">Traza: © <a href="https://www.openstreetmap.org/copyright" rel="noopener">colaboradores de OpenStreetMap</a> (ODbL). Servicios: OSM y Turismo de Galicia (CC BY-SA 4.0). Relieve: obra derivada de MDT05 y MDT25 CC-BY 4.0 <a href="https://www.scne.es/" rel="noopener">scne.es</a> (IGN). Foto aérea: Sentinel-2 y PNOA CC-BY 4.0 scne.es (IGN). Mapa: <a href="https://maplibre.org/" rel="noopener">MapLibre</a>.</p>
+    <p class="credito" set:html={enlaza(m.credito, 'https://www.openstreetmap.org/copyright', 'https://www.scne.es/', 'https://maplibre.org/')} />
   </div>
   <script type="application/json" data-mapa set:html={datos} is:inline></script>
 </div>

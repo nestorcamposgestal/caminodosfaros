@@ -1,7 +1,17 @@
 ---
+// GitHub Pages solo admite una página de error: lleva los cinco idiomas y enseña el de la dirección que ha fallado.
 import Base from '../layouts/Base.astro';
 import { trasno } from '../ilustracion/trasno.mjs';
-import { ruta } from '../lib/web';
+import { IDIOMAS, ruta, textos } from '../i18n';
+const es = textos('es').perdido;
 ---
-<Base titulo="Te has salido del sendero" descripcion="Esta página no existe."><section class="fondo-lima"><div class="caja s"><svg viewBox="0 -4 206 300" aria-hidden="true" set:html={trasno()} /><div><h1>Te has salido del sendero</h1><p class="entradilla">Por aquí no hay flechas verdes. Vuelve a la última que viste y sigue desde ahí.</p><p><a class="boton" href={ruta('/')}>Volver a la portada</a></p></div></div></section></Base>
+<Base titulo={es.titulo} descripcion={es.descripcion} traducida={false}><section class="fondo-lima"><div class="caja s"><svg viewBox="0 -4 206 300" aria-hidden="true" set:html={trasno()} />
+  {IDIOMAS.map((l) => { const t = textos(l).perdido; return <div lang={l} data-perdido={l} hidden={l !== 'es'}><h1>{t.titulo}</h1><p class="entradilla">{t.texto}</p><p><a class="boton" href={ruta(l)}>{t.boton}</a></p></div>; })}
+</div></section></Base>
+<script>
+  import { partes } from '../i18n/idiomas';
+  const { idioma } = partes(location.pathname), suyo = document.querySelector<HTMLElement>(`[data-perdido="${idioma}"]`)!;
+  document.querySelectorAll<HTMLElement>('[data-perdido]').forEach((x) => (x.hidden = x !== suyo));
+  document.title = `${suyo.querySelector('h1')!.textContent} · O Camiño dos Faros`;
+</script>
 <style>.s { display: grid; grid-template-columns: 16rem 1fr; gap: 3rem; align-items: center; padding-block: var(--aire); } svg { width: 100%; } .entradilla { margin: 1.2rem 0 1.6rem; } @media (max-width: 48rem) { .s { grid-template-columns: 1fr; } svg { max-width: 11rem; } }</style>

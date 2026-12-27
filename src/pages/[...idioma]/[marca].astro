@@ -1,0 +1,93 @@
+---
+import Base from '../../layouts/Base.astro';
+import Portadilla from '../../components/Portadilla.astro';
+import Marca from '../../components/Marca.astro';
+import Sello from '../../components/Sello.astro';
+import Icono from '../../components/Icono.astro';
+import Foto from '../../components/Foto.astro';
+import { emblema } from '../../ilustracion/logo.mjs';
+import { trasno } from '../../ilustracion/trasno.mjs';
+import { fichero, NOMBRE_FARO, ORDEN_FAROS } from '../../lib/web';
+import { enCadaIdioma, usar } from '../../i18n';
+export const getStaticPaths = () => enCadaIdioma('marca');
+const { t: tx, num } = usar(Astro.url), t = tx.marca, f = t.formasMuestra;
+/** Tono, letra que lleva encima y ancho de la franja. */
+const colores = ([['#B4CB32', 'tinta', 8], ['#0F2B2C', 'espuma', 5], ['#0A7C93', 'espuma', 4], ['#07495A', 'espuma', 3], ['#FFC61A', 'tinta', 4], ['#C93A22', 'espuma', 2], ['#F3F6EC', 'tinta', 6]] as const).map(([tono, encima, w], i) => ({ tono, encima, w, nombre: t.colores[i][0], uso: t.colores[i][1] }));
+const iconos = ['faro', 'playa', 'acantilado', 'mirador', 'roca', 'rio', 'ave', 'puerto', 'aldea', 'arqueologia', 'iglesia', 'servicio', 'paso', 'agua', 'marea', 'luz', 'ambiental', 'dormir', 'comer', 'pan', 'salud', 'taxi', 'dinero'];
+/** El nombre del cabo, sin «faro» delante. */
+const CABOS: Record<string, string> = { ...NOMBRE_FARO, 'faro-roncudo': 'O Roncudo', 'faro-laxe': 'Laxe', 'faro-vilan': 'Cabo Vilán', 'faro-muxia': 'Muxía', 'faro-tourinan': 'Cabo Touriñán', 'faro-fisterra': 'Cabo Fisterra' };
+---
+<Base titulo={t.titulo} descripcion={t.descripcion}>
+  <Portadilla titulo={t.titulo} perfil={6}><p>{t.entrada}</p></Portadilla>
+
+  <section class="caja seccion idea">
+    <h2>{t.idea}</h2>
+    <div class="prosa">{t.ideaTexto.map((x) => <p>{x}</p>)}</div>
+  </section>
+
+  <section class="fondo-espuma banda"><div class="caja seccion"><h2>{t.antes}</h2>
+    <dl class="herencia">{t.herencia.map(([a, b]) => <div><dt>{a}</dt><dd>{b}</dd></div>)}</dl></div></section>
+
+  <section class="caja seccion"><h2>{t.emblema}</h2><p class="entradilla sub">{t.emblemaTexto}</p>
+    <div class="logos">
+      <div class="fondo-lima"><Marca /></div><div class="fondo-tinta"><Marca luz="#ffc61a" tinta="#b4cb32" /></div><div class="fondo-espuma"><Marca luz="#c93a22" /></div>
+      <div class="fondo-toxo solo"><svg viewBox="-6 -10 116 110" set:html={emblema('#0f2b2c', '#c93a22')} /></div>
+    </div>
+    <ul class="reglas">{t.emblemaReglas.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  <section class="colores">{colores.map((c) => <div style={`background:${c.tono};color:var(--${c.encima});flex-grow:${c.w}`}><b>{c.nombre}</b><code>{c.tono}</code><p>{c.uso}</p></div>)}</section>
+  <p class="caja nota">{t.coloresNota}</p>
+
+  <section class="caja seccion letras"><h2>{t.letra}</h2>
+    <div><p class="g">{t.letraTitulo[0]}</p><p set:html={t.letraTitulo[1]} /></div>
+    <div><p class="a">{t.letraTexto[0]}</p><p set:html={t.letraTexto[1]} /></div>
+  </section>
+
+  <section class="caja seccion"><h2>{t.formas}</h2><p class="entradilla sub">{t.formasTexto}</p>
+    <div class="formas">
+      <div class="f-panel fondo-toxo"><b>{f.panel}</b><p>{f.panelTexto}</p></div>
+      <div class="f-foto"><Foto id="faro-vilan" tipo="faro" decorativa sizes="(min-width: 60rem) 30vw, 100vw" /><span>{f.foto}</span></div>
+      <div class="f-fichas"><div><small>{tx.etapa.distancia}</small><b>{num(21.3)} km</b></div><div><small>{tx.etapa.ritmo}</small><b>8 h 15 min</b></div><div><small>{f.subida}</small><b>+538 m</b></div></div>
+      <div class="f-ctrl"><span class="boton">{f.principal}</span><span class="boton lima">{f.secundaria}</span><span class="chip">{num(3.9)} km</span><span class="chip" style="background:var(--toxo)">{tx.peligro[2]}</span><span class="chip" style="background:var(--percebe);color:#fff">{tx.peligro[3]}</span></div>
+    </div>
+    <ul class="reglas">{t.formasReglas.map((x) => <li>{x}</li>)}</ul>
+  </section>
+
+  <section class="fondo-mar banda"><div class="caja seccion"><h2>{t.faros}</h2><p class="entradilla sub">{t.farosTexto}</p>
+    <ul class="sellos lista-limpia">{ORDEN_FAROS.map((id) => <li><Sello id={id} nombre={CABOS[id]} pie="Costa da Morte" /><p>{(t.farosLista as Record<string, string>)[id]}</p></li>)}</ul>
+    <div class="minerales"><ul class="lista-limpia" aria-hidden="true"><li style="background:#E2B172"></li><li style="background:#B06A35"></li><li style="background:#C9CEC0"></li><li style="background:#B9BFAE"></li></ul><p set:html={t.minerales} /></div></div></section>
+
+  <section class="ilu"><div class="lam"><img src={fichero('ilustracion/costa-ancha.svg')} width="1600" height="900" loading="lazy" alt={t.lamina} /></div></section>
+  <section class="caja seccion dos">
+    <div class="fondo-lima m"><svg viewBox="0 -4 206 300" aria-hidden="true" set:html={trasno()} /></div>
+    <div><h2>{t.ilustracion}</h2><div class="prosa">{t.ilustracionTexto.map((x) => <p>{x}</p>)}</div>
+      <h3>{t.iconos}</h3><ul class="iconos lista-limpia">{iconos.map((i) => <li><Icono tipo={i} /></li>)}</ul></div>
+  </section>
+
+  <section class="fondo-espuma banda"><div class="caja seccion dos"><div><h2>{t.fotografia}</h2><div class="prosa"><p>{t.fotografiaTexto}</p></div></div><div class="f"><Foto id="portada-2" credito sizes="(min-width: 60rem) 40vw, 100vw" /></div></div></section>
+
+  <section class="caja seccion"><h2>{t.movimiento}</h2><p class="entradilla sub">{t.movimientoTexto}</p>
+    <div class="prosa"><ul>{t.movimientoReglas.map((x) => <li set:html={x} />)}</ul></div></section>
+
+  <section class="caja seccion"><h2>{t.voz}</h2><p class="entradilla sub">{t.vozTexto}</p>
+    <table><thead><tr><th>{t.vozAsi[0]}</th><th>{t.vozAsiNo[0]}</th></tr></thead><tbody>
+      {t.vozAsi.slice(1).map((x, i) => <tr><td>{x}</td><td>{t.vozAsiNo[i + 1]}</td></tr>)}</tbody></table></section>
+</Base>
+<style>
+  .sub { margin: 0.8rem 0 2rem; } .prosa > :global(p:first-child) { font-size: inherit; line-height: inherit; } .idea { display: grid; grid-template-columns: 0.6fr 1.4fr; gap: 2rem; }
+  .herencia { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.8rem 3rem; margin: 1.8rem 0 0; } dt { font: 400 var(--t-1)/1.15 var(--rotulo); margin-bottom: 0.35rem; } dd { margin: 0; }
+  .logos { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem; } .logos > div { display: grid; place-items: center; min-height: 13rem; font-size: clamp(1.5rem, 3.4vw, 2.7rem); border-radius: var(--panel); overflow: hidden; padding: 1rem; } .logos .fondo-tinta { color: var(--lima); } .solo svg { height: 9rem; width: auto; }
+  .reglas { columns: 2; column-gap: 3rem; margin-top: 1.6rem; } .reglas li { break-inside: avoid; margin-bottom: 0.4rem; }
+  .formas { display: grid; grid-template-columns: 1fr 1.1fr 1fr; gap: 0.8rem; } .f-panel { border-radius: var(--panel); padding: 1.6rem 1.7rem 1.8rem; min-height: 15rem; display: flex; flex-direction: column; justify-content: space-between; } .f-panel b { font: 400 var(--t-2)/1 var(--rotulo); } .f-panel p { margin: 0; }
+  .f-foto { position: relative; border-radius: var(--panel); overflow: hidden; min-height: 15rem; } .f-foto :global(.foto) { position: absolute; inset: 0; } .f-foto span { position: absolute; left: 0.8rem; bottom: 0.8rem; background: var(--espuma); border-radius: 999px; padding: 0.3rem 1rem 0.35rem; font-weight: 700; }
+  .f-fichas { display: grid; gap: 0.5rem; } .f-fichas div { background: var(--lima); border-radius: var(--ficha); padding: 0.75rem 1.2rem 0.85rem; } .f-fichas div:first-child { background: var(--tinta); color: var(--espuma); } .f-fichas small { display: block; font-size: 0.93rem; font-weight: 650; } .f-fichas b { font: 400 var(--t-1)/1.1 var(--rotulo); }
+  .f-ctrl { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem; background: var(--espuma); border-radius: var(--panel); padding: 1.3rem 1.5rem; }
+  .colores { display: flex; min-height: 21rem; margin-inline: clamp(0.5rem, 1.3vw, 1.4rem); border-radius: var(--r-l); overflow: hidden; } .colores div:last-child { box-shadow: inset 0 0 0 2px var(--piedra); } .colores div { flex-basis: 0; padding: 1.3rem 1rem 1.5rem; display: flex; flex-direction: column; min-width: 9.2rem; } .colores b { font: 400 1.45rem/1.1 var(--rotulo); } .colores code { font: 600 0.95rem var(--texto); } .colores p { margin: auto 0 0; font-size: 0.95rem; line-height: 1.35; } .nota { margin-top: 1rem; }
+  .letras { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 4rem; } .letras h2 { grid-column: 1 / -1; } .g { font: 400 clamp(2.4rem, 5vw, 4.4rem)/0.98 var(--rotulo); } .a { font-size: clamp(1.4rem, 2.6vw, 2.1rem); line-height: 1.35; }
+  .sellos { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15.5rem), 1fr)); gap: 2rem 1.6rem; } .sellos p { margin: 0.8rem 0 0; font-size: 1rem; line-height: 1.45; } .minerales { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.4rem; margin-top: 2.4rem; } .minerales ul { display: flex; border-radius: var(--r-s); overflow: hidden; } .minerales li { width: 3.4rem; height: 3.4rem; } .minerales p { margin: 0; max-width: 34rem; } .lam img { width: 100%; height: clamp(18rem, 46vw, 42rem); object-fit: cover; object-position: 50% 80%; }
+  .dos { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: clamp(1.5rem, 5vw, 4rem); align-items: center; } .m { padding: 2rem 1rem 0; border-radius: var(--panel); overflow: hidden; } .m svg { display: block; width: min(80%, 19rem); margin-inline: auto; } .f { height: 24rem; border-radius: var(--panel); overflow: hidden; } h3 { margin: 1.8rem 0 0.8rem; font-size: var(--t-1); }
+  .iconos { display: flex; flex-wrap: wrap; gap: 0.5rem; } .iconos li { background: var(--tinta); color: var(--lima); width: 3.4rem; height: 3.4rem; border-radius: var(--r-s); display: grid; place-items: center; } .iconos :global(svg) { width: 2.1rem; height: 2.1rem; }
+  table { width: 100%; border-collapse: collapse; } th { text-align: left; font: 400 var(--t-1) var(--rotulo); } td, th { padding: 0.8rem 1.5rem 0.8rem 0; border-bottom: 3px solid var(--piedra); vertical-align: top; width: 50%; } td:last-child { text-decoration: line-through; text-decoration-color: var(--percebe); }
+  @media (max-width: 56rem) { .idea, .letras, .dos, .formas { grid-template-columns: 1fr; } .colores { flex-direction: column; } .colores div { min-height: 7.5rem; } .sellos { grid-template-columns: 1fr 1fr; } .reglas { columns: 1; } .logos { grid-template-columns: 1fr; } }
+</style>

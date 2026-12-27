@@ -2,9 +2,9 @@
 // Sustituye a la tabla de siglas: el sendero dibujado, con flechas verdes al empezar tramo y puntos verdes en cada paso.
 import type { CollectionEntry } from 'astro:content';
 import Icono from './Icono.astro';
-import { ruta, num, DIFICULTAD, PELIGRO } from '../lib/web';
+import { usar } from '../i18n';
 interface Props { etapa: CollectionEntry<'etapas'>['data'] }
-const { etapa } = Astro.props;
+const { etapa } = Astro.props, { t: tx, ruta, num } = usar(Astro.url);
 let ini = 0;
 const tramos = etapa.tramos.map((t, i) => {
   const fin = i === etapa.tramos.length - 1 ? Infinity : ini + t.km;
@@ -16,12 +16,12 @@ const tramos = etapa.tramos.map((t, i) => {
   {tramos.map((t) => (
     <li class="tramo">
       <svg class="flecha" viewBox="0 0 40 40" aria-hidden="true"><path d="M4 14L21 13L20 4L37 21L21 37L21 28L4 27Z" fill="var(--lima)" /></svg>
-      <div class="txt"><h3>{t.desde} <i aria-label="a">→</i> {t.hasta}</h3>
-      <p class="datos"><span>{num(t.km)} km</span><span class={`d${t.dificultad}`}>{DIFICULTAD[t.dificultad]}</span>{t.peligro > 0 && <span class={`p${t.peligro}`}>{PELIGRO[t.peligro]}</span>}</p>
+      <div class="txt"><h3>{t.desde} <i role="img" aria-label={tx.comun.a}>→</i> {t.hasta}</h3>
+      <p class="datos"><span>{num(t.km)} km</span><span class={`d${t.dificultad}`}>{tx.dificultad[t.dificultad]}</span>{t.peligro > 0 && <span class={`p${t.peligro}`}>{tx.peligro[t.peligro]}</span>}</p>
       <p>{t.texto}</p></div>
       <ol class="puntos lista-limpia">
         {t.puntos.map((p) => (
-          <li data-km={p.km}><span class="dist">{num(p.km)}</span><Icono tipo={p.agua ? 'agua' : p.tipo} class={p.agua ? 'gota' : undefined} />{p.lugar ? <a href={ruta(`/lugares/${p.lugar.id}`)}>{p.nombre}</a> : <span>{p.nombre}</span>}{p.agua && <span class="oculto">, hay agua</span>}</li>
+          <li data-km={p.km}><span class="dist">{num(p.km)}</span><Icono tipo={p.agua ? 'agua' : p.tipo} class={p.agua ? 'gota' : undefined} />{p.lugar ? <a href={ruta(`/lugares/${p.lugar.id}`)}>{p.nombre}</a> : <span>{p.nombre}</span>}{p.agua && <span class="oculto">, {tx.etapa.agua}</span>}</li>
         ))}
       </ol>
     </li>

@@ -1,13 +1,15 @@
 // Cálculos y dibujo compartidos entre el servidor (HTML sin JavaScript) y el navegador.
 import type { Servicio } from './servicio';
+import type { Textos } from '../i18n';
+import { pon, type Idioma } from '../i18n/idiomas';
+/** Lo que el mapa del navegador necesita saber del idioma. Viaja dentro de la página. */
+export interface Habla { idioma: Idioma; visor: Textos['visor']; distancia: Textos['distancia']; /** nombre de cada tipo de punto */ tipos: Record<string, string>; /** nombre de cada tipo de servicio */ clases: Record<string, string> }
 export interface Traza { n: number; km: number; sube: number; baja: number; max: number; linea: [number, number, number][]; perfil: [number, number][] }
 export interface FotoMapa { src: string; alt: string; autor: string; licencia: string; licenciaUrl?: string; origen: string; nota?: string }
 export interface Punto { id: string; nombre: string; tipo: string; clase: 'faro' | 'lugar' | 'historia' | 'cabo' | 'pueblo' | 'servicio'; etapa: number; /** etapas de un pueblo, que puede ser final de una y principio de otra */ etapas?: number[]; coords: [number, number]; texto?: string; url?: string; ms?: number[]; /** Datos sueltos que salen como etiquetas en la ficha. */ datos?: string[]; aviso?: string; fotos?: FotoMapa[]; servicio?: Servicio }
 export type Lamina = [x: number, y: number, ancho: number, alto: number];
 
 export const mercator = ([lon, lat]: number[]): [number, number] => [(lon + 180) / 360, (1 - Math.asinh(Math.tan((lat * Math.PI) / 180)) / Math.PI) / 2];
-export const n1 = (v: number) => v.toLocaleString('es-ES', { minimumFractionDigits: 1, maximumFractionDigits: 1 });
-export const n0 = (v: number) => Math.round(v).toLocaleString('es-ES');
 export const esc = (s: string) => s.replace(/[&<>"]/g, (c) => `&#${c.charCodeAt(0)};`);
 
 /** El Camiño entero como una sola traza (n = 0). */
@@ -56,7 +58,6 @@ export function ejePerfil(t: Traza, puntos: Punto[], trazas: Traza[]) {
 }
 
 /* ---------- marcas y lámina estática ---------- */
-export const TIPO: Record<string, string> = { faro: 'Faro', playa: 'Playa', acantilado: 'Acantilado', mirador: 'Mirador', roca: 'Rocas', rio: 'Río', ave: 'Aves', puerto: 'Puerto', aldea: 'Aldea', arqueologia: 'Arqueología', historia: 'Historia', inicio: 'Cambio de etapa', pueblo: 'Servicios' };
 export const interiorMarca = (p: Punto) => p.clase === 'pueblo' ? `<span class="cartel"></span><span class="nombre">${esc(p.nombre)}</span>` : p.clase === 'cabo' ? `<span class="nombre">${esc(p.nombre)}</span>`
   : `<span class="disco">${p.ms ? '<span class="destello"></span>' : ''}<svg viewBox="0 0 24 24" aria-hidden="true"><use href="#mapa-${p.tipo}"/></svg></span><span class="nombre">${esc(p.nombre)}</span>`;
 /** Entre puntos muy juntos, el que de verdad queda bajo el dedo. Con el teclado no hay duda: es el que tiene el foco. */
@@ -69,7 +70,7 @@ export const verPunto = (p: Punto, n: number) => p.clase === 'cabo' ? (n ? p.eta
 
 /** Sitio de unas coordenadas en la lámina, en porcentaje. */
 export const enLamina = ([x0, y0, w, h]: Lamina, c: number[]) => { const [x, y] = mercator(c); return [((x - x0) / w) * 100, ((y - y0) / h) * 100]; };
-export function laminaHTML(n: number, t: Traza, trazas: Traza[], puntos: Punto[], caja: Lamina, base: string) {
+export function laminaHTML(n: number, t: Traza, trazas: Traza[], puntos: Punto[], caja: Lamina, base: string, t0: Textos['visor']) {
   const pc = (c: number[]) => enLamina(caja, c);
   const d = (l: Traza['linea']) => 'M' + l.map((c) => { const [x, y] = pc(c); return `${(x * 16).toFixed(1)} ${(y * 12).toFixed(1)}`; }).join('L');
   const otras = n ? trazas.filter((e) => Math.abs(e.n - n) === 1).map((e) => d(e.linea)).join('') : '';
@@ -77,7 +78,7 @@ export function laminaHTML(n: number, t: Traza, trazas: Traza[], puntos: Punto[]
     return p.url ? `<a class="marca m-${p.clase}" style="${pos}" href="${p.url}" data-punto="${p.id}" data-tipo="${p.tipo}" title="${esc(p.nombre)}">${interiorMarca(p)}</a>` : `<span class="marca m-${p.clase}" style="${pos}">${interiorMarca(p)}</span>`; }).join('');
   const img = `${base}/mapa/laminas/lamina-${n}`;
   return `<img src="${img}.webp" srcset="${img}-900.webp 900w, ${img}.webp 1600w" sizes="(max-width: 48rem) 150vw, 100vw" width="1600" height="1200" alt="" loading="lazy" decoding="async">
-<svg viewBox="0 0 1600 1200" role="img" aria-label="${n ? `Traza de la etapa ${n} sobre el relieve de la costa` : 'Traza del Camiño entero sobre el relieve de la costa'}">${otras ? `<path class="t-otra" d="${otras}"/>` : ''}<path class="t-borde" d="${d(t.linea)}"/><path class="t-linea" d="${d(t.linea)}"/></svg>${marcas}<span class="caminante" hidden></span>`;
+<svg viewBox="0 0 1600 1200" role="img" aria-label="${esc(n ? pon(t0.trazaEtapa, { n }) : t0.trazaTodo)}">${otras ? `<path class="t-otra" d="${otras}"/>` : ''}<path class="t-borde" d="${d(t.linea)}"/><path class="t-linea" d="${d(t.linea)}"/></svg>${marcas}<span class="caminante" hidden></span>`;
 }
 
 /** Coloca los nombres de faros e inicios sin que se pisen: cada uno prueba los cuatro lados de su marca y, si no cabe, espera a que haya más sitio. */

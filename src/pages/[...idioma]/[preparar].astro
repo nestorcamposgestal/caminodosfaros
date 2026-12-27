@@ -1,0 +1,6 @@
+---
+import Guia from '../../components/Guia.astro';
+import { enCadaIdioma } from '../../i18n';
+export const getStaticPaths = () => enCadaIdioma('preparar');
+---
+<Guia seccion="preparar" fondo="toxo" perfil={4} />

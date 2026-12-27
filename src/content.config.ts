@@ -105,4 +105,12 @@ const guia = defineCollection({
   }),
 });
 
-export const collections = { etapas, lugares, historias, guia };
+/* Traducciones: solo los textos. Los datos se quedan en la ficha española y src/lib/contenido.ts junta las dos. */
+const t = z.string().min(1);
+const traducidas = <S extends z.ZodRawShape>(tipo: string, schema: S) => defineCollection({ loader: glob({ pattern: `{gl,en,de,it}/${tipo}/*.md`, base: './src/content' }), schema: z.object(schema) });
+const etapasT = traducidas('etapas', { lema: t, resumen: t, division: t.optional(), avisos: z.array(t).default([]), tramos: z.array(z.object({ desde: t, hasta: t, texto: t })), puntos: z.array(t) });
+const lugaresT = traducidas('lugares', { nombre: t, resumen: t, autor: t.optional() });
+const historiasT = traducidas('historias', { titulo: t, entradilla: t, epoca: t });
+const guiaT = traducidas('guia', { titulo: t, resumen: t, galeria: z.array(t).default([]) });
+
+export const collections = { etapas, lugares, historias, guia, etapasT, lugaresT, historiasT, guiaT };

@@ -2,7 +2,7 @@
 import { Map as Mapa, Marker, LngLat, NavigationControl, addProtocol, setWorkerUrl, type GeoJSONSource, type StyleSpecification, type CameraOptions } from 'maplibre-gl';
 import hoja from 'maplibre-gl/dist/maplibre-gl.css?url'; // como enlace, para que Astro no la adelante a la carga inicial
 import obrero from 'maplibre-gl/dist/maplibre-gl-worker.mjs?url';
-import { bajoElDedo, enTraza, interiorMarca, rotular, TIPO, verPunto, type Punto, type Traza } from './geo';
+import { bajoElDedo, enTraza, interiorMarca, rotular, verPunto, type Habla, type Punto, type Traza } from './geo';
 
 /** Desde este acercamiento los carteles de pueblo dejan paso a cada servicio suelto. */
 const CERCA = 12.6;
@@ -10,7 +10,7 @@ const EXAGERACION = 1.35; // La misma que lleva calculada la altura de cámara d
 /** Rumbo de cada encuadre. El Camiño entero se mira desde el mar en apaisado y desde el sur en vertical. */
 const RUMBO = [132, 0, 20, 0, 30, 25, 60, 75, 80];
 interface Vuelo { paso: number; total: number; v: number[][] }
-export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; quieto: boolean; /** Con ratón, en medio de una página: la rueda sigue bajando la página salvo que se pulse Ctrl. */ conCtrl: boolean; /** Qué puntos quiere ver la persona. */ ve(p: Punto): boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
+export interface Opciones { lienzo: HTMLElement; base: string; trazas: Traza[]; todas: Traza[]; puntos: Punto[]; etapa: number; habla: Habla; quieto: boolean; /** Con ratón, en medio de una página: la rueda sigue bajando la página salvo que se pulse Ctrl. */ conCtrl: boolean; /** Qué puntos quiere ver la persona. */ ve(p: Punto): boolean; alPulsar(p: Punto, el: HTMLElement): void; alTocar(): void }
 
 let registrado = false;
 function teselas(base: string, indices: Record<string, Record<string, Record<string, number[]>>>) {
@@ -99,10 +99,11 @@ export async function crear(o: Opciones) {
     return { hueco: e ? { arriba: n ? 100 : 124, abajo: 70, lado: 40 } : { arriba: n ? 116 : 130, abajo: 84, lado: 110 }, pitch: e ? 38 : n ? 52 : 44, bearing: e && !n ? 18 : RUMBO[n] };
   };
 
+  const T = o.habla.visor;
   const mapa = new Mapa({
     container: o.lienzo, style: estilo(o.base, o.trazas, etapa), bounds: limites(etapa), fitBoundsOptions: { padding: 40, pitch: vista(etapa).pitch, bearing: vista(etapa).bearing },
     minZoom: 8.2, maxZoom: 16.5, maxPitch: 78, maxBounds: [-9.95, 42.5, -8.05, 43.72], pixelRatio: dpr, attributionControl: false, cooperativeGestures: o.conCtrl,
-    locale: { 'CooperativeGesturesHandler.MobileHelpText': 'Usa dos dedos para mover el mapa', 'CooperativeGesturesHandler.WindowsHelpText': 'Usa Ctrl y la rueda para acercar', 'CooperativeGesturesHandler.MacHelpText': 'Usa ⌘ y la rueda para acercar', 'NavigationControl.ZoomIn': 'Acercar', 'NavigationControl.ZoomOut': 'Alejar', 'NavigationControl.ResetBearing': 'Girar al norte', 'Map.Title': 'Mapa 3D' },
+    locale: { 'CooperativeGesturesHandler.MobileHelpText': T.dosDedos, 'CooperativeGesturesHandler.WindowsHelpText': T.ctrl, 'CooperativeGesturesHandler.MacHelpText': T.cmd, 'NavigationControl.ZoomIn': T.acercar, 'NavigationControl.ZoomOut': T.alejar, 'NavigationControl.ResetBearing': T.norte, 'Map.Title': T.nombre },
   });
   // Dos dedos arriba o abajo inclinan el mapa. La librería exige ponerlos en horizontal y un arranque casi perfecto;
   // aquí basta con que vayan a la par y más en vertical que de lado. Si se separan o giran, es acercar o rotar.
@@ -137,7 +138,7 @@ export async function crear(o: Opciones) {
   const crearMarca = (p: Punto): { p: Punto; el: HTMLElement; m: Marker; puesta: boolean } => {
     const el = document.createElement(p.url ? 'button' : 'span');
     el.className = `marca m-${p.clase}`; el.innerHTML = interiorMarca(p);
-    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${TIPO[p.tipo] ?? 'Lugar'}: ${p.nombre}`); el.dataset.punto = p.id; el.onclick = (ev) => { ev.stopPropagation(); const cual = bajoElDedo(ev, el, marcas.filter((x) => x.puesta && x.p.url).map((x) => x.el)); o.alPulsar(marcas.find((x) => x.p.id === cual.dataset.punto)?.p ?? p, cual); }; marcar(el, p, o.quieto); }
+    if (el instanceof HTMLButtonElement) { el.type = 'button'; el.setAttribute('aria-label', `${o.habla.tipos[p.tipo] ?? T.tipos.otro}: ${p.nombre}`); el.dataset.punto = p.id; el.onclick = (ev) => { ev.stopPropagation(); const cual = bajoElDedo(ev, el, marcas.filter((x) => x.puesta && x.p.url).map((x) => x.el)); o.alPulsar(marcas.find((x) => x.p.id === cual.dataset.punto)?.p ?? p, cual); }; marcar(el, p, o.quieto); }
     const m = new Marker({ element: el, anchor: 'center', opacityWhenCovered: p.clase === 'faro' ? '0.45' : '0.2' }).setLngLat(p.coords);
     return { p, el, m, puesta: false };
   };

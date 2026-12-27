@@ -19,6 +19,7 @@ npm run dev
 | `npm run check` | Tipos y esquemas del contenido |
 | `npm run build` | Genera la web en `dist/` |
 | `npm run preview` | Sirve `dist/` tal como se publicará |
+| `npm run traducciones en` | Compara un idioma (`gl`, `en`, `de`, `it`) con el original español |
 
 ## Dónde está cada cosa
 
@@ -28,13 +29,24 @@ npm run dev
 | `src/content/lugares` | Faros, playas, miradores, aldeas… |
 | `src/content/historias` | Relatos de la costa |
 | `src/content/guia` | Preparar el camino, naturaleza y Os Trasnos |
+| `src/content/{gl,en,de,it}` | Las mismas fichas traducidas: solo los textos |
+| `src/i18n` | Idiomas, direcciones y textos de botones, menús y páginas |
 | `src/ilustracion` | Generadores de los dibujos en SVG |
 | `src/assets/fotos` y `src/data/fotos.json` | Fotos de licencia libre, con autoría y licencia |
 | `src/data/servicios.json` | Dónde dormir, comer y comprar. Lo genera `scripts/servicios.py` |
 | `datos` | Traza de OpenStreetMap con altitudes |
 | `docs` | Normas de contenido, guía visual e investigación |
 
-Cómo se escribe está en [`docs/CONTENIDO.md`](docs/CONTENIDO.md). La guía de marca vive en la propia web, en `/marca/`, y se resume en [`docs/GUIA-VISUAL.md`](docs/GUIA-VISUAL.md).
+Cómo se escribe está en [`docs/CONTENIDO.md`](docs/CONTENIDO.md) y cómo se traduce, en [`docs/TRADUCIR.md`](docs/TRADUCIR.md). La guía de marca vive en la propia web, en `/marca/`, y se resume en [`docs/GUIA-VISUAL.md`](docs/GUIA-VISUAL.md).
+
+## Idiomas
+
+Español, gallego, inglés, alemán e italiano. El español está en la raíz y los demás en `/gl/`, `/en/`, `/de/` y `/it/`.
+
+- Los datos (kilómetros, coordenadas, avisos, fuentes) están solo en la ficha española; cada traducción lleva sus textos.
+- Lo que no esté traducido sale en español. Si una lista no tiene los mismos elementos que el original, la compilación falla y dice en qué ficha.
+- Al cambiar un texto español hay que cambiarlo en los otros cuatro. `npm run traducciones en` avisa de lo que falta y de las cifras que no cuadran.
+- Para añadir un idioma: `src/i18n/idiomas.ts` (código, nombre y direcciones), `src/i18n/xx/`, `src/content/xx/`, los patrones `{gl,en,de,it}` de `src/content.config.ts` y `src/i18n/index.ts`, y `public/og-xx.png`.
 
 ## Publicar en GitHub Pages
 
@@ -53,7 +65,7 @@ Los hoteles y los bares abren y cierran. Para volver a bajar los datos, pasa una
 python3 scripts/servicios.py /tmp/servicios-nuevos
 ```
 
-Los enlaces a la web oficial (`of` y `solo`) se ponen a mano y el script los conserva. Los textos de cada pueblo están en `src/lib/servicios.ts`.
+Los enlaces a la web oficial (`of` y `solo`) se ponen a mano y el script los conserva. Los textos de cada pueblo están en `src/i18n/es/textos.json`, en `pueblos`.
 
 ## Licencias
 

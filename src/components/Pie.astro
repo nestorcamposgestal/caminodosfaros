@@ -1,7 +1,8 @@
 ---
 import Marca from './Marca.astro';
 import { perfiles, area } from '../lib/perfiles';
-import { ruta } from '../lib/web';
+import { alternas, enlaza, NOMBRES, usar } from '../i18n';
+const { idioma, t: { pie: t, idioma: i }, ruta } = usar(Astro.url);
 const orden = Object.keys(perfiles);
 const total = orden.reduce((a, k) => a + perfiles[k].km, 0);
 let x = 0;
@@ -13,21 +14,22 @@ const cortes = orden.map((k) => { const w = (perfiles[k].km / total) * 1600, d =
     <div class="caja rejilla">
       <div>
         <p class="grande"><Marca luz="#ffc61a" /></p>
-        <p>Ruta costera a pie de Malpica a Fisterra. La abrieron unos amigos en 2012 y la han caminado miles de personas desde entonces.</p>
+        <p>{t.que}</p>
+        <nav aria-label={i.elegir}><ul class="lista-limpia lenguas">{alternas(Astro.url.pathname).map(({ l, url }) => <li><a href={url} lang={l} hreflang={l} data-idioma={l} aria-current={l === idioma ? 'true' : undefined}>{NOMBRES[l]}</a></li>)}</ul></nav>
       </div>
-      <nav aria-label="Pie">
+      <nav aria-label={t.nombre}>
         <ul class="lista-limpia">
-          <li><a href={ruta('/preparar/')}>Preparar el camino</a></li>
-          <li><a href={ruta('/servicios/')}>Dormir, comer y comprar</a></li>
-          <li><a href={ruta('/os-trasnos/')}>Historia del proyecto</a></li>
-          <li><a href={ruta('/marca/')}>Guía visual</a></li>
-          <li><a href={ruta('/creditos/')}>Créditos y licencias</a></li>
-          <li><a href="https://www.caminodosfaros.com/" rel="noopener">Web oficial de O Camiño dos Faros</a></li>
+          <li><a href={ruta('/preparar')}>{t.preparar}</a></li>
+          <li><a href={ruta('/servicios')}>{t.servicios}</a></li>
+          <li><a href={ruta('/os-trasnos')}>{t.trasnos}</a></li>
+          <li><a href={ruta('/marca')}>{t.marca}</a></li>
+          <li><a href={ruta('/creditos')}>{t.creditos}</a></li>
+          <li><a href="https://www.caminodosfaros.com/" rel="noopener">{t.oficial}</a></li>
         </ul>
       </nav>
       <div class="ojo">
-        <p><strong>Ruta no homologada.</strong> Nadie se hace cargo oficialmente de su limpieza, su señalización ni su seguridad. Mira la mar, el parte y las mareas antes de salir. Emergencias: <a href="tel:112">112</a>.</p>
-        <p>Propuesta de rediseño independiente. No es la web oficial ni habla en nombre de sus autores.</p>
+        <p set:html={enlaza(t.ojo, 'tel:112')} />
+        <p>{t.propuesta}</p>
       </div>
     </div>
   </div>
@@ -38,6 +40,7 @@ const cortes = orden.map((k) => { const w = (perfiles[k].km / total) * 1600, d =
   .rejilla { display: grid; gap: 2rem 3.5rem; padding-block: 2.5rem 3.5rem; grid-template-columns: 1.1fr 0.9fr 1.2fr; }
   .grande { font-size: clamp(1.6rem, 2.4vw, 2.1rem); color: var(--lima); }
   li + li { margin-top: 0.45rem; }
+  .lenguas { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; margin-top: 1.1rem; } .lenguas li { margin: 0; } .lenguas [aria-current] { font-weight: 700; text-decoration: none; }
   .ojo { background: color-mix(in srgb, var(--mar) 38%, var(--tinta)); padding: 1.3rem 1.5rem 1.4rem; border-radius: var(--ficha); }
   p:last-child { margin: 0; }
   @media (max-width: 56rem) { .rejilla { grid-template-columns: 1fr; } }
