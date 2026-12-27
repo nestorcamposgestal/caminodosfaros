@@ -1,8 +1,8 @@
 ---
 titulo: "Man, el alemán de Camelle"
-entradilla: "Manfred Gnädinger llegó a Camelle en 1961, bien vestido, y se quedó cuarenta años en taparrabos construyendo un jardín de piedras. Murió seis semanas después de que lo alcanzara el fuel del Prestige."
+entradilla: "Manfred Gnädinger llegó a Camelle en 1962, bien vestido, y se quedó cuarenta años en taparrabos construyendo un jardín de piedras. Murió seis semanas después de que lo alcanzara el fuel del Prestige."
 etapa: 4
-epoca: "1961-2002"
+epoca: "1962-2002"
 orden: 4
 coords: [-9.08975, 43.18807]
 foto: man-de-camelle
@@ -15,7 +15,7 @@ fuentes:
 urlOficial: https://www.caminodosfaros.com/museo-de-man/
 ---
 
-Llegó en mayo de 1961, durante las fiestas del Espírito Santo. Era alemán, de Radolfzell, tenía veinticinco años y buena ropa, y al parecer iba camino de Muxía. Se quedó en Camelle. En el pueblo había una familia que hablaba su idioma y le alquiló una casa.
+Llegó en mayo de 1962, durante las fiestas del Espírito Santo. Era alemán, de Radolfzell, tenía veintiséis años y buena ropa, y al parecer iba camino de Muxía. Se quedó en Camelle. En el pueblo había una familia que hablaba su idioma y le alquiló una casa.
 
 Durante un tiempo fue un extranjero educado que iba a misa. Después algo cambió, y qué fue depende de quién lo cuente. Un día desapareció, y cuando volvió a dejarse ver ya no llevaba más que un taparrabos. Compró un trozo de terreno pelado al final del muelle, levantó una caseta diminuta sin luz ni agua y vivió allí el resto de su vida, vestido igual en agosto que en enero. Para todo el mundo pasó a ser Man, el alemán.
 

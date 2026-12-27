@@ -17,7 +17,7 @@ urlOficial: https://www.caminodosfaros.com/playa-y-laguna-de-traba/
 
 Viniendo de Arnado, primero la oyes y después la ves: 2.650 metros de arena, la laguna detrás de las dunas y, al fondo, los penedos de granito que cierran el valle. Es de los sitios donde el grupo se calla.
 
-De un castillo que hubo por aquí, y que nadie ha sabido encontrar, tomó su apellido la casa de Traba, una de las familias más poderosas de la Galicia medieval. La leyenda guarda otra cosa perdida: bajo la laguna estaría Vilaverde, una ciudad hundida como castigo. Por si acaso, pórtate bien.
+De un castillo que hubo por aquí, y que nadie ha sabido encontrar, tomó su apellido la casa de Traba, una de las familias más poderosas de la Galicia medieval. La leyenda guarda otra cosa perdida: bajo la laguna estaría Valverde, o Vilaverde según quién lo cuente, una ciudad hundida como castigo. Por si acaso, pórtate bien.
 
 El mar es abierto y tiene mucha fuerza. Se pasea, se escucha y se deja en paz.
 

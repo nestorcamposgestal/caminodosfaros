@@ -1,5 +1,5 @@
 ---
-nombre: "Praia de Mar de Fora"
+nombre: "Praia de Mar de Fóra"
 tipo: playa
 etapa: 8
 concello: "Fisterra"

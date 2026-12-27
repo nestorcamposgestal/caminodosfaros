@@ -21,6 +21,6 @@ Queda una cuesta. Una. Sale del camiño da Insua, un paso antiguo hundido entre 
 
 *Facho* quiere decir hoguera. Antes de 1853 aquí arriba se hacía fuego para guiar a los barcos, y también para avisar de monte en monte de que venían enemigos. Quedan restos de lo que pudo ser la torre.
 
-Pocos sitios de Galicia juntan tantas historias en tan poco terreno. Aquí sitúa la tradición el Ara Solis, el altar del sol, del que nadie ha encontrado una piedra. Están las ruinas de la ermita de San Guillerme, con el lecho donde se tumbaban las parejas que querían hijos. Están las Pedras Santas. Y está la tumba que dicen que es de Orcavella, una bruja con muy malas costumbres. Orcavella y el Ara Solis tienen su propia historia en esta web.
+Pocos sitios de Galicia juntan tantas historias en tan poco terreno. Aquí sitúa la tradición el Ara Solis, el altar del sol, del que nadie ha encontrado una piedra. Están las ruinas de la ermita de San Guillerme, donde las parejas que querían hijos se tumbaban en una cama de piedra. Están las Pedras Santas. Y está la tumba que dicen que es de Orcavella, una bruja con muy malas costumbres. Orcavella y el Ara Solis tienen su propia historia en esta web.
 
 Mar adentro asoma O Centolo, una roca de 25 metros que el mar lleva siglos intentando mover. Desde la cima se baja al faro por la carretera. Va a parecer corta.

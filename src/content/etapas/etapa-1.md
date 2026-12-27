@@ -19,7 +19,7 @@ avisos:
   - tipo: luz
     texto: "Del faro a Niñóns, siempre de día: hay cantil y la web oficial advierte de que el móvil no tiene cobertura. Saliendo a las 10:00 se llega hacia las 18:15, hora a la que en diciembre ya no hay sol. En invierno, madruga."
   - tipo: agua
-    texto: "La fuente de la praia de Barizo (km 13,6, a 150 metros del camino) es la última del día. Entre Malpica y San Adrián hay varias, pero la web oficial desaconseja una que los vecinos llaman «a fonte da gripe» sin situarla en el mapa: sal de casa con las botellas llenas."
+    texto: "La fuente de la praia de Barizo (km 13,6, a 150 metros del camino) es la última del día. Entre Malpica y San Adrián hay varias, pero la web oficial desaconseja la anterior a la Fonte dos Romeiros, que los vecinos llaman «a fonte da gripe». Sal de casa con las botellas llenas."
   - tipo: ambiental
     texto: "Seiruga: en marzo de 2025 la Xunta pidió buscar otro trazado que no cruce la desembocadura ni la duna, área potencial de la píllara das dunas, especie catalogada como vulnerable. Según la asociación, el rodeo desde Beo son 2,8 km de asfalto."
   - tipo: ambiental

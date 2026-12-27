@@ -40,6 +40,6 @@ En octubre de 1596 un temporal deshizo frente a este cabo una armada de Felipe I
 
 ## Dos cosas que oirás y no son
 
-Este no es el punto más occidental de Europa, que está en el Cabo da Roca, en Portugal. Tampoco el de Galicia, que es Touriñán y ya lo pisaste ayer. Es otra cosa: el sitio donde mucha gente lleva siglos decidiendo que se termina el camino. Nosotros también.
+Este no es el punto más occidental de la Europa continental, que está en el Cabo da Roca, en Portugal. Tampoco el de Galicia, que es Touriñán y ya lo pisaste ayer. Es otra cosa: el sitio donde mucha gente lleva siglos decidiendo que se termina el camino. Nosotros también.
 
 Se llega por el monte do Facho y se vuelve por la carretera, tres kilómetros cuesta abajo hasta la villa. Va mucha gente y mucho coche al atardecer: chaleco o frontal, y por la izquierda.

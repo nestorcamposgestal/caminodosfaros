@@ -13,7 +13,7 @@ urlOficial: https://www.caminodosfaros.com/playa-de-seiruga/
 
 Primer bautizo de la ruta. El rego do Esteiro sale al mar por la arena y no hay puente a mano, así que toca quitarse las botas. Con marea baja y en verano es un juego: el agua por el tobillo, dos gritos por el frío y listo.
 
-En los meses de lluvia la cosa cambia. De enero a marzo puede llegar por encima de la cintura, con corriente. **Si no ves claro el fondo, no cruces.** Vuelve a Beo y coge la carretera, que es un rato de asfalto y ninguna historia que contar en urgencias.
+En los meses de lluvia la cosa cambia. De enero a marzo puede llegar hasta el pecho, con corriente. **Si no ves claro el fondo, no cruces.** Vuelve a Beo y coge la carretera, que es un rato de asfalto y ninguna historia que contar en urgencias.
 
 Detrás de la playa está el Xuncal do Martelo, un humedal donde paran patos y garzas y donde viven nutrias. No cuentes con verlas: son bastante más listas que nosotros. La pequeña ría que se forma delante es buen sitio para que chapoteen los niños en verano.
 

@@ -19,4 +19,4 @@ Se pasa bien. El camino es firme y no hay que trepar. Aun así, mirar para abajo
 
 Por la primera mitad vas entre rocas y hay que usar las piernas; la segunda sigue subiendo, pero es más fácil. Desde arriba, Punta Longa parece un cocodrilo que se mete en el agua. Las únicas que se mueven con naturalidad por aquí son las cabras.
 
-En la cima hay unas antenas muy feas y unas vistas muy buenas: Mar de Fora, el monte do Facho y, detrás, escondido, el faro. Es el segundo cabo más occidental de la península, por detrás de Touriñán. Aquí mucha gente se echa a llorar y le echa la culpa al viento.
+En la cima hay unas antenas muy feas y unas vistas muy buenas: Mar de Fóra, el monte do Facho y, detrás, escondido, el faro. Es el segundo cabo más occidental de la España peninsular, por detrás de Touriñán. Aquí mucha gente se echa a llorar y le echa la culpa al viento.

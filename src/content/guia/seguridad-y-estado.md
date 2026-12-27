@@ -25,7 +25,7 @@ Dicho en claro: vas por tu cuenta. Y se puede ir muy bien por tu cuenta si lleva
 
 - **El mar.** Las olas buenas no avisan. No bajes a las rocas a por la foto y no te bañes en playa abierta si no la conoces.
 - **El borde.** Hay tramos de senda estrecha sobre acantilado. Con viento fuerte, lluvia o niebla, déjalos para otro día.
-- **El agua dulce.** En Seiruga (etapa 1) se cruza el río descalzo. Lo normal es por la rodilla; con lluvias y marea alta puede llegar a la cintura. En ese caso no se cruza. La asociación contaba en mayo de 2026 que el nuevo Camiño do Litoral hace un puente río arriba: compruébalo al llegar.
+- **El agua dulce.** En Seiruga (etapa 1) se cruza el río descalzo. Lo normal es por la rodilla; con lluvias y marea alta puede pasar de la cintura. En ese caso no se cruza. La asociación contaba en mayo de 2026 que el nuevo Camiño do Litoral hace un puente río arriba: compruébalo al llegar.
 - **La noche.** El final de la primera etapa, entre Penas do Rubio y Niñóns, va por zona acantilada. Llega con luz.
 
 ## Antes de salir, cada mañana

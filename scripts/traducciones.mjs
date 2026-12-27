@@ -51,7 +51,7 @@ function lee(f) {
   if (!m) throw new Error('sin cabecera ---');
   return { d: parse(m[1]) ?? {}, c: m[2].trim() };
 }
-const TOPONIMOS = ['Malpica', 'Niñóns', 'Ponteceso', 'Corme', 'Laxe', 'Arou', 'Camelle', 'Camariñas', 'Muxía', 'Nemiña', 'Lires', 'Fisterra', 'Touriñán', 'Vilán', 'Sisargas', 'Nariga', 'Roncudo', 'Barizo', 'Seiruga', 'Beo', 'Traba', 'Trece', 'Reira', 'Rostro', 'Mar de Fora', 'Monte Branco', 'Anllóns', 'Dombate', 'Borneiro', 'Cereixo', 'Ponte do Porto', 'Os Muíños', 'Moraime', 'Lourido', 'Corpiño', 'Soesto', 'Balarés', 'Santa Mariña', 'Costa da Morte', 'Galicia', 'A Coruña'];
+const TOPONIMOS = ['Malpica', 'Niñóns', 'Ponteceso', 'Corme', 'Laxe', 'Arou', 'Camelle', 'Camariñas', 'Muxía', 'Nemiña', 'Lires', 'Fisterra', 'Touriñán', 'Vilán', 'Sisargas', 'Nariga', 'Roncudo', 'Barizo', 'Seiruga', 'Beo', 'Traba', 'Trece', 'Reira', 'Rostro', 'Mar de Fóra', 'Monte Branco', 'Anllóns', 'Dombate', 'Borneiro', 'Cereixo', 'Ponte do Porto', 'Os Muíños', 'Moraime', 'Lourido', 'Corpiño', 'Soesto', 'Balarés', 'Santa Mariña', 'Costa da Morte', 'Galicia', 'A Coruña'];
 function toponimos(f, es, tr) {
   const n = (t, x) => t.split(x).length - 1, faltan = TOPONIMOS.filter((x) => n(es, x) && !n(tr, x) && !(x === 'Galicia' && /Galici|Galizi|Galiza/.test(tr)));
   if (faltan.length) ojo(f, `no aparece ${faltan.join(', ')}`);
