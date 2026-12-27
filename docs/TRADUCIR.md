@@ -70,7 +70,7 @@ cariño por el sitio y nada de folleto turístico. Se tutea (`ti`, `you`, `du`, 
 - Los números que van en cifra siguen en cifra, y los que van en letra, en letra. Los siglos se escriben como en cada
   idioma (17th century, 17. Jahrhundert, XVII secolo, século XVII).
 - Metros y kilómetros siempre. Horas de 24 h (10:00).
-- Sin rayas largas (—). Sin mayúsculas en cada palabra de los títulos.
+- Apóstrofo curvo (’). Sin rayas largas (—). Sin mayúsculas en cada palabra de los títulos.
 - «Puentes», en el sentido de días festivos, son fines de semana largos.
 
 ### Topónimos

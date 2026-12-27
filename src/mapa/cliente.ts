@@ -78,7 +78,7 @@ function iniciar(raiz: HTMLElement) {
     if (p.servicio) el = senalar(p);
     abierta = p; foco = p.servicio ? $('[data-grupo=servicio]') : el; el.classList.add('elegida'); el.dispatchEvent(new Event('elegida'));
     const f = p.fotos ?? [], aqui = p.url === location.pathname;
-    ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? '<div class="pase"><button type="button" data-foto="-1" aria-label="${T.fotoAnterior}">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="${T.fotoSiguiente}">›</button></div>' : ''}</figure>` : ''}
+    ficha.innerHTML = `${f.length ? `<figure><img width="760" height="507" alt="" decoding="async"><figcaption></figcaption>${f.length > 1 ? `<div class="pase"><button type="button" data-foto="-1" aria-label="${T.fotoAnterior}">‹</button><span role="status"></span><button type="button" data-foto="1" aria-label="${T.fotoSiguiente}">›</button></div>` : ''}</figure>` : ''}
 <button type="button" class="cerrar" aria-label="${T.cerrar}">✕</button>
 <div class="cuerpo-f"><h2 tabindex="-1">${esc(p.nombre)}</h2>
 <ul>${(p.servicio ? p.datos! : p.clase === 'pueblo' ? [...p.datos!, ...cuentas(p)] : [H.tipos[p.tipo] ?? T.tipos.otro, ...(p.datos ?? [])]).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>${p.texto ? `<p>${esc(p.texto)}</p>` : ''}${p.aviso ? `<p class="ojo">${esc(p.aviso)}</p>` : ''}

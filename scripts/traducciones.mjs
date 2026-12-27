@@ -41,6 +41,7 @@ function restos(f, t) {
   const v = [...limpio.matchAll(resto)].map((m) => m[0]).filter((x) => x === x.toLowerCase());
   if (v.length > (idioma === 'gl' ? 0 : 1)) ojo(f, `¿español sin traducir? ${[...new Set(v)].slice(0, 8).join(', ')}`);
   if (/—/.test(t)) ojo(f, 'lleva raya larga (—)');
+  if (/\p{L}'\p{L}/u.test(t)) ojo(f, 'lleva apóstrofo recto: aquí van curvos (’)');
 }
 
 /* ---------- topónimos ---------- */

@@ -17,13 +17,12 @@ const otros = alternas(Astro.url.pathname).filter(({ l }) => l !== idioma && !(i
   const aqui = document.documentElement.lang;
   let elegido: string | null = null;
   try { elegido = localStorage.getItem('idioma'); } catch { /* sin almacenamiento, se pregunta cada vez */ }
-  if (!elegido) {
-    const suyo = navigator.languages.map((x) => x.slice(0, 2)).find((x) => (IDIOMAS as readonly string[]).includes(x)) ?? 'en';
-    const s = document.querySelector<HTMLElement>(`.sugerencia[data-para="${suyo}"]`);
-    if (s) {
-      s.hidden = false;
-      s.querySelector('button')!.addEventListener('click', () => { s.remove(); try { localStorage.setItem('idioma', aqui); } catch { /* nada que guardar */ } });
-    }
+  // Manda lo que ya eligió; si no, el primer idioma de su navegador que tengamos, y si no hay ninguno, inglés
+  const suyo = elegido ?? navigator.languages.map((x) => x.slice(0, 2)).find((x) => (IDIOMAS as readonly string[]).includes(x)) ?? 'en';
+  const aviso = document.querySelector<HTMLElement>(`.sugerencia[data-para="${suyo}"]`);
+  if (aviso) {
+    aviso.hidden = false;
+    aviso.querySelector('button')!.addEventListener('click', () => { aviso.remove(); try { localStorage.setItem('idioma', aqui); } catch { /* nada que guardar */ } });
   }
 </script>
 <style>

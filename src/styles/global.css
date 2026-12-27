@@ -44,7 +44,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
-body { margin: 0; background: var(--granito); color: var(--tinta); font: 400 var(--t-0)/1.62 var(--texto); overflow-x: clip; }
+body { margin: 0; background: var(--granito); color: var(--tinta); font: 400 var(--t-0)/1.62 var(--texto); overflow-x: clip; overflow-wrap: break-word; }
 img, svg, video { max-width: 100%; height: auto; }
 img { display: block; }
 h1, h2, h3, h4 { font-family: var(--rotulo); font-weight: 400; line-height: 1.02; margin: 0; text-wrap: balance; }
@@ -53,6 +53,9 @@ h2 { font-size: var(--t-3); }
 h3 { font-size: var(--t-2); }
 h4 { font-size: var(--t-1); }
 p { margin: 0 0 1em; text-wrap: pretty; }
+/* El alemán junta palabras: se parten por sílabas antes que dejar un hueco o salirse de su recuadro */
+:lang(de) :is(h1, h2, h3, h4, p, li, dd, td) { hyphens: auto; hyphenate-limit-chars: 13 5 5; }
+:lang(de) :is(button, nav, .boton, .chip, summary) { hyphens: manual; }
 a { color: var(--mar-hondo); text-decoration-thickness: 0.09em; text-underline-offset: 0.17em; }
 a:hover { color: var(--percebe); }
 ul, ol { padding-left: 1.2em; }
