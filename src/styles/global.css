@@ -117,8 +117,9 @@ a.boton:hover::after { translate: 0.25em 0; }
   .fotos > figure.foto:only-child { flex-basis: 100%; }
 }
 
-/* Tira de botones que sigue hacia la derecha (src/lib/asoma.ts) */
-.sigue { mask-image: linear-gradient(90deg, #000 calc(100% - 3.4rem), transparent); }
+/* Tira de botones que viene de la izquierda o sigue por la derecha (src/lib/asoma.ts) */
+.viene, .sigue { --izq: 0rem; --der: 0rem; mask-image: linear-gradient(90deg, transparent, #000 var(--izq) calc(100% - var(--der)), transparent); }
+.viene { --izq: 2.2rem; } .sigue { --der: 2.2rem; }
 
 /* Movimiento: corto, una sola cosa a la vez y siempre como respuesta a algo que ha hecho la persona. Nada en bucle. */
 @view-transition { navigation: auto; }
