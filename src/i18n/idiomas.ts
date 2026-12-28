@@ -52,7 +52,8 @@ export const cifras = (l: Idioma) => ({
   num: (n: number, dec = 1) => n.toLocaleString(LOCALE[l], { minimumFractionDigits: dec, maximumFractionDigits: dec }),
   /** Un decimal como mucho. */
   corto: (n: number) => n.toLocaleString(LOCALE[l], { maximumFractionDigits: 1 }),
-  horas: (h: number) => { const m = Math.round((h % 1) * 60); return m ? `${Math.floor(h)} h ${m} min` : `${h} h`; },
+  /** Con espacios que no parten: «8 h 15 min» va siempre en una línea. */
+  horas: (h: number) => { const m = Math.round((h % 1) * 60); return m ? `${Math.floor(h)}\u00a0h\u00a0${m}\u00a0min` : `${h}\u00a0h`; },
   /** Sin céntimos: «18 €», o «€18» en inglés. */
   euros: (n: number) => n.toLocaleString(LOCALE[l], { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }),
   /** «Arou, Camelle y Camariñas». */

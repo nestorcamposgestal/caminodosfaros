@@ -318,11 +318,11 @@
     "final": "Desde Fisterra, ao acabar",
     "finalTexto": "De volta ao coche ou ao aeroporto",
     "aeropuertos": ["Aeroporto de Santiago", "Aeroporto da Coruña"],
-    "resumen": "{n} taxis · volver ao inicio, uns {precio}",
+    "resumen": "{n} taxis · volver ao inicio, uns\u00a0{precio}",
     "cuenta": "{n} teléfonos de taxi, etapa a etapa. Resérvao a véspera.",
     "cuentaEtapa": "{n} taxis na etapa {e}. Resérvao a véspera.",
     "precioEtapa": "Prezos da etapa {n}",
-    "nota": "<b>O coche quedou no inicio?</b> De {fin} a {inicio} en taxi, uns {precio}. <1>Teléfonos e prezos</1>"
+    "nota": "<b>O coche quedou no inicio?</b> De {fin} a {inicio} en taxi, uns\u00a0{precio}. <1>Teléfonos e prezos</1>"
   },
   "mapa": {
     "titulo": "Mapa 3D",

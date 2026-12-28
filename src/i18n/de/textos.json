@@ -318,11 +318,11 @@
     "final": "Von Fisterra aus, am Ende",
     "finalTexto": "Zum Auto oder zum Flughafen",
     "aeropuertos": ["Flughafen Santiago", "Flughafen A Coruña"],
-    "resumen": "{n} Taxis · zurück zum Start etwa {precio}",
+    "resumen": "{n} Taxis · zurück zum Start etwa\u00a0{precio}",
     "cuenta": "{n} Taxinummern, Etappe für Etappe. Bestell am Vorabend.",
     "cuentaEtapa": "{n} Taxis für Etappe {e}. Bestell am Vorabend.",
     "precioEtapa": "Preise für Etappe {n}",
-    "nota": "<b>Auto am Start?</b> Von {fin} nach {inicio} mit dem Taxi, etwa {precio}. <1>Nummern und Preise</1>"
+    "nota": "<b>Auto am Start?</b> Von {fin} nach {inicio} mit dem Taxi, etwa\u00a0{precio}. <1>Nummern und Preise</1>"
   },
   "mapa": {
     "titulo": "3D-Karte",

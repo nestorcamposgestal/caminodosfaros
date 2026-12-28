@@ -1,5 +1,6 @@
 // Comportamiento del mapa en la página: perfil, ficha, etapas y carga diferida del 3D.
 import { cifras, pon } from '../i18n/idiomas';
+import { asoma } from '../lib/asoma';
 import { altura, areaPerfil, bajoElDedo, ejePerfil, enLamina, enTraza, esc, interiorMarca, laminaHTML, mercator, rotular, unir, verPunto, type Habla, type Lamina, type Punto, type Traza } from './geo';
 import { lejania, telefono, type Servicio } from './servicio';
 import type { Visor3D } from './visor3d';
@@ -256,6 +257,7 @@ ${p.servicio ? contacto(p.servicio, p.url!) : ''}${p.url && !aqui && !p.servicio
     await listo;
     if (await traer()) { decir(''); aplicar(true); } else { encendidos.clear(); pintarTipos(); }
   }
+  raiz.querySelectorAll<HTMLElement>('.etapas, .tipos').forEach(asoma);
   grupos.forEach((b) => {
     const g = b.dataset.grupo!, p = panel(b);
     b.addEventListener('click', () => {

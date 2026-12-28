@@ -16,7 +16,7 @@ const COL = ['var(--lima)', 'var(--toxo)'];
         <a href={ruta(`/etapas/${e.num}`)}>
           <span class="monte"><svg viewBox="0 0 300 150" preserveAspectRatio="none" aria-hidden="true"><path d={area(p, 300, 150, 310, 14)} /></svg></span>
           <span class="n" aria-hidden="true">{e.num}</span>
-          <span class="t"><b><span class="oculto">{pon(t.comun.etapa, { n: e.num })}: </span>{e.inicio} <i role="img" aria-label={t.comun.a}>→</i> {e.fin}</b><small>{num(e.km)} km · {horas(e.horasTotal)} · {t.dificultad[e.dificultad]}</small></span>
+          <span class="t"><b><span class="oculto">{pon(t.comun.etapa, { n: e.num })}: </span>{e.inicio} <i role="img" aria-label={t.comun.a}>→</i> {e.fin}</b><small>{num(e.km)}&nbsp;km&nbsp;· {horas(e.horasTotal)}&nbsp;· {t.dificultad[e.dificultad]}</small></span>
         </a>
       </li>
     );

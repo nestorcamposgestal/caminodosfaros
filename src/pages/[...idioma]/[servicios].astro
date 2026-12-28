@@ -121,12 +121,14 @@ const dichos = JSON.stringify({ sitio: t.sitio, sitios: t.sitios, parada: t.para
 </Base>
 <script>
   import { pon } from '../../i18n/idiomas';
+  import { asoma } from '../../lib/asoma';
   const $$ = <T extends HTMLElement>(s: string, d: ParentNode = document) => [...d.querySelectorAll<T>(s)];
   const quieto = matchMedia('(prefers-reduced-motion: reduce)');
   const articulos = $$('article.pueblo'), cuenta = document.querySelector<HTMLElement>('[data-cuenta]')!, dato = cuenta.textContent!, T = JSON.parse(cuenta.dataset.dichos!) as Record<string, string> & { nada: Record<string, string> };
   const botones = $$<HTMLButtonElement>('.tipos [data-tipo]'), etapaS = document.querySelector<HTMLSelectElement>('[data-etapa]')!;
   const cuerpo = document.querySelector<HTMLElement>('.cuerpo')!, taxis = document.querySelector<HTMLElement>('[data-taxis]')!, deTaxi = $$<HTMLDetailsElement>('details', taxis);
   let tipo = '', etapa = 0;
+  asoma(document.querySelector<HTMLElement>('.tipos')!);
   const grupos = (a: HTMLElement) => $$('.grupo', a);
   const abierto = (g: HTMLElement) => !g.hasAttribute('hidden');
   function poner(g: HTMLElement, si: boolean, animar = false) {
@@ -226,6 +228,7 @@ const dichos = JSON.stringify({ sitio: t.sitio, sitios: t.sitios, parada: t.para
   .resto { margin-top: 2.4rem; padding: clamp(1.5rem, 4vw, 2.8rem); } .resto h2 { font-size: var(--t-2); } .resto dl { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: 1.4rem 2.2rem; margin: 1.3rem 0 0; } .resto dt { font: 400 1.35rem/1.1 var(--rotulo); color: var(--lima); } .resto dd { margin: 0.4rem 0 0; line-height: 1.5; }
   .fuente { margin: 1.6rem 0 0; font-size: 0.92rem; line-height: 1.5; max-width: 52rem; }
   @media (max-width: 60rem) { .cuerpo { grid-template-columns: minmax(0, 1fr); } .indice { display: none; } .cabeza { grid-template-columns: 15rem minmax(0, 1fr); } }
+  @media (min-width: 79.01rem) and (max-width: 84rem) { .tipos button { gap: 0.35rem; padding-inline: 0.5rem 0.68rem; } }
   @media (max-width: 79rem) { .mandos > .caja { width: 100%; padding-inline: var(--borde); } .tipos { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-right: calc(-1 * var(--borde)); padding-right: var(--borde); order: 2; } .donde { flex: none; } }
   @media (max-width: 40rem) {
     .cabeza { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; } .cabeza > div:last-child { padding-inline: 0.6rem; } .marco { height: 11.5rem; } .nota { margin-right: 0; }
