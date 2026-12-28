@@ -49,7 +49,7 @@ tramos:
     km: 5.8
     dificultad: 2
     peligro: 2
-    texto: "Casi dos kilómetros de arena blanda que pasan factura y, al subir de la playa, los cantiles de Punta do Rostro. Luego el castro de Castromiñán y un bosquecillo antes de Arnela, con la única sombra del día."
+    texto: "Casi dos kilómetros de arena blanda que pasan factura y, al subir de la playa, los cantiles de Punta do Rostro. Luego el castro de Castromiñán y un bosquecillo antes de Arnela, con sombra, que hoy escasea."
   - id: "8-4"
     desde: Praia de Arnela
     hasta: Cabo da Nave
@@ -124,7 +124,7 @@ Entonces se abre el Rostro. Casi dos kilómetros de arena y un ruido de mar que 
 
 Desde Punta do Rostro se ve el sitio donde acabó el *Cason*, el 5 de diciembre de 1987. Era un carguero con mil cien toneladas de productos químicos, ardió, y de sus 31 tripulantes se salvaron ocho. Cinco días después, las explosiones de la carga y el anuncio por radio de una nube tóxica, desmentido horas después, vaciaron la comarca en una noche: unas doce mil personas huyeron en coches, autobuses y camiones de pescado. Quien aquí tenga más de cuarenta y cinco años sabe decirte dónde durmió.
 
-El castro de Castromiñán está un poco más adelante, tapado de toxo, con dos murallas que se adivinan. Lo eligieron por lo mismo por lo que tú te paras: se ve todo y no se puede llegar por casi ningún lado. Luego vienen un bosque pequeño, la única sombra de la etapa, y Arnela, sola entre dos cabos.
+El castro de Castromiñán está un poco más adelante, tapado de toxo, con dos murallas que se adivinan. Lo eligieron por lo mismo por lo que tú te paras: se ve todo y no se puede llegar por casi ningún lado. Luego vienen un bosque pequeño, de la poca sombra que da la etapa, y Arnela, sola entre dos cabos.
 
 El de la Nave se sube despacio. Son dos kilómetros largos de ladera, con cabras en sitios donde no deberían caber cabras, hasta las antenas. Desde arriba ya está todo a la vista. Queda una playa, Mar de Fóra, y un monte. Detrás del monte está el faro.
 

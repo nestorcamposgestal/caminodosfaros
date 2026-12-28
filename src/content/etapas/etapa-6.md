@@ -116,7 +116,7 @@ urlOficial: https://www.caminodosfaros.com/etapa-6-camarinas-muxia/
 
 En línea recta, de Camariñas a Muxía hay un paseo en barca. Andando hay treinta y dos kilómetros y seiscientos metros, porque la ría se mete tierra adentro y el Camiño la sigue sin dejarse una curva.
 
-La primera parte se hace sola. Después de dos días de mar bravo, aquí el agua ni suena. En la enseada da Basa, con marea baja, verás a las mariscadoras dobladas sobre el berberecho y, a su alrededor, las garcetas a lo suyo. Una pista entre pinos rodea A Insua, donde hubo una mina de wolfram, y termina en Ariño, que tiene fuente, sombra y mesas de piedra. Justo enfrente, casi al alcance de un grito, hay una playa muy bonita. Es Area Grande. Pasarás por ella dentro de unos ocho kilómetros.
+La primera parte se hace sola. Después de dos días de mar bravo, aquí el agua ni suena. En la enseada da Basa, con marea baja, verás a las mariscadoras dobladas sobre el berberecho y, a su alrededor, las garcetas a lo suyo. Una pista entre pinos rodea A Insua, donde hubo una mina de wolfram, y termina en Ariño, que tiene fuente, sombra y mesas de piedra. Justo enfrente, casi al alcance de un grito, hay una playa muy bonita. Es Area Grande. Pasarás por ella dentro de casi diez kilómetros.
 
 ## Aldeas, encaje y un puente
 

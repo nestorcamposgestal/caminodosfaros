@@ -35,6 +35,6 @@ Murió el 28 de diciembre. Tenía 66 años. Consta como muerte natural. En Camel
 
 ## Lo que queda
 
-Poco, y conviene saberlo antes de llegar. Sin él, entre los temporales y algún vándalo se fueron llevando el jardín. El del 9 de noviembre de 2010 arrasó casi todo lo que aguantaba en pie. Una parte de los cuadernos, las fotografías y las esculturas se rescató y se expone en el pueblo, en la Casa do Alemán. Abre pocas horas fuera del verano, así que pregunta antes.
+Poco, y conviene saberlo antes de llegar. Sin él, entre los temporales y algún vándalo se fueron llevando el jardín. El temporal del 9 de noviembre de 2010 arrasó casi todo lo que aguantaba en pie. Una parte de los cuadernos, las fotografías y las esculturas se rescató y se expone en el pueblo, en la Casa do Alemán. Abre pocas horas fuera del verano, así que pregunta antes.
 
 En la punta del muelle quedan piedras apiladas. **Mira y no toques.** No añadas la tuya, tampoco: ese jardín tenía un autor.

@@ -7,6 +7,6 @@ O primeiro que se ergueu aquí non foron as casas, foi o parapeto. O Roncudo est
 
 Hai hórreos, algún palleiro e hortas en miniatura. Durante xeracións viviuse diso, dunhas vacas e do que se ía buscar ao mar, sen luz e case sen estrada. Agora os que dan enerxía son os aeroxeradores que xiran por riba dos tellados, e ben que se oen.
 
-Para ti a aldea é, antes ca nada, **a fonte do km 9,5**. Enche, que non hai máis auga ata Corme, e quedan case sete quilómetros coa baixada ao faro polo medio.
+Para ti a aldea é, sobre todo, **a fonte do km 9,5**. Enche, que non hai máis auga ata Corme, e quedan case sete quilómetros coa baixada ao faro polo medio.
 
 Desde aquí, a pista sobe ao parque eólico e logo o sendeiro cae cara á costa polo Tordeiro. É unha baixada técnica e exposta. Se vai un vento dos que te moven, segue pola pista: o faro vai estar no mesmo sitio.

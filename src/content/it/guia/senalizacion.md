@@ -13,7 +13,7 @@ La lingua del cammino ha due parole. La **freccia verde** dice da che parte. Il 
 4. **In spiaggia non cercare vernice.** Si attraversa sulla sabbia bagnata e il segno aspetta dall’altra parte.
 5. **Non inventare scorciatoie.** Ogni sentiero parallelo è una ferita nuova nella duna.
 
-## Che non ti manchi la traccia GPX
+## Non partire senza la traccia GPX
 
 I segni invecchiano. Li copre il ginestrone, li cancella il sale o se ne vanno con la burrasca, e nessuno è obbligato a ridipingerli. Il sito ufficiale pubblica il percorso su Google Maps e su Wikiloc; scaricalo a casa, con il wifi, e provalo in modalità aereo. Su questo sito puoi anche vedere ogni tappa in 3D, che serve a farsi un’idea delle salite. Per camminare, porta quello ufficiale.
 

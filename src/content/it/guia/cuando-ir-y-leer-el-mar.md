@@ -32,4 +32,4 @@ Ci sono due alte maree e due basse maree al giorno, e ogni giorno arrivano un po
 
 Il 20 dicembre 2026, con la tempesta Diane, la boa di Vilán-Sisargas ha misurato un’onda di più di 24 metri. Non è la norma, ma spiega il nome della costa. Guarda tre dati: altezza dell’onda, vento e allerta costiera. Con allerta arancione o rossa i fari si guardano da lontano, e meglio ancora da un bar.
 
-Attenzione al giorno dopo. Il cielo si apre, il vento cala e il mare è ancora grosso: è allora che la gente si fida e scende sulle rocce.
+Attenzione al giorno dopo. Il cielo si apre, il vento cala e il mare è ancora grosso: è allora che la gente abbassa la guardia e scende sulle rocce.

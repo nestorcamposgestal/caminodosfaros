@@ -4,7 +4,7 @@ entradilla: "Sotto il faro Roncudo si stacca il percebe (lepade) più quotato de
 epoca: "XX secolo e oggi"
 ---
 
-Dal sentiero sembrano matti. Tre o quattro figure in muta al limite della schiuma, e una di loro rivolta al mare, che a prima vista non fa niente. È quella che lavora di più. Sorveglia l’onda.
+Dal sentiero sembrano matti. Tre o quattro figure in muta sull’orlo della schiuma, e una di loro rivolta al mare, che a prima vista non fa niente. È quella che lavora di più. Sorveglia l’onda.
 
 ## Due ore e mezza
 

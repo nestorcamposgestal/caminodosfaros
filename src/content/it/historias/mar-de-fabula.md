@@ -4,7 +4,7 @@ entradilla: "Nell’inverno del 2014 le burrasche riempirono la costa di plastic
 epoca: "Dal 2014"
 ---
 
-L’inverno del 2014 fu di quelli che si ricordano. Una burrasca dietro l’altra, e onde che arrivarono dove non arrivavano mai. Quando finalmente si calmò, la costa di Camelle era coperta. Non di alghe né di legno: di plastica.
+L’inverno del 2014 fu di quelli che si ricordano. Una burrasca dietro l’altra, e onde che arrivarono dove non arrivavano mai. Quando finalmente tornò la calma, la costa di Camelle era coperta. Non di alghe né di legno: di plastica.
 
 Un gruppo di amici decise di fare qualcosa. Scelsero due posti che faceva male vedere così, il giardino di Man e il Cemiterio dos Ingleses (il cimitero degli inglesi), spariti sotto la spazzatura. Doveva essere un gesto simbolico. Poi ci fu un’altra pulizia, e un’altra, e sono ancora lì.
 
@@ -14,7 +14,7 @@ La cosa finì per diventare un’associazione, Mar de Fábula, con la sede in fo
 
 La Costa da Morte è sfortunata con la geografia. Sta su un angolo dell’Atlantico, e le burrasche da ovest le spingono contro tutto quello che galleggia. In più, nel corridoio di Fisterra passano più di quarantamila navi all’anno, secondo una presentazione dell’associazione stessa.
 
-Xosé Manuel Barros, uno dei fondatori, paragonava il lavoro a togliere un granello alla volta la sabbia di un deserto. Non lo diceva per arrendersi, ma per spiegare dove sta il problema: a terra, parecchio prima della riva.
+Xosé Manuel Barros, uno dei fondatori, paragonava il lavoro a quello di chi svuota un deserto un granello alla volta. Non lo diceva per arrendersi, ma per spiegare dove sta il problema: a terra, parecchio prima della riva.
 
 ## Che farne
 
@@ -28,4 +28,4 @@ Man aveva passato decenni a fare qualcosa di simile dall’altra parte del porto
 
 Metti un sacchetto nello zaino. Dieci minuti su una spiaggia bastano per riempirlo e perché il gesto si capisca. Plastica e cime, sì. Conchiglie, legno, alghe e vetri levigati, no: quella è roba della spiaggia, e ci sono bestiole che ci vivono sotto.
 
-Non avvicinarti all’acqua per prendere una bottiglia e non entrare nella duna. E non scoraggiarti se domani ce n’è altra. *Nunca remataremos de limpar o mar* (non finiremo mai di pulire il mare), dicono loro, e ci vanno.
+Non avvicinarti all’acqua per prendere una bottiglia e non mettere piede sulla duna. E non scoraggiarti se domani ce n’è altra. *Nunca remataremos de limpar o mar* (non finiremo mai di pulire il mare), dicono loro, e ci vanno.

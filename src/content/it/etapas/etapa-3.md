@@ -82,7 +82,7 @@ In cima aspetta il castro A Cibdá, a Borneiro. Qui visse gente dal VI secolo av
 
 Il dolmen è al coperto, sotto una struttura di legno, con accanto il centro visitatori. Ha sette lastre, resti di pittura nera e rossa e un altro sepolcro, più antico, sotto. Pondal gli dedicò dei versi quando era una pietra come tante in mezzo a un campo.
 
-Un dettaglio con conseguenze: Dombate chiude per pranzo, dalle 14:00 alle 16:00. Con l’orario di partenza abituale ti presenti alla porta all’una e mezza, cioè: o ti sbrighi a Borneiro o vedi la camera di corsa. Con quindici minuti di margine ai mulini si sistema.
+Un dettaglio con conseguenze: Dombate chiude per pranzo, dalle 14:00 alle 16:00. Con l’orario di partenza abituale ti presenti alla porta all’una e mezza, cioè: o ti sbrighi a Borneiro o vedi la camera di corsa. Se ai mulini recuperi quindici minuti, sei a posto.
 
 Fontefría, la fonte fredda, tiene fede al nome. Bevi, fai scorta e sali sul monte Castelo de Lourido: 312 metri, la quota più alta tra Malpica e Fisterra. Dalla roccia in cima vedi tutta la ría, con Corme su una riva e Laxe sull’altra, e ti rendi conto di quanto hai girato per arrivare fin qui.
 

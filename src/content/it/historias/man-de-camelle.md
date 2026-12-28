@@ -1,6 +1,6 @@
 ---
 titulo: "Man, il tedesco di Camelle"
-entradilla: "Manfred Gnädinger arrivò a Camelle nel 1962, ben vestito, e ci rimase quarant’anni in perizoma a costruire un giardino di pietre. Morì sei settimane dopo l’arrivo del petrolio della Prestige."
+entradilla: "Manfred Gnädinger arrivò a Camelle nel 1962, ben vestito, e ci rimase quarant’anni in perizoma a costruire un giardino di pietre. Morì sei settimane dopo l’arrivo della marea nera della Prestige."
 epoca: "1962-2002"
 ---
 

@@ -9,4 +9,4 @@ Die Leute von Arou haben ihnen allen Namen gegeben, denn nachts im Boot muss man
 
 Eine dieser Geschichten ist nicht zum Lachen. Im Bürgerkrieg haben sich Leute aus Arou und Santa Mariña in diesen Höhlen versteckt. Wenn du an den Löchern vorbeikommst und dir eine Winternacht da drinnen vorstellst, vergeht dir die Lust, über deine Schuhe zu jammern.
 
-**Vorsicht.** Die letzten Meter vor dem Hafen gehen über einen Coído (Kiesstrand), und bei Flut musst du von Stein zu Stein springen. Bei starkem Seegang warte, bis das Meer zurückgeht. Geh hier nur bei Tageslicht: In diesem Gelände schaust du bei jedem Schritt auf den Boden.
+**Vorsicht.** Die letzten Meter vor dem Hafen gehen über einen Coído (Kiesstrand), und bei Flut musst du von Stein zu Stein springen. Bei starkem Seegang warte auf die Ebbe. Geh hier nur bei Tageslicht: In diesem Gelände schaust du bei jedem Schritt auf den Boden.

@@ -15,4 +15,4 @@ El nordeste es el viento de esta costa en verano, el que te deja la toalla llena
 
 Tienes dos formas de seguir: con marea baja, por la arena hasta el final; si está alta, por las escaleras de madera y la aldea. Al salir pasas junto a un lavadero con fuente y por el Porto da Tella, un puerto que hizo la naturaleza metiendo una grieta entre las rocas. Más adelante, en Punta Galiana, el sendero atraviesa el foso y los dos muros de un castro marítimo, el de Entretorres. Nadie lo ha excavado. Si no lo sabes, pasas por encima pensando que son desniveles del monte.
 
-**Importante en invierno.** La playa siguiente, Seiruga, tiene un riachuelo que se cruza a pie. Tras muchos días de lluvia y con marea alta no se puede. En ese caso el desvío empieza aquí: atraviesa la aldea y ve por la carretera.
+**Importante en invierno.** La playa siguiente, Seiruga, tiene un riachuelo que se cruza a pie. Tras muchos días de lluvia baja demasiado hondo, y con marea alta, peor. En ese caso no se cruza y el desvío empieza aquí: atraviesa la aldea y ve por la carretera.

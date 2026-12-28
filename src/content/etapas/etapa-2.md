@@ -142,7 +142,7 @@ A partir de ahí se acabaron las cuestas. Monte Branco, la illa da Tiñosa y el 
 ## Antes de salir
 
 - **Horario.** Es la segunda etapa más larga del Camiño y la primera mitad va lenta: de Niñóns al faro son 13 km y cuatro horas y media. No la planifiques por kilómetros.
-- **Provisiones.** Come y bebe para media jornada larga. En A Barda y en la aldea do Roncudo hay fuente, pero nada que comprar.
+- **Provisiones.** Lleva comida y bebida para media jornada larga. En A Barda y en la aldea do Roncudo hay fuente, pero nada que comprar.
 - **Escapatorias.** A Barda, la aldea do Roncudo, el faro y Corme tienen acceso por carretera o pista. Entre medias, ninguna fácil.
 - **Prismáticos.** Los últimos cinco kilómetros van junto a uno de los mejores estuarios de Galicia para ver aves.
 - **Monte Branco.** De marzo a julio, por el sendero marcado, sin ruido y con el perro atado.

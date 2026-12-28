@@ -13,6 +13,6 @@ Pola inclinación do eixe da Terra, durante unhas semanas ao ano este é o sitio
 
 ## Laxe dos Buxeirados
 
-Fronte ao cabo sae unha lingua de pedra que se mete varios centos de metros no mar. En 1935 chocaron aquí o alemán *Madeleine Reig* e o pesqueiro *Ocho Hermanos*, que partiu en dous; a súa tripulación salvouse. O *Madeleine Reig* seguiu navegando e en 1957 volveu para afundirse no mesmo lugar. Cóntao a web oficial, e non atopamos mellor argumento para non volver aos sitios onde libraches unha vez.
+Fronte ao cabo sae unha lingua de pedra que se mete varios centos de metros no mar. En 1935 chocaron aquí, un contra outro, o alemán *Madeleine Reig* e o pesqueiro *Ocho Hermanos*, que partiu en dous; a súa tripulación salvouse. O *Madeleine Reig* seguiu navegando e en 1957 volveu para afundirse no mesmo lugar. Cóntao a web oficial, e non atopamos mellor argumento para non volver aos sitios onde libraches unha vez.
 
 **Precaución.** O Camiño bordea todo o cabo por un sendeiro a carón do cantil. Con néboa ou con vento forte do mar, a estrada do faro fai o mesmo servizo. Ata Nemiña non hai fontes nin bares: o que bebas aquí trouxéchelo desde Muxía.

@@ -6,18 +6,18 @@ avisos:
   - "Dieci ore, soste comprese: partendo alle 10:00 si arriva alle 20:00. Da ottobre a marzo bisogna partire all’alba o spezzarla. Il finale, sulle rocce della Barca e sul monte Corpiño, meglio con la luce."
   - "All’uscita da Cereixo (km 15,1) ci sono circa duecento metri di strada senza banchina, segnati con pericolo 3: è la cosa più rischiosa della giornata. Mai al buio né con la nebbia. In fila, sul lato sinistro e con addosso qualcosa di catarifrangente. Tra Merexo e Os Muíños (km 23,5) la banchina c’è, e le macchine pure."
   - "Le passerelle dei mulini del río Negro (km 25,5) si coprono di patina verde e con la pioggia sono una pista di pattinaggio. Nemmeno i gradini che scendono alla Praia dos Muíños perdonano."
-  - "Ad A Basa e ad A Insua, con la bassa marea si può andare sulla sabbia; con l’alta, sulla sterrata. Tra la Praia de Leis e il faro da Punta do Lago resta sul sentiero e non provarci dalle rocce."
+  - "Ad A Basa e ad A Insua, con la bassa marea si può andare sulla sabbia; con l’alta, sulla sterrata. Tra la Praia de Leis e il faro di Punta do Lago resta sul sentiero e non provarci dalle rocce."
   - "Praia de Ariño: a marzo 2025 la Xunta (il governo galiziano) ha chiesto di non attraversare la foce, zona potenziale del fratino (píllara das dunas). L’alternativa calcolata dall’associazione è di 0,9 km su asfalto."
 tramos:
   - desde: "Camariñas"
     hasta: "Tasaraño"
-    texto: "Uscita dal paese, giro dell’enseada da Basa (un’insenatura) e sterrata tra i pini sul bordo della ría. In piano e senza dispiaceri. La Praia de Ariño, con fontana e tavoli, è la sosta giusta; alla fine si attraversa la strada."
+    texto: "Uscita dal paese, giro dell’Enseada da Basa (un’insenatura) e sterrata tra i pini sul bordo della ría. In piano e senza dispiaceri. La Praia de Ariño, con fontana e tavoli, è la sosta giusta; alla fine si attraversa la strada."
   - desde: "Tasaraño"
     hasta: "Cereixo"
     texto: "Villaggi dell’entroterra, tra strade strette e bosco: Dor, O Allo, Ponte do Porto. A Ponte do Porto ci sono bar, ed è lì che finalmente si attraversa il fiume. Da lì a Cereixo, passeggiata lungo l’acqua."
   - desde: "Cereixo"
     hasta: "Praia do Lago"
-    texto: "Comincia con il pezzo di strada senza banchina e continua su sentiero stretto alla furna do Sapo (una grotta marina). Poi Area Grande, pineta e Leis. La parte più divertente della mattina e anche quella che consuma più gambe."
+    texto: "Comincia con il pezzo di strada senza banchina e continua su sentiero stretto alla Furna do Sapo (una grotta marina). Poi Area Grande, pineta e Leis. La parte più divertente della mattina e anche quella che consuma più gambe."
   - desde: "Praia do Lago"
     hasta: "Os Muíños"
     texto: "Ponte sul río Lago, un sentiero che si riempie di rovi, Merexo e un chilometro e mezzo di banchina da dividere con i pellegrini che vanno a Fisterra o ne tornano. Ordinaria amministrazione, con la baia sullo sfondo."
@@ -50,7 +50,7 @@ puntos:
   - "Rego de Vilariño"
   - "Praia de Area Grande"
   - "Praia de Leis"
-  - "Faro da Punta do Lago"
+  - "Faro di Punta do Lago"
   - "Praia do Lago"
   - "Ponte do río Lago"
   - "Merexo"
@@ -77,7 +77,7 @@ puntos:
 
 In linea retta, da Camariñas a Muxía è un giretto in barca. A piedi sono trentadue chilometri e seicento metri, perché la ría si infila nell’entroterra e il Camiño la segue senza saltare una curva.
 
-La prima parte si fa da sola. Dopo due giorni di mare grosso, qui l’acqua nemmeno si sente. Nell’enseada da Basa, con la bassa marea, vedrai le mariscadoras (le raccoglitrici di molluschi) piegate in due a cercare cuori di mare e, tutt’intorno, le garzette che si fanno gli affari loro. Una sterrata tra i pini gira intorno ad A Insua, dove c’era una miniera di wolframio, e finisce ad Ariño, che ha fontana, ombra e tavoli di pietra. Proprio di fronte, quasi a portata di voce, c’è una spiaggia molto bella. È Area Grande. Ci passerai tra circa otto chilometri.
+La prima parte si fa da sola. Dopo due giorni di mare grosso, qui l’acqua nemmeno si sente. Nell’Enseada da Basa, con la bassa marea, vedrai le mariscadoras (le raccoglitrici di molluschi) piegate in due a cercare cuori di mare e, tutt’intorno, le garzette che si fanno gli affari loro. Una sterrata tra i pini gira intorno ad A Insua, dove c’era una miniera di wolframio, e finisce ad Ariño, che ha fontana, ombra e tavoli di pietra. Proprio di fronte, quasi a portata di voce, c’è una spiaggia molto bella. È Area Grande. Ci passerai tra quasi dieci chilometri.
 
 ## Villaggi, merletti e un ponte
 
@@ -87,7 +87,7 @@ Alla fiera di Ponte do Porto un secolo fa si vendeva il merletto a tombolo di Ca
 
 ## Da Cereixo ai mulini
 
-Il sentiero torna a essere un sentiero alla furna do Sapo. Si stringe, sale, scende e sbuca ad Area Grande, da dove Ariño è ridicolmente vicina. Seguono una pineta, la Praia de Leis e il piccolo faro da Punta do Lago, e finalmente la Praia do Lago, che è dove molta gente di buon senso dichiara chiusa la giornata.
+Il sentiero torna a essere un sentiero alla Furna do Sapo. Si stringe, sale, scende e sbuca ad Area Grande, da dove Ariño è ridicolmente vicina. Seguono una pineta, la Praia de Leis e il piccolo faro di Punta do Lago, e finalmente la Praia do Lago, che è dove molta gente di buon senso dichiara chiusa la giornata.
 
 Gli altri passano il ponte, attraversano Merexo e reggono un chilometro e mezzo di banchina che è anche Cammino di Santiago, quindi è normale incrociare pellegrini. A Os Muíños si lascia l’asfalto per scendere lungo il río Negro tra mulini restaurati. Occhio alle assi bagnate. In fondo c’è la spiaggia e, dietro la spiaggia, la salita di Chorente, che a gambe fresche non sarebbe niente.
 

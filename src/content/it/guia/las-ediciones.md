@@ -25,7 +25,7 @@ Una tappa ogni due settimane. La domenica lasciavi la macchina alla fine del per
 
 Nella primavera del 2016 ci fu anche un **Camiño dos Faros Inclusivo**, con associazioni della zona e tratti scelti perché ci potessero andare tutti.
 
-A febbraio 2020 l’associazione annunciò che quell’anno non ci sarebbe stata edizione. Oggi il suo sito parla di undici in tutto e racconta che i soci continuano a uscire ogni primavera. Se vuoi unirti, chiedi direttamente a loro: il calendario è affar loro.
+A febbraio 2020 l’associazione annunciò che quell’anno non ci sarebbe stata nessuna edizione. Oggi il suo sito parla di undici in tutto e racconta che i soci continuano a uscire ogni primavera. Se vuoi unirti, chiedi direttamente a loro: il calendario è affar loro.
 
 ## Quelli che lo fanno tutto d’un fiato
 

@@ -9,4 +9,4 @@ The people of Arou gave a name to every one of them, because at night and in a s
 
 One of those stories isn’t funny. During the Spanish Civil War there were people from Arou and Santa Mariña who hid in these caves. When you walk past the holes and think of a winter’s night in there, you don’t feel like complaining about your boots any more.
 
-**Take care.** The last few metres before the harbour are over a coído (pebble beach), and at high tide you’ll have to hop from boulder to boulder. If the sea’s rough, wait for it to go down. Do it in daylight: this is ground where you look before every step.
+**Take care.** The last few metres before the harbour are over a coído (pebble beach), and at high tide you’ll have to hop from boulder to boulder. If the sea’s rough, wait for the tide to go out. Do it in daylight: this is ground where you look before every step.

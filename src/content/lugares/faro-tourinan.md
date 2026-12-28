@@ -34,6 +34,6 @@ Por la inclinación del eje de la Tierra, durante unas semanas al año este es e
 
 ## Laxe dos Buxeirados
 
-Frente al cabo sale una lengua de piedra que se mete varios cientos de metros en el mar. En 1935 chocaron aquí el alemán *Madeleine Reig* y el pesquero *Ocho Hermanos*, que se partió en dos; su tripulación se salvó. El *Madeleine Reig* siguió navegando y en 1957 volvió para hundirse en el mismo lugar. Lo cuenta la web oficial, y no hemos encontrado mejor argumento para no volver a los sitios donde te libraste una vez.
+Frente al cabo sale una lengua de piedra que se mete varios cientos de metros en el mar. En 1935 chocaron aquí, uno contra otro, el alemán *Madeleine Reig* y el pesquero *Ocho Hermanos*, que se partió en dos; su tripulación se salvó. El *Madeleine Reig* siguió navegando y en 1957 volvió para hundirse en el mismo lugar. Lo cuenta la web oficial, y no hemos encontrado mejor argumento para no volver a los sitios donde te libraste una vez.
 
 **Precaución.** El Camiño bordea todo el cabo por un sendero junto al cantil. Con niebla o con viento fuerte de mar, la carretera del faro hace el mismo servicio. Hasta Nemiña no hay fuentes ni bares: lo que bebas aquí lo has traído desde Muxía.

@@ -22,7 +22,7 @@ Nel faro sono cresciuti i suoi tre figli. Nelle notti di burrasca spostava le cu
 
 Poi ci sono le altre storie. Un percebeiro (raccoglitore di percebes, le lepadi) lasciò i vestiti asciutti ai piedi del faro prima di scendere allo scoglio e non tornò a riprenderli. Due pescatori giovanissimi annegarono lì vicino in un giorno di nebbia; almeno a uno dei due aveva insegnato a leggere lei. Nei giorni di burrasca si siede di spalle alla finestra. Non vuole vedere le barche che spariscono tra le onde.
 
-Le leggende le racconta con un’altra faccia: le fisarmoniche di un naufragio del 1905, che suonavano da sole sulla riva, o i barattoli di vernice bianca con cui certi vicini rimisero a nuovo le porte, finché il giorno dopo arrivarono le mosche. Era latte condensato.
+Le leggende le racconta con un’altra faccia: le fisarmoniche di un naufragio del 1905, che suonavano da sole sulla riva, o i barattoli di vernice bianca con cui certi paesani rimisero a nuovo le porte, finché il giorno dopo arrivarono le mosche. Era latte condensato.
 
 ## L’ultima generazione
 

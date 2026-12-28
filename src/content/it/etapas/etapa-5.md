@@ -77,7 +77,7 @@ Passata la Praia de Lobeiras comincia un tratto che non compariva in nessun dép
 
 ## La duna che risale il monte
 
-A Santa Mariña ci sono un molo e qualche barca, e niente da comprare. Dal coído si prende un sentiero di pescatori, il camiño das Crabas (il sentiero delle capre), che gira intorno a punta Veo a una trentina di metri sul mare. Sopra c’è la duna di Monte Branco, che il vento ha spinto su per il versante fino a centocinquanta metri di quota. Non ci si sale. I cespugli bassi sul bordo sono caramiñas (*Corema album*), la pianta che dà il nome a Camariñas, e ognuno tiene ferma quella sabbia da anni.
+A Santa Mariña ci sono un molo e qualche barca, e niente da comprare. Dal coído si prende un sentiero di pescatori, il camiño das Crabas (il sentiero delle capre), che gira intorno a punta Veo a una trentina di metri sul mare. Sopra c’è la duna di Monte Branco, che il vento ha spinto su per il versante fino a centocinquanta metri di quota. Non ci si sale. I cespugli bassi sul bordo sono camariñas (*Corema album*), la pianta che dà il nome a Camariñas, e ognuno tiene ferma quella sabbia da anni.
 
 Girata la punta compare il Trece tutto intero, con Punta Boi in fondo. Da Malpica hai fatto cento chilometri e ne restano altri cento. Se bisogna scegliere un posto per capire dove hai messo i piedi, è questo.
 
@@ -91,7 +91,7 @@ I muri tagliano il vento e tutti mangiano al loro riparo. Si può fare senza man
 
 Dal cimitero vedi già Vilán, e continuerai a vederlo per due ore. La sterrata è buona e il paesaggio enorme, quindi il trucco è guardare altro. Accanto alla lottizzazione di Reira c’è l’ancora del Prima, una chiatta che si arenò nel 2014. Più avanti, la Pedra do Oso (la pietra dell’orso), che nel 2002 sparì e ricomparve in un cantiere di A Coruña, dove l’avevano portata con una gru.
 
-Il faro Vilán, finalmente, sta sul suo roccione dal 1896 e fu il primo elettrico di Spagna. Dentro ci sono una mostra e la caffetteria. Fuori, vento. Siediti un po’: mancano quasi otto chilometri, anche se nessuno è cattivo.
+Il faro Vilán, finalmente. Sta sul suo roccione dal 1896 e fu il primo elettrico di Spagna. Dentro ci sono una mostra e la caffetteria. Fuori, vento. Siediti un po’: mancano quasi otto chilometri, anche se nessuno è cattivo.
 
 Punta Esperillo ti restituisce il faro visto dal basso, che mette più soggezione. Poi la costa piega verso la ría, l’acqua si calma e manca solo la deviazione per la Virxe do Monte. A quella cappella salivano le mogli dei marinai a girare le tegole, perché girasse anche il vento e li riportasse a casa. Da lì vedi Muxía. Sembra vicina. Domani scoprirai che non lo è.
 

@@ -9,4 +9,4 @@ A xente de Arou púxolles nome a todas, porque de noite e nunha lancha hai que s
 
 Unha desas historias non ten graza. Durante a Guerra Civil houbo veciños de Arou e de Santa Mariña que se agocharon entre estas grutas. Cando pasas por diante dos ocos e pensas nunha noite de inverno aí dentro, quítanseche as ganas de queixarte das botas.
 
-**Precaución.** Os últimos metros antes do porto van por un coído, e con marea alta tócache saltar de bolo en bolo. Con mar forte, agarda a que baixe. Faino de día: é terreo para ir mirando cada paso.
+**Precaución.** Os últimos metros antes do porto van por un coído, e con marea alta tócache saltar de bolo en bolo. Con mar forte, agarda a que baixe a marea. Faino de día: é terreo para ir mirando cada paso.

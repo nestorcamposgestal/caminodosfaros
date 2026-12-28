@@ -1,6 +1,6 @@
 ---
 titulo: "Dune, scogliere e quello che ci cresce aggrappato"
-resumen: "La caramiña che dà il nome a Camariñas, la herba de namorar (l’erba che fa innamorare) e tre piante in pericolo che stanno sotto uno scarpone. Come si fa una duna e come si disfa."
+resumen: "La camariña che dà il nome a Camariñas, la herba de namorar (l’erba che fa innamorare) e tre piante in pericolo che stanno sotto uno scarpone. Come si fa una duna e come si disfa."
 galeria:
   - "Camariña"
   - "Herba de namorar"
@@ -13,7 +13,7 @@ Dietro quella prima linea viene la duna grigia: ferma, bassa, coperta di muschi 
 
 ## Quelle che vedrai
 
-- **Caramiña** (*Corema album*). Un arbusto che a fine estate fa delle palline bianche. Da lei viene il nome di Camariñas. Sulla costa galiziana ne resta pochissima, e qui sta al Trece e sulla duna di Monte Branco.
+- **Camariña** (*Corema album*). Un arbusto che a fine estate fa delle palline bianche. Da lei viene il nome di Camariñas. Sulla costa galiziana ne resta pochissima, e qui sta al Trece e sulla duna di Monte Branco.
 - **Herba de namorar** (*Armeria pubigera*). Cuscini verdi con pompon rosa, appesi dove arrivano gli spruzzi.
 - **Cebola das gaivotas** (giglio di mare, *Pancratium maritimum*). Fiore bianco e grande che esce dalla sabbia in pieno luglio. Profuma molto e il bulbo è tossico: basta guardarla.
 - **Ginestrone ed erica.** Giallo e viola. Dipingono i monti di Nariga e di Touriñán.

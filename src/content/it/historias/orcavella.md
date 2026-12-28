@@ -22,11 +22,11 @@ La storia non dice quanto durarono le grida. Meglio così.
 
 ## Che cosa c’è sotto la storia
 
-È bene distinguere. **Che il libro esiste, e la sua data, è un fatto.** Se Medrano abbia raccolto la storia così com’era o se l’abbia abbellita a casa, davanti al calamaio, non c’è modo di saperlo.
+È bene distinguere. **Che il libro esiste è un fatto, e la sua data pure.** Se Medrano abbia raccolto la storia così com’era o se l’abbia abbellita a casa, davanti al calamaio, non c’è modo di saperlo.
 
 Gli studiosi si sono soffermati soprattutto sul nome. Può venire da *arca*, che vuol dire tomba, e allora sarebbe la vecchia del dolmen. O può essere un’*orca* nel senso di orchessa, che con la dieta si sposa piuttosto bene. Non è sola: in Scozia, in Irlanda e sull’isola di Man ci sono vecchie terribili molto simili, legate all’inverno e alle pietre, e anche loro le chiamano «la vecchia». L’Atlantico, a quanto pare, ha una nonna in comune, e non è di quelle che danno le caramelle.
 
-Benjamín Trillo, di Fisterra, che dedicò buona parte della vita a studiare il capo, riportò la leggenda ai suoi compaesani e in più cercò il posto. Indicò una tomba antica accanto a certe rovine del monte do Facho. Oggi si trova dentro un recinto privato e non si può visitare.
+Benjamín Trillo, di Fisterra, che dedicò buona parte della vita a studiare il capo, recuperò la leggenda per i suoi compaesani e in più cercò il posto. Indicò una tomba antica accanto a certe rovine del monte do Facho. Oggi si trova dentro un recinto privato e non si può visitare.
 
 ## Mentre sali
 

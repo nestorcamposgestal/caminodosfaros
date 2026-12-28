@@ -13,7 +13,7 @@ fuentes:
 urlOficial: https://www.caminodosfaros.com/cereixo/
 ---
 
-En trescientos metros hay más cosas que en algunas capitales. Lo primero es un hórreo de diecinueve pies. Después, sobre el agua, un molino de 1679 que trabajaba con el río y también con la marea: llenaba la presa al subir y molía al bajar. Hoy es una casa particular, así que se mira desde el sendero.
+En trescientos metros hay más cosas que en algunas capitales. Lo primero es un hórreo apoyado en diecinueve pies, de los mayores de Galicia. Después, sobre el agua, un molino de 1679 que trabajaba con el río y también con la marea: llenaba la presa al subir y molía al bajar. Hoy es una casa particular, así que se mira desde el sendero.
 
 Unas escaleras suben a la iglesia de Santiago, de la segunda mitad del siglo XII. Busca las puertas. En el tímpano de una de ellas, tallada con más cariño que técnica, hay una barca con siete personajes y un cuerpo: el traslado del apóstol a Galicia. Suele citarse como la representación en piedra más antigua de esa escena, aunque hay quien se lo discute. En cualquier caso, lleva ochocientos años en la misma puerta.
 

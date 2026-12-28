@@ -151,7 +151,7 @@ const grupos = [
   .visor .par button { min-height: 2.5rem; padding: 0.2em 1.05em 0.25em; border: 0; border-radius: 999px; background: none; color: var(--espuma); font: 700 1rem/1.1 var(--texto); cursor: pointer; }
   .visor .par button:hover { background: var(--mar-hondo); } .visor .par button[aria-pressed='true'] { background: var(--lima); color: var(--tinta); }
   .visor .sueltos button[aria-pressed='false'] { text-decoration: line-through; }
-  .visor .sueltos button { display: inline-flex; align-items: center; gap: 0.35em; } .visor .sueltos svg { transition: rotate 0.2s; } .visor .sueltos [aria-expanded='true'] svg { rotate: 180deg; } .visor .sueltos .encendido { background: var(--lima); color: var(--tinta); }
+  .visor .sueltos button { display: inline-flex; align-items: center; gap: 0.35em; } .visor .sueltos svg { flex: none; transition: rotate 0.2s; } .visor .sueltos [aria-expanded='true'] svg { rotate: 180deg; } .visor .sueltos .encendido { background: var(--lima); color: var(--tinta); }
   .visor .sueltos .encendido:hover { background: var(--lima-palida); } .visor .capas .par { justify-self: start; } .visor .capas .sueltos { grid-area: 1 / 2; justify-self: end; }
   .visor .tipos { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.25rem; grid-area: 2 / 1 / auto / -1; justify-self: end; padding: 0.4rem; border-radius: 1.4rem; background: var(--tinta); pointer-events: auto; } .visor .tipos[hidden] { display: none; }
   .visor .tipos button { display: inline-flex; align-items: center; gap: 0.4rem; flex: none; min-height: 2.5rem; padding: 0.2em 0.78em 0.26em 0.62em; border: 0; border-radius: 999px; background: var(--mar-hondo); color: var(--espuma); font: 650 0.97rem/1.1 var(--texto); cursor: pointer; transition: background-color 0.15s; }
@@ -225,6 +225,7 @@ const grupos = [
     .visor .en-vuelo { gap: 0.4rem; } .visor .en-vuelo .boton { padding-inline: 1.15rem; } .visor .en-vuelo select { padding-inline: 0.9rem 0.6rem; }
     .visor.completo .escena { height: 58svh; } .visor.completo.sin-desnivel .escena { height: 70svh; } .visor .capas { left: 0.6rem; right: 0.6rem; top: 0.6rem; }
     .visor .par button { padding-inline: 0.85em; font-size: 0.95rem; }
+    @media (max-width: 23rem) { .visor .sueltos button { padding-inline: 0.6em; font-size: 0.88rem; } }
     /* En el móvil los tipos van en una tira que se arrastra: así no tapan el mapa */
     .visor .capas { bottom: 0.6rem; grid-template: auto auto 1fr / minmax(0, 1fr); } .visor .capas .sueltos { grid-area: 1 / 1; justify-self: start; } .visor .solo-3d { grid-area: 3 / 1; align-self: end; }
     .visor .tipos { grid-area: 2 / 1; justify-self: start; flex-wrap: nowrap; justify-content: flex-start; max-width: 100%; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: none; }

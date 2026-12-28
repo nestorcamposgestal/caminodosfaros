@@ -5,7 +5,7 @@ resumen: "Dezember 2012: Sechs Freunde und zwei Hunde gehen in Malpica los, ohne
 
 **Freitag, 7. Dezember 2012.** Langes Wochenende um den spanischen Verfassungstag, mit den kürzesten Tagen des Jahres. Sechs Trasnos (Kobolde) und zwei Hunde brechen am Hafen von Malpica auf, mit einem Plan, der in einen Satz passt: nach Fisterra kommen, ohne vom Wasser zu weichen.
 
-Sechs waren sie nicht lange. Auf dem Weg zum Leuchtturm Punta Nariga verletzte sich einer und hörte dort auf. Vier gingen weiter, und in Niñóns kamen sie erst bei Dunkelheit an, mit ein paar Taschenlampen und oben an der Steilküste entlang. Daher stammt ein Rat, den diese Website wiederholt, bis du ihn nicht mehr hören kannst: Das Ende der ersten Etappe geht man bei Tageslicht.
+Sechs waren sie nicht lange. Auf dem Weg zum Leuchtturm Punta Nariga verletzte sich einer und hörte dort auf. Die anderen gingen weiter, und in Niñóns kamen sie erst bei Dunkelheit an, mit ein paar Taschenlampen und oben an der Steilküste entlang. Daher stammt ein Rat, den diese Website wiederholt, bis du ihn nicht mehr hören kannst: Das Ende der ersten Etappe geht man bei Tageslicht.
 
 ## Entdecken, was schon da war
 

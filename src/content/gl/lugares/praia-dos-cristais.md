@@ -9,4 +9,4 @@ A historia é pouco romántica: ao lado había un vertedoiro e as botellas rotas
 
 E agora a parte seria. **Non leves ningún.** Está prohibido, e aínda que non o estivese: o vertedoiro xa non existe e ninguén vai repoñer o que falta. Cada peto que sobe a costa deixa a praia un pouco máis gris. Míraos a contraluz, fai as túas fotos e devólveos ao seu sitio.
 
-Queda a menos dun quilómetro do faro, no km 2,8 da cuarta etapa. Desde a vila tamén se baixa nun paseo curto, sen necesidade de mochila nin de ter sufrido antes.
+Queda a menos dun quilómetro do faro, no km 2,8 da cuarta etapa. Desde a vila tamén se baixa nun paseo curto, sen necesidade de mochila nin de sufrir antes.

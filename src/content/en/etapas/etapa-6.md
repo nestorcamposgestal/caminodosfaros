@@ -77,7 +77,7 @@ puntos:
 
 In a straight line, Camariñas to Muxía is a boat trip. On foot it’s thirty-two kilometres and six hundred metres, because the ría pushes inland and the Camiño follows it without missing a single bend.
 
-The first part walks itself. After two days of rough sea, here the water doesn’t even make a sound. In Enseada da Basa, at low tide, you’ll see the women gathering shellfish, bent double over the cockles, and all around them the egrets minding their own business. A track through the pines goes round A Insua, where there used to be a tungsten mine, and ends at Ariño, which has a fountain, shade and stone tables. Right opposite, almost within shouting distance, there’s a very pretty beach. That’s Area Grande. You’ll be walking along it in about eight kilometres’ time.
+The first part walks itself. After two days of rough sea, here the water doesn’t even make a sound. In Enseada da Basa, at low tide, you’ll see the women gathering shellfish, bent double over the cockles, and all around them the egrets minding their own business. A track through the pines goes round A Insua, where there used to be a tungsten mine, and ends at Ariño, which has a fountain, shade and stone tables. Right opposite, almost within shouting distance, there’s a very pretty beach. That’s Area Grande. You’ll be walking along it in nearly ten kilometres’ time.
 
 ## Villages, lace and a bridge
 

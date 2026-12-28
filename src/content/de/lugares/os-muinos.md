@@ -9,4 +9,4 @@ Am Anfang des Wegs ist die Fonte da Tella, km 25,4, mit sehr kaltem Wasser. Trin
 
 **Die Holzstege sind sehr rutschig.** Sie liegen im Schatten, setzen grünen Belag an und verzeihen keinen unbekümmerten Schritt. Wenn es geregnet hat, halt dich fest, und schäm dich nicht, seitwärts zu gehen. Die Stufen hinunter zum Strand sind genauso tückisch.
 
-Unten öffnet sich Area Maior, ein geschützter Strand mit kleinen Dünen, im Sommer mit Strandservice und gut für einen Besuch mit Kindern. Von dort kannst du hinauf zum Kloster Moraime gehen oder dem Pfeil die Steigung nach Chorente hinauf folgen. Bis Muxía sind es keine fünf Kilometer mehr.
+Unten öffnet sich Area Maior, ein geschützter Strand mit kleinen Dünen, im Sommer gut ausgestattet und schön für einen Besuch mit Kindern. Von dort kannst du hinauf zum Kloster Moraime gehen oder dem Pfeil die Steigung nach Chorente hinauf folgen. Bis Muxía sind es keine fünf Kilometer mehr.

@@ -74,9 +74,9 @@ puntos:
 
 ## Calette senza pubblico
 
-Niñóns si attraversa sulla sabbia e il sentiero riprende la costa dall’altra parte. O Morro, Niño do Corvo: due calette piccole e dentro nessuno. Nel 2021 un incendio ha pelato questo versante e il tratto è rimasto chiuso finché non l’hanno sistemato, perché senza cespugli non restava niente che frenasse una caduta. Pensaci la prossima volta che maledici un ginestrone.
+Niñóns si attraversa sulla sabbia e il sentiero riprende la costa dall’altra parte. O Morro, Niño do Corvo: due calette piccole, e non c’è un’anima. Nel 2021 un incendio ha pelato questo versante e il tratto è rimasto chiuso finché non l’hanno sistemato, perché senza cespugli non restava niente che frenasse una caduta. Pensaci la prossima volta che maledici un ginestrone.
 
-Il porto di Santa Mariña è qualche capanno di attrezzi da pesca su una punta che sembra un’isola staccata a metà. Il sentiero ci gira dietro, arriva a una croce e si infila nell’entroterra per una valle dove a volte si lasciano vedere dei cavalli in libertà. Un po’ di strada, la salita all’Arbosa e, dall’alto, l’enseada da Barda (un’insenatura) tutta intera, senza una casa che la rovini.
+Il porto di Santa Mariña si riduce a qualche capanno per gli attrezzi da pesca, su una punta che sembra un’isola staccata a metà. Il sentiero ci gira dietro, arriva a una croce e si infila nell’entroterra per una valle dove a volte si lasciano vedere dei cavalli in libertà. Un po’ di strada, la salita all’Arbosa e, dall’alto, l’enseada da Barda (un’insenatura) tutta intera, senza una casa che la rovini.
 
 ## La Tremosa bisogna guadagnarsela
 

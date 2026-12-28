@@ -77,7 +77,7 @@ puntos:
 
 En liña recta, de Camariñas a Muxía hai un paseo en barca. Andando hai trinta e dous quilómetros e seiscentos metros, porque a ría se mete terra adentro e o Camiño a segue sen deixar unha curva.
 
-A primeira parte faise soa. Despois de dous días de mar bravo, aquí a auga nin se sente. Na enseada da Basa, con marea baixa, verás as mariscadoras dobradas sobre o berberecho e, arredor delas, as garzas brancas ao seu. Unha pista entre piñeiros rodea A Insua, onde houbo unha mina de volframio, e remata en Ariño, que ten fonte, sombra e mesas de pedra. Mesmo en fronte, case ao alcance dun berro, hai unha praia moi bonita. É Area Grande. Pasarás por ela dentro duns oito quilómetros.
+A primeira parte faise soa. Despois de dous días de mar bravo, aquí a auga nin se sente. Na enseada da Basa, con marea baixa, verás as mariscadoras dobradas sobre o berberecho e, arredor delas, as garzas brancas ao seu. Unha pista entre piñeiros rodea A Insua, onde houbo unha mina de volframio, e remata en Ariño, que ten fonte, sombra e mesas de pedra. Mesmo en fronte, case ao alcance dun berro, hai unha praia moi bonita. É Area Grande. Pasarás por ela dentro de case dez quilómetros.
 
 ## Aldeas, encaixe e unha ponte
 

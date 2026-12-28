@@ -6,7 +6,7 @@ avisos:
   - "A Seiruga (km 10,2) si guada a piedi nudi il rego do Esteiro (un ruscello). Con la bassa marea bastano due minuti; con l’alta marea e il ruscello in piena, soprattutto da gennaio a marzo, l’acqua può arrivare sopra la cintura. Se non ti convince, l’alternativa parte da Beo: villaggio e strada senza banchina."
   - "Dal porto di Barizo al faro di Nariga (dal km 14,4 al 17,6) il sentiero è stretto, irregolare e con rampe ripide. Con la pioggia o con vento forte, lascia perdere. C’è una via di fuga all’Alto do Cabalo, km 15,2."
   - "Dal faro a Niñóns, sempre di giorno: si cammina sulla scogliera e il sito ufficiale avverte che il telefono non ha campo. Partendo alle 10:00 si arriva verso le 18:15, ora in cui a dicembre il sole non c’è più. D’inverno, alzati presto."
-  - "La fontana della spiaggia di Barizo (km 13,6, a 150 metri dal percorso) è l’ultima della giornata. Tra Malpica e San Adrián ce ne sono diverse, ma il sito ufficiale sconsiglia quella prima della Fonte dos Romeiros, che la gente del posto chiama «a fonte da gripe» (la fontana dell’influenza). Parti con le borracce già piene."
+  - "La fontana della spiaggia di Barizo (km 13,6, a 150 metri dal percorso) è l’ultima della giornata. Tra Malpica e San Adrián ce ne sono diverse, ma il sito ufficiale ne sconsiglia una, quella che la gente del posto chiama «a fonte da gripe» (la fontana dell’influenza): viene subito prima della Fonte dos Romeiros. Parti con le borracce già piene."
   - "Seiruga: a marzo 2025 la Xunta (il governo galiziano) ha chiesto di trovare un altro tracciato che non attraversi né la foce né la duna, area potenziale del fratino (píllara das dunas), specie catalogata come vulnerabile. Secondo l’associazione, la deviazione da Beo sono 2,8 km di asfalto."
   - "Barizo: la Xunta chiede anche di non attraversare la spiaggia, per via del fratino; all’uscita, inoltre, cresce Linaria aguillonensis, in pericolo di estinzione. L’associazione risponde che si passa in linea retta e sulla sabbia, e calcola una deviazione di 1,1 km."
 tramos:
@@ -76,7 +76,7 @@ Poi vengono la salita del porto, il Paseo do Caldeirón e Area Maior, l’ultima
 
 In cima ci sono la cappella e il belvedere, e davanti, a un miglio, le isole. Passerai mezza tappa a guardarle. Il capo è il punto più a nord del Camiño, e fino a Beo si va per un sentiero di pescatori che gira intorno al monte dal lato del mare. Ci si arriva anche passando dalle antenne: più comodo e molto meno divertente.
 
-Il sentiero è stretto e si lascia camminare, salvo qualche passaggio in cui la scogliera è lì accanto e conviene guardare per terra. Se vuoi guardare l’isola, fermati. Beo compare in basso, incassata tra le pareti e al riparo dal vento di nord-est, con dei tavoli di pietra che sembrano messi lì apposta. Con la bassa marea puoi ripartire dalla sabbia; altrimenti, dalle scale di legno e dal villaggio.
+Il sentiero è stretto ma si lascia percorrere, salvo qualche passaggio in cui la scogliera è lì accanto e conviene guardare per terra. Se vuoi guardare l’isola, fermati. Beo compare in basso, incassata tra le pareti e al riparo dal vento di nord-est, con dei tavoli di pietra che sembrano messi lì apposta. Con la bassa marea puoi ripartire dalla sabbia; altrimenti, dalle scale di legno e dal villaggio.
 
 ## Togliersi le scarpe a Seiruga
 

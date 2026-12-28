@@ -10,7 +10,7 @@ A barca quedou. Son as rochas que tes diante do santuario, e cun pouco de vontad
 
 ## O que fan as pedras
 
-A de Abalar é unha laxe enorme que se balanceaba co peso da xente, e ao moverse soaba. Non obedecía sempre. Se non abalaba, alguén dos que estaban enriba tiña algo que confesar. Tamén se lle atribuían avisos: Vicente Risco recolleu que quedou quieta durante a guerra entre Castela e Portugal, e cóntase que unha noite se puxo a moverse soa con tal ruído que espertou a toda a vila: estaban roubando no templo. En 1978 un temporal cambiouna de sitio, e desde entón case non abala.
+A de Abalar é unha laxe enorme que se balanceaba co peso da xente, e ao moverse soaba. Non obedecía sempre. Se non abalaba, alguén dos que estaban enriba tiña algo que confesar. Tamén se lle atribuían avisos: Vicente Risco recolleu que quedou quieta durante a guerra entre Castela e Portugal, e cóntase que unha noite se puxo a moverse soa con tal ruído que espertou a toda a vila: estaban roubando no templo. En 1978 un temporal cambiouna de sitio, e desde aquela case non abala.
 
 A dos Cadrís ten un oco por debaixo. Hai que pasar por el nove veces, agachado, e cúrase a dor de riles. Quen chega á novena moi mal non estaba.
 

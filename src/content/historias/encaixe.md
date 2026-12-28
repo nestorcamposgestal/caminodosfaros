@@ -1,6 +1,6 @@
 ---
 titulo: "O encaixe, música de palillos"
-entradilla: "En Camariñas se palilla desde hace siglos y no se sabe con seguridad cómo empezó. Hay una versión con sirena, otra con náufrago italiano y otra con nobles que volvieron de Flandes bien casados."
+entradilla: "En Camariñas se palilla desde hace siglos y no se sabe con seguridad cómo empezó. Hay una versión con sirena, otra con naufragio italiano y otra con nobles que volvieron de Flandes bien casados."
 etapa: 5
 epoca: "Desde el siglo XVII, por lo menos"
 orden: 9

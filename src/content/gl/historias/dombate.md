@@ -6,7 +6,7 @@ epoca: "Neolítico, IV milenio a. C."
 
 Hai que imaxinalo sen cuberta de madeira, sen aparcadoiro e sen cartel. Unha lomba de terra de 24 metros de diámetro, recuberta de pedra, e nun costado unha entrada baixa que mira cara a onde sae o sol. Dentro, escuridade e pintura.
 
-Dombate ergueuse na primeira metade do cuarto milenio antes de Cristo. A xente que o fixo xa sementaba e criaba gando, pero non tiña metal nin rodas. Así e todo, puxo de pé sete laxes de granito, unha delas de 4,64 metros por 3, e colocoulles outra enriba. Estivo en uso ata preto do ano 2700.
+Dombate ergueuse na primeira metade do cuarto milenio antes de Cristo. A xente que o fixo xa sementaba e criaba gando, pero non tiña metal nin rodas. Así e todo, puxo dereitas sete laxes de granito, unha delas de 4,64 metros por 3, e colocoulles outra enriba. Estivo en uso ata preto do ano 2700.
 
 ## O que había dentro
 

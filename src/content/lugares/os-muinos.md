@@ -17,4 +17,4 @@ Al principio del paseo está la Fonte da Tella, km 25,4, con agua muy fría. Beb
 
 **Las pasarelas de madera resbalan mucho.** Están a la sombra, crían verdín y no perdonan una pisada alegre. Si ha llovido, agárrate, y no te dé vergüenza ir de lado. Los escalones que bajan a la playa son igual de traidores.
 
-Abajo se abre Area Maior, una playa recogida con dunas pequeñas y servicios en verano, buena para ir con niños. Desde ahí puedes subir a ver el monasterio de Moraime o seguir la flecha por la cuesta que lleva a Chorente. Para Muxía quedan menos de cinco kilómetros.
+Abajo se abre Area Maior, una playa recogida, con dunas pequeñas y bien equipada en verano, buena para ir con niños. Desde ahí puedes subir a ver el monasterio de Moraime o seguir la flecha por la cuesta que lleva a Chorente. Para Muxía quedan menos de cinco kilómetros.

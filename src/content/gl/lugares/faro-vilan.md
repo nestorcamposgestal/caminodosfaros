@@ -20,4 +20,4 @@ Aquí viviu durante décadas Cristina Fernández, das primeiras fareiras de Espa
 
 En fronte está o illote de Vilán de Fóra e, no medio, un paso que con mar groso é todo escuma. O sitio está protexido desde 1933 e é zona de aves mariñas. Queda no km 15,9 da quinta etapa; desde aquí a Camariñas fáltanche case oito.
 
-**Non te subas aos bordos para a foto.** O vento de Vilán non empurra sempre cara ao mesmo lado.
+**Non subas aos bordos para a foto.** O vento de Vilán non empurra sempre cara ao mesmo lado.

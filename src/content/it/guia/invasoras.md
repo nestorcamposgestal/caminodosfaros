@@ -9,7 +9,7 @@ C’è un pezzo di costa che tutti fotografano: un tappeto carnoso con fiori eno
 
 *Carpobrotus edulis*, qui **herba do coitelo** (erba del coltello). L’hanno portata dal Sudafrica per i giardini e per tenere fermi i terrapieni, e ha tenuto fermo più del dovuto. Cresce raso terra, copre la luce e non lascia posto a niente. Un pezzo strappato mette radici dove cade, quindi toglierla a strattoni e lasciarla per terra è seminarla.
 
-A settembre 2016 As Píllaras das Dunas, un collettivo di volontarie, organizzò una settimana di lavoro a Balarés per toglierla a mano. Ne portarono via **sette tonnellate**. C’erano dei trasnos (i folletti che hanno aperto il cammino) a dare una mano, e dopo paella.
+A settembre 2016 As Píllaras das Dunas, un collettivo di volontarie, organizzò una settimana di lavoro a Balarés per toglierla a mano. Ne portarono via **sette tonnellate**. C’erano dei trasnos (i folletti che hanno aperto il cammino) a dare una mano, e dopo, paella.
 
 ## Altre che vedrai
 

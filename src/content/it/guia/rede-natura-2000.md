@@ -3,9 +3,9 @@ titulo: "Stai camminando nella Rete Natura"
 resumen: "Quasi tutto il cammino attraversa aree protette europee. Che cosa significa per i tuoi scarponi e perché su alcuni passaggi si discute."
 ---
 
-Rete Natura 2000 è l’elenco dei posti che l’Europa si è impegnata a non rovinare. Non è un parco con cancello e biglietteria: dentro ci sono villaggi, porti, leiras (campi coltivati) e gente che vive della costa. Quello che chiede è che ciò che si fa lì non si porti via quello che rende speciale il posto.
+Rete Natura 2000 è l’elenco dei posti che l’Europa si è impegnata a non rovinare. Non è un parco con cancello e biglietteria: dentro ci sono villaggi, porti, leiras (campi coltivati) e gente che vive della costa. Quello che chiede è che ciò che si fa lì non spazzi via quello che rende speciale il posto.
 
-Sulla Costa da Morte si sovrappongono due tutele. Una protegge gli habitat, come dune, scogliere e brughiere: è la **ZEC Costa da Morte** (in italiano sarebbe una ZSC). L’altra protegge gli uccelli: la **ZEPA Costa da Morte (Norte)** (una ZPS). Il cammino ci passa dentro quasi dall’inizio alla fine.
+Sulla Costa da Morte si sovrappongono due tutele. Una protegge gli habitat, come dune, scogliere e brughiere: è la **ZEC Costa da Morte** (una zona speciale di conservazione). L’altra protegge gli uccelli: la **ZEPA Costa da Morte (Norte)** (una zona di protezione speciale). Il cammino ci passa dentro quasi dall’inizio alla fine.
 
 ## Che cosa cambia per te
 

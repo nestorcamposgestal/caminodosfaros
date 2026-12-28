@@ -19,4 +19,4 @@ En noviembre de 1870 amaneció aquí, hecho pedazos, el *Wolfstrong*. Los de Aro
 
 En febrero de 1897, de noche y con temporal, el *City of Agra* se partió muy cerca. Iba de Liverpool a Calcuta. La gente de Arou y de Camelle bajó a las rocas y sacó con vida a 32 personas; otras 29 murieron, según la web oficial. El gobierno británico premió a los rescatadores y la campana del barco se quedó en la iglesia de Camelle, donde sigue.
 
-Desde la playa sale el tramo de rocas hacia Santa Mariña. Queda poco más de un kilómetro y medio desde Arou, y ya no hay ni una fuente hasta el faro Vilán: revisa el agua.
+Desde la playa sale el tramo de rocas hacia Santa Mariña. Estás a poco más de un kilómetro y medio de Arou, y ya no hay ni una fuente hasta el faro Vilán: revisa el agua.

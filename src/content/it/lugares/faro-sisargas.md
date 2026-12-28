@@ -4,7 +4,7 @@ resumen: "Acceso il 29 giugno 1853 su un’isola senza abitanti e custodito dai 
 autor: "Celedonio de Uribe; ristrutturazione del 1915, Salvador López Miño"
 ---
 
-A questo faro non ci arriverai a piedi. È sulla Illa Grande, la maggiore delle tre Sisargas (le altre sono la Pequena e Malante), e il canale che le separa dal Cabo de San Adrián misura circa 750 metri nel punto più stretto. Non c’è un traghetto di linea. Per quasi tutta la prima tappa ce l’hai di fianco, e finisci per affezionarti a forza di vederlo.
+A questo faro non ci arriverai a piedi. È sull’Illa Grande, la maggiore delle tre Sisargas (le altre sono la Pequena e Malante), e il canale che le separa dal Cabo de San Adrián misura circa 750 metri nel punto più stretto. Non c’è un traghetto di linea. Per quasi tutta la prima tappa ce l’hai di fianco, e finisci per affezionarti a forza di vederlo.
 
 Fu acceso il 29 giugno 1853, un mese dopo quello di Fisterra, quindi gli tocca il secondo posto nella lista dei fari vecchi della Costa da Morte. Lo progettò Celedonio de Uribe e costò 117.953 reali. La luce di adesso, tre lampi e una pausa lunga, funziona dal 1º ottobre 1915, quando Salvador López Miño finì la ristrutturazione. Ad aprile di quell’anno aveva già cominciato a suonare la sirena da nebbia, installata in un edificio a parte a duecento metri dalla torre.
 

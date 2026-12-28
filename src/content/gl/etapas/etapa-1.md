@@ -6,7 +6,7 @@ avisos:
   - "En Seiruga (km 10,2) crúzase descalzo o rego do Esteiro. Con marea baixa faise en dous minutos; con marea alta e o rego crecido, sobre todo de xaneiro a marzo, a auga pode pasar da cintura. Se o ves mal, a alternativa sae de Beo: aldea e estrada sen beiravía."
   - "Do porto de Barizo ao faro de Nariga (km 14,4 a 17,6) o sendeiro é estreito, irregular e con pendentes fortes. Con chuvia ou vento serio, déixao. Hai unha saída de emerxencia no Alto do Cabalo, km 15,2."
   - "Do faro a Niñóns, sempre de día: hai cantil e a web oficial advirte de que o móbil non ten cobertura. Saíndo ás 10:00 chégase contra as 18:15, hora á que en decembro xa non hai sol. No inverno, madruga."
-  - "A fonte da praia de Barizo (km 13,6, a 150 metros do camiño) é a derradeira do día. Entre Malpica e San Adrián hai varias, pero a web oficial desaconsella a anterior á Fonte dos Romeiros, á que os veciños lle chaman «a fonte da gripe». Sae da casa coas botellas cheas."
+  - "A fonte da praia de Barizo (km 13,6, a 150 metros do camiño) é a derradeira do día. Entre Malpica e San Adrián hai varias, pero a web oficial desaconsella unha, á que os veciños lle chaman «a fonte da gripe»: está xusto antes da Fonte dos Romeiros. Sae da casa coas botellas cheas."
   - "Seiruga: en marzo de 2025 a Xunta pediu buscar outro trazado que non cruce a desembocadura nin a duna, área potencial da píllara das dunas, especie catalogada como vulnerable. Segundo a asociación, o rodeo desde Beo son 2,8 km de asfalto."
   - "Barizo: a Xunta pide tamén non atravesar a praia, pola píllara; á saída medra ademais Linaria aguillonensis, en perigo de extinción. A asociación responde que se pasa en liña recta e pola area, e calcula un rodeo de 1,1 km."
 tramos:

@@ -9,6 +9,6 @@ A Ribeira de Viseo é unha ladeira longa de toxo que cae cara á praia de Moreir
 
 Truco dos que xa caeron: bastóns por diante, pasos curtos, xeonllos frouxos e un pouco de distancia co de abaixo. Con chuvia é peor, e non hai ningún premio por facelo á présa.
 
-Ergue a cabeza de cando en vez, pero parado. En fronte está o cabo Touriñán, deitado no mar, e no final del o faro. Aínda che queda un par de horas para chegar. Algunhas primaveras a ladeira énchese de margaridas de arriba abaixo. Outras non sae nin unha, e ninguén soubo explicarnos por que.
+Ergue a cabeza de cando en vez, pero parado. En fronte está o cabo Touriñán, deitado no mar, co faro na punta. Aínda che queda un par de horas para chegar. Algunhas primaveras a ladeira énchese de margaridas de arriba abaixo. Outras non sae nin unha, e ninguén soubo explicarnos por que.
 
 Abaixo, en Moreira, hai area e sitio para descansar. Non hai fonte nin bar.

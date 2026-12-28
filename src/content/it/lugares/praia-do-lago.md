@@ -9,4 +9,4 @@ Sulla punta d’ingresso c’è il faro di Punta do Lago, il piccolo di casa: se
 
 Sei al km 21,4 di una tappa di più di trenta. È un buon momento per mangiare, bagnarsi i piedi e fare una stima onesta di quanta luce ti resta: otto chilometri e rotti fino a Muxía e poi tutto il giro di A Barca.
 
-Si esce dal ponte sul fiume e, prima del campeggio, un sentiero a destra ti porta verso Merexo. D’estate ha rovi e voglia di toccarti.
+Si esce dal ponte sul fiume e, prima del campeggio, un sentiero a destra ti porta verso Merexo. D’estate è pieno di rovi con una gran voglia di toccarti.

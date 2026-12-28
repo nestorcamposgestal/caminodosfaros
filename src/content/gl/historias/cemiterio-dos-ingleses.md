@@ -34,4 +34,4 @@ En novembro de 2024 a prensa contou que se recuperara unha áncora do século XI
 
 Cada 10 de novembro faise aquí un acto en lembranza dos mortos. O resto do ano estase só.
 
-**É un cemiterio.** Entra amodo, non te subas aos muros nin leves nada, tampouco unha pedra. Moita xente descansa ao abrigo da parede exterior porque é o único sitio onde non pega o vento, e non hai nada malo niso. Recolle o teu e, antes de marchares, le algún nome.
+**É un cemiterio.** Entra amodo, non subas aos muros nin leves nada, tampouco unha pedra. Moita xente descansa ao abrigo da parede exterior porque é o único sitio onde non pega o vento, e non hai nada malo niso. Recolle o teu e, antes de marchares, le algún nome.

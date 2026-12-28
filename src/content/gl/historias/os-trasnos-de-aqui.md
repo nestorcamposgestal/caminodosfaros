@@ -26,6 +26,6 @@ Segundo a web oficial, desde decembro de 2022 o proxecto e a asociación van cad
 
 ## Trasnear
 
-De todo aquilo quedou un verbo. *Trasnear* é andar sen présa, parar onde non estaba previsto, compartir o bocadillo e rir da chuvia cando xa non hai outra solución. Non fai falta ter nacido aquí nin levar botas caras.
+De todo aquilo quedou un verbo. *Trasnear* é andar sen présa, parar onde non estaba previsto, compartir o bocadillo e rir da chuvia cando xa non hai outra solución. Non fai falta ser de aquí nin levar botas caras.
 
 E se unha mañá che falta un calcetín, non mires mal para o da liteira do lado. Deixa un pouco de millo miúdo no chan, por probar.

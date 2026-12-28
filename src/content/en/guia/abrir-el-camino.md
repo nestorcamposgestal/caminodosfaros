@@ -5,7 +5,7 @@ resumen: "December 2012: six friends and two dogs leave Malpica without knowing 
 
 **Friday 7 December 2012.** It’s the Constitution Day long weekend, with the shortest days of the year. Six trasnos and two dogs leave Malpica harbour with a plan that fits into one sentence: get to Fisterra without straying from the water.
 
-They weren’t six for long. On the way to Nariga lighthouse one of them got injured and stopped there. Four carried on, and it was already dark when they got to Niñóns, along the top of the cliff, with a couple of torches. That’s where a piece of advice comes from that this website repeats until you’re sick of it: do the end of the first stage in daylight.
+They weren’t six for long. On the way to Nariga lighthouse one of them got injured and stopped there. The rest carried on, and it was already dark when they got to Niñóns, along the top of the cliff, with a couple of torches. That’s where the advice this website will repeat until you’re sick of it comes from: do the end of the first stage in daylight.
 
 ## Discovering what was already there
 

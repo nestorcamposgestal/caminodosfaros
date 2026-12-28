@@ -4,7 +4,7 @@ resumen: "Fine del Camiño, al km 200. Acceso nel 1853 su progetto di Félix Uha
 autor: "Félix Uhagón"
 ---
 
-È finita. Duecento chilometri dal fanale del molo di Malpica, e qui non c’è altra terra da camminare. Fai quello che devi fare: toccare la pietra, piangere un po’, toglierti gli scarponi. Bruciarli no: qui è tutta macchia, e prende fuoco.
+È finita. Duecento chilometri dal fanale del molo di Malpica, e davanti non c’è più terra su cui camminare. Fai quello che devi fare: toccare la pietra, piangere un po’, toglierti gli scarponi. Bruciarli no: qui è tutta macchia, e prende fuoco.
 
 Il faro è il decano del percorso. Fu acceso nel 1853, un mese prima di quello delle Sisargas, su progetto di Félix Uhagón: una casa rettangolare per tre guardiani e una torre ottagonale in pietra da taglio di 17 metri. È bassa perché non le serve altro. Il resto lo mette il capo, e la luce sta a 143 metri sul mare. Fa un lampo ogni cinque secondi e arriva a 23 miglia secondo l’Istituto Idrografico spagnolo, anche se su qualche dépliant ne leggerai trenta.
 
@@ -20,4 +20,4 @@ Nell’ottobre del 1596 una tempesta distrusse davanti a questo capo una flotta 
 
 Questo non è il punto più occidentale dell’Europa continentale, che è al Cabo da Roca, in Portogallo. E nemmeno quello della Galizia, che è Touriñán, dove hai già messo piede ieri. È un’altra cosa: il posto dove da secoli un sacco di gente decide che il cammino finisce. Noi pure.
 
-Ci si arriva dal monte do Facho e si torna per la strada, tre chilometri in discesa fino al paese. Al tramonto c’è molta gente e ci sono molte auto: gilet catarifrangente o frontale, e sul lato sinistro.
+Ci si arriva dal monte do Facho e si torna per la strada, tre chilometri in discesa fino al paese. Al tramonto c’è molta gente e ci sono molte auto: gilet catarifrangente o frontale, e cammina sul lato sinistro.

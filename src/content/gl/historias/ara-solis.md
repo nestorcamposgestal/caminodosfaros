@@ -30,6 +30,6 @@ Resumindo: altar, ningún. Pero xente pendente do sol neste monte, durante moito
 
 ## A proba
 
-Pódela facer ti, sen permiso de escavación. Chega ao cume cunha hora de luz, senta mirando ao oeste e agarda. Cando o sol toque a auga, o grupo vai calar. E ninguén o terá pedido.
+Pódela facer ti, sen permiso de escavación. Chega ao cume cunha hora de luz, senta mirando ao oeste e agarda. Cando o sol toque a auga, o grupo vai calar. E sen que ninguén o pida.
 
 Se cadra o Ara Solis era iso. Despois acende o frontal, que a baixada ao faro é pola estrada e pasan coches.

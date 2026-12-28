@@ -25,7 +25,7 @@ Ci sono tappe con un bar a metà strada e tappe in cui tra un posto aperto e il 
 - Traccia GPX scaricata sul telefono, per usarla senza connessione.
 - Batteria esterna: cercare campo dove non ce n’è consuma parecchio.
 - Frontale, anche se pensi di arrivare di giorno. Soprattutto se pensi di arrivare di giorno.
-- Pronto soccorso ridotto all’osso: vesciche, bende, telo termico e i tuoi farmaci.
+- Kit di pronto soccorso ridotto all’osso: vesciche, bende, telo termico e i tuoi farmaci.
 - Fischietto. Non pesa niente e si sente dove la voce non arriva.
 
 ## Quello che resta a casa

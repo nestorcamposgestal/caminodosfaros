@@ -117,7 +117,7 @@ Pasada la praia de Lobeiras empieza un tramo que no salía en ningún folleto ha
 
 ## La duna que sube al monte
 
-En Santa Mariña hay un muelle y unas barcas, y nada que comprar. Desde el coído se coge una vereda de pescadores, o camiño das Crabas, que rodea punta Veo a unos treinta metros sobre el mar. Encima queda la duna de Monte Branco, que el viento ha ido empujando ladera arriba hasta los ciento cincuenta metros. No se sube. Las matas bajas del borde son caramiñas, la planta que da nombre a Camariñas, y cada una lleva años sujetando esa arena.
+En Santa Mariña hay un muelle y unas barcas, y nada que comprar. Desde el coído se coge una vereda de pescadores, el camiño das Crabas, que rodea punta Veo a unos treinta metros sobre el mar. Encima queda la duna de Monte Branco, que el viento ha ido empujando ladera arriba hasta los ciento cincuenta metros. No se sube. Las matas bajas del borde son camariñas, la planta que da nombre a Camariñas, y cada una lleva años sujetando esa arena.
 
 Al dar la vuelta a la punta sale el Trece entero, con Punta Boi al fondo. Llevas cien kilómetros desde Malpica y quedan otros cien. Si hay que elegir un sitio para darse cuenta de dónde te has metido, es este.
 

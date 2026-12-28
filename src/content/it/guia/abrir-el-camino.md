@@ -5,17 +5,17 @@ resumen: "Dicembre 2012: sei amici e due cani partono da Malpica senza sapere da
 
 **Venerdì 7 dicembre 2012.** Il fine settimana lungo della Costituzione, con le giornate più corte dell’anno. Sei trasnos (folletti) e due cani partono dal porto di Malpica con un piano che sta in una frase: arrivare a Fisterra senza staccarsi dall’acqua.
 
-Non rimasero in sei a lungo. Andando verso il faro di Nariga uno si fece male e si fermò lì. In quattro proseguirono, e a Niñóns arrivarono che era già notte, con un paio di torce e camminando sopra la scogliera. Da lì viene un consiglio che questo sito ti ripete fino alla nausea: il finale della prima tappa si fa di giorno.
+Non rimasero in sei a lungo. Andando verso il faro di Nariga uno si fece male e si fermò lì. Gli altri proseguirono, e a Niñóns arrivarono che era già notte, con un paio di torce e camminando sopra la scogliera. Da lì viene un consiglio che questo sito ti ripete fino alla nausea: il finale della prima tappa si fa di giorno.
 
 ## Scoprire quello che c’era già
 
-La costa non era terra vergine. C’erano sentieri di pescatori, sterrate di montagna e qualche tratto di percorsi precedenti, come quello promosso dall’associazione Neria nel 2010. Quello che nessuno aveva fatto era cucire tutto insieme. Secondo i conti dell’associazione dei trasnos, su duecento chilometri ce n’erano circa **centoventi** in cui non passava nessun percorso escursionistico.
+La costa non era terra vergine. C’erano sentieri di pescatori, sterrate di montagna e qualche tratto di percorsi precedenti, come quello promosso dall’associazione Neria nel 2010. Quello che nessuno aveva fatto era cucire tutto insieme. Secondo i conti dell’associazione dei trasnos, su duecento chilometri ce n’erano circa **centoventi** dove non passava nessun percorso escursionistico.
 
 Quindi il metodo fu provare. Prendere un sentiero, vedere che moriva in mezzo ai ginestroni, tornare indietro, provare quello accanto. A Seiruga si tolsero gli scarponi e guadarono il fiume. Si fa ancora così.
 
 ## Gennaio
 
-Uscirono nei fine settimana in cui potevano, e **a gennaio 2013** arrivarono al faro di Fisterra. Il loro stesso sito dà due date, il 19 e il 26, e non saremo noi a fare da arbitri. Quel tracciato non era quello di adesso: in molti punti erano passati da dove si poteva, non da dove era bello.
+Uscivano nei fine settimana in cui potevano, e **a gennaio 2013** arrivarono al faro di Fisterra. Il loro stesso sito dà due date, il 19 e il 26, e non saremo noi a fare da arbitri. Quel tracciato non era quello di adesso: in molti punti erano passati da dove si poteva, non da dove era bello.
 
 Nel frattempo, il 20 dicembre, avevano aperto un blog.
 

@@ -6,13 +6,13 @@ epoca: "Leggenda, e dal 2012"
 
 Se in una casa galiziana la mattina si trovavano i piatti per terra, il gomitolo tutto un nodo e le chiavi nella pentola, non era stato il gatto. Era stato il trasno.
 
-Il trasno è il folletto domestico della zona. Non è cattivo, è molesto. Traffica, fa rumore, sposta le cose e si diverte a guardarti mentre le cerchi. C’è un proverbio che lo riassume: *nunca se farta o trasno de facer trasnadas* (il trasno non è mai stufo di fare dispetti).
+Il trasno è il folletto domestico della zona. Non è cattivo, è un rompiscatole. Traffica, fa rumore, sposta le cose e si diverte a guardarti mentre le cerchi. C’è un proverbio che lo riassume: *nunca se farta o trasno de facer trasnadas* (il trasno non è mai stufo di fare dispetti).
 
 ## Come toglierselo di torno
 
 Il rimedio più conosciuto consiste nell’approfittare del suo unico punto debole, che è far di conto. Gli si lascia a portata di mano una ciotola piena di miglio minuto. Il trasno non può fare a meno di rovesciarla, e poi non può fare a meno di raccogliere il miglio contando i chicchi. Siccome oltre i primi numeri non va, perde il conto e ricomincia, una volta dopo l’altra, finché si annoia e trasloca a casa del vicino.
 
-L’etnografo Antonio Reigosa ha raccolto diverse di queste storie in un articolo del 2019 su Antonio Fraguas, uno dei grandi studiosi della cultura popolare galiziana. In una il trasno si traveste da agnello e si fa trovare per strada da certe ragazze che vanno al mulino. Loro se lo prendono in grembo, perché fa freddo e fa pena. Quando è bello caldo, salta a terra e se ne va gridando che le nenas do muíño (le ragazze del mulino) gli hanno scaldato il culo. Fraguas raccontava anche che uno era entrato nella stalla di casa sua. Sotto forma di agnello bianco, naturalmente.
+L’etnografo Antonio Reigosa ha raccolto diverse di queste storie in un articolo del 2019 su Antonio Fraguas, uno dei grandi studiosi della cultura popolare galiziana. In una di queste il trasno si traveste da agnello e si fa trovare per strada da certe ragazze che vanno al mulino. Loro se lo prendono in grembo, perché fa freddo e fa pena. Quando è bello caldo, salta a terra e se ne va gridando che le nenas do muíño (le ragazze del mulino) gli hanno scaldato il culo. Fraguas raccontava anche che uno era entrato nella stalla di casa sua. Sotto forma di agnello bianco, naturalmente.
 
 Fin qui, la leggenda.
 

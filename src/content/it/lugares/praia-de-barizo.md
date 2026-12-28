@@ -7,6 +7,6 @@ Barizo è una spiaggetta con una doccia, una fontana e una virtù enorme: ha dei
 
 Fai i conti qui, perché dopo Barizo non ci sono servizi fino alla fine della tappa. Acqua, cibo e un’occhiata all’orologio: ti restano il monte Nariga, che è la parte più dura della giornata, e il tratto dal faro a Niñóns, che non conviene fare con poca luce. Se sei al limite, è adesso che devi decidere, non mezz’ora più tardi.
 
-Con la burrasca, passa a vedere la Pedra das Garzas, dove il mare si rompe quasi sopra la riva. Dal sentiero, senza scendere.
+Con la burrasca, passa a vedere la Pedra das Garzas, dove il mare si infrange quasi a riva. Dal sentiero, senza scendere.
 
 Poi attraversi la sabbia, sali tra gli eucalipti fino alla strada e prosegui verso il porto, un molo riparato sotto le scogliere, dove nelle notti d’estate c’è gente con la canna che aspetta i calamari. Dove finiscono i capanni comincia la salita.

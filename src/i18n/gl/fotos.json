@@ -1,0 +1,925 @@
+{
+  "aldea-do-roncudo": {
+    "alt": "A aldea do Roncudo vista desde o aire, unha manchea de casas a carón da estrada entre monte baixo e leiras.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "ara-solis": {
+    "alt": "O sol baixa sobre o mar no cabo Fisterra, a carón do illote do Centolo."
+  },
+  "ara-solis-2": {
+    "alt": "O sol escóndese no mar de Fisterra, co illote do Centolo á esquerda."
+  },
+  "ara-solis-3": {
+    "alt": "Unha parella de costas agarda a posta de sol no cabo Fisterra."
+  },
+  "arou": {
+    "alt": "Arou e as súas praias vistos entre os piñeiros, coa costa cara a Camelle ao fondo."
+  },
+  "arou-2": {
+    "alt": "Un hórreo de pedra con tellado vermello a carón da praia de Arou."
+  },
+  "arou-3": {
+    "alt": "As casas de cores de Arou ao pé do monte, cun muro de pedra diante."
+  },
+  "arou-4": {
+    "alt": "Un hórreo de pedra en Arou, entre herba alta, co mar detrás."
+  },
+  "bolboreta": {
+    "alt": "Unha bolboreta macaón sobre flores brancas preto da praia de Soesto."
+  },
+  "cabo-da-nave": {
+    "alt": "O cabo da Nave e o seu illote sobre as ondas, vistos desde a praia de Mar de Fóra."
+  },
+  "cabo-da-nave-2": {
+    "alt": "A ladeira verde e o cantil do cabo da Nave na outra banda da praia de Mar de Fóra."
+  },
+  "cabo-da-nave-3": {
+    "alt": "O cabo da Nave en silueta sobre o mar, coa luz alaranxada da tarde."
+  },
+  "cabo-san-adrian": {
+    "alt": "A ermida de San Adrián, branca, entre toxo en flor, coas Sisargas asomando detrás."
+  },
+  "cabo-san-adrian-2": {
+    "alt": "As illas Sisargas vistas desde a ladeira do cabo San Adrián, con ondas na beira."
+  },
+  "cabo-san-adrian-3": {
+    "alt": "A espadana da ermida de San Adrián en silueta, co sol entre as nubes sobre o mar."
+  },
+  "cabo-san-adrian-4": {
+    "alt": "Malpica na outra banda da auga, vista desde o lado do cabo San Adrián."
+  },
+  "camarina": {
+    "alt": "Bagas brancas de camariña (Corema album) entre as súas follas finas e verdes."
+  },
+  "camarina-2": {
+    "alt": "Unha mata de camariña na area, preto do Cemiterio dos Ingleses."
+  },
+  "camarina-3": {
+    "alt": "Flor masculina de camariña vista de preto, cos estames vermellos.",
+    "nota": "Foto feita en Portugal"
+  },
+  "camarinas": {
+    "alt": "Barcos de pesca no porto de Camariñas, coas casas detrás."
+  },
+  "camarinas-2": {
+    "alt": "A beira de Camariñas con algas ao descuberto e o porto na outra banda da auga."
+  },
+  "camarinas-3": {
+    "alt": "Barcas varadas coa marea baixa no porto de Camariñas, a carón dun muro de pedra."
+  },
+  "camarinas-4": {
+    "alt": "Nasas amoreadas no porto de Camariñas, cos pantaláns e a vila detrás."
+  },
+  "camelle": {
+    "alt": "O porto de Camelle, con barcas fondeadas e casas de cores ao pé do monte."
+  },
+  "camelle-2": {
+    "alt": "Botes de madeira na auga verde do porto de Camelle."
+  },
+  "camelle-3": {
+    "alt": "Costa de croios e rochas rosadas en Camelle, con néboa sobre os montes."
+  },
+  "canduas": {
+    "alt": "Canduas e o esteiro do Anllóns vistos desde Semonte, con casas nas dúas beiras."
+  },
+  "canduas-2": {
+    "alt": "A ría e a barra de area do Anllóns vistas desde o miradoiro das Grelas, co Monte Branco en fronte.",
+    "nota": "Desde o miradoiro das Grelas"
+  },
+  "canduas-3": {
+    "alt": "O cartel do miradoiro das Grelas, con bancos na herba e a ría detrás.",
+    "nota": "No miradoiro das Grelas"
+  },
+  "castelo-de-lourido": {
+    "alt": "Piñeiral e monte baixo do Castelo de Lourido vistos desde o aire, cunha pista de terra que cruza o cume.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "castro-de-borneiro": {
+    "alt": "Muros circulares das casas do castro de Borneiro, entre a herba."
+  },
+  "castro-de-borneiro-2": {
+    "alt": "Muro circular dunha das vivendas do castro de Borneiro."
+  },
+  "castro-de-borneiro-3": {
+    "alt": "Muros de casas circulares e alongadas no castro de Borneiro, co bosque detrás."
+  },
+  "castro-de-borneiro-4": {
+    "alt": "Unha laxe de pedra chantada entre muros no castro de Borneiro, parte dunha construción con forno."
+  },
+  "castro-de-castrominan": {
+    "alt": "O promontorio do castro de Castromiñán, rodeado de mar por case todos os lados."
+  },
+  "castro-de-castrominan-2": {
+    "alt": "O castro de Castromiñán visto desde o aire: o promontorio de herba, os sendeiros e o mar rompendo arredor.",
+    "nota": "Vista aérea de outubro de 2023"
+  },
+  "castro-de-castrominan-3": {
+    "alt": "A praia de Arnela con marea baixa, algas na area e un monte a cada lado.",
+    "nota": "Na praia de Arnela, ao sur do castro"
+  },
+  "cemiterio-dos-ingleses": {
+    "alt": "Pasarela cara ao Cemiterio dos Ingleses, un recinto baixo de pedra, illado fronte ao mar."
+  },
+  "cemiterio-dos-ingleses-2": {
+    "alt": "Moreas de pedras en equilibrio ao solpor, a carón do Cemiterio dos Ingleses."
+  },
+  "cemiterio-dos-ingleses-3": {
+    "alt": "A entrada de pedra do Cemiterio dos Ingleses, cunha cruz enriba e pequenas ofrendas dentro."
+  },
+  "cemiterio-dos-ingleses-4": {
+    "alt": "A cancela aberta do Cemiterio dos Ingleses e a placa da ruta europea de cemiterios."
+  },
+  "cereixo": {
+    "alt": "O muíño de mareas de Cereixo, unha casa grande de pedra a carón da auga, cunha das torres do pazo detrás."
+  },
+  "cereixo-2": {
+    "alt": "As Torres de Cereixo, un pazo de granito con ameas, detrás dun muro rematado con cruces."
+  },
+  "cereixo-3": {
+    "alt": "A igrexa románica de Santiago de Cereixo, coa súa espadana."
+  },
+  "cereixo-4": {
+    "alt": "Relevo da igrexa de Cereixo que representa o traslado do apóstolo Santiago en barca."
+  },
+  "corme": {
+    "alt": "Barcas e un pesqueiro no porto de Corme nun día nubrado."
+  },
+  "corme-2": {
+    "alt": "O porto de Corme en calma, con decenas de lanchas a carón do espigón."
+  },
+  "corme-3": {
+    "alt": "A Furna do Osmo, unha cova aberta no cantil, con area branca diante.",
+    "nota": "Na praia da Furna do Osmo, en Corme"
+  },
+  "corme-4": {
+    "alt": "Veleiros fondeados en Corme en branco e negro, con nubes baixas sobre o monte."
+  },
+  "cormoran": {
+    "alt": "Un corvo mariño cristado de plumaxe negra verdosa pousado nunha rocha con liques.",
+    "nota": "Foto tomada na Bretaña"
+  },
+  "cormoran-2": {
+    "alt": "Dous corvos mariños cristados sobre unha rocha das illas Cíes.",
+    "nota": "Foto tomada nas illas Cíes"
+  },
+  "costa-da-tremosa": {
+    "alt": "Costa de rocha ao norte de Punta Roncudo, en dirección á Tremosa, co mar batendo nunha cala.",
+    "nota": "Vista desde o Roncudo cara á Tremosa"
+  },
+  "costa-da-tremosa-2": {
+    "alt": "Auga branca entre dous lombos de rocha, con ceo escuro sobre o mar.",
+    "nota": "A carón de Punta Roncudo"
+  },
+  "costa-da-tremosa-3": {
+    "alt": "A costa da Tremosa vista desde o aire: mato, cantil escuro e escuma no bordo.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "costa-de-nariga": {
+    "alt": "Rochas redondeadas de Punta Nariga que baixan ata o mar, co sol reflectido na auga."
+  },
+  "costa-de-nariga-2": {
+    "alt": "Rocha de granito duns catro metros en Punta Nariga, baleirada pola erosión coma se abrise a boca."
+  },
+  "costa-de-nariga-3": {
+    "alt": "A costa de Nariga vista desde o aire: granito e mato ata o bordo e ondas nas calas.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "dolmen-de-dombate": {
+    "alt": "O dolmen de Dombate dentro do edificio de madeira e cristal que o protexe."
+  },
+  "dolmen-de-dombate-2": {
+    "alt": "Pinturas vermellas e negras sobre unha laxe en Dombate."
+  },
+  "dolmen-de-dombate-3": {
+    "alt": "O dolmen de Dombate de fronte, coa fila de pequenos ídolos de pedra diante da entrada."
+  },
+  "dolmen-de-dombate-4": {
+    "alt": "O dolmen de Dombate ao aire libre durante as escavacións, coa coiraza de pedras á vista.",
+    "nota": "Foto de 2009, antes do edificio que hoxe o cobre"
+  },
+  "dombate": {
+    "alt": "O dolmen de Dombate iluminado sobre fondo negro, coa cámara e o corredor de laxes."
+  },
+  "dombate-2": {
+    "alt": "Varios dos pequenos ídolos de pedra que apareceron á entrada do dolmen de Dombate.",
+    "nota": "No museo do castelo de San Antón, na Coruña"
+  },
+  "dombate-3": {
+    "alt": "Unha laxe pintada do dolmen de Dombate, con triángulos e liñas vermellas sobre fondo branco."
+  },
+  "duna-de-monte-branco": {
+    "alt": "A duna rampante do Monte Branco de Camariñas, unha lingua de area que gabea pola ladeira."
+  },
+  "duna-de-monte-branco-2": {
+    "alt": "A duna do Monte Branco de lonxe, unha mancha clara na ladeira sobre a praia do Trece."
+  },
+  "duna-de-monte-branco-3": {
+    "alt": "A duna do Monte Branco vista desde o aire: a lingua de area branca sobe pola ladeira ata o piñeiral.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "encaixe": {
+    "alt": "Almofada de encaixe de Camariñas cos seus palillos de madeira, alfinetes de cores e o encaixe a medio facer."
+  },
+  "encaixe-2": {
+    "alt": "Mostras de encaixe de Camariñas sobre un panel vermello no Museo do Encaixe."
+  },
+  "encaixe-3": {
+    "alt": "Encaixe a medio facer suxeito con alfinetes de cores, cos fíos tensos cara aos palillos."
+  },
+  "enseada-da-basa": {
+    "alt": "A enseada da Basa, con area clara, algas na beira e piñeiral arredor."
+  },
+  "enseada-da-basa-2": {
+    "alt": "O piñeiral da enseada da Basa, co chan cuberto de arume e a praia entre os troncos."
+  },
+  "enseada-da-basa-3": {
+    "alt": "Beira da enseada da Basa coa marea baixa, piñeiros ata a auga e a outra banda ao fondo."
+  },
+  "estuario-do-anllons": {
+    "alt": "O esteiro do Anllóns con Ponteceso ao fondo, visto desde unha ladeira de piñeiros."
+  },
+  "estuario-do-anllons-2": {
+    "alt": "Beira do Anllóns preto da desembocadura, con xuncos e as pólas dun eucalipto."
+  },
+  "estuario-do-anllons-3": {
+    "alt": "O esteiro coa marea baixa, bancos de area e casas na ladeira entre a néboa.",
+    "nota": "Foto de 1992"
+  },
+  "etapa-1": {
+    "alt": "Estrada que serpea entre toxo en flor e rochas de granito ata o faro de Punta Nariga."
+  },
+  "etapa-2": {
+    "alt": "Praia de Balarés, de auga turquesa e piñeiral detrás, vista desde unha ladeira de toxo en flor."
+  },
+  "etapa-3": {
+    "alt": "O río Anllóns debuxa curvas entre marismas a carón de Ponteceso, visto desde o alto entre piñeiros."
+  },
+  "etapa-4": {
+    "alt": "Queiroga morada e toxo amarelo cobren a costa entre Camelle e a praia de Traba, con rochas ao fondo."
+  },
+  "etapa-5": {
+    "alt": "O faro Vilán e os illotes de Vilán de Fóra entre a bruma, con ondas e rochas avermelladas diante."
+  },
+  "etapa-6": {
+    "alt": "Un bote vermello e branco fondeado na ría de Camariñas, coa vila reflectida na auga quieta."
+  },
+  "etapa-7": {
+    "alt": "A illa do Castelo, un illote unido a terra por un pedregal, rodeada de escuma no cabo Touriñán."
+  },
+  "etapa-8": {
+    "alt": "O cabo Fisterra desde o aire despois da posta de sol, co faro arriba e ondas ao pé do cantil."
+  },
+  "farera-de-vilan": {
+    "alt": "O faro Vilán no alto da rocha e, abaixo, o edificio branco unido á torre por un túnel."
+  },
+  "farera-de-vilan-2": {
+    "alt": "O edificio do faro Vilán, branco con porta e fiestras vermellas, e a torre asomando detrás."
+  },
+  "farera-de-vilan-3": {
+    "alt": "A máquina que lle daba electricidade ao faro Vilán, na exposición do edificio do faro."
+  },
+  "farera-de-vilan-4": {
+    "alt": "A porta vermella do edificio do faro, co rótulo «Faro de Cabo Villano»."
+  },
+  "faro-fisterra": {
+    "alt": "Fachada do faro de Fisterra, un edificio branco de tres alturas coa lanterna enriba."
+  },
+  "faro-fisterra-2": {
+    "alt": "O cabo Fisterra desde o aire, verde e rodeado de escuma, co faro no alto."
+  },
+  "faro-fisterra-3": {
+    "alt": "A torre octogonal de granito do faro de Fisterra vista desde abaixo."
+  },
+  "faro-fisterra-4": {
+    "alt": "O faro de Fisterra ao final do cabo, visto desde o alto do monte, co mar polos dous lados."
+  },
+  "faro-fisterra-5": {
+    "alt": "A lanterna do faro de Fisterra de preto, coa óptica de cristal detrás dos vidros en rombo."
+  },
+  "faro-fisterra-6": {
+    "alt": "A luz do faro de Fisterra ilumina a néboa detrás dun piñeiro torto polo vento."
+  },
+  "faro-laxe": {
+    "alt": "O faro de Laxe, unha torre branca e cilíndrica, con ondas rompendo nas rochas do lado."
+  },
+  "faro-laxe-2": {
+    "alt": "O faro de Laxe entre a herba, co mar algo movido detrás e a costa ao lonxe."
+  },
+  "faro-laxe-3": {
+    "alt": "A torre do faro de Laxe iluminada polo sol baixo, cun barco pequeno ao lonxe."
+  },
+  "faro-laxe-4": {
+    "alt": "O faro de Laxe no alto dunha ladeira de queiroga, co sendeiro que chega ata el."
+  },
+  "faro-laxe-5": {
+    "alt": "O faro de Laxe de preto, coa súa lanterna, e un barco laranxa no mar."
+  },
+  "faro-muxia": {
+    "alt": "O faro de Muxía á luz da tarde, co cabo Vilán no horizonte."
+  },
+  "faro-muxia-2": {
+    "alt": "O faro de Muxía sobre as rochas e o mar picado, co cabo Vilán ao fondo."
+  },
+  "faro-muxia-3": {
+    "alt": "O faro de Muxía ao fondo dun campo de pedras redondeadas, baixo un ceo de nubes finas."
+  },
+  "faro-muxia-4": {
+    "alt": "O faro de Muxía de preto, con manchas de ferruxe, e a ondada rompendo detrás."
+  },
+  "faro-muxia-5": {
+    "alt": "O faro de Muxía en silueta mentres o sol se pon entre nubes alaranxadas."
+  },
+  "faro-muxia-6": {
+    "alt": "O faro de Muxía asoma por detrás do muro do santuario da Barca, coa espadana á dereita."
+  },
+  "faro-punta-nariga": {
+    "alt": "O faro de Punta Nariga enmarcado polo oco dunha gran rocha en sombra."
+  },
+  "faro-punta-nariga-2": {
+    "alt": "O faro de Punta Nariga sobre a súa base de pedra, entre rochas e co mar ao fondo."
+  },
+  "faro-punta-nariga-3": {
+    "alt": "O faro de Punta Nariga de lonxe, branco sobre un saínte de granito dourado."
+  },
+  "faro-punta-nariga-4": {
+    "alt": "O faro de Punta Nariga aceso, co ceo azul escuro da noite."
+  },
+  "faro-punta-nariga-5": {
+    "alt": "A torre de Punta Nariga desde abaixo e, na proa do edificio, a figura de bronce que mira ao mar."
+  },
+  "faro-punta-nariga-6": {
+    "alt": "Punta Nariga ao lonxe con mar de temporal e raios de sol que se coan entre as nubes."
+  },
+  "faro-roncudo": {
+    "alt": "O faro Roncudo, pequeno e branco, sobre as rochas e baixo un ceo de nubes douradas."
+  },
+  "faro-roncudo-2": {
+    "alt": "Dúas cruces brancas sobre as rochas e, ao fondo, o faro Roncudo fronte ao mar."
+  },
+  "faro-roncudo-3": {
+    "alt": "O faro Roncudo sobre un promontorio de rocha con nubes brancas detrás."
+  },
+  "faro-roncudo-4": {
+    "alt": "Camiño que sobe ao faro Roncudo entre a néboa, cunha cruz branca sobre as rochas."
+  },
+  "faro-roncudo-5": {
+    "alt": "O faro Roncudo a contraluz, coa pista que leva á porta e nubes en abano."
+  },
+  "faro-roncudo-6": {
+    "alt": "O faro Roncudo sobre un pedestal de rochas grises, con ceo azul."
+  },
+  "faro-sisargas": {
+    "alt": "Gaivotas en voo sobre o faro das illas Sisargas, un edificio de pedra coa torre enriba."
+  },
+  "faro-sisargas-2": {
+    "alt": "Unha lancha vermella cruza a auga turquesa entre as rochas das illas Sisargas."
+  },
+  "faro-sisargas-3": {
+    "alt": "A Sisarga Grande, verde e de cantís claros, vista desde a costa de Malpica."
+  },
+  "faro-sisargas-4": {
+    "alt": "O faro das Sisargas no alto da illa, rodeado de herba e rocha."
+  },
+  "faro-sisargas-5": {
+    "alt": "As Sisargas en silueta baixo un ceo de tormenta, co faro no centro."
+  },
+  "faro-sisargas-6": {
+    "alt": "Edificio abandonado nas illas Sisargas, cos muros escascados e unha gaivota en voo."
+  },
+  "faro-tourinan": {
+    "alt": "O faro novo e o faro vello do cabo Touriñán no alto dunha ladeira de rocha."
+  },
+  "faro-tourinan-2": {
+    "alt": "A torre branca do faro Touriñán a carón do faro antigo, unha casa baixa con lanterna."
+  },
+  "faro-tourinan-3": {
+    "alt": "Os dous faros de Touriñán a contraluz ao final da tarde."
+  },
+  "faro-tourinan-4": {
+    "alt": "O faro Touriñán aceso ao anoitecer sobre un mar en calma."
+  },
+  "faro-tourinan-5": {
+    "alt": "Os dous faros de Touriñán de lonxe, sobre un cantil escuro co mar cheo de escuma."
+  },
+  "faro-tourinan-6": {
+    "alt": "A torre branca de Touriñán vista desde o pé, coa ferruxe asomando no balcón."
+  },
+  "faro-vilan": {
+    "alt": "O faro Vilán, unha torre de pedra octogonal, no alto dun penedo de granito alaranxado."
+  },
+  "faro-vilan-2": {
+    "alt": "O faro Vilán en silueta ao anoitecer, coa estrada facendo curvas pola ladeira."
+  },
+  "faro-vilan-3": {
+    "alt": "O faro Vilán co edificio branco ao pé e o túnel que sobe pola rocha ata a torre."
+  },
+  "faro-vilan-4": {
+    "alt": "O faro Vilán nun día gris de temporal, coas ondas rompendo ao pé do penedo."
+  },
+  "faro-vilan-5": {
+    "alt": "A antiga óptica do faro Vilán, unha torre de lentes de cristal exposta no edificio do faro."
+  },
+  "faro-vilan-6": {
+    "alt": "Unha gaivota pousada nunha rocha co cabo Vilán e o seu faro desenfocados ao fondo."
+  },
+  "fisterra": {
+    "alt": "Botes de madeira de cores fondeados no porto de Fisterra."
+  },
+  "fisterra-2": {
+    "alt": "O porto de Fisterra con pesqueiros amarrados e os montes detrás."
+  },
+  "fisterra-3": {
+    "alt": "O porto de Fisterra ao anoitecer, cos farois acesos e os barcos nos pantaláns."
+  },
+  "fisterra-4": {
+    "alt": "Unha morea de nasas e cabos no porto de Fisterra, coas casas detrás."
+  },
+  "herba-de-namorar": {
+    "alt": "Flores rosadas de herba de namorar (xénero Armeria).",
+    "nota": "Foto tomada en Escocia"
+  },
+  "lagarto-arnal": {
+    "alt": "Un lagarto arnal, verde con ocelos azuis nos costados, en Fisterra."
+  },
+  "lagoa-de-traba": {
+    "alt": "Pasarela de madeira entre as dunas e a lagoa de Traba."
+  },
+  "lagoa-de-traba-2": {
+    "alt": "Tres persoas de costas na pasarela que cruza o canaval da lagoa de Traba."
+  },
+  "lagoa-de-traba-3": {
+    "alt": "A lagoa de Traba vista desde o aire, entre as dunas da praia e os cultivos do val.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "laxe": {
+    "alt": "A vila de Laxe desde o alto, con tellados vermellos, o porto e a praia."
+  },
+  "laxe-2": {
+    "alt": "Redes de pesca amoreadas no porto de Laxe, coas barcas a contraluz."
+  },
+  "laxe-3": {
+    "alt": "Barcas vermellas e azuis fondeadas no porto de Laxe."
+  },
+  "laxe-4": {
+    "alt": "Laxe desde o aire, entre a súa praia branca e unha cala de rocha escura."
+  },
+  "lires": {
+    "alt": "Lires coa torre da súa igrexa, vista desde a outra banda dos prados do río."
+  },
+  "lires-2": {
+    "alt": "A Pontella Vella, un paso de lousas de pedra sobre o río Castro en Lires."
+  },
+  "lires-3": {
+    "alt": "A igrexa de Santo Estevo de Lires, de granito, coa súa espadana."
+  },
+  "malpica": {
+    "alt": "O porto de Malpica con barcas fondeadas e as casas apertadas no alto da península."
+  },
+  "malpica-2": {
+    "alt": "Casas de cores que soben pola ladeira sobre o porto de Malpica."
+  },
+  "malpica-3": {
+    "alt": "A praia grande de Malpica coa marea baixa e a vila asomada enriba."
+  },
+  "malpica-4": {
+    "alt": "Un barco de pesca con decenas de gaivotas arredor, no mar de Malpica."
+  },
+  "man-de-camelle": {
+    "alt": "A caseta pintada de Man e as súas torres de croios, en Camelle."
+  },
+  "man-de-camelle-2": {
+    "alt": "Escultura de Man feita con pedras unidas, fronte ao mar de Camelle."
+  },
+  "man-de-camelle-3": {
+    "alt": "Montículo de croios e pequenas torres do xardín de Man, en Camelle."
+  },
+  "mar-de-fabula": {
+    "alt": "Unha onda rebenta contra o espigón na costa de Camelle."
+  },
+  "mar-de-fabula-2": {
+    "alt": "Bloques de granito rosado na costa de Camelle, co mar en calma e néboa."
+  },
+  "merexo": {
+    "alt": "A aldea de Merexo vista desde o aire: casas de tella apiñadas entre hortas, prados e monte.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "monte-branco": {
+    "alt": "Desde o Monte Branco, a barra de area que pecha a desembocadura do Anllóns."
+  },
+  "monte-branco-2": {
+    "alt": "A ría de Corme e Laxe desde o Monte Branco, co mar aberto á dereita."
+  },
+  "monte-branco-3": {
+    "alt": "Ponteceso e as curvas do Anllóns vistos desde o Monte Branco, entre piñeiros."
+  },
+  "monte-corpino": {
+    "alt": "Muxía entre dous mares, vista desde as rochas do monte Corpiño."
+  },
+  "monte-corpino-2": {
+    "alt": "As luces de Muxía de noite desde o monte Corpiño, coa lúa arriba."
+  },
+  "monte-corpino-3": {
+    "alt": "Os tellados e o porto de Muxía desde as rochas do monte Corpiño, cunha cruz de pedra en primeiro plano."
+  },
+  "monte-corpino-4": {
+    "alt": "Camiño empedrado que sobe en curva polo monte Corpiño, en branco e negro."
+  },
+  "monte-da-facha": {
+    "alt": "Monte da Facha visto desde o aire, con mato, piñeiros e pistas de terra.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "monte-do-facho": {
+    "alt": "Fisterra e a praia de Langosteira vistas desde as rochas do monte do Facho."
+  },
+  "monte-do-facho-2": {
+    "alt": "Restos da ermida de San Guillerme, cunha laxe escavada no chan, ao pé dunha gran rocha."
+  },
+  "monte-do-facho-3": {
+    "alt": "O cabo e o faro de Fisterra vistos desde unha pista do monte do Facho."
+  },
+  "monte-nariga": {
+    "alt": "Ladeiras de granito de Nariga, coa estrada que baixa cara ao faro."
+  },
+  "monte-nariga-2": {
+    "alt": "Monte de Nariga visto desde o aire, con mato, afloramentos de granito, pistas e un aeroxerador coa súa sombra.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "muxia": {
+    "alt": "Muxía aos pés do monte Corpiño, con barcas na enseada."
+  },
+  "muxia-2": {
+    "alt": "O porto de Muxía, coa praia e as casas ao pé do monte Corpiño."
+  },
+  "muxia-3": {
+    "alt": "Un secadoiro de congro en Muxía, unha armazón de paus de madeira fronte ao mar."
+  },
+  "muxia-4": {
+    "alt": "Decenas de barcas de cores fondeadas na ría, en Muxía.",
+    "nota": "Foto de 1996"
+  },
+  "orcavella": {
+    "alt": "Pista de terra no monte do Facho entre queiroga e toxo, baixo un ceo de nubes grises."
+  },
+  "orcavella-2": {
+    "alt": "Os muros baixos da ermida de San Guillerme, no monte do Facho, coa ría detrás."
+  },
+  "orcavella-3": {
+    "alt": "Nubes baixas e pechadas sobre a ría, vistas desde o monte de San Guillerme."
+  },
+  "os-muinos": {
+    "alt": "A praia dos Muíños, con Camariñas na outra banda da ría."
+  },
+  "os-muinos-2": {
+    "alt": "A praia dos Muíños desde o alto, con dunas, toxo en flor e piñeiral na outra ladeira."
+  },
+  "os-muinos-3": {
+    "alt": "A igrexa de San Xulián de Moraime, de pedra, coa súa torre e a casa reitoral ao lado.",
+    "nota": "En Moraime, ao lado dos Muíños"
+  },
+  "os-trasnos-de-aqui": {
+    "alt": "As casas de Malpica baixo un ceo de tormenta dourado, con paxaros voando enriba."
+  },
+  "os-trasnos-de-aqui-2": {
+    "alt": "Unha vaca en silueta no alto dunha lomba, co ceo rosa do anoitecer.",
+    "nota": "En Corme"
+  },
+  "os-trasnos-de-aqui-3": {
+    "alt": "Unha cruz de pedra en silueta fronte ao mar, con nubes de tormenta.",
+    "nota": "En Malpica"
+  },
+  "penas-de-traba": {
+    "alt": "As Penas de Traba, unha serra de granito recortada, sobre a praia e as ondas."
+  },
+  "penas-de-traba-2": {
+    "alt": "Un gran bloque de granito partido en columnas a carón dunha poza de auga transparente.",
+    "nota": "Na costa entre Camelle e a praia de Traba"
+  },
+  "penas-de-traba-3": {
+    "alt": "A serra de Traba e a praia coa marea baixa, detrás dun campo de fentos secos."
+  },
+  "percebeiros": {
+    "alt": "Dúas cruces brancas sobre unha rocha do Roncudo lembran os que morreron no mar."
+  },
+  "percebeiros-2": {
+    "alt": "Caixas cheas de percebes do Roncudo."
+  },
+  "percebeiros-3": {
+    "alt": "Percebes e mexillóns apiñados nunha greta da rocha.",
+    "nota": "Percebes das illas Cíes"
+  },
+  "pillara": {
+    "alt": "Unha píllara das dunas (Charadrius alexandrinus) na area, entre algas.",
+    "nota": "Foto tomada en Tunisia"
+  },
+  "pillara-2": {
+    "alt": "Unha píllara das dunas de preto, co colar escuro aberto por diante.",
+    "nota": "Foto tomada en Turquía"
+  },
+  "ponte-do-porto": {
+    "alt": "A ponte de pedra da Ponte do Porto sobre o río."
+  },
+  "ponte-do-porto-2": {
+    "alt": "Paseo a carón do río na Ponte do Porto, coas casas en fila na outra beirarrúa."
+  },
+  "ponte-do-porto-3": {
+    "alt": "A fonte dos leóns, de pedra branca, nunha praza axardinada da Ponte do Porto."
+  },
+  "ponte-do-porto-4": {
+    "alt": "O campanario encalado da Ponte do Porto, cun remate de tellas."
+  },
+  "portada-1": {
+    "alt": "O faro Vilán sobre o seu penedo, co edificio branco ao pé e o mar rompendo abaixo."
+  },
+  "portada-2": {
+    "alt": "Vista aérea do cabo Fisterra ao anoitecer, co faro aceso sobre o cantil e escuma arredor."
+  },
+  "portada-3": {
+    "alt": "Posta de sol en Muxía: o faro á esquerda, o santuario da Barca á dereita e as rochas en sombra."
+  },
+  "portada-4": {
+    "alt": "Tres siluetas miran o temporal desde o peirao de Malpica, co espigón e o mar revolto diante."
+  },
+  "portada-5": {
+    "alt": "Unha onda cóase entre dúas rochas do cabo Touriñán co sol a piques de poñerse."
+  },
+  "portada-6": {
+    "alt": "Sendeiro de terra que sobe pola ladeira cara ao faro Vilán, co mar á esquerda."
+  },
+  "praia-de-balares": {
+    "alt": "A area mollada da praia de Balarés, co piñeiral na ladeira."
+  },
+  "praia-de-balares-2": {
+    "alt": "A praia de Balarés coa luz baixa da tarde, o regato na area e o monte detrás."
+  },
+  "praia-de-balares-3": {
+    "alt": "O piñeiral de Balarés, con mesas de pedra entre os troncos."
+  },
+  "praia-de-balares-4": {
+    "alt": "Flores moradas de alelí de mar (Matthiola sinuata) na area de Balarés."
+  },
+  "praia-de-barizo": {
+    "alt": "Curva de area clara da praia de Barizo, con casas na ladeira."
+  },
+  "praia-de-barizo-2": {
+    "alt": "Lanchas fondeadas fronte á praia de Barizo, ao abrigo do monte."
+  },
+  "praia-de-barizo-3": {
+    "alt": "O pequeno peirao de Barizo ao abrigo do monte, coa auga en calma."
+  },
+  "praia-de-barizo-4": {
+    "alt": "A aldea de Barizo entre leiras de millo e piñeiros, coas Sisargas no horizonte."
+  },
+  "praia-de-beo": {
+    "alt": "A praia de Beo, ancha e de area clara, pechada por un cantil ao fondo."
+  },
+  "praia-de-beo-2": {
+    "alt": "Rochas negras e ondas na praia de Beo, cos cantís detrás."
+  },
+  "praia-de-beo-3": {
+    "alt": "Pozas e rochas na area da praia de Beo coa marea baixa."
+  },
+  "praia-de-beo-4": {
+    "alt": "A área recreativa da praia de Beo, con pasarela de madeira, mesas de pedra e herba."
+  },
+  "praia-de-laxe": {
+    "alt": "A praia de Laxe coas casas da vila detrás e uns barcos fondeados."
+  },
+  "praia-de-laxe-2": {
+    "alt": "A praia de Laxe desde a rampla do porto, coa auga clara e os montes detrás."
+  },
+  "praia-de-laxe-3": {
+    "alt": "As casas de Laxe en fila detrás da area, baixo un ceo nubrado."
+  },
+  "praia-de-laxe-4": {
+    "alt": "A praia de Laxe en branco e negro, con pegadas na area, unha cadeira de socorrista e dúas persoas ao lonxe."
+  },
+  "praia-de-lobeiras": {
+    "alt": "Praia de Lobeiras vista desde o aire, con cala de area, baixos e rochas soltas dentro da auga.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "praia-de-mar-de-fora": {
+    "alt": "A praia de Mar de Fóra, encaixada ao pé do monte, vista desde o monte do Facho."
+  },
+  "praia-de-mar-de-fora-2": {
+    "alt": "Camiño empedrado que baixa cara á praia de Mar de Fóra coa luz da tarde."
+  },
+  "praia-de-mar-de-fora-3": {
+    "alt": "A beira de Mar de Fóra en calma, co monte ao fondo."
+  },
+  "praia-de-nemina": {
+    "alt": "Dúas persoas camiñan pola area branca da praia de Nemiña."
+  },
+  "praia-de-nemina-2": {
+    "alt": "O sol baixo reflíctese na enseada de Nemiña."
+  },
+  "praia-de-nemina-3": {
+    "alt": "A praia de Nemiña ao final da tarde, con ondas suaves e o monte ao fondo."
+  },
+  "praia-de-ninons": {
+    "alt": "A praia de Niñóns, unha cala branca entre piñeirais cun illote de rocha diante."
+  },
+  "praia-de-ninons-2": {
+    "alt": "A auga turquesa da enseada de Niñóns vista entre fentos."
+  },
+  "praia-de-ninons-3": {
+    "alt": "Un regato de auga verde bordea a area branca da praia de Niñóns."
+  },
+  "praia-de-ninons-4": {
+    "alt": "Unha furna aberta na rocha de Niñóns, con area dentro e o mar diante."
+  },
+  "praia-de-reira": {
+    "alt": "A Pedra dos Namorados e a costa de Reira, co cabo Vilán detrás."
+  },
+  "praia-de-reira-2": {
+    "alt": "A Pedra do Oso, unha rocha con forma de oso cuberta de liques, co cabo Vilán ao fondo."
+  },
+  "praia-de-reira-3": {
+    "alt": "O cabo Vilán e os seus illotes a contraluz na outra banda dunha enseada.",
+    "nota": "Na enseada de Arneliña"
+  },
+  "praia-de-seaia": {
+    "alt": "Praia de Seaia vista desde o aire, unha media lúa de area clara e auga turquesa entre rochas.",
+    "nota": "Vista aérea de setembro de 2023"
+  },
+  "praia-de-seiruga": {
+    "alt": "A praia de Seiruga desde o aire: o río dá unha última curva pola area antes de saír ao mar."
+  },
+  "praia-de-seiruga-2": {
+    "alt": "A auga da enseada e a praia de Seiruga ao fondo, vistas desde os cantís."
+  },
+  "praia-de-soesto": {
+    "alt": "A praia de Soesto, en media lúa, co mar azul e un outeiro de rocha ao fondo."
+  },
+  "praia-de-soesto-2": {
+    "alt": "Area mollada na praia de Soesto, co outeiro en sombra detrás."
+  },
+  "praia-de-soesto-3": {
+    "alt": "Pasarela de madeira que cruza as dunas de Soesto."
+  },
+  "praia-de-soesto-4": {
+    "alt": "A praia de Soesto a contraluz, con nubes finas e ondas na beira."
+  },
+  "praia-de-traba": {
+    "alt": "A praia de Traba, longa e branca, baixo as Penas de Traba, vista desde os cantís."
+  },
+  "praia-de-traba-2": {
+    "alt": "A praia de Traba e as casas do val ao pé das Penas de Traba."
+  },
+  "praia-de-traba-3": {
+    "alt": "Herba de duna sobre a area branca da praia de Traba, coa serra ao fondo."
+  },
+  "praia-de-traba-4": {
+    "alt": "Unha persoa camiña soa pola praia de Traba, en branco e negro."
+  },
+  "praia-do-lago": {
+    "alt": "A praia do Lago, de area lisa, co piñeiral e unha baliza branca ao fondo."
+  },
+  "praia-do-lago-2": {
+    "alt": "Piñeiros e pasarela de madeira na praia do Lago, con Camariñas na outra beira."
+  },
+  "praia-do-lago-3": {
+    "alt": "A lagoa da praia do Lago entre piñeiros, coa barra de area que a separa do mar."
+  },
+  "praia-do-rostro": {
+    "alt": "A praia do Rostro, ancha e con dunas, cunha lámina de auga remansada na area."
+  },
+  "praia-do-rostro-2": {
+    "alt": "A praia do Rostro pérdese ao lonxe detrás da herba das dunas."
+  },
+  "praia-do-rostro-3": {
+    "alt": "Unha mata de cardo marítimo na area da praia do Rostro."
+  },
+  "praia-do-rostro-4": {
+    "alt": "Unha bandada de gaivotas levanta o voo sobre a auga remansada da praia do Rostro."
+  },
+  "praia-do-trece": {
+    "alt": "A praia do Trece e o seu campo de dunas, co Monte Branco e a súa duna rampante ao fondo."
+  },
+  "praia-do-trece-2": {
+    "alt": "Temporal na praia do Trece, con ceo negro e ondas brancas."
+  },
+  "praia-do-trece-3": {
+    "alt": "A praia do Trece desde o monte, con mato e pequenas calas ata a punta."
+  },
+  "praia-do-trece-4": {
+    "alt": "Pozas entre rochas na praia do Trece, co bordo branco de algas e sal."
+  },
+  "praia-dos-cristais": {
+    "alt": "Miles de cristais puídos polo mar, verdes, brancos e castaños, cobren a praia dos Cristais."
+  },
+  "praia-dos-cristais-2": {
+    "alt": "Cristais redondeados da praia dos Cristais vistos de preto, coas rochas detrás."
+  },
+  "praia-dos-cristais-3": {
+    "alt": "Mosaico feito con cristais de cores nun muro de pedra a carón da praia dos Cristais."
+  },
+  "praia-dos-cristais-4": {
+    "alt": "As rochas da praia dos Cristais desde o aire, entre escuma, coa rampla que baixa á cala."
+  },
+  "prestige": {
+    "alt": "Voluntarios con fundas brancas e máscara recollen fuel do Prestige nunha praia galega.",
+    "nota": "Foto tomada en Lariño (Carnota), ao sur de Fisterra"
+  },
+  "prestige-2": {
+    "alt": "Rochas cubertas de fuel do Prestige en Muxía e unha persoa limpando na area."
+  },
+  "prestige-3": {
+    "alt": "A Ferida, o monólito partido que lembra en Muxía a marea negra do Prestige."
+  },
+  "punta-buitra": {
+    "alt": "Punta Buitra vista desde o aire: o mar rompe contra o cantil e un sendeiro chega case ata o bordo.",
+    "nota": "Vista aérea de outubro de 2023"
+  },
+  "punta-do-rostro": {
+    "alt": "Cantís verdes que caen ao mar a carón da punta do Rostro."
+  },
+  "punta-do-rostro-2": {
+    "alt": "Costa de rocha escura co mar batendo entre Arnela e O Rostro."
+  },
+  "punta-do-rostro-3": {
+    "alt": "A punta do Rostro vista desde o aire, co cantil en sombra e o principio da praia á dereita.",
+    "nota": "Vista aérea de outubro de 2023"
+  },
+  "rego-dos-muinos": {
+    "alt": "Un dos muíños do rego dos Muíños, en Borneiro, con paredes de pedra e tellado de lousas."
+  },
+  "rego-dos-muinos-2": {
+    "alt": "Pasarela de madeira que segue o rego dos Muíños entre herba e árbores."
+  },
+  "rego-dos-muinos-3": {
+    "alt": "O muíño de Ferreiro, no rego dos Muíños, coa auga caendo da canle."
+  },
+  "ria-de-lires": {
+    "alt": "O río Castro ábrese na ría de Lires entre xuncos e eucaliptos."
+  },
+  "ria-de-lires-2": {
+    "alt": "A boca da ría de Lires, coa auga verde entre bancos de area."
+  },
+  "ria-de-lires-3": {
+    "alt": "O sol ponse na boca da ría de Lires, entre bancos de area."
+  },
+  "ria-de-lires-4": {
+    "alt": "Marisma da ría de Lires, con xuncos e auga pouco fonda."
+  },
+  "ribeira-de-viseo": {
+    "alt": "Ladeiras verdes que caen a unha cala preto de Moreira e do cabo Touriñán.",
+    "nota": "Cala próxima, a carón do cabo Touriñán"
+  },
+  "rocas-de-santa-marina": {
+    "alt": "Dúas rochas talladas pola erosión en Santa Mariña: quen fixo a foto viu un golfiño de parola cun tiburón."
+  },
+  "rocas-de-santa-marina-2": {
+    "alt": "Dúas persoas de costas entre as rochas lisas da enseada do Colludo, preto de Santa Mariña."
+  },
+  "rocas-de-santa-marina-3": {
+    "alt": "Gaivotas pousadas en rochas con liques alaranxados fronte a un illote de granito."
+  },
+  "santa-marina": {
+    "alt": "O pequeno porto de Santa Mariña, con lanchas abrigadas entre as rochas."
+  },
+  "santa-marina-2": {
+    "alt": "Flores amarelas entre a herba e rochas de granito en Santa Mariña."
+  },
+  "santa-marina-3": {
+    "alt": "Lanchas de pesca varadas sobre remolques en Santa Mariña."
+  },
+  "santa-marina-4": {
+    "alt": "Unha cala de area preto de Santa Mariña, cunha persoa sentada nunha rocha."
+  },
+  "senda-do-anllons": {
+    "alt": "Un bote verde amarrado entre as canas da beira do río Anllóns."
+  },
+  "senda-do-anllons-2": {
+    "alt": "Marisma do Anllóns coa auga quieta e manchas de xunco."
+  },
+  "senda-do-anllons-3": {
+    "alt": "Paseo de lousas a carón do esteiro do Anllóns, co monte e a area ao fondo."
+  },
+  "senda-do-anllons-4": {
+    "alt": "O río Anllóns coa marea alta en Ponteceso, cunha barca branca e herba ata a beira."
+  },
+  "toxo": {
+    "alt": "Flores amarelas de toxo (Ulex europaeus) vistas de preto.",
+    "nota": "Foto tomada en Inglaterra"
+  },
+  "toxo-2": {
+    "alt": "Toxo e queiroga en flor fronte ao mar, preto do Grove.",
+    "nota": "Foto tomada no Grove"
+  },
+  "virxe-da-barca": {
+    "alt": "O santuario da Virxe da Barca coa última luz do día e xente repartida polas rochas."
+  },
+  "virxe-da-barca-2": {
+    "alt": "A pedra dos Cadrís a contraluz mentres se pon o sol en Muxía."
+  },
+  "virxe-da-barca-3": {
+    "alt": "A pedra dos Cadrís, con forma de ril, sobre as laxes de granito da Barca."
+  },
+  "virxe-do-monte": {
+    "alt": "O santuario da Barca e o faro de Muxía na outra banda da ría, desde o alto da Virxe do Monte."
+  },
+  "virxe-do-monte-2": {
+    "alt": "A ermida da Virxe do Monte vista desde o aire, soa entre o piñeiral e as rochas onde rompe o mar.",
+    "nota": "Vista aérea de setembro de 2023"
+  }
+}

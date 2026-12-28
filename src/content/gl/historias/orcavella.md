@@ -4,7 +4,7 @@ entradilla: "Viviu 176 anos, mataba coa mirada e comía os nenos. Cando cansou, 
 epoca: "Lenda, escrita en 1583"
 ---
 
-Se sobes ao monte do Facho a última hora e oes algo entre as rochas, seguramente sexa o vento. No século XVI terías apertado o paso.
+Se sobes ao monte do Facho a última hora e oes algo entre as rochas, seguramente sexa o vento. No século XVI apertarías o paso.
 
 ## O que contou Medrano
 

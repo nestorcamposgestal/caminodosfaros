@@ -1,6 +1,6 @@
 ---
 titulo: "Encaixe, music for bobbins"
-entradilla: "In Camariñas they’ve been making bobbin lace for centuries, and nobody knows for certain how it started. There’s a version with a mermaid, another with an Italian castaway and another with noblemen who came back from Flanders well married."
+entradilla: "In Camariñas they’ve been making bobbin lace for centuries, and nobody knows for certain how it started. There’s a version with a mermaid, another with an Italian shipwreck and another with noblemen who came back from Flanders well married."
 epoca: "Since the 17th century, at least"
 ---
 

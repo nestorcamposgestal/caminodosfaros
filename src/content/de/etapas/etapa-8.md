@@ -20,7 +20,7 @@ tramos:
     texto: "Zwei Buchten, ein kurzer, jäher Anstieg und der Abstieg nach A Mexadoira, wo es mitten durch die Steilwand geht. Das sind keine vier Kilometer zum Plaudern. Vorher gibt es einen Ausstieg landeinwärts, am Monte da Vela, km 8,7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Knapp zwei Kilometer weicher Sand, und dafür zahlst du. Hinter dem Strand geht es hinauf zu den Klippen der Punta do Rostro, dann kommen der Castro von Castromiñán und kurz vor Arnela ein Wäldchen mit dem einzigen Schatten des Tages."
+    texto: "Knapp zwei Kilometer weicher Sand, und dafür zahlst du. Hinter dem Strand geht es hinauf zu den Klippen der Punta do Rostro, dann kommen der Castro von Castromiñán und kurz vor Arnela ein Wäldchen mit Schatten, und der ist heute knapp."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "Der letzte große Aufstieg: über zwei Kilometer mit 11 % an einem Hang, der ins Meer abfällt. Die erste Hälfte verlangt Aufmerksamkeit, die zweite ist nur noch steil. Füll an der Fonte de Punta Longa auf, falls sie nicht trocken ist."
@@ -82,7 +82,7 @@ Dann öffnet sich O Rostro. Knapp zwei Kilometer Sand und ein Meer, gegen das ma
 
 Von der Punta do Rostro siehst du die Stelle, an der es am 5. Dezember 1987 mit der *Cason* zu Ende ging. Der Frachter hatte elfhundert Tonnen Chemikalien an Bord, er brannte, und von seinen 31 Mann Besatzung überlebten acht. Fünf Tage später leerten die Explosionen der Ladung und eine Radiomeldung über eine Giftwolke, die Stunden danach dementiert wurde, die ganze Gegend in einer Nacht: Rund zwölftausend Menschen flohen in Autos, Bussen und Fischlastern. Wer hier älter als fünfundvierzig ist, kann dir sagen, wo er in jener Nacht geschlafen hat.
 
-Der Castro (eisenzeitliche Wallsiedlung) von Castromiñán liegt ein Stück weiter, zugewachsen mit Stechginster, und zwei Wälle lassen sich erahnen. Den Platz hat man aus demselben Grund gewählt, aus dem du stehen bleibst: Man sieht alles, und herauf kommt man fast von keiner Seite. Dann folgen ein kleiner Wald, der einzige Schatten der Etappe, und Arnela, allein zwischen zwei Kaps.
+Der Castro (eisenzeitliche Wallsiedlung) von Castromiñán liegt ein Stück weiter, zugewachsen mit Stechginster, und zwei Wälle lassen sich erahnen. Den Platz hat man aus demselben Grund gewählt, aus dem du stehen bleibst: Man sieht alles, und herauf kommt man fast von keiner Seite. Dann folgen ein kleiner Wald, etwas von dem wenigen Schatten der Etappe, und Arnela, allein zwischen zwei Kaps.
 
 Das Cabo da Nave nimmst du langsam. Gut zwei Kilometer Hang, mit Ziegen an Stellen, an denen eigentlich keine Ziege Platz hat, bis hinauf zu den Antennen. Von oben liegt schon alles vor dir. Es bleiben ein Strand, Mar de Fóra, und ein Berg. Hinter dem Berg steht der Leuchtturm.
 

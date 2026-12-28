@@ -13,7 +13,7 @@ tramos:
     texto: "Ein guter Kilometer auf dem linken Seitenstreifen der Hauptstraße und in Apligasa eine Kreuzung in der Kurve, ohne Zebrastreifen. Geh sie in Ruhe an und halt die Ohren offen. Danach Kiefernwald und hinunter ans Ufer."
   - desde: "O Curro"
     hasta: "As Grelas"
-    texto: "Flacher, befestigter Spazierweg an der Flussmündung, für jeden geeignet, mit Vogelbeobachtungshütte. Das ist das leichteste Stück des ganzen Camiño. Es kommt auch an den alten Bootswerften von A Telleira vorbei."
+    texto: "Flacher, befestigter Spazierweg an der Flussmündung, für jeden geeignet, mit Vogelbeobachtungshütte. Das ist das leichteste Stück des ganzen Camiño. Auch die alten Bootswerften von A Telleira liegen am Weg."
   - desde: "As Grelas"
     hasta: "Castro de Borneiro"
     texto: "Stetiger, sanfter Anstieg am Rego dos Muíños, das Wasser daneben und fast die ganze Zeit Schatten. Im Winter ist der Boden weich, und die Steine sind grün und glitschig. Wo der Wald aufhört, zweigt der Weg zum Castro ab."

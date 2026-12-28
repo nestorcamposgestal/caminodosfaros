@@ -14,7 +14,7 @@ La luce usciva da un arco elettrico tra due carboni, e per alimentarlo servivano
 
 L’ultima grande ristrutturazione è del 1962. Di quell’anno sono l’ottica attuale e una sirena che nei giorni di nebbia dà la lettera V in morse. Nell’edificio ci sono un centro visitatori su naufragi e segnali marittimi e una caffetteria, che dopo quasi sedici chilometri senza un solo bar ti sembra un premio. Controlla gli orari prima di farci conto.
 
-Qui ha vissuto per decenni Cristina Fernández, una delle prime guardiane del faro di Spagna. La sua storia sta a parte.
+Qui ha vissuto per decenni Cristina Fernández, una delle prime guardiane del faro di Spagna. La sua storia la trovi a parte.
 
 ## Il capo
 

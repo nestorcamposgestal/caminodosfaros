@@ -265,7 +265,7 @@
     "tourinan": ["Touriñán", "Etapa 7, desde el km 15", "Dos alojamientos y poco más. Lleva la comida del día desde Muxía."],
     "nemina": ["Nemiña", "Final de la etapa 7", "Restaurantes al lado de la playa y unas pocas casas donde dormir. Reserva con tiempo."],
     "lires": ["Lires", "Etapa 8, km 5", "Aldea con muchas casas rurales y varios sitios para comer, a cinco kilómetros de Nemiña."],
-    "fisterra": ["Fisterra", "Final del Camiño", "La oferta más grande de toda la ruta, del albergue al hotel dentro del faro."]
+    "fisterra": ["Fisterra", "Final del Camiño", "La oferta más grande de toda la ruta, del albergue al hotel junto al faro."]
   },
   "servicios": {
     "titulo": "Dormir, comer y comprar",
@@ -281,8 +281,8 @@
     "sitios": "{n} sitios",
     "parada": "{n} parada",
     "paradas": "{n} paradas",
-    "cuenta": "{sitios} en {paradas}. Llama antes de contar con ellos.",
-    "cuentaEtapa": "{sitios} en {paradas} de la etapa {n}. Llama antes de contar con ellos.",
+    "cuenta": "{sitios} en {paradas}. Llama antes de ir.",
+    "cuentaEtapa": "{sitios} en {paradas} de la etapa {n}. Llama antes de ir.",
     "verMapa": "Ver en el mapa",
     "taxis": "Taxis: {tel}",
     "llamar": "Llamar a {nombre}",

@@ -11,7 +11,7 @@ avisos:
 tramos:
   - desde: "Praia do Coído"
     hasta: "Sterrata di Arnela"
-    texto: "All’inizio strada senza banchina, poi discesa scivolosa a Lourido e un sentiero tra i campi di mais fino al coído (spiaggia di ciottoli) da Agra. Lì comincia il Cachelmo: 750 metri al 23%. Fai due soste e non guardare quanto manca: si sente da sé."
+    texto: "All’inizio strada senza banchina, poi discesa scivolosa a Lourido e un sentiero tra i campi di mais fino al coído da Agra (una spiaggia di ciottoli). Lì comincia il Cachelmo: 750 metri al 23%. Fai due soste e non guardare quanto manca: si sente da sé."
   - desde: "Sterrata di Arnela"
     hasta: "Coído de Cuño"
     texto: "Salita tra i pini fino alla sterrata di Buitra, che lascia respirare, e poi un’altra fino in cima. Da lì si scende passando sopra le scogliere di Cuño, con uno sforzo continuo e il mare molto in basso. A Cuño tocca una sosta lunga."
@@ -63,7 +63,7 @@ puntos:
 
 ## Il Cachelmo, a freddo
 
-Muxía si lascia da O Coído e su una strada senza banchina che si fa con il caffè ancora in gola. Lourido compare in basso, a forma di conchiglia e di un azzurro che invita. Fare il bagno però è pericoloso, e la discesa alla spiaggia scivola, quindi la prima lezione della giornata è guardare dove metti i piedi.
+Muxía si lascia da O Coído e su una strada senza banchina che si fa con il caffè ancora in gola. Lourido compare in basso, a forma di conchiglia e di un azzurro che invita. Fare il bagno però è pericoloso, e sulla discesa alla spiaggia si scivola, quindi la prima lezione della giornata è guardare dove metti i piedi.
 
 Si attraversa sulla sabbia bagnata, si prosegue per un sentiero tra i campi di mais e al coído da Agra si alza lo sguardo. Quello lì è il monte Cachelmo. Da zero a centocinquanta metri in meno di un chilometro, tra ginestroni e lastre di granito. La gente sale zitta. In cima torna la voce, e si vede tutta la ría di Camariñas, cioè i trentadue chilometri di ieri in un solo colpo d’occhio. È qui che la leggenda mette Buserán, il trovatore che fu gettato nella furna (la grotta marina) per essersi innamorato di chi non doveva, e Florinda, che tornò a cercarlo finché un’onda non se la portò via.
 
@@ -90,7 +90,7 @@ Il resto è un po’ di asfalto tranquillo, il villaggio di Talón e la discesa 
 ## Prima di partire
 
 - **Acqua.** Tre litri. Muxía è l’ultimo rubinetto della giornata.
-- **Terreno.** Scarponi con la suola scolpita e bastoncini. Le discese di Lourido, Cachelmo e Moreira castigano chi va con la suola liscia.
+- **Terreno.** Scarponi con la suola scolpita e bastoncini. Le discese di Lourido, Cachelmo e Moreira puniscono chi va con la suola liscia.
 - **Pantaloni lunghi.** Ci sono ginestroni in quasi tutta la prima metà.
 - **Meteo.** Con nebbia o burrasca, lasciala per un altro giorno. Tra Lourido e Moreira si esce solo per sterrate lunghe.
 - **Arrivo.** A Nemiña ci sono pochi letti. Lires, già nella tappa dopo, ne ha parecchi di più. A Muxía si torna in taxi; prenotalo in anticipo.

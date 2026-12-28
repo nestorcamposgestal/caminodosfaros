@@ -126,7 +126,7 @@ En Fontefría, el pueblo hace honor a su nombre. Bebe, carga y sube al monte Cas
 
 ## Vuelta a la sal
 
-La bajada hacia Canduas tiene el despiste más repetido del día. El cortafuegos sigue recto, ancho y tentador; el Camiño lo deja a la derecha a poco de empezar. Si llevas diez minutos bajando en línea recta, date la vuelta.
+La bajada hacia Canduas tiene el despiste más repetido del día. El cortafuegos sigue recto, ancho y tentador; el Camiño se sale por la derecha a poco de empezar. Si llevas diez minutos bajando en línea recta, date la vuelta.
 
 Tras doce kilómetros sin costa, el mar reaparece pasado Taboído. La de Cabana es menos salvaje que la del Roncudo y tiene sus cosas: furnas, un sendero de tierra que se agarra a cada punta y la cala de Rebordelo, protegida de los sures, donde el cuerpo pide media hora. En invierno cae allí una cascada. San Pedro se mira desde arriba y se deja para otro día.
 

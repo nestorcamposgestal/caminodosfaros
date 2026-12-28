@@ -22,7 +22,7 @@ E chiedi dove dormi: non tutti li accettano.
 
 ## In bici
 
-Il sentiero a piedi non va bene per la bicicletta. Più della metà è roccia, gradino o traccia larga un palmo, e i tratti di duna non reggono una ruota. Per la mountain bike c’è **un tracciato a parte**, disegnato con l’aiuto di gente del Club Ciclista de Cee. Passa dai punti principali e si pedala quasi tutto.
+Il sentiero a piedi non va bene per la bicicletta. Più della metà è roccia, gradini o sentierino largo un palmo, e i tratti di duna non reggono una ruota. Per la mountain bike c’è **un tracciato a parte**, disegnato con l’aiuto di gente del Club Ciclista de Cee. Passa dai punti principali e si pedala quasi tutto.
 
 Tieni presente che sul terreno non è segnato: ti serve la traccia GPX, che è sul sito ufficiale. Le tappe vengono di circa quattro ore l’una. Le più dure sono l’ottava e la settima; la più dolce, la quarta.
 

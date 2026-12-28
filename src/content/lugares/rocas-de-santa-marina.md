@@ -16,4 +16,4 @@ Las gentes de Arou les pusieron nombre a todas, porque de noche y en una lancha 
 
 Una de esas historias no tiene gracia. Durante la Guerra Civil hubo vecinos de Arou y de Santa Mariña que se escondieron entre estas grutas. Cuando pasas por delante de los huecos y piensas en una noche de invierno ahí dentro, se te quitan las ganas de quejarte de las botas.
 
-**Precaución.** Los últimos metros antes del puerto van por un coído, y con marea alta te toca saltar de bolo en bolo. Con mar fuerte, espera a que baje. Hazlo de día: es terreno para ir mirando cada paso.
+**Precaución.** Los últimos metros antes del puerto van por un coído, y con marea alta te toca saltar de bolo en bolo. Con mar fuerte, espera a que baje la marea. Hazlo de día: es terreno para ir mirando cada paso.

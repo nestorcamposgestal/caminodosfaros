@@ -14,7 +14,7 @@ Es gibt eine Höchstmenge pro Kopf, sechs Kilo laut *El Debate* im Jahr 2025, un
 
 ## Früher waren sie nichts wert
 
-1983 kam Manuel Rivas nach Corme, um eine Reportage für *El País* zu schreiben. Einer aus dem Ort, der alte Severino, sagte ihm, als junge Leute hätten sie so viele gegessen, dass sie sie nicht mehr sehen konnten. Da hatten die Restaurants die Entenmuschel schon entdeckt, und der Fels war leer geräumt. Eine geregelte Ernte mit Höchstmengen und Ruhezeiten gibt es seit den neunziger Jahren. Ihr ist es zu verdanken, dass noch Entenmuscheln da sind, und Percebeiros auch.
+1983 kam Manuel Rivas nach Corme, um eine Reportage für *El País* zu schreiben. Einer aus dem Ort, der alte Severino, sagte ihm, als junge Leute hätten sie Entenmuscheln gegessen, bis sie keine mehr sehen konnten. Da hatten die Restaurants die Entenmuschel schon entdeckt, und der Fels war leer geräumt. Eine geregelte Ernte mit Höchstmengen und Ruhezeiten gibt es seit den neunziger Jahren. Ihr ist es zu verdanken, dass noch Entenmuscheln da sind, und Percebeiros auch.
 
 Das Fest, das der Ort ihnen widmet, gibt es seit 1992. Für das im Juli 2025 rechnete man damit, zwischen achthundert und tausend Kilo zu kochen.
 

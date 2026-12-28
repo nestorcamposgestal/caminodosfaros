@@ -18,4 +18,4 @@ I motivi per contarle non sono mai mancati. Nel 1972 il *Playa de Arnela* finì 
 
 È tra i più facili. Dalla piazza di Laxe sono meno di due chilometri per il monte da Insua, con un’area picnic di pietra poco prima di arrivare. Gli ultimi metri sono sentiero di terra. Di notte non c’è niente in cui inciampare tranne i tuoi stessi piedi, ma porta la frontale.
 
-Dalla punta si vede quello che ti tocca camminare: Soesto, Traba e, in fondo, nelle giornate limpide, il Penal de Veo e la macchia bianca della duna di Monte Branco, che è proprio la metà del Camiño.
+Dalla punta si vede quello che ti aspetta: Soesto, Traba e, in fondo, nelle giornate limpide, il Penal de Veo e la macchia bianca della duna di Monte Branco, che è proprio la metà del Camiño.

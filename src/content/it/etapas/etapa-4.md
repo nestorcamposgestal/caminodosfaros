@@ -1,6 +1,6 @@
 ---
 lema: "La più carina delle otto, e non per questo la meno seria."
-resumen: "Se vuoi provare una tappa sola, che sia questa. Il faro di Laxe, la spiaggia dei vetri, Soesto, la laguna di Traba e un monte di granito dalle forme che ognuno battezza a modo suo. A Camelle ha vissuto Man, e bisogna fermarsi."
+resumen: "Se vuoi provare una tappa sola, che sia questa. Il faro di Laxe, la spiaggia dei vetri, Soesto, la laguna di Traba e un monte di granito dalle forme che ognuno battezza a modo suo. A Camelle viveva Man, e lì bisogna fermarsi."
 avisos:
   - "La discesa dal peñón do Castro a Soesto (dal km 4,3 al 5,1) passa su una placca di roccia liscia. Bagnata, scivola sul serio. È il punto più delicato di una giornata per il resto gentile; se piove, siediti e scendi con il sedere per terra, che la dignità si asciuga."
   - "Passa con prudenza accanto alla furna da Espuma (una grotta marina, km 2,4): dentro il mare picchia forte e schizza fuori. Guardala dal sentiero, e con i bambini per mano."
@@ -13,7 +13,7 @@ tramos:
     texto: "Si esce dal lato della chiesa e si gira intorno al monte da Insua su un sentiero largo e ben battuto. Al faro tira vento. Fatti le tue foto, affacciati con prudenza sulla furna e cerca la spiaggia accanto al cimitero."
   - desde: "Praia dos Cristais"
     hasta: "Praia de Soesto"
-    texto: "La parte più tecnica della tappa sta tutta in questi due chilometri: sentiero stretto nell’enseada da Baleeira, uno alla volta, e la placca del peñón do Castro in discesa. Prenditi tutta l’ora che gli concede la tabella di marcia."
+    texto: "La parte più tecnica della tappa sta tutta in questi due chilometri: sentiero stretto nell’enseada da Baleeira, uno alla volta, e la placca del peñón do Castro in discesa. Prenditi tutta l’ora prevista dalla tabella di marcia."
   - desde: "Praia de Soesto"
     hasta: "Praia de Traba"
     texto: "Una vecchia carrareccia diventata sterrata comoda, con punta Catasol e un paio di spiaggette a portata di mano. È il momento di allungare il passo. La deviazione per Traba è al km 8,2; non perderla a forza di chiacchiere."

@@ -1,6 +1,6 @@
 ---
 titulo: "A camariña, perlas na area"
-entradilla: "Un arbusto que non levanta un metro, dá bagas brancas e púxolle nome a unha vila. Cubría a costa galega e hoxe resiste nunhas poucas dunas. A lenda di que son bágoas dunha raíña."
+entradilla: "Un arbusto que non levanta un metro, dá bagas brancas e lle deu nome a unha vila. Cubría a costa galega e hoxe resiste nunhas poucas dunas. A lenda di que son bágoas dunha raíña."
 epoca: "Lenda e botánica"
 ---
 

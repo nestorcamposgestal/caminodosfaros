@@ -9,9 +9,9 @@ Il cammino, chiaro, non se n’è accorto. La gente ha continuato a passare.
 
 ## Quello che è venuto dopo
 
-**Marzo 2025.** La Consellería de Medio Ambiente (l’assessorato all’ambiente della Xunta) risponde al documento ambientale consegnato a maggio 2019. Chiede di trovare un altro passaggio in più di una dozzina di punti sensibili, quasi tutti spiagge e dune. L’associazione pubblica la risposta a giugno, con una mappa delle alternative, e dice che applicarle vorrebbe dire, per loro, restare senza il cammino che conoscono.
+**Marzo 2025.** La Consellería de Medio Ambiente (l’assessorato all’ambiente della Xunta, il governo galiziano) risponde al documento ambientale consegnato a maggio 2019. Chiede di trovare un altro passaggio in più di una dozzina di punti sensibili, quasi tutti spiagge e dune. L’associazione pubblica la risposta a giugno, con una mappa delle alternative, e dice che applicarle vorrebbe dire, per loro, restare senza il cammino che conoscono.
 
-**Aprile 2026.** La Xunta (il governo galiziano) presenta il **Camiño do Litoral**, che scende da Ribadeo a Tui senza uscire dalla Galizia: circa 1.300 chilometri in 52 tappe. La segnaletica si completa ad agosto.
+**Aprile 2026.** La Xunta presenta il **Camiño do Litoral**, che scende da Ribadeo a Tui senza uscire dalla Galizia: circa 1.300 chilometri in 52 tappe. La segnaletica si completa ad agosto.
 
 **Maggio 2026.** L’associazione confronta i due tracciati tratto per tratto. Indica dove coincidono, dove quello nuovo se ne va verso l’interno e dove passa da posti che a loro avevano chiesto di evitare. A quanto scrivono, è l’ultima cosa che pubblicano sull’argomento.
 
@@ -21,4 +21,4 @@ Adesso ci sono due percorsi che a tratti sono lo stesso. Uno ha dietro un’ammi
 
 Su chi avesse ragione in ogni riunione, i documenti sono pubblicati e puoi leggerli. Noi ci teniamo quello che si può verificare con gli scarponi ai piedi: dove c’erano i ginestroni c’è un sentiero, e molta gente che non si conosceva ha cenato insieme a Fisterra.
 
-Il cammino resta aperto, soprattutto, perché c’è chi lo cammina. Sai già che cosa ti tocca.
+Il cammino resta aperto, soprattutto, perché c’è chi ci cammina. Sai già che cosa ti tocca.

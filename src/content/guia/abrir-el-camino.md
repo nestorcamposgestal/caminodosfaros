@@ -18,7 +18,7 @@ urlOficial: "https://www.caminodosfaros.com/2013/01/el-descubrimiento/"
 
 **Viernes 7 de diciembre de 2012.** Puente de la Constitución, con los días más cortos del año. Seis trasnos y dos perros salen del puerto de Malpica con un plan que cabe en una frase: llegar a Fisterra sin separarse del agua.
 
-No duraron seis mucho tiempo. Camino del faro de Nariga uno se lesionó y lo dejó ahí. Cuatro siguieron, y a Niñóns llegaron ya de noche, con un par de linternas y por encima del cantil. De ahí viene un consejo que esta web te repite hasta aburrir: el final de la primera etapa se hace de día.
+No duraron seis mucho tiempo. Camino del faro de Nariga uno se lesionó y lo dejó ahí. Los demás siguieron, y a Niñóns llegaron ya de noche, con un par de linternas y por encima del cantil. De ahí viene un consejo que esta web te repite hasta aburrir: el final de la primera etapa se hace de día.
 
 ## Descubrir lo que ya estaba
 

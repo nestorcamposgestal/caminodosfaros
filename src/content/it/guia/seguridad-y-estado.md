@@ -11,7 +11,7 @@ Detto chiaro: vai per conto tuo. E per conto tuo si può andare benissimo, se qu
 
 - **Il mare.** Le onde grosse non avvisano. Non scendere sulle rocce per la foto e non fare il bagno in una spiaggia aperta se non la conosci.
 - **Il bordo.** Ci sono tratti di sentiero stretto sulla scogliera. Con vento forte, pioggia o nebbia, lasciali per un altro giorno.
-- **L’acqua dolce.** A Seiruga (tappa 1) si guada il fiume a piedi nudi. Di norma arriva al ginocchio; con le piogge e l’alta marea può superare la vita. In quel caso non si attraversa. A maggio 2026 l’associazione raccontava che il nuovo Camiño do Litoral fa un ponte più a monte: verificalo quando arrivi.
+- **L’acqua dolce.** A Seiruga (tappa 1) si guada il fiume a piedi nudi. Di norma arriva al ginocchio; con le piogge e l’alta marea può arrivare sopra la cintura. In quel caso non si attraversa. A maggio 2026 l’associazione raccontava che il nuovo Camiño do Litoral fa un ponte più a monte: verificalo quando arrivi.
 - **La notte.** Il finale della prima tappa, tra Penas do Rubio e Niñóns, passa in zona di scogliera. Arriva con la luce.
 
 ## Prima di partire, ogni mattina

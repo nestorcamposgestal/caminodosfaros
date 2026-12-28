@@ -125,7 +125,7 @@
     "sobreMapa": "{km} km on the map",
     "ritmo": "At trasno pace",
     "andando": "{h} walking",
-    "desnivel": "Ascent and descent",
+    "desnivel": "Up and down",
     "dificultad": "Difficulty",
     "deTres": "{n} out of 3",
     "estado": "<b>Not an officially approved trail.</b> Nobody is officially responsible for it. <1>How things stand today</1>",
@@ -265,7 +265,7 @@
     "tourinan": ["Touriñán", "Stage 7, from km 15", "Two places to stay and not much else. Bring the day’s food from Muxía."],
     "nemina": ["Nemiña", "End of stage 7", "Restaurants beside the beach and a handful of houses to sleep in. Book well ahead."],
     "lires": ["Lires", "Stage 8, km 5", "A village with a lot of rural guesthouses and several places to eat, five kilometres from Nemiña."],
-    "fisterra": ["Fisterra", "End of the Camiño", "The biggest choice on the whole route, from hostels to the hotel at the lighthouse itself."]
+    "fisterra": ["Fisterra", "End of the Camiño", "The biggest choice on the whole route, from hostels to the hotel right beside the lighthouse."]
   },
   "servicios": {
     "titulo": "Sleep, eat and shop",

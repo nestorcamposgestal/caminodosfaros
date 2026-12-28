@@ -3,7 +3,7 @@ nombre: "Rego dos Muíños"
 resumen: "Tre chilometri su per un ruscello con 24 mulini. Alcuni hanno croci incise sulla porta perché non entrasse il demonio."
 ---
 
-L’unico tratto del Camiño dove il mare non si sente. Al suo posto suona un ruscello che scende a balzi tra gli alberi, e che non per niente chiamano anche Roncadoiro (quello che russa). Sono quasi tre chilometri di salita dolce fino a Borneiro, con ombra, che ad agosto è una benedizione e a gennaio un po’ meno.
+L’unico tratto del Camiño dove il mare non si sente. Al suo posto c’è il rumore di un ruscello che scende a balzi tra gli alberi, e che non per niente chiamano anche Roncadoiro (quello che russa). Sono quasi tre chilometri di salita dolce fino a Borneiro, con ombra, che ad agosto è una benedizione e a gennaio un po’ meno.
 
 Conta i mulini: sono 24, uno ogni pochi passi, alcuni interi e altri con il tetto per terra. Macinavano mais e grano per Canduas e Borneiro. Cerca sugli stipiti delle porte delle croci incise: le facevano perché il demonio non entrasse a trafficare con la farina.
 

@@ -14,7 +14,7 @@ Quella di Abalar (*abalar* vuol dire dondolare) è una lastra enorme che oscilla
 
 Quella dos Cadrís (dei reni) ha un varco sotto. Bisogna passarci nove volte, chinandosi, e guarisce il mal di reni. Chi arriva alla nona, tanto male non stava.
 
-Esiste anche una pedra dos Namorados (degli innamorati). A cosa serva, puoi immaginarlo.
+Esiste anche una Pedra dos Namorados (degli innamorati). A cosa serva, puoi immaginarlo.
 
 Che qui ci fosse un culto delle pietre precedente a quello cristiano l’hanno sostenuto molti autori. È ragionevole. I documenti più antichi che parlano del santuario, però, sono del XV secolo.
 
@@ -22,10 +22,10 @@ Che qui ci fosse un culto delle pietre precedente a quello cristiano l’hanno s
 
 La chiesa che vedi è barocca, dell’inizio del XVIII secolo. Il 25 dicembre 2013 la colpì un fulmine e bruciò. Andò persa la pala dell’altare maggiore, scolpita da Miguel de Romay, e con lei buona parte di quello che c’era dentro, come i modellini di navi lasciati nel tempo dai marinai che erano tornati.
 
-Pochi giorni dopo, la burrasca dell’Epifania del 2014 circondò d’acqua quello che restava. Fu restaurata e riaprì nel 2015. Dal 2017, al posto della pala c’è una stampa su vinile che la riproduce a grandezza naturale. Da lontano ci si casca.
+Pochi giorni dopo, la burrasca dell’Epifania del 2014 circondò d’acqua quello che restava. La chiesa fu restaurata e riaprì nel 2015. Dal 2017, al posto della pala c’è una stampa su vinile che la riproduce a grandezza naturale. Da lontano ci si casca.
 
 ## La romería
 
 La domenica dopo l’8 settembre, Muxía si riempie. È una delle romerías (pellegrinaggi con festa) più grandi della Galizia, e ci si viene da lontano, molti a piedi. La strofa la sanno tutti: *Veño da Virxe da Barca, veño de abalar a pedra* (vengo dalla Madonna della Barca, vengo dal far dondolare la pietra). Rosalía de Castro dedicò una poesia alla festa e García Lorca un’altra alla Madonna.
 
-**Attenzione a dove ti metti.** Le pietre sono scivolose e le onde risalgono le lastre più di quanto si calcoli. Con la burrasca, né alla barca, né al timone, né per la foto.
+**Attenzione a dove ti metti.** Le pietre sono scivolose e le onde risalgono le lastre più di quanto si pensi. Con la burrasca non ci si va: né alla barca, né al timone, né per la foto.

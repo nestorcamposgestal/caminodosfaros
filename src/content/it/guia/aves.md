@@ -19,12 +19,12 @@ La nidificazione comincia verso il **15 marzo** e finisce a **metà luglio**. In
 - rispetta i recinti, anche se dentro sembra che non ci sia niente. Appunto;
 - se un uccellino ti corre davanti facendo finta di zoppicare, ti sta allontanando dal nido. Dagli retta e prosegui.
 
-Le cose migliorano. Nel 2026 in Galizia si sono contate **93 coppie riproduttive**, il numero più alto dal 2014. A Traba nidifica di nuovo dal 2024, e a luglio 2026 lì ne hanno liberati sei esemplari.
+Le cose migliorano. Nel 2026 in Galizia si sono contate **93 coppie riproduttive**, il numero più alto dal 2014. A Traba nidifica di nuovo dal 2024, e a luglio 2026 ne hanno liberati lì sei esemplari.
 
 ## Dove tirare fuori il binocolo
 
 - **Sisargas** (tappa 1). Colonia di uccelli marini. Da San Adrián si vedono le isole; gli uccelli, con fortuna e buone lenti.
-- **Estuario e Senda do Anllóns** (tappe 2 e 3). Anatre, aironi e limicoli. Porta il binocolo: è a metà della marea che cala che si muovono di più.
+- **Estuario e Senda do Anllóns** (tappe 2 e 3). Anatre, aironi e limicoli. Porta il binocolo: il momento di maggior movimento è con la marea a metà discesa.
 - **Lagoa de Traba** (tappa 4). Canneto fitto, con gallinelle d’acqua, porciglioni e, certi inverni, qualche sbadato che arriva dall’America.
 - **Enseada da Basa** (tappa 6). Garzette tra le mariscadoras (le raccoglitrici di molluschi).
 - **Touriñán** (tappa 7). Un capo per sedersi a guardare il mare e contare quello che passa.

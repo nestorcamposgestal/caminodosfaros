@@ -77,7 +77,7 @@ puntos:
 
 Luftlinie ist es von Camariñas nach Muxía eine kleine Bootsfahrt. Zu Fuß sind es zweiunddreißig Kilometer und sechshundert Meter, denn die Ría reicht weit ins Land, und der Camiño folgt ihr, ohne eine Kurve auszulassen.
 
-Der erste Teil geht wie von selbst. Nach zwei Tagen wildem Meer ist das Wasser hier nicht einmal zu hören. In der Bucht Enseada da Basa siehst du bei Ebbe die Muschelsammlerinnen, gebeugt über die Herzmuscheln, und um sie herum die Seidenreiher, jeder mit sich selbst beschäftigt. Ein Feldweg zwischen Kiefern umrundet A Insua, wo es einmal eine Wolframmine gab, und endet in Ariño mit Brunnen, Schatten und Steintischen. Genau gegenüber, fast in Rufweite, liegt ein sehr schöner Strand. Das ist Area Grande. Da kommst du in rund acht Kilometern vorbei.
+Der erste Teil geht wie von selbst. Nach zwei Tagen wildem Meer ist das Wasser hier nicht einmal zu hören. In der Bucht Enseada da Basa siehst du bei Ebbe die Muschelsammlerinnen, gebeugt über die Herzmuscheln, und um sie herum die Seidenreiher, jeder mit sich selbst beschäftigt. Ein Feldweg zwischen Kiefern umrundet A Insua, wo es einmal eine Wolframmine gab, und endet in Ariño mit Brunnen, Schatten und Steintischen. Genau gegenüber, fast in Rufweite, liegt ein sehr schöner Strand. Das ist Area Grande. Da kommst du in knapp zehn Kilometern vorbei.
 
 ## Dörfer, Klöppelspitze und eine Brücke
 

@@ -22,7 +22,7 @@ Da Fisterra e da Muxía c’è l’autobus per Santiago. Se finisci l’ultima t
 
 Non contare sull’autobus per tornare a prendere la macchina. Esistono alcune linee che toccano Corme, Laxe o Camariñas, con poche corse e fermate che a volte funzionano solo se avvisi prima. Controlla sul motore di ricerca della Xunta (il governo galiziano) per il tuo giorno preciso.
 
-Quello che funziona è il **taxi**. I tassisti di ogni paese conoscono il cammino, sanno su quale sterrata possono venire a prenderti e ti tirano fuori dai guai. Il sito ufficiale ha telefoni e prezzi indicativi per tragitto, senza data: conferma il prezzo quando chiami e prenota il giorno prima se siete in tanti. I posteggi che conosciamo sono in [Dormire, mangiare e fare la spesa](../servizi/?ver=taxi).
+Quello che funziona è il **taxi**. I tassisti di ogni paese conoscono il cammino, sanno su quale sterrata possono venire a prenderti e ti tirano fuori dai guai. Il sito ufficiale ha telefoni e prezzi indicativi per tragitto, senza data: conferma il prezzo quando chiami e prenota il giorno prima se siete un gruppetto. I posteggi che conosciamo sono in [Dormire, mangiare e fare la spesa](../servizi/?ver=taxi).
 
 ## Se venite con due macchine
 

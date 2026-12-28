@@ -187,7 +187,7 @@
     },
     "naturaleza": {
       "titulo": "Dove metti i piedi",
-      "entrada": "Quasi tutto il sentiero attraversa aree protette. Ci sono dune che ci hanno messo secoli a crescere e che un passo basta a rompere, e uccelli che nidificano sulla sabbia.",
+      "entrada": "Quasi tutto il sentiero attraversa aree protette. Ci sono dune che ci hanno messo secoli a crescere e si rompono con un passo, e uccelli che nidificano sulla sabbia.",
       "descripcion": "Rete Natura 2000, dune, flora, uccelli e come percorrere O Camiño dos Faros senza lasciare traccia."
     },
     "trasnos": {
@@ -265,7 +265,7 @@
     "tourinan": ["Touriñán", "Tappa 7, dal km 15", "Due alloggi e poco più. Porta da Muxía il cibo per la giornata."],
     "nemina": ["Nemiña", "Fine della tappa 7", "Ristoranti accanto alla spiaggia e poche case dove dormire. Prenota per tempo."],
     "lires": ["Lires", "Tappa 8, km 5", "Villaggio con molte case rurali e diversi posti dove mangiare, a cinque chilometri da Nemiña."],
-    "fisterra": ["Fisterra", "Fine del Camiño", "L’offerta più ampia di tutto il percorso, dall’ostello all’hotel dentro il faro."]
+    "fisterra": ["Fisterra", "Fine del Camiño", "L’offerta più ampia di tutto il percorso, dall’ostello all’hotel accanto al faro."]
   },
   "servicios": {
     "titulo": "Dormire, mangiare e fare la spesa",
@@ -418,7 +418,7 @@
       ["Mare", "Acqua nell’illustrazione, icone e superfici."],
       ["Mare profondo", "Link e sfondi per le letture lunghe."],
       ["Flor de toxo", "Luce e avviso. Dove c’è giallo, c’è qualcosa da guardare."],
-      ["Percebe", "Accento e pericolo reale. Poco e di proposito."],
+      ["Percebe", "Accento e pericolo reale. Poco, e di proposito."],
       ["Granito", "La carta. Un grigio verdastro chiaro, mai crema."]
     ],
     "coloresNota": "La larghezza di ogni fascia indica quanto usarlo. Tutte le coppie di testo e sfondo del sito superano il contrasto 4,5:1 della norma WCAG AA.",
@@ -442,7 +442,7 @@
       "Niente ombre, sfumature o vetro traslucido. A separare ci pensa il colore."
     ],
     "faros": "Gli otto fari",
-    "farosTexto": "Ognuno è disegnato da fotografie dell’edificio, non da un faro generico. Se copri la scritta, si deve riconoscere lo stesso.",
+    "farosTexto": "Ognuno è disegnato a partire da fotografie dell’edificio, non da un faro generico. Se copri la scritta, si deve riconoscere lo stesso.",
     "farosLista": {
       "faro-sisargas": "Casa lunga con il tetto piano, torre ottagonale di pietra in due corpi e cupola argentata, in cima all’isola.",
       "faro-punta-nariga": "La prua di granito, il blocco con il cornicione sporgente, il fusto cilindrico e il disco sotto la lanterna.",
@@ -462,7 +462,7 @@
     ],
     "iconos": "Icone",
     "fotografia": "Fotografia",
-    "fotografiaTexto": "Costa vera: mare con vento, pietra bagnata, gente di spalle che dà la scala. Senza filtri e senza cieli impossibili. Si ritagliano con lo stesso angolo degli altri pannelli e non portano mai testo sopra senza una scheda di colore sotto.",
+    "fotografiaTexto": "Costa vera: mare con vento, pietra bagnata, gente di spalle che dà la scala. Senza filtri e senza cieli impossibili. Le foto si ritagliano con lo stesso angolo degli altri pannelli e non portano mai testo sopra senza una scheda di colore sotto.",
     "movimiento": "Movimento",
     "movimientoTexto": "Poco e con un motivo. Qualcosa si muove solo quando la persona ha fatto qualcosa, e perché capisca che cosa è successo.",
     "movimientoReglas": [
@@ -470,7 +470,7 @@
       "<b>La scheda della mappa sale</b> di un dito quando si apre, e il dislivello si srotola da est a ovest, come si cammina.",
       "<b>I filtri della mappa scendono</b> dal pulsante che tocchi, e i loro tipi escono uno alla volta.",
       "<b>Un faro si accende quando ci fai caso,</b> con la sua cadenza reale. Mai tutti e otto insieme.",
-      "<b>Mai:</b> movimento in loop, blocchi che compaiono quando scorri, né niente che faccia aspettare. Tutto dura meno di mezzo secondo, tranne la luce di un faro e il dislivello. Con «riduci movimento» non si muove niente."
+      "<b>Mai:</b> movimento in loop, blocchi che compaiono quando scorri, né nulla che faccia aspettare. Tutto dura meno di mezzo secondo, tranne la luce di un faro e il dislivello. Con «riduci movimento» non si muove niente."
     ],
     "voz": "Voce",
     "vozTexto": "Chi scrive ha fatto la tappa. Racconta quello che c’è, avvisa di quello che fa male e ride un po’.",

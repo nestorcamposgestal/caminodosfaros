@@ -5,7 +5,7 @@ resumen: "Villaggio di pietra al km 22,7, donato al monastero di Moraime nel 117
 
 L’idea iniziale era passare lungo la costa. Non si è potuto: c’è di mezzo un allevamento ittico e sulla riva non c’è posto per un sentiero. Così il Camiño entra a Merexo dalla via principale, tra case di pietra, ed è quasi un sollievo, perché a questo punto della sesta tappa vedere gente sulla porta tira su il morale.
 
-Il paese è vecchio. Nel 1175 lo diedero al monastero di Moraime, che è vicinissimo e che nel Medioevo da queste parti comandava parecchio. Di quei tempi non restano altre tracce che le carte, e con carte di quell’epoca si è già molto importanti.
+Il paese è vecchio. Nel 1175 lo diedero al monastero di Moraime, che è vicinissimo e che nel Medioevo da queste parti comandava parecchio. Di quei tempi non restano altre tracce che le carte, e chi ha carte di quell’epoca è già qualcuno.
 
 C’è un ristorante di pesce e frutti di mare per chi va senza fretta. Se hai il panino, aspetta ancora un po’: a Os Muíños trovi fontana e ombra.
 

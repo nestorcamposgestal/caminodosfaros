@@ -7,4 +7,4 @@ Der Nordost ist an dieser Küste der Wind des Sommers, der, der dir das Handtuch
 
 Weiter kommst du auf zwei Arten: bei Ebbe über den Sand bis ans Ende; bei Flut über die Holztreppe und durchs Dorf. Danach gehst du an einem Waschplatz mit Brunnen vorbei und am Porto da Tella, einem Hafen, den die Natur gebaut hat, indem sie einen Spalt zwischen die Felsen schob. Weiter vorn, an der Punta Galiana, führt der Pfad durch den Graben und die zwei Mauern eines Castro (eisenzeitliche Wallsiedlung) am Meer, des Castro de Entretorres. Ausgegraben hat ihn niemand. Wenn du es nicht weißt, läufst du darüber und hältst alles für Buckel im Gelände.
 
-**Wichtig im Winter.** Am nächsten Strand, Seiruga, musst du zu Fuß durch einen Bach. Nach vielen Regentagen und bei Flut geht das nicht. In dem Fall fängt die Umleitung hier an: Geh durchs Dorf und auf der Straße weiter.
+**Wichtig im Winter.** Am nächsten Strand, Seiruga, musst du zu Fuß durch einen Bach. Nach vielen Regentagen ist er zu tief, und bei Flut erst recht. Dann wird nicht gequert, und die Umleitung fängt hier an: Geh durchs Dorf und auf der Straße weiter.

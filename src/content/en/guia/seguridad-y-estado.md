@@ -1,9 +1,9 @@
 ---
 titulo: "First things first: nobody’s keeping an eye on this route"
-resumen: "It’s not an officially approved trail, nobody is responsible for maintaining it, and there’s sea, cliff and rivers you cross barefoot. What you need to know before you lace up your boots."
+resumen: "It’s not an officially approved trail, nobody is responsible for maintaining it, and it comes with sea, cliffs and rivers you cross barefoot. What you need to know before you lace up your boots."
 ---
 
-O Camiño dos Faros isn’t an officially approved trail. In October 2020 the association that opened it dropped the bid for approval and stepped down as its promoter, and since then nobody has had the formal job of clearing it, repainting it or closing it when something collapses. It’s still there because people walk it, not because there’s a maintenance crew behind it.
+O Camiño dos Faros isn’t an officially approved trail. In October 2020 the association that opened it dropped the bid for approval and stepped down as its promoter, and since then nobody has had the formal job of clearing it, repainting the waymarks or closing it when something collapses. It’s still there because people walk it, not because there’s a maintenance crew behind it.
 
 In plain English: you’re on your own. And you can do very well on your own, as long as you learn the following before you leave home.
 

@@ -2,7 +2,7 @@
 titulo: "Dunas, cantiles y lo que crece agarrado"
 seccion: naturaleza
 orden: 2
-resumen: "La caramiña que da nombre a Camariñas, la herba de namorar y tres plantas en peligro que caben debajo de una bota. Cómo se hace una duna y cómo se deshace."
+resumen: "La camariña que da nombre a Camariñas, la herba de namorar y tres plantas en peligro que caben debajo de una bota. Cómo se hace una duna y cómo se deshace."
 galeria:
   - { foto: camarina, nombre: "Camariña" }
   - { foto: herba-de-namorar, nombre: "Herba de namorar" }
@@ -25,7 +25,7 @@ Detrás de esa primera línea viene la duna gris: quieta, baja, cubierta de musg
 
 ## Las que vas a ver
 
-- **Caramiña** (*Corema album*). Un arbusto que da bolitas blancas a finales del verano. De ella viene el nombre de Camariñas. En la costa gallega queda muy poca, y aquí está en Trece y en la duna de Monte Branco.
+- **Camariña** (*Corema album*). Un arbusto que da bolitas blancas a finales del verano. De ella viene el nombre de Camariñas. En la costa gallega queda muy poca, y aquí está en Trece y en la duna de Monte Branco.
 - **Herba de namorar** (*Armeria pubigera*). Cojines verdes con pompones rosas, colgados donde llega la salpicadura.
 - **Cebola das gaivotas** (*Pancratium maritimum*). Flor blanca y grande que sale de la arena en pleno julio. Huele muy bien y el bulbo es tóxico: con mirarla llega.
 - **Toxo y breixo.** Amarillo y morado. Pintan los montes de Nariga y de Touriñán.

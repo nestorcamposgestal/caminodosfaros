@@ -7,6 +7,6 @@ Due chilometri di sentiero e già ti tocca mettere i piedi nella sabbia. Seaia �
 
 Ha tavoli di pietra e barbecue, quindi d’estate c’è chi ci pianta le tende per tutto il giorno. Il resto dell’anno di solito è vuota. Ci passerai con le gambe fresche e una gran voglia di macinare chilometri, ed è probabile che la degni appena di uno sguardo. È un errore da principianti che facciamo tutti.
 
-Per proseguire, attraversala tutta e cerca dall’altra parte la sterrata che sale verso San Adrián. A metà salita voltati: Malpica si vede in fondo, stretta contro il suo porto, e sembra già che tu abbia camminato molto più di quanto hai camminato.
+Per proseguire, attraversala tutta e cerca dall’altra parte la sterrata che sale verso San Adrián. A metà salita voltati: Malpica si vede in fondo, stretta contro il suo porto, e ti sembra di aver fatto molta più strada di quella che hai fatto.
 
 La duna è fragile. Si attraversa dal passaggio segnato e si lascia in pace.

@@ -9,4 +9,4 @@ Coa auga baixa asoman bancos de area e aparecen garzas, corvos mariños e gaivot
 
 **Cruzar pola desembocadura non é un atallo calquera.** Só se pode no verán, arredor da baixamar e co mar en calma. En calquera outro momento a corrente é perigosa. Por iso o trazado dá un rodeo duns tres quilómetros pola ponte de Vaosilveiro.
 
-Na praia de Lires, a de en fronte de Nemiña, hai un bar con terraza que mira ao oeste. Non hai que explicar para que serve a última hora da tarde. É tamén o último bar ata A Insua, a case dezasete quilómetros.
+Na praia de Lires, a que queda en fronte de Nemiña, hai un bar con terraza que mira ao oeste. Non hai que explicar para que serve a última hora da tarde. É tamén o último bar ata A Insua, a case dezasete quilómetros.

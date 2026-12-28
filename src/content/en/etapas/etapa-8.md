@@ -1,6 +1,6 @@
 ---
 lema: "Nobody’s going to hand you the last lighthouse."
-resumen: "From Nemiña to Fisterra along the coast that isn’t on the postcards: the Ría de Lires (a small sea inlet), the cliffs at A Mexadoira, the nearly two kilometres of O Rostro, Arnela, Cabo da Nave and Mar de Fóra. And one more hill, O Facho, before you see the tower from above."
+resumen: "From Nemiña to Fisterra along the coast that isn’t on the postcards: the Ría de Lires (a small sea inlet), the cliffs at A Mexadoira, almost two kilometres of O Rostro, Arnela, Cabo da Nave and Mar de Fóra. And one more hill, O Facho, before you see the tower from above."
 division: "Praia do Rostro (km 10.5 to 12.7). It has no services: arrange to be picked up, or go back to Lires to sleep. The next day you’ve got about fifteen kilometres left, and you get to the lighthouse with the energy to enjoy it."
 avisos:
   - "The Ría de Lires can only be crossed on foot in summer, from one hour before low tide to one hour after. The rest of the time it’s impossible and dangerous. The Camiño always goes round by Vaosilveiro, about three kilometres: if in doubt, go that way."
@@ -20,7 +20,7 @@ tramos:
     texto: "Two coves, a short, sharp climb and the descent to A Mexadoira, which you cross halfway up the cliff. These aren’t four kilometres for chatting. There’s a way out inland before you get to it, at Monte da Vela, km 8.7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Nearly two kilometres of soft sand that you’ll pay for later and, once you’re up off the beach, the cliffs of Punta do Rostro. Then the castro (Iron Age hillfort) at Castromiñán and a small wood before Arnela, with the only shade of the day."
+    texto: "Nearly two kilometres of soft sand that you’ll pay for later and, once you’re up off the beach, the cliffs of Punta do Rostro. Then the castro (Iron Age hillfort) at Castromiñán and a small wood before Arnela, with a bit of shade, in short supply today."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "The last big climb: more than two kilometres at 11% across a slope that falls into the sea. The first half needs all your attention; the second is just steep. Fill up at Fonte de Punta Longa if you don’t find it dry."
@@ -82,7 +82,7 @@ Then O Rostro opens up. Nearly two kilometres of sand, and a sea so loud you hav
 
 From Punta do Rostro you can see the spot where the *Cason* ended up, on 5 December 1987. She was a cargo ship with eleven hundred tonnes of chemicals on board, she caught fire, and eight of her 31 crew survived. Five days later, the explosions in her cargo and a radio report of a toxic cloud, denied a few hours afterwards, emptied the district in a single night: some twelve thousand people fled in cars, buses and fish lorries. Anyone round here over forty-five can tell you where they slept.
 
-The castro at Castromiñán is a little further on, smothered in gorse, with two ramparts you can just about make out. They chose the place for the same reason you stop there: you can see everything, and there’s hardly a side you can reach it from. Then come a small wood, the only shade on the stage, and Arnela, all alone between two headlands.
+The castro at Castromiñán is a little further on, smothered in gorse, with two ramparts you can just about make out. They chose the place for the same reason you stop there: you can see everything, and there’s hardly a side you can reach it from. Then come a small wood, part of what little shade the stage has, and Arnela, all alone between two headlands.
 
 Cabo da Nave is one to take slowly. It’s a good two kilometres of hillside, with goats in places where goats shouldn’t fit, all the way up to the aerials. From the top you can see everything that’s left. One beach, Mar de Fóra, and one hill. Behind the hill is the lighthouse.
 

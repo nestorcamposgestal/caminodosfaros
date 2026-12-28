@@ -20,7 +20,7 @@ tramos:
     texto: "Dúas calas, unha subida curta e brusca e a baixada á Mexadoira, que se cruza pola metade do cantil. Non son catro quilómetros de ir de parola. Hai unha saída cara ao interior antes, no monte da Vela, km 8,7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Case dous quilómetros de area branda que pasan factura e, ao subir da praia, os cantís de Punta do Rostro. Logo o castro de Castromiñán e un bosquiño antes de Arnela, coa única sombra do día."
+    texto: "Case dous quilómetros de area branda que pasan factura e, ao subir da praia, os cantís de Punta do Rostro. Logo o castro de Castromiñán e un bosquiño antes de Arnela, con sombra, que hoxe escasea."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "A última subida grande: máis de dous quilómetros ao 11 % por unha ladeira que cae ao mar. A primeira metade esixe atención; a segunda é só pendente. Enche na fonte de Punta Longa se non a atopas seca."
@@ -82,7 +82,7 @@ Entón ábrese o Rostro. Case dous quilómetros de area e un ruído de mar que o
 
 Desde Punta do Rostro vese o sitio onde acabou o *Cason*, o 5 de decembro de 1987. Era un cargueiro con mil cen toneladas de produtos químicos, ardeu, e dos seus 31 tripulantes salváronse oito. Cinco días despois, as explosións da carga e o anuncio por radio dunha nube tóxica, desmentido horas despois, baleiraron a comarca nunha noite: unhas doce mil persoas fuxiron en coches, autobuses e camións de peixe. Quen aquí teña máis de corenta e cinco anos sabe dicirche onde durmiu.
 
-O castro de Castromiñán está un pouco máis adiante, tapado de toxo, con dúas murallas que se adiviñan. Escolleron o sitio polo mesmo polo que ti paras: vese todo e non se pode chegar por case ningún lado. Logo veñen un bosque pequeno, a única sombra da etapa, e Arnela, soa entre dous cabos.
+O castro de Castromiñán está un pouco máis adiante, tapado de toxo, con dúas murallas que se adiviñan. Escolleron o sitio polo mesmo polo que ti paras: vese todo e non se pode chegar por case ningún lado. Logo veñen un bosque pequeno, da pouca sombra que dá a etapa, e Arnela, soa entre dous cabos.
 
 O da Nave sóbese amodo. Son dous quilómetros longos de ladeira, con cabras en sitios onde non deberían caber cabras, ata as antenas. Desde arriba xa está todo á vista. Queda unha praia, Mar de Fóra, e un monte. Detrás do monte está o faro.
 

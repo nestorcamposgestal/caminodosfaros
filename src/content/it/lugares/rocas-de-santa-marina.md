@@ -9,4 +9,4 @@ La gente di Arou ha dato un nome a tutte, perché di notte e in barca bisogna sa
 
 Una di queste storie non fa ridere. Durante la Guerra civile spagnola ci furono abitanti di Arou e di Santa Mariña che si nascosero in queste grotte. Quando passi davanti ai buchi e pensi a una notte d’inverno là dentro, ti passa la voglia di lamentarti degli scarponi.
 
-**Prudenza.** Gli ultimi metri prima del porto vanno su un coído (spiaggia di ciottoli), e con l’alta marea ti tocca saltare da un masso all’altro. Con mare forte, aspetta che cali. Fallo di giorno: è un terreno in cui si guarda ogni passo.
+**Prudenza.** Gli ultimi metri prima del porto vanno su un coído (spiaggia di ciottoli), e con l’alta marea ti tocca saltare da un masso all’altro. Con mare forte, aspetta che cali la marea. Fallo di giorno: è un terreno in cui si guarda ogni passo.

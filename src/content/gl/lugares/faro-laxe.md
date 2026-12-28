@@ -16,6 +16,6 @@ Motivos para contalas nunca faltaron. En 1972 o *Playa de Arnela* foi dar contra
 
 ## Como chegar
 
-É dos máis doados. Desde a praza de Laxe son menos de dous quilómetros polo monte da Insua, cun merendeiro de pedra un pouco antes de chegar. Os últimos metros son sendeiro de terra. Pola noite non hai nada con que tropezar agás os teus propios pés, pero leva frontal.
+É dos máis doados. Desde a praza de Laxe son menos de dous quilómetros polo monte da Insua, cun merendeiro de pedra un pouco antes de chegar. Os últimos metros son sendeiro de terra. De noite non hai nada con que tropezar agás os teus propios pés, pero leva frontal.
 
 Desde a punta vese o que che toca andar: Soesto, Traba e, ao fondo os días claros, o Penal de Veo e a mancha branca da duna de Monte Branco, que é xusto a metade do Camiño.

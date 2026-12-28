@@ -9,4 +9,4 @@ Ao principio do paseo está a Fonte da Tella, km 25,4, con auga moi fría. Bebe 
 
 **As pasarelas de madeira esvaran moito.** Están á sombra, crían verdello e non perdoan unha pisada alegre. Se choveu, agárrate, e que non che dea vergoña ir de lado. Os chanzos que baixan á praia son igual de traidores.
 
-Abaixo ábrese Area Maior, unha praia recollida con dunas pequenas e servizos no verán, boa para ir con nenos. Desde aí podes subir ver o mosteiro de Moraime ou seguir a frecha pola costa que leva a Chorente. Para Muxía quedan menos de cinco quilómetros.
+Abaixo ábrese Area Maior, unha praia recollida, con dunas pequenas e ben equipada no verán, boa para ir con nenos. Desde aí podes subir ver o mosteiro de Moraime ou seguir a frecha pola costa que leva a Chorente. Para Muxía quedan menos de cinco quilómetros.
