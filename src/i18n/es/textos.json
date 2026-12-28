@@ -129,7 +129,7 @@
     "dificultad": "Dificultad",
     "deTres": "{n} de 3",
     "estado": "<b>Ruta no homologada.</b> Nadie responde oficialmente del sendero. <1>Cómo está hoy</1>",
-    "estadoDesvios": "<b>Ruta no homologada.</b> Nadie responde oficialmente del sendero, y en esta etapa la Xunta ha pedido desvíos por zonas protegidas. <1>Cómo está hoy</1>",
+    "estadoDesvios": "<b>Ruta no homologada.</b> Nadie responde oficialmente del sendero, y en esta etapa la Xunta ha pedido desvíos para no pisar zonas protegidas. <1>Cómo está hoy</1>",
     "ojo": "Ojo con esto",
     "division": "<b>¿Demasiado para un día?</b> Pártela en {donde}.",
     "track": "<b>Llévala en el móvil.</b> <1>Descargar el track GPX</1>. Traza de OpenStreetMap; compárala con las <2>notas oficiales de la etapa</2>.",
@@ -183,7 +183,7 @@
     "preparar": {
       "titulo": "Preparar el camino",
       "entrada": "La parte menos poética y la más útil. Léela entera antes de reservar nada: aquí el mar, la luz y el agua mandan más que las ganas.",
-      "descripcion": "Cómo preparar O Camiño dos Faros: seguridad, equipo, mareas, señalización, transporte, alojamiento y qué hacer si algo sale mal."
+      "descripcion": "Cómo preparar O Camiño dos Faros: seguridad, equipo, mareas, señalización, transporte, alojamiento, fiestas y qué hacer si algo sale mal."
     },
     "naturaleza": {
       "titulo": "Por dónde pisas",
@@ -284,12 +284,11 @@
     "cuenta": "{sitios} en {paradas}. Llama antes de ir.",
     "cuentaEtapa": "{sitios} en {paradas} de la etapa {n}. Llama antes de ir.",
     "verMapa": "Ver en el mapa",
-    "taxis": "Taxis: {tel}",
     "llamar": "Llamar a {nombre}",
     "fotos": "Fotos",
     "web": "Web",
     "mapa": "Mapa",
-    "solo": "También en la web oficial, con fotos y teléfono:",
+    "solo": "También en la web oficial:",
     "familias": {
       "albergue": "Albergues",
       "hotel": "Hoteles",
@@ -299,10 +298,31 @@
       "camping": "Campings"
     },
     "moverse": "Moverse y organizarse",
-    "moverseTaxis": ["Taxis", "Son los que resuelven el final de cada etapa. Los trasnos mantienen <1>una lista con teléfonos y precios orientativos</1>. Reserva la víspera."],
-    "moverseBuses": ["Autobuses", "Mira tu día concreto en <1>bus.gal</1>, <2>Monbus</2> y <3>Arriva</3>. Te contamos cómo encajarlos en <4>cómo llegar y volver</4>."],
-    "moverseAgencia": ["Que te lo organicen", "La web oficial recomienda <1>una agencia local</1> que se ocupa de camas, traslados y mochilas."],
+    "moverseBuses": ["Autobuses", "Te traen y te llevan, pero entre etapas no los hay. Mira tu día concreto en <1>bus.gal</1>, <2>Monbus</2> y <3>Arriva</3>, y cómo encajarlos en <4>cómo llegar y volver</4>. Si sois un grupo, <5>Autocares Pedro Pombo</5> hace servicios a medida."],
+    "moverseAgencia": ["Que te lo organicen", "La asociación trabaja con <1>Travels to Finisterre</1>, una agencia de Cee que se ocupa de camas, traslados y mochilas. <2>Llamar</2>"],
+    "moverseDudas": ["Preguntar a los trasnos", "Por <1>correo</1>, en su <2>página de Facebook</2> o en <3>el grupo</3>, donde los que acaban de pasar cuentan cómo está el sendero."],
     "fuente": "Fuentes: © <1>colaboradores de OpenStreetMap</1> (ODbL) y <2>Turismo de Galicia, datos abiertos</2> (<3>CC BY-SA 4.0</3>), cruzados por nosotros. Salir aquí no es una recomendación. ¿Falta uno o ha cerrado? Corrígelo en OpenStreetMap y entrará en la próxima actualización."
+  },
+  "taxis": {
+    "titulo": "Taxis por etapa",
+    "entrada": "Resuelven el final de cada etapa: te recogen donde acabas y te llevan al coche o a la cama. Resérvalo la víspera y acuerda la hora y el sitio.",
+    "deEtapa": "Taxis de esta etapa",
+    "de": "Taxis de {zona}",
+    "parada": "Parada",
+    "plazas": "{n} plazas",
+    "precios": "Qué cuesta, más o menos",
+    "inicio": "Volver al inicio",
+    "carretera": "Te recoge en la carretera",
+    "faro": "Desde el faro de Fisterra, {precio} más.",
+    "ojo": "Precios orientativos de la <1>lista oficial</1>, vistos en {fecha}. Confírmalos al llamar, sobre todo si es de noche o festivo.",
+    "final": "Desde Fisterra, al acabar",
+    "finalTexto": "A por el coche o al aeropuerto",
+    "aeropuertos": ["Aeropuerto de Santiago", "Aeropuerto de A Coruña"],
+    "resumen": "{n} taxis · volver al inicio, unos {precio}",
+    "cuenta": "{n} teléfonos de taxi, etapa a etapa. Resérvalo la víspera.",
+    "cuentaEtapa": "{n} taxis en la etapa {e}. Resérvalo la víspera.",
+    "precioEtapa": "Precios de la etapa {n}",
+    "nota": "<b>¿Coche al principio?</b> De {fin} a {inicio} en taxi, unos {precio}. <1>Teléfonos y precios</1>"
   },
   "mapa": {
     "titulo": "Mapa 3D",
@@ -491,7 +511,7 @@
       "Motor del mapa 3D: <1>MapLibre GL JS</1>, licencia BSD de tres cláusulas."
     ],
     "servicios": "Alojamientos, restaurantes y servicios",
-    "serviciosTexto": "Hemos cruzado dos fuentes abiertas y las hemos ordenado por pueblos: © <1>colaboradores de OpenStreetMap</1> (ODbL 1.0) y los registros de alojamientos y restaurantes de <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Cada dato conserva la licencia de su fuente. De la web oficial solo hay enlaces a sus fichas, porque sus fotos y sus textos tienen dueño.",
+    "serviciosTexto": "Hemos cruzado dos fuentes abiertas y las hemos ordenado por pueblos: © <1>colaboradores de OpenStreetMap</1> (ODbL 1.0) y los registros de alojamientos y restaurantes de <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Cada dato conserva la licencia de su fuente. De la web oficial hay enlaces a sus fichas y los nombres, teléfonos y precios de su <4>lista de taxis</4>. Sus fotos y sus textos no están: tienen dueño.",
     "diferencia": "La traza de OpenStreetMap y el track oficial no coinciden al milímetro, así que el mapa y las notas de cada etapa pueden diferir en algo más de un kilómetro.",
     "letra": "Tipografías",
     "letraTexto": "Germania One, de John Vargas Beltrán, y Atkinson Hyperlegible Next, del Braille Institute. Ambas con licencia SIL Open Font.",

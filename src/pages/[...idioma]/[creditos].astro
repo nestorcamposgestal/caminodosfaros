@@ -3,6 +3,7 @@ import Base from '../../layouts/Base.astro';
 import Portadilla from '../../components/Portadilla.astro';
 import Foto from '../../components/Foto.astro';
 import { todasLasFotos } from '../../lib/fotos';
+import { fuente as taxis } from '../../lib/taxis';
 import { enCadaIdioma, enlaza, pon, usar } from '../../i18n';
 export const getStaticPaths = () => enCadaIdioma('creditos');
 const { idioma, t: tx } = usar(Astro.url), t = tx.creditos, OSM = 'https://www.openstreetmap.org/copyright';
@@ -13,7 +14,7 @@ const fotos = todasLasFotos(idioma);
   <div class="caja prosa textos">
     <h2>{t.camino}</h2><p set:html={enlaza(t.caminoTexto, 'https://www.caminodosfaros.com/')} />
     <h2>{t.mapa}</h2><ul>{t.mapaLista.map((x, i) => <li set:html={enlaza(x, [OSM, 'https://www.scne.es/', '', 'https://maplibre.org/'][i])} />)}</ul>
-    <h2>{t.servicios}</h2><p set:html={enlaza(t.serviciosTexto, OSM, 'https://abertos.xunta.gal/', `https://creativecommons.org/licenses/by-sa/4.0/deed.${idioma}`)} />
+    <h2>{t.servicios}</h2><p set:html={enlaza(t.serviciosTexto, OSM, 'https://abertos.xunta.gal/', `https://creativecommons.org/licenses/by-sa/4.0/deed.${idioma}`, taxis)} />
     <p>{t.diferencia}</p>
     <h2>{t.letra}</h2><p>{t.letraTexto}</p>
     <h2>{t.fotos}</h2><p>{t.fotosTexto}</p>

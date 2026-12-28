@@ -183,7 +183,7 @@
     "preparar": {
       "titulo": "Prepare for the walk",
       "entrada": "The least poetic part, and the most useful. Read all of it before you book anything: out here it’s the sea, the daylight and the water that decide, however keen you are.",
-      "descripcion": "How to prepare for O Camiño dos Faros: safety, kit, tides, waymarks, transport, places to stay and what to do if something goes wrong."
+      "descripcion": "How to prepare for O Camiño dos Faros: safety, kit, tides, waymarks, transport, places to stay, fiestas and what to do if something goes wrong."
     },
     "naturaleza": {
       "titulo": "What’s underfoot",
@@ -284,12 +284,11 @@
     "cuenta": "{sitios} at {paradas}. Always ring first.",
     "cuentaEtapa": "{sitios} at {paradas} on stage {n}. Always ring first.",
     "verMapa": "See on the map",
-    "taxis": "Taxis: {tel}",
     "llamar": "Call {nombre}",
     "fotos": "Photos",
     "web": "Website",
     "mapa": "Map",
-    "solo": "Also on the official website, with photos and phone numbers:",
+    "solo": "Also on the official website:",
     "familias": {
       "albergue": "Hostels",
       "hotel": "Hotels",
@@ -299,10 +298,31 @@
       "camping": "Campsites"
     },
     "moverse": "Getting about and getting organised",
-    "moverseTaxis": ["Taxis", "They sort out the end of every stage. The trasnos keep <1>a list with phone numbers and approximate prices</1>. Book the day before."],
-    "moverseBuses": ["Buses", "Check your exact day on <1>bus.gal</1>, <2>Monbus</2> and <3>Arriva</3>. How to fit them in is under <4>getting there and getting back</4>."],
-    "moverseAgencia": ["Have it organised for you", "The official website recommends <1>a local agency</1> that takes care of beds, transfers and rucksacks."],
+    "moverseBuses": ["Buses", "They’ll get you here and take you home, but there are none between stages. Check your exact day on <1>bus.gal</1>, <2>Monbus</2> and <3>Arriva</3>, and how to fit them in under <4>getting there and getting back</4>. If you’re a group, <5>Autocares Pedro Pombo</5> hires out coaches."],
+    "moverseAgencia": ["Have it organised for you", "The association works with <1>Travels to Finisterre</1>, an agency in Cee that takes care of beds, transfers and rucksacks. <2>Call them</2>"],
+    "moverseDudas": ["Ask the trasnos", "By <1>email</1>, on their <2>Facebook page</2> or in <3>the group</3>, where people who have just walked it say what the path is like."],
     "fuente": "Sources: © <1>OpenStreetMap contributors</1> (ODbL) and <2>Turismo de Galicia, open data</2> (<3>CC BY-SA 4.0</3>), matched up by us. Being listed here isn’t a recommendation. Is one missing, or has one closed? Correct it on OpenStreetMap and it’ll be in the next update."
+  },
+  "taxis": {
+    "titulo": "Taxis by stage",
+    "entrada": "They sort out the end of every stage: they pick you up where you finish and take you to your car or your bed. Book the day before and agree a time and a place.",
+    "deEtapa": "Taxis for this stage",
+    "de": "Taxis in {zona}",
+    "parada": "Taxi rank",
+    "plazas": "{n} seats",
+    "precios": "Roughly what it costs",
+    "inicio": "Back to the start",
+    "carretera": "Picks you up on the road",
+    "faro": "From Fisterra lighthouse, {precio} more.",
+    "ojo": "Approximate prices from the <1>official list</1>, checked in {fecha}. Confirm them when you call, especially at night or on public holidays.",
+    "final": "From Fisterra, when you’ve finished",
+    "finalTexto": "Back to your car or to the airport",
+    "aeropuertos": ["Santiago airport", "A Coruña airport"],
+    "resumen": "{n} taxis · about {precio} back to the start",
+    "cuenta": "{n} taxi numbers, stage by stage. Book the day before.",
+    "cuentaEtapa": "{n} taxis for stage {e}. Book the day before.",
+    "precioEtapa": "Prices for stage {n}",
+    "nota": "<b>Car at the start?</b> {fin} to {inicio} by taxi, about {precio}. <1>Numbers and prices</1>"
   },
   "mapa": {
     "titulo": "3D map",
@@ -491,7 +511,7 @@
       "3D map engine: <1>MapLibre GL JS</1>, three-clause BSD licence."
     ],
     "servicios": "Places to stay, restaurants and services",
-    "serviciosTexto": "We’ve combined two open sources and sorted them by village: © <1>OpenStreetMap contributors</1> (ODbL 1.0) and the registers of accommodation and restaurants from <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Each piece of data keeps the licence of its source. From the official website there are only links to its pages, because its photos and its texts belong to someone.",
+    "serviciosTexto": "We’ve combined two open sources and sorted them by village: © <1>OpenStreetMap contributors</1> (ODbL 1.0) and the registers of accommodation and restaurants from <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Each piece of data keeps the licence of its source. From the official website there are links to its pages and the names, phone numbers and prices on its <4>taxi list</4>. Its photos and texts aren’t here: they belong to someone.",
     "diferencia": "The OpenStreetMap route and the official GPX track don’t match to the millimetre, so the map and the notes for each stage can differ by a little over a kilometre.",
     "letra": "Typefaces",
     "letraTexto": "Germania One, by John Vargas Beltrán, and Atkinson Hyperlegible Next, by the Braille Institute. Both under the SIL Open Font License.",

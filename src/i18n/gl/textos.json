@@ -10,7 +10,7 @@
     "sello": "Selo de {nombre}",
     "paraSaber": "Para saber máis",
     "enOtroIdioma": "Case todas estas páxinas están en español ou en galego.",
-    "oficial": "Esta páxina na web oficial de O Camiño dos Faros",
+    "oficial": "Esta páxina na web oficial do Camiño dos Faros",
     "webOficial": "web oficial"
   },
   "idioma": {
@@ -42,7 +42,7 @@
     "trasnos": "Historia do proxecto",
     "marca": "Guía visual",
     "creditos": "Créditos e licenzas",
-    "oficial": "Web oficial de O Camiño dos Faros",
+    "oficial": "Web oficial do Camiño dos Faros",
     "ojo": "<b>Ruta non homologada.</b> Ninguén se fai cargo oficialmente da súa limpeza, da súa sinalización nin da súa seguridade. Mira o mar, o parte e as mareas antes de saíres. Emerxencias: <1>112</1>.",
     "propuesta": "Proposta de redeseño independente. Non é a web oficial nin fala en nome dos seus autores."
   },
@@ -115,7 +115,7 @@
   },
   "etapas": {
     "titulo": "As oito etapas",
-    "descripcion": "As oito etapas de O Camiño dos Faros, de Malpica a Fisterra: distancia, horas, desnivel, dificultade e perfil real de cada unha.",
+    "descripcion": "As oito etapas do Camiño dos Faros, de Malpica a Fisterra: distancia, horas, desnivel, dificultade e perfil real de cada unha.",
     "entrada": "De Malpica a Fisterra, sempre nese sentido e sempre cara ao oeste: as frechas do chan só miran para alá.",
     "cierre": "Oito xornadas longas parécenche moitas horas? <1>Pódese partir en catorce días</1>. Os desniveis están calculados sobre o trazado de OpenStreetMap e o modelo do terreo do IGN."
   },
@@ -129,7 +129,7 @@
     "dificultad": "Dificultade",
     "deTres": "{n} de 3",
     "estado": "<b>Ruta non homologada.</b> Ninguén responde oficialmente do sendeiro. <1>Como está hoxe</1>",
-    "estadoDesvios": "<b>Ruta non homologada.</b> Ninguén responde oficialmente do sendeiro, e nesta etapa a Xunta pediu desvíos en zonas protexidas. <1>Como está hoxe</1>",
+    "estadoDesvios": "<b>Ruta non homologada.</b> Ninguén responde oficialmente do sendeiro, e nesta etapa a Xunta pediu desvíos para non pisar zonas protexidas. <1>Como está hoxe</1>",
     "ojo": "Ollo con isto",
     "division": "<b>Demasiado para un día?</b> Pártea aquí: {donde}.",
     "track": "<b>Lévaa no móbil.</b> <1>Descargar o track GPX</1>. Trazado de OpenStreetMap; compárao coas <2>notas oficiais da etapa</2>.",
@@ -147,13 +147,13 @@
   },
   "faros": {
     "titulo": "Os faros",
-    "descripcion": "Os oito faros de O Camiño dos Faros, das Sisargas a Fisterra: a súa historia, a súa torre e a cadencia real da súa luz.",
+    "descripcion": "Os oito faros do Camiño dos Faros, das Sisargas a Fisterra: a súa historia, a súa torre e a cadencia real da súa luz.",
     "rotulo": "Oito faros",
     "entrada": "O camiño chámase así por algo. Antes do GPS, estas luces eran a diferenza entre chegar a porto e non chegar, e cada unha distínguese por como lampexa."
   },
   "lugares": {
     "titulo": "Lugares",
-    "descripcion": "Praias, cantís, miradoiros, rochas, ríos, aves, portos, aldeas e arqueoloxía ao longo de O Camiño dos Faros.",
+    "descripcion": "Praias, cantís, miradoiros, rochas, ríos, aves, portos, aldeas e arqueoloxía ao longo do Camiño dos Faros.",
     "rotulo": "O que hai entre faro e faro",
     "entrada": "Isto non é só ir dun faro ao seguinte. Polo medio hai praias sen estrada, bosques de ribeira, castros e mares de pedra.",
     "tipos": "Tipos de lugar"
@@ -183,7 +183,7 @@
     "preparar": {
       "titulo": "Preparar o camiño",
       "entrada": "A parte menos poética e a máis útil. Cómpre lela enteira antes de reservar nada: aquí o mar, a luz e a auga mandan máis ca as ganas.",
-      "descripcion": "Como preparar O Camiño dos Faros: seguridade, equipo, mareas, sinalización, transporte, aloxamento e que facer se algo sae mal."
+      "descripcion": "Como preparar O Camiño dos Faros: seguridade, equipo, mareas, sinalización, transporte, aloxamento, festas e que facer se algo sae mal."
     },
     "naturaleza": {
       "titulo": "Por onde pisas",
@@ -269,7 +269,7 @@
   },
   "servicios": {
     "titulo": "Durmir, comer e mercar",
-    "descripcion": "Aloxamentos, restaurantes, bares, panadarías, fontes, farmacias e taxis de O Camiño dos Faros, vila a vila e en orde de marcha.",
+    "descripcion": "Aloxamentos, restaurantes, bares, panadarías, fontes, farmacias e taxis do Camiño dos Faros, vila a vila e en orde de marcha.",
     "entrada": "O que hai a pé de camiño, vila a vila e na orde en que vas pasar. Di que buscas e en que etapa.",
     "queBuscas": "Que buscas",
     "todo": "Todo",
@@ -284,12 +284,11 @@
     "cuenta": "{sitios} en {paradas}. Chama antes de ires.",
     "cuentaEtapa": "{sitios} en {paradas} da etapa {n}. Chama antes de ires.",
     "verMapa": "Ver no mapa",
-    "taxis": "Taxis: {tel}",
     "llamar": "Chamar a {nombre}",
     "fotos": "Fotos",
     "web": "Web",
     "mapa": "Mapa",
-    "solo": "Tamén na web oficial, con fotos e teléfono:",
+    "solo": "Tamén na web oficial:",
     "familias": {
       "albergue": "Albergues",
       "hotel": "Hoteis",
@@ -299,15 +298,36 @@
       "camping": "Cámpings"
     },
     "moverse": "Moverse e organizarse",
-    "moverseTaxis": ["Taxis", "Son os que resolven o final de cada etapa. Os trasnos manteñen <1>unha lista con teléfonos e prezos aproximados</1>. Reserva a véspera."],
-    "moverseBuses": ["Autobuses", "Mira o teu día concreto en <1>bus.gal</1>, <2>Monbus</2> e <3>Arriva</3>. Contámosche como encaixalos en <4>como chegar e volver</4>."],
-    "moverseAgencia": ["Que cho organicen", "A web oficial recomenda <1>unha axencia local</1> que se ocupa de camas, traslados e mochilas."],
+    "moverseBuses": ["Autobuses", "Tráente e lévante, pero entre etapas non os hai. Mira o teu día concreto en <1>bus.gal</1>, <2>Monbus</2> e <3>Arriva</3>, e como encaixalos en <4>como chegar e volver</4>. Se sodes un grupo, <5>Autocares Pedro Pombo</5> fai servizos á medida."],
+    "moverseAgencia": ["Que cho organicen", "A asociación traballa con <1>Travels to Finisterre</1>, unha axencia de Cee que se ocupa de camas, traslados e mochilas. <2>Chamar</2>"],
+    "moverseDudas": ["Preguntarlles aos trasnos", "Por <1>correo</1>, na súa <2>páxina de Facebook</2> ou no <3>grupo</3>, onde os que acaban de pasar contan como está o sendeiro."],
     "fuente": "Fontes: © <1>colaboradores de OpenStreetMap</1> (ODbL) e <2>Turismo de Galicia, datos abertos</2> (<3>CC BY-SA 4.0</3>), cruzados por nós. Saír aquí non é unha recomendación. Falta un ou pechou? Corríxeo en OpenStreetMap e entrará na próxima actualización."
+  },
+  "taxis": {
+    "titulo": "Taxis por etapa",
+    "entrada": "Resolven o final de cada etapa: recóllente onde acabas e lévante ao coche ou á cama. Resérvao a véspera e acorda a hora e o sitio.",
+    "deEtapa": "Taxis desta etapa",
+    "de": "Taxis de {zona}",
+    "parada": "Parada",
+    "plazas": "{n} prazas",
+    "precios": "Canto custa, máis ou menos",
+    "inicio": "Volver ao inicio",
+    "carretera": "Recóllete na estrada",
+    "faro": "Desde o faro de Fisterra, {precio} máis.",
+    "ojo": "Prezos aproximados da <1>lista oficial</1>, vistos en {fecha}. Confírmaos ao chamar, sobre todo se é de noite ou festivo.",
+    "final": "Desde Fisterra, ao acabar",
+    "finalTexto": "De volta ao coche ou ao aeroporto",
+    "aeropuertos": ["Aeroporto de Santiago", "Aeroporto da Coruña"],
+    "resumen": "{n} taxis · volver ao inicio, uns {precio}",
+    "cuenta": "{n} teléfonos de taxi, etapa a etapa. Resérvao a véspera.",
+    "cuentaEtapa": "{n} taxis na etapa {e}. Resérvao a véspera.",
+    "precioEtapa": "Prezos da etapa {n}",
+    "nota": "<b>O coche quedou no inicio?</b> De {fin} a {inicio} en taxi, uns {precio}. <1>Teléfonos e prezos</1>"
   },
   "mapa": {
     "titulo": "Mapa 3D",
-    "rotulo": "Mapa 3D de O Camiño dos Faros",
-    "descripcion": "O relevo real da Costa da Morte coas oito etapas de O Camiño dos Faros, os seus faros e os seus lugares. Escolle unha etapa e sobrevóaa.",
+    "rotulo": "Mapa 3D do Camiño dos Faros",
+    "descripcion": "O relevo real da Costa da Morte coas oito etapas do Camiño dos Faros, os seus faros e os seus lugares. Escolle unha etapa e sobrevóaa.",
     "todo": "O Camiño dos Faros, enteiro",
     "entero": "Enteiro",
     "queParte": "Que parte do Camiño queres ver",
@@ -324,7 +344,7 @@
     "abrir": "Ver o relevo en 3D",
     "elegido": "Lugar escollido",
     "pista": "Toca calquera punto para ver a súa foto. En «Servizos» tes onde durmir e comer.",
-    "gestos": "Un dedo move o mapa. Con dous achégalo, xíralo e, se os deslizas arriba ou abaixo, inclínalo.",
+    "gestos": "Un dedo move o mapa. Con dous achégalo, xíralo e, se os arrastras para arriba ou para abaixo, inclínalo.",
     "velocidad": "Velocidade do voo",
     "despacio": "Amodo",
     "normal": "Normal",
@@ -375,7 +395,7 @@
     "cerca": "Todo o que hai preto",
     "preparando": "Preparando o relevo…",
     "sin3d": "Este navegador non pode amosar o relevo en 3D. O mapa e o perfil funcionan igual.",
-    "falla3d": "O mapa 3D non deu aberto. Aquí tes o mapa e o perfil de sempre.",
+    "falla3d": "Non demos aberto o mapa 3D. Aquí tes o mapa e o perfil de sempre.",
     "fallaTraza": "Non se puideron cargar os datos do percorrido. Revisa a conexión e volve cargar a páxina.",
     "fallaServicios": "Non se puideron cargar os servizos. Volve intentalo nun momento.",
     "dosDedos": "Usa dous dedos para mover o mapa",
@@ -388,7 +408,7 @@
   },
   "marca": {
     "titulo": "Guía visual",
-    "descripcion": "A marca de O Camiño dos Faros: gravado popular, tinta plana e luz de faro. Emblema, cor, letra, ilustración, fotografía e voz.",
+    "descripcion": "A marca do Camiño dos Faros: gravado popular, tinta plana e luz de faro. Emblema, cor, letra, ilustración, fotografía e voz.",
     "entrada": "Debuxo tallado, marco limpo. O carácter póñeno a ilustración, a cor e a letra; todo o que as rodea é nítido, amplo e actual.",
     "idea": "A idea",
     "ideaTexto": [
@@ -491,7 +511,7 @@
       "Motor do mapa 3D: <1>MapLibre GL JS</1>, licenza BSD de tres cláusulas."
     ],
     "servicios": "Aloxamentos, restaurantes e servizos",
-    "serviciosTexto": "Cruzamos dúas fontes abertas e ordenámolas por vilas: © <1>colaboradores de OpenStreetMap</1> (ODbL 1.0) e os rexistros de aloxamentos e restaurantes de <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Cada dato conserva a licenza da súa fonte. Da web oficial só hai ligazóns ás súas fichas, porque as súas fotos e os seus textos teñen dono.",
+    "serviciosTexto": "Cruzamos dúas fontes abertas e ordenámolas por vilas: © <1>colaboradores de OpenStreetMap</1> (ODbL 1.0) e os rexistros de aloxamentos e restaurantes de <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Cada dato conserva a licenza da súa fonte. Da web oficial hai ligazóns ás súas fichas e os nomes, teléfonos e prezos da súa <4>lista de taxis</4>. As súas fotos e os seus textos non están: teñen dono.",
     "diferencia": "O trazado de OpenStreetMap e o track oficial non coinciden ao milímetro, así que o mapa e as notas de cada etapa poden diferir en algo máis dun quilómetro.",
     "letra": "Tipografías",
     "letraTexto": "Germania One, de John Vargas Beltrán, e Atkinson Hyperlegible Next, do Braille Institute. As dúas con licenza SIL Open Font.",

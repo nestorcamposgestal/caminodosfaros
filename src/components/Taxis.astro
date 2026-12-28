@@ -1,0 +1,50 @@
+---
+// Taxis de una etapa, de un pueblo o de la vuelta desde Fisterra: a quién llamar y cuánto cuesta, más o menos.
+import { enlaza, pon, usar } from '../i18n';
+import { fichas } from '../lib/contenido';
+import { telefono } from '../mapa/servicio';
+import { fuente, taxisDe, taxisEn, visto, vuelta, type Trayecto } from '../lib/taxis';
+interface Props { /** número de etapa; 0 es la vuelta desde Fisterra */ etapa?: number; /** en vez de una etapa, un pueblo: solo los teléfonos */ pueblo?: string; /** en la última etapa, añade los precios de la vuelta */ conVuelta?: boolean; /** nivel de sus títulos */ h?: 'h3' | 'h4' }
+const { etapa = 0, pueblo, conVuelta = false, h: H = 'h4' } = Astro.props, { idioma, t: tx, lista, euros } = usar(Astro.url), t = tx.taxis;
+const { zonas, trayectos } = pueblo ? { zonas: taxisDe(pueblo), trayectos: [] } : etapa ? taxisEn(etapa) : vuelta;
+const lugares = await fichas('lugares', idioma);
+const sitio = (x: string) => (x[0] === '@' ? lugares.find((l) => l.id === x.slice(1))!.data.nombre : x[0] === '#' ? t.aeropuertos[+x.slice(1)] : x);
+const cajas: { titulo: string; primero?: Trayecto; resto: Trayecto[]; nombre: (x: Trayecto) => string }[] = [];
+if (etapa) cajas.push({ titulo: t.precios, primero: trayectos[0], resto: trayectos.slice(1), nombre: ([a, b]) => `${sitio(a)} – ${sitio(b)}` });
+if (conVuelta || (!etapa && !pueblo)) cajas.push({ titulo: t.final, resto: vuelta.trayectos, nombre: ([, b]) => sitio(b) });
+---
+<div class:list={['taxis', pueblo && 'solo-quien', telefono('600000000', idioma)[0] === '+' && 'prefijo']}>
+  <div class="quien">
+    {zonas.map((z) => (
+      <section>
+        <H>{pon(t.de, { zona: lista(z.de) })}</H>
+        <ul class="lista-limpia">{z.taxis.map(([nombre, tel, plazas]) => <li><a href={`tel:+34${tel}`}><b>{nombre ?? t.parada}</b>{plazas && <i>{pon(t.plazas, { n: plazas })}</i>}<span>{telefono(tel, idioma)}</span></a></li>)}</ul>
+      </section>
+    ))}
+  </div>
+  {cajas.length > 0 && <div class="cuanto">
+    {cajas.map(({ titulo, primero, resto, nombre }) => <>
+      <H>{titulo}</H>
+      {primero && <p class="primero"><span><small>{t.inicio}</small>{nombre(primero)}</span><b>{euros(primero[2])}</b></p>}
+      <ul class="lista-limpia">{resto.map((x) => <li><span>{nombre(x)}{x[3] === 'carretera' && <small>{t.carretera}</small>}</span><b>{euros(x[2])}</b></li>)}</ul>
+    </>)}
+    <p class="aviso-precio">{(etapa === 8 || !etapa) && `${pon(t.faro, { precio: euros(5) })} `}<Fragment set:html={enlaza(pon(t.ojo, { fecha: visto(idioma) }), fuente)} /></p>
+  </div>}
+</div>
+<style>
+  .taxis { display: grid; grid-template-columns: minmax(0, 1fr) minmax(16rem, 21rem); gap: 1.4rem clamp(1.2rem, 3vw, 2.4rem); align-items: start; } .solo-quien { grid-template-columns: minmax(0, 1fr); }
+  .quien { --ficha-minima: 9.4rem; display: grid; gap: 1.3rem; } .prefijo .quien { --ficha-minima: 11.8rem; } .taxis :is(h3, h4) { margin: 0 0.1rem 0.6rem; font: 700 1.05rem/1.25 var(--texto); }
+  .quien ul { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, var(--ficha-minima)), 1fr)); gap: 0.45rem; }
+  .quien a { display: flex; flex-direction: column; height: 100%; min-height: 4.1rem; padding: 0.6rem 0.85rem 0.7rem; border-radius: var(--ficha); background: var(--granito); color: var(--tinta); text-decoration: none; line-height: 1.25; transition: background-color 0.15s; } .quien a:hover { background: var(--lima-palida); }
+  .quien b { font-weight: 600; } .quien span { display: flex; align-items: center; gap: 0.35rem; margin-top: auto; padding-top: 0.25rem; font-weight: 700; font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--mar-hondo); }
+  .quien span::before { content: ''; flex: none; width: 0.95rem; height: 0.95rem; background: currentColor; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6.600 2.500 10 3.200l1 5-2.600 2a15 15 0 0 0 5.400 5.400l2-2.600 5 1 .7 3.400c.2 1.500-.8 3.600-2.700 3.600C10.500 21 3 13.500 3 5.200c0-1.900 2.100-2.900 3.600-2.700z'/%3E%3C/svg%3E") center / contain no-repeat; }
+  .quien i { align-self: start; margin: 0.25rem 0 0.1rem -0.15rem; padding: 0.1em 0.65em 0.16em; border-radius: 999px; background: var(--lima); font: 650 0.85rem/1.3 var(--texto); }
+  /* si la ficha es ancha, nombre a la izquierda y teléfono a la derecha */
+  .quien li { container-type: inline-size; } @container (min-width: 16.5rem) { .quien a { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-content: center; align-items: center; column-gap: 0.6rem; min-height: 3.1rem; } .quien span { grid-area: 1 / 2; margin: 0; padding: 0; } .quien i { justify-self: start; } }
+  .cuanto { padding: 1.1rem 1.3rem 1.2rem; border-radius: var(--ficha); background: var(--lima-palida); } .cuanto small { display: block; font-size: 0.9rem; line-height: 1.3; } .cuanto ul + :is(h3, h4) { margin-top: 1.5rem; }
+  .cuanto :is(li, .primero) { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; margin: 0; line-height: 1.3; } .cuanto b { flex: none; font-variant-numeric: tabular-nums; }
+  .cuanto li { padding: 0.42rem 0 0.5rem; border-top: 1px solid rgb(15 43 44 / 0.16); }
+  .cuanto .primero { align-items: flex-end; margin: 0 -0.55rem 0.55rem; padding: 0.6rem 0.9rem 0.7rem; border-radius: var(--r-s); background: var(--espuma); font-weight: 650; } .primero small { font-weight: 500; } .primero b { font: 400 1.9rem/0.95 var(--rotulo); }
+  .aviso-precio { margin: 0.7rem 0 0; font-size: 0.92rem; line-height: 1.45; }
+  @media (max-width: 52rem) { .taxis { grid-template-columns: minmax(0, 1fr); } }
+</style>

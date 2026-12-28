@@ -1,0 +1,142 @@
+{
+  "fuente": "https://www.caminodosfaros.com/taxis/",
+  "fecha": "2026-12-27",
+  "zonas": {
+    "malpica": { "de": ["Malpica"], "pueblos": ["malpica", "barizo", "ninons"], "taxis": [
+      ["Marina Romero", "673651418", 7],
+      ["Manuel Pose", "639654063"],
+      ["Juan Luis Casar", "604070234"],
+      ["Adrián Blas", "630662504"]
+    ] },
+    "ponteceso": { "de": ["Ponteceso"], "pueblos": ["ponteceso", "ninons", "corme", "balares", "neano", "canduas"], "taxis": [
+      ["Jorge y Paula", "613041499"],
+      ["José Luis Cancela", "669357307"],
+      ["José Pose", "629522755"],
+      ["José Loureda", "604006301"],
+      ["Mónica Martínez", "685695657"]
+    ] },
+    "laxe": { "de": ["Laxe"], "pueblos": ["laxe", "canduas", "traba"], "taxis": [
+      [null, "643971303"],
+      ["Manolo Cotelo", "616722499"],
+      ["Fernando del Moral", "626955544"],
+      ["José Antonio Añón", "651196783"],
+      ["Juan Bautista Paz", "659128149"],
+      ["Raquel de Mourín", "618259354"],
+      ["Alberto Pastoriza", "678506866"]
+    ] },
+    "arou": { "de": ["Arou", "Camelle", "A Ponte do Porto"], "pueblos": ["camelle", "arou", "ponte-do-porto"], "taxis": [
+      ["Adrián Lema", "684110703"]
+    ] },
+    "camarinas": { "de": ["Camariñas", "Camelle", "Arou"], "pueblos": ["camarinas", "camelle", "arou", "vilan", "ponte-do-porto"], "taxis": [
+      ["Toñito Sambade", "609039434", 7],
+      ["María Dolores Calo", "680417717"],
+      ["Taxi Robus", "629519272"],
+      ["Gabriel Carril", "679267777", 7],
+      ["José García", "667993597"]
+    ] },
+    "muxia": { "de": ["Muxía"], "pueblos": ["muxia", "lago", "os-muinos", "tourinan", "nemina"], "taxis": [
+      [null, "981742070"],
+      ["Ignacio Castiñeiras", "609835929"],
+      ["Jesús Gómez", "619066828"],
+      ["José Figueroa", "627011730"],
+      ["Miguel Ángel Domínguez", "661910241"],
+      ["Matthew Smith", "683362465"],
+      ["Carmen Osorio", "664518848"],
+      ["Eduardo Sánchez", "647735752"],
+      ["Paco Pose", "669918772"],
+      ["José Rey", "609870432"]
+    ] },
+    "fisterra": { "de": ["Fisterra"], "pueblos": ["fisterra", "lires"], "taxis": [
+      [null, "981740255"],
+      ["Gonzalo Santos", "687021940"],
+      ["Ismael Montero", "666862373"],
+      ["Ramón Santos", "685106898"],
+      ["Manuel Vieites", "608583222"],
+      ["Roberto Canosa", "678661087"],
+      ["Suso Agulleiro", "634913825", 7],
+      ["Francisco Marcote", "659983629"]
+    ] },
+    "corcubion": { "de": ["Corcubión"], "pueblos": [], "taxis": [
+      [null, "981745023"]
+    ] },
+    "cee": { "de": ["Cee"], "pueblos": ["lires"], "taxis": [
+      [null, "981745951"],
+      ["Luis Domínguez", "608589106"],
+      ["Raquel", "626707688"],
+      ["José Manuel Carrillo", "678621047"],
+      ["Valentín", "639251813"],
+      ["Diego Montero", "666386579", 7],
+      ["Julio Figueroa", "696829060"],
+      ["Bel Rober", "676658625"],
+      ["Sebastián Arias", "664638011"]
+    ] }
+  },
+  "etapas": [
+    { "zonas": ["malpica", "ponteceso"], "trayectos": [
+      ["Niñóns", "Malpica", 18],
+      ["Niñóns", "Corme", 16],
+      ["Niñóns", "Ponteceso", 11],
+      ["@faro-punta-nariga", "Ponteceso", 16],
+      ["Barizo", "Ponteceso", 15],
+      ["Seiruga", "Ponteceso", 12]
+    ] },
+    { "zonas": ["ponteceso"], "trayectos": [
+      ["Ponteceso", "Niñóns", 11],
+      ["Niñóns", "Corme", 16],
+      ["Santa Mariña", "Ponteceso", 13],
+      ["@faro-roncudo", "Ponteceso", 15],
+      ["Corme", "Ponteceso", 12],
+      ["Balarés", "Ponteceso", 7]
+    ] },
+    { "zonas": ["ponteceso", "laxe"], "trayectos": [
+      ["Laxe", "Ponteceso", 15],
+      ["As Grelas", "Ponteceso", 8],
+      ["Castro de Borneiro", "Ponteceso", 10],
+      ["Dolmen de Dombate", "Ponteceso", 12],
+      ["Praia de Rebordelo", "Ponteceso", 12]
+    ] },
+    { "zonas": ["laxe", "arou", "camarinas"], "trayectos": [
+      ["Arou", "Laxe", 28],
+      ["Camelle", "Laxe", 28],
+      ["Arou", "Camariñas", 20],
+      ["Arou", "A Ponte do Porto", 8]
+    ] },
+    { "zonas": ["arou", "camarinas"], "trayectos": [
+      ["Camariñas", "Arou", 20],
+      ["Camariñas", "Camelle", 20],
+      ["Camariñas", "A Ponte do Porto", 12],
+      ["Camariñas", "Laxe", 32]
+    ] },
+    { "zonas": ["camarinas", "arou", "muxia"], "trayectos": [
+      ["Muxía", "Camariñas", 30],
+      ["A Ponte do Porto", "Camariñas", 12],
+      ["A Ponte do Porto", "Muxía", 20],
+      ["Praia do Lago", "Muxía", 11],
+      ["Os Muíños", "Muxía", 6]
+    ] },
+    { "zonas": ["muxia"], "trayectos": [
+      ["Nemiña", "Muxía", 20],
+      ["Punta Buitra", "Muxía", 11, "carretera"],
+      ["Cuño", "Muxía", 11, "carretera"],
+      ["Praia de Moreira", "Muxía", 18],
+      ["@faro-tourinan", "Muxía", 22],
+      ["Lires", "Muxía", 25]
+    ] },
+    { "zonas": ["fisterra", "cee", "corcubion"], "trayectos": [
+      ["Fisterra", "Nemiña", 30],
+      ["Lires", "Fisterra", 15],
+      ["@faro-fisterra", "Fisterra", 10],
+      ["Cee", "Fisterra", 18]
+    ] }
+  ],
+  "vuelta": [
+    ["Malpica", 85],
+    ["Corme", 80],
+    ["Ponteceso", 70],
+    ["Laxe", 60],
+    ["Camariñas", 60],
+    ["Muxía", 35],
+    ["#0", 100],
+    ["#1", 100]
+  ]
+}

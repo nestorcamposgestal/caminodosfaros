@@ -183,7 +183,7 @@
     "preparar": {
       "titulo": "Preparare il cammino",
       "entrada": "La parte meno poetica e la più utile. Leggila tutta prima di prenotare qualsiasi cosa: qui il mare, la luce e l’acqua comandano più della voglia.",
-      "descripcion": "Come preparare O Camiño dos Faros: sicurezza, attrezzatura, maree, segnaletica, trasporti, alloggio e che cosa fare se qualcosa va storto."
+      "descripcion": "Come preparare O Camiño dos Faros: sicurezza, attrezzatura, maree, segnaletica, trasporti, alloggio, feste e che cosa fare se qualcosa va storto."
     },
     "naturaleza": {
       "titulo": "Dove metti i piedi",
@@ -284,12 +284,11 @@
     "cuenta": "{sitios} in {paradas}. Chiama prima di farci affidamento.",
     "cuentaEtapa": "{sitios} in {paradas} della tappa {n}. Chiama prima di farci affidamento.",
     "verMapa": "Vedi sulla mappa",
-    "taxis": "Taxi: {tel}",
     "llamar": "Chiama {nombre}",
     "fotos": "Foto",
     "web": "Sito",
     "mapa": "Mappa",
-    "solo": "Anche sul sito ufficiale, con foto e telefono:",
+    "solo": "Anche sul sito ufficiale:",
     "familias": {
       "albergue": "Ostelli",
       "hotel": "Hotel",
@@ -299,10 +298,31 @@
       "camping": "Campeggi"
     },
     "moverse": "Spostarsi e organizzarsi",
-    "moverseTaxis": ["Taxi", "Sono loro a risolvere il finale di ogni tappa. I trasnos tengono <1>una lista con telefoni e prezzi indicativi</1>. Prenota il giorno prima."],
-    "moverseBuses": ["Autobus", "Controlla il tuo giorno preciso su <1>bus.gal</1>, <2>Monbus</2> e <3>Arriva</3>. Come incastrarli te lo raccontiamo in <4>come arrivare e come tornare</4>."],
-    "moverseAgencia": ["Fartelo organizzare", "Il sito ufficiale consiglia <1>un’agenzia locale</1> che si occupa di letti, trasferimenti e zaini."],
+    "moverseBuses": ["Autobus", "Ti portano qui e ti riportano a casa, ma tra una tappa e l’altra non ce ne sono. Controlla il tuo giorno preciso su <1>bus.gal</1>, <2>Monbus</2> e <3>Arriva</3>; come incastrarli te lo raccontiamo in <4>come arrivare e come tornare</4>. Se siete un gruppo, <5>Autocares Pedro Pombo</5> fa servizi su misura."],
+    "moverseAgencia": ["Fartelo organizzare", "L’associazione lavora con <1>Travels to Finisterre</1>, un’agenzia di Cee che si occupa di letti, trasferimenti e zaini. <2>Chiama</2>"],
+    "moverseDudas": ["Chiedere ai trasnos", "Per <1>e-mail</1>, sulla loro <2>pagina Facebook</2> o nel <3>gruppo</3>, dove chi è appena passato racconta com’è il sentiero."],
     "fuente": "Fonti: © <1>contributori di OpenStreetMap</1> (ODbL) e <2>Turismo de Galicia, dati aperti</2> (<3>CC BY-SA 4.0</3>), incrociate da noi. Comparire qui non è una raccomandazione. Ne manca uno o ha chiuso? Correggilo su OpenStreetMap ed entrerà nel prossimo aggiornamento."
+  },
+  "taxis": {
+    "titulo": "Taxi tappa per tappa",
+    "entrada": "Risolvono il finale di ogni tappa: ti prendono dove finisci e ti portano alla macchina o dove dormi. Prenota il giorno prima e mettiti d’accordo su ora e posto.",
+    "deEtapa": "Taxi di questa tappa",
+    "de": "Taxi di {zona}",
+    "parada": "Posteggio",
+    "plazas": "{n} posti",
+    "precios": "Quanto costa, più o meno",
+    "inicio": "Tornare all’inizio",
+    "carretera": "Ti prende sulla strada",
+    "faro": "Dal faro di Fisterra, {precio} in più.",
+    "ojo": "Prezzi indicativi della <1>lista ufficiale</1>, visti a {fecha}. Fatteli confermare al telefono, soprattutto di notte o nei festivi.",
+    "final": "Da Fisterra, alla fine",
+    "finalTexto": "A riprendere la macchina o all’aeroporto",
+    "aeropuertos": ["Aeroporto di Santiago", "Aeroporto di A Coruña"],
+    "resumen": "{n} taxi · tornare all’inizio, circa {precio}",
+    "cuenta": "{n} numeri di taxi, tappa per tappa. Prenota il giorno prima.",
+    "cuentaEtapa": "{n} taxi per la tappa {e}. Prenota il giorno prima.",
+    "precioEtapa": "Prezzi della tappa {n}",
+    "nota": "<b>La macchina all’inizio?</b> Da {fin} a {inicio} in taxi, circa {precio}. <1>Numeri e prezzi</1>"
   },
   "mapa": {
     "titulo": "Mappa 3D",
@@ -491,7 +511,7 @@
       "Motore della mappa 3D: <1>MapLibre GL JS</1>, licenza BSD a tre clausole."
     ],
     "servicios": "Alloggi, ristoranti e servizi",
-    "serviciosTexto": "Abbiamo incrociato due fonti aperte e le abbiamo ordinate per paese: © <1>contributori di OpenStreetMap</1> (ODbL 1.0) e i registri di alloggi e ristoranti di <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Ogni dato conserva la licenza della sua fonte. Del sito ufficiale ci sono solo i link alle schede, perché foto e testi hanno un proprietario.",
+    "serviciosTexto": "Abbiamo incrociato due fonti aperte e le abbiamo ordinate per paese: © <1>contributori di OpenStreetMap</1> (ODbL 1.0) e i registri di alloggi e ristoranti di <2>Turismo de Galicia</2> (<3>CC BY-SA 4.0</3>). Ogni dato conserva la licenza della sua fonte. Del sito ufficiale ci sono i link alle schede e i nomi, i telefoni e i prezzi della sua <4>lista dei taxi</4>. Foto e testi non ci sono: hanno un proprietario.",
     "diferencia": "Il tracciato di OpenStreetMap e la traccia ufficiale non coincidono al millimetro, quindi la mappa e le note di ogni tappa possono differire di poco più di un chilometro.",
     "letra": "Caratteri tipografici",
     "letraTexto": "Germania One, di John Vargas Beltrán, e Atkinson Hyperlegible Next, del Braille Institute. Entrambi con licenza SIL Open Font.",

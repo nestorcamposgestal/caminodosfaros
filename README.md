@@ -34,6 +34,7 @@ npm run dev
 | `src/ilustracion` | Generadores de los dibujos en SVG |
 | `src/assets/fotos` y `src/data/fotos.json` | Fotos de licencia libre, con autoría y licencia |
 | `src/data/servicios.json` | Dónde dormir, comer y comprar. Lo genera `scripts/servicios.py` |
+| `src/data/taxis.json` | Taxis y precios por etapa, copiados a mano de la lista oficial |
 | `datos` | Traza de OpenStreetMap con altitudes |
 | `docs` | Normas de contenido, guía visual e investigación |
 
@@ -67,12 +68,15 @@ python3 scripts/servicios.py /tmp/servicios-nuevos
 
 Los enlaces a la web oficial (`of` y `solo`) se ponen a mano y el script los conserva. Los textos de cada pueblo están en `src/i18n/es/textos.json`, en `pueblos`.
 
+Los taxis van aparte, en `src/data/taxis.json`. Si cambia la [lista oficial](https://www.caminodosfaros.com/taxis/), corrige ahí el teléfono o el precio y pon la fecha de la consulta en `fecha`: la web la enseña junto a los precios. En `zonas`, `pueblos` dice en qué pueblos de la web sale cada grupo. En `trayectos`, `@id` es un lugar de `src/content/lugares`, y el primero de cada etapa es siempre la vuelta al inicio.
+
 ## Licencias
 
 - **Traza:** © colaboradores de OpenStreetMap, ODbL 1.0.
 - **Altitudes:** MDT05, CC-BY 4.0 scne.es.
 - **Fotos:** cada una con la suya; están en la página de créditos.
 - **Servicios:** OpenStreetMap, ODbL 1.0, y Turismo de Galicia, CC BY-SA 4.0. El campo `f` dice de dónde sale cada uno (`O`, `T` o ambos).
+- **Taxis:** nombres, teléfonos y precios de la lista de la web oficial, enlazada en cada tabla.
 - **Tipografías:** Germania One y Atkinson Hyperlegible Next, SIL OFL.
 
 No hay textos, fotos ni ilustraciones de la web oficial. La mascota Traski es de sus autores y no se usa.

@@ -53,6 +53,10 @@ export const cifras = (l: Idioma) => ({
   /** Un decimal como mucho. */
   corto: (n: number) => n.toLocaleString(LOCALE[l], { maximumFractionDigits: 1 }),
   horas: (h: number) => { const m = Math.round((h % 1) * 60); return m ? `${Math.floor(h)} h ${m} min` : `${h} h`; },
+  /** Sin céntimos: «18 €», o «€18» en inglés. */
+  euros: (n: number) => n.toLocaleString(LOCALE[l], { style: 'currency', currency: 'EUR', maximumFractionDigits: 0 }),
+  /** «Arou, Camelle y Camariñas». */
+  lista: (x: string[]) => new Intl.ListFormat(LOCALE[l]).format(x),
   /** En minúscula a mitad de frase, menos en alemán. */
   min: (s: string) => (l === 'de' ? s : s.toLowerCase()),
 });

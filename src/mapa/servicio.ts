@@ -6,7 +6,7 @@ export interface Servicio {
   tel?: string[]; web?: string; /** ficha en la web oficial, con fotos */ of?: string; dir?: string; /** fuente */ f: string;
 }
 /** Tipos de servicio, en el orden en que salen. */
-export const CLASES = ['dormir', 'comer', 'bar', 'pan', 'agua', 'salud', 'taxi', 'dinero'] as const;
+export const CLASES = ['dormir', 'comer', 'taxi', 'bar', 'pan', 'agua', 'salud', 'dinero'] as const;
 export type Clase = (typeof CLASES)[number];
 /** Quien no lee en español ni en gallego probablemente llama desde fuera: con el prefijo a la vista. */
 export const telefono = (t: string, l: Idioma) => (l === 'es' || l === 'gl' ? '' : '+34 ') + t.replace(/^(\d{3})(\d{3})(\d{3})$/, '$1 $2 $3');
