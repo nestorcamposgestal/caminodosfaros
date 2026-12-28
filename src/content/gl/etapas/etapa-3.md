@@ -84,7 +84,7 @@ O dolmen está a cuberto, debaixo dunha estrutura de madeira, con centro de inte
 
 Un detalle con consecuencias: Dombate pecha ao mediodía, de 14:00 a 16:00. Co horario de saída habitual plántaste na porta á unha e media, ou sexa, que ou boles en Borneiro ou ves a cámara ás carreiras. Con quince minutos de marxe nos muíños arránxase.
 
-En Fontefría, a aldea faille honra ao nome. Bebe, carga e sobe ao monte Castelo de Lourido: 312 metros, a cota máis alta entre Malpica e Fisterra. Desde a pena de arriba ves a ría completa, con Corme nunha beira e Laxe na outra, e dáste conta de canto rodeaches para chegar ata aquí.
+En Fontefría, a aldea faille honra ao nome. Bebe, carga e sobe ao monte Castelo de Lourido: 312 metros, a cota máis alta entre Malpica e Fisterra. Desde a pena de arriba ves a ría enteira, con Corme nunha beira e Laxe na outra, e dáste conta de canto rodeaches para chegar ata aquí.
 
 ## De volta ao sal
 

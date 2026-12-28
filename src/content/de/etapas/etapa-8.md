@@ -1,6 +1,6 @@
 ---
 lema: "Den letzten Leuchtturm schenkt dir keiner."
-resumen: "Von Nemiña nach Fisterra an der Küste, die auf keiner Postkarte ist: Ría de Lires, die Klippen von A Mexadoira, die knapp zwei Kilometer von O Rostro, Arnela, das Cabo da Nave und Mar de Fóra. Und noch ein Berg, der Facho, bevor du den Turm von oben siehst."
+resumen: "Von Nemiña nach Fisterra an der Küste, die es auf keine Postkarte schafft: Ría de Lires, die Klippen von A Mexadoira, die zwei Kilometer von O Rostro, Arnela, das Cabo da Nave und Mar de Fóra. Und noch ein Berg, der Facho, bevor du den Turm von oben siehst."
 division: "Praia do Rostro (km 10,5 bis 12,7). Versorgung gibt es dort keine: Lass dich abholen oder geh zum Schlafen nach Lires zurück. Am nächsten Tag sind es noch rund fünfzehn Kilometer, und du kommst mit genug Kraft am Leuchtturm an, um ihn zu genießen."
 avisos:
   - "Die Ría de Lires quert man zu Fuß nur im Sommer, von einer Stunde vor bis eine Stunde nach Niedrigwasser. Zu jeder anderen Zeit ist es unmöglich und gefährlich. Der Camiño macht immer den Bogen über Vaosilveiro, rund drei Kilometer: Im Zweifel nimm den."
@@ -17,10 +17,10 @@ tramos:
     texto: "Der Bogen um die Ría: Feldweg über den Dünen, ein Kilometer Asphalt und der Wald von Vaosilveiro, der in der Regenzeit voller Pfützen steht. In Lires frühstücke und füll Wasser auf. Ab hier beginnt die eigentliche Etappe."
   - desde: "Praia de Lires"
     hasta: "Praia do Rostro"
-    texto: "Zwei Buchten, ein kurzer, jäher Anstieg und der Abstieg nach A Mexadoira, wo es mitten durch die Steilwand geht. Das sind keine vier Kilometer zum Plaudern. Vorher gibt es einen Ausstieg landeinwärts, am Monte da Vela, km 8,7."
+    texto: "Zwei Buchten, ein kurzer, jäher Anstieg und der Abstieg nach A Mexadoira, wo es mitten durch die Steilwand geht. Diese vier Kilometer sind nichts zum Plaudern. Vorher gibt es einen Ausstieg landeinwärts, am Monte da Vela, km 8,7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Knapp zwei Kilometer weicher Sand, und dafür zahlst du. Hinter dem Strand geht es hinauf zu den Klippen der Punta do Rostro, dann kommen der Castro von Castromiñán und kurz vor Arnela ein Wäldchen mit Schatten, und der ist heute knapp."
+    texto: "Zwei Kilometer weicher Sand, und dafür zahlst du. Hinter dem Strand geht es hinauf zu den Klippen der Punta do Rostro, dann kommen der Castro von Castromiñán und kurz vor Arnela ein Wäldchen mit Schatten, und der ist heute knapp."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "Der letzte große Aufstieg: über zwei Kilometer mit 11 % an einem Hang, der ins Meer abfällt. Die erste Hälfte verlangt Aufmerksamkeit, die zweite ist nur noch steil. Füll an der Fonte de Punta Longa auf, falls sie nicht trocken ist."
@@ -70,13 +70,13 @@ puntos:
 
 Lires liegt gleich da drüben, auf der anderen Seite des Wassers. Im Sommer gibt es um Niedrigwasser herum etwa zwei Stunden, in denen man über den Sand kommt, das Wasser an den Knöcheln. Den Rest des Jahres gräbt die Strömung eine Rinne, und die Sache hat sich erledigt. Deshalb macht der Camiño den Bogen: Feldweg über den Dünen von Nemiña, ein Stück Straße und der Wald am Río Castro. Im Winter sehen sich der Pfad und der Fluss ziemlich ähnlich.
 
-Vaosilveiro hat ein Haus und eine neue Brücke, gleich neben den Steinblöcken, über die man früher hinüberhüpfte. Danach Lires, mit Bar, Betten und Pilgerstimmung. An der Brücke gehen die Pilger nach links und du nach rechts. Geh am Ufer der Ría hinunter, schau den Reihern zu, und wenn noch einer reinpasst, trink den zweiten Kaffee in der Bar am Strand. Es ist der letzte für viele Stunden.
+Vaosilveiro hat ein Haus und eine neue Brücke, gleich neben den Steinblöcken, über die man früher hinüberhüpfte. Danach Lires, mit Bar, Betten und Pilgerstimmung. An der Brücke von Lires gehen die Pilger nach links und du nach rechts. Geh am Ufer der Ría hinunter, schau den Reihern zu, und wenn noch einer reinpasst, trink den zweiten Kaffee in der Bar am Strand. Es ist der letzte für viele Stunden.
 
 ## A Mexadoira
 
 Zwei Buchten und ein Anstieg bringen dich auf hundert Meter über dem Meer. Die Punta da Lagoa schaut man an und steigt nicht hinunter. Ein Stück weiter macht der Pfad, womit keiner rechnet, und zieht mitten in die Steilwand hinein: auf der einen Seite Fels, auf der anderen nichts, und unten ein Klotz aus rotem Granit, der die Schläge einsteckt. Hier geht man hintereinander und verschiebt das Gespräch auf später. Am Ende stürzt ein Bach über die runden Blöcke. Das gute Foto machst du von der anderen Seite aus, wenn du durch bist und dich ohne Angst umdrehen kannst.
 
-Dann öffnet sich O Rostro. Knapp zwei Kilometer Sand und ein Meer, gegen das man anschreien muss. Am Anfang ist das ein Geschenk. Auf halber Strecke melden sich die Waden zu Wort.
+Dann öffnet sich O Rostro. Zwei Kilometer Sand und ein Meer, gegen das man anschreien muss. Am Anfang ist das ein Geschenk. Auf halber Strecke melden sich die Waden zu Wort.
 
 ## Was mit der Cason geschah
 
@@ -97,5 +97,5 @@ Und dann, unten, der Leuchtturm. Seit 1853, hundertdreiundvierzig Meter über de
 - **Früh los.** Sie ist hart und verzeiht keine Bummelei. Beim ersten Licht gestartet, bist du zum Mittagessen in Arnela und am Leuchtturm, solange die Sonne scheint.
 - **Rucksack.** Essen für den ganzen Tag und zwei oder drei Liter. Die Bar von A Insua kommt bei km 23.
 - **Wetter.** Bei einer Warnung vor Wind oder Sturm an der Küste geh sie nicht. Die ganze Etappe schaut nach Westen und hat nichts, wo du dich verkriechen könntest.
-- **Notausstiege.** Monte da Vela, das Südende von O Rostro und Arnela. Am Cabo da Nave kein bequemer.
+- **Notausstiege.** Monte da Vela, das Südende von O Rostro und Arnela. Am Cabo da Nave gibt es keinen bequemen.
 - **Zurück.** Vom Leuchtturm bis in den Ort Fisterra sind es rund drei Kilometer Straße. Bestell das Taxi vorher oder heb dir ein bisschen Kraft auf.

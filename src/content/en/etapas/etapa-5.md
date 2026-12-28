@@ -20,7 +20,7 @@ tramos:
     texto: "Boulders, a sandy path round Punta Veo and then the coves of O Trece, one after another. On the dune, go in single file and don’t tread on the plants. Walking on sand is tiring: set aside the good hour and a half it asks for."
   - desde: "Cemiterio dos Ingleses"
     hasta: "Vilán Lighthouse"
-    texto: "A gravel track with the lighthouse always in front of you, growing very, very slowly. At Reira you drop to a path that runs along the beaches, and you’re back on the track at A Pedrosa. It’s windy here nearly every day."
+    texto: "A gravel track with the lighthouse always in front of you, growing very, very slowly. At Reira you drop to a path that runs along the beaches, and once you’re past Praia da Balea you’re back on the track. It’s windy here nearly every day."
   - desde: "Vilán Lighthouse"
     hasta: "Ermida da Virxe do Monte"
     texto: "Faro Vello (the old lighthouse), Punta Esperillo and the back of the fish farm, pipes and all. Then an easy path along A Coenda. At the football pitch you go up to the chapel and come down the same way: don’t skip it."

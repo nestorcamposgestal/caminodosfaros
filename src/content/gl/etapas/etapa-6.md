@@ -23,7 +23,7 @@ tramos:
     texto: "Ponte sobre o río Lago, unha senda que se enche de silvas, Merexo e quilómetro e medio de beiravía que se comparte cos peregrinos que van a Fisterra ou veñen de alá. Trámite, coa baía de fondo."
   - desde: "Os Muíños"
     hasta: "Punta da Cruz"
-    texto: "Muíños, pasarelas esvaradías, unha praia e a costa de Chorente: cincocentos metros ao 17,8 % cando xa levas vinte e sete quilómetros. Non hai truco. Sóbese amodo e logo hai bosque."
+    texto: "Muíños, pasarelas esvaradías, unha praia e a subida de Chorente: cincocentos metros ao 17,8 % cando xa levas vinte e sete quilómetros. Non hai truco. Sóbese amodo e logo hai bosque."
   - desde: "Punta da Cruz"
     hasta: "Praia do Coído"
     texto: "Porto, praza, campanario de Santa María sobre a rocha, monte Corpiño e baixada á Barca. Remátase polo paseo de poñente ata O Coído, a carón do secadoiro de congro. A vila ten de todo."
@@ -89,7 +89,7 @@ Na feira de Ponte do Porto vendíase hai un século o encaixe de Camariñas, que
 
 O sendeiro volve ser sendeiro na furna do Sapo. Estréitase, sobe, baixa e sae a Area Grande, desde onde Ariño queda ridiculamente preto. Seguen un piñeiral, a praia de Leis e o pequeno faro da Punta do Lago, e por fin a praia do Lago, que é onde moita xente sensata dá o día por rematado.
 
-Os demais cruzan a ponte, atravesan Merexo e aguantan quilómetro e medio de beiravía que é tamén Camiño de Santiago, así que o normal é cruzarse con peregrinos. Nos Muíños déixase o asfalto para baixar polo río Negro entre muíños restaurados. Ollo coas táboas molladas. Ao fondo está a praia e, detrás da praia, a costa de Chorente, que en frío non sería nada.
+Os demais cruzan a ponte, atravesan Merexo e aguantan quilómetro e medio de beiravía que é tamén Camiño de Santiago, así que o normal é cruzarse con peregrinos. Nos Muíños déixase o asfalto para baixar polo río Negro entre muíños restaurados. Ollo coas táboas molladas. Ao fondo está a praia e, detrás da praia, a subida de Chorente, que en frío non sería nada.
 
 ## A Barca, a poder ser co sol baixo
 

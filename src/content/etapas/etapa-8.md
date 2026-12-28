@@ -7,7 +7,7 @@ horasMarcha: 8
 horasTotal: 9
 dificultad: 3
 lema: "El último faro no te lo regala nadie."
-resumen: "De Nemiña a Fisterra por la costa que no sale en las postales: ría de Lires, cantiles da Mexadoira, los casi dos kilómetros del Rostro, Arnela, el cabo da Nave y Mar de Fóra. Y un monte más, el Facho, antes de ver la torre desde arriba."
+resumen: "De Nemiña a Fisterra por la costa que no sale en las postales: ría de Lires, cantiles da Mexadoira, los dos kilómetros del Rostro, Arnela, el cabo da Nave y Mar de Fóra. Y un monte más, el Facho, antes de ver la torre desde arriba."
 foto: etapa-8
 faros: [faro-fisterra]
 division: "Praia do Rostro (km 10,5 a 12,7). No tiene servicios: organiza la recogida o vuelve a dormir a Lires. Al día siguiente quedan unos quince kilómetros y llegas al faro con fuerzas para disfrutarlo."
@@ -49,7 +49,7 @@ tramos:
     km: 5.8
     dificultad: 2
     peligro: 2
-    texto: "Casi dos kilómetros de arena blanda que pasan factura y, al subir de la playa, los cantiles de Punta do Rostro. Luego el castro de Castromiñán y un bosquecillo antes de Arnela, con sombra, que hoy escasea."
+    texto: "Dos kilómetros de arena blanda que pasan factura y, al subir de la playa, los cantiles de Punta do Rostro. Luego el castro de Castromiñán y un bosquecillo antes de Arnela, con sombra, que hoy escasea."
   - id: "8-4"
     desde: Praia de Arnela
     hasta: Cabo da Nave
@@ -112,13 +112,13 @@ urlOficial: https://www.caminodosfaros.com/etapa-8-nemina-cabo-finisterre/
 
 Lires está ahí mismo, al otro lado del agua. En verano y con bajamar se pasa por la arena con el agua en los tobillos, durante un par de horas; el resto del año la corriente abre un canal y no hay nada que hablar. Por eso el Camiño da el rodeo: pista sobre las dunas de Nemiña, un trozo de carretera y el bosque junto al río Castro. En invierno el sendero y el río se parecen bastante.
 
-Vaosilveiro tiene una casa y un puente nuevo, al lado de los bloques de piedra por los que antes se cruzaba a saltos. Después, Lires, con bar, camas y ambiente de peregrinos. En el puente, ellos tiran a la izquierda y tú a la derecha. Baja por la orilla de la ría, mira las garzas y, si tienes sitio, tómate el segundo café en el bar de la playa. Es el último en muchas horas.
+Vaosilveiro tiene una casa y un puente nuevo, al lado de los bloques de piedra por los que antes se cruzaba a saltos. Después, Lires, con bar, camas y ambiente de peregrinos. En el puente de Lires, ellos tiran a la izquierda y tú a la derecha. Baja por la orilla de la ría, mira las garzas y, si tienes sitio, tómate el segundo café en el bar de la playa. Es el último en muchas horas.
 
 ## Mexadoira
 
 Dos calas y una cuesta te suben a cien metros sobre el mar. Punta da Lagoa se mira y no se baja. Un poco más allá, el sendero hace lo que nadie espera y se mete en mitad del cantil: a un lado pared, al otro nada, y un peñón de granito rojo abajo recibiendo los golpes. Se va en fila y se deja la conversación para luego. Al final, un regato se despeña sobre los bolos. La foto buena se hace desde el otro lado, cuando ya has pasado y puedes darte la vuelta sin miedo.
 
-Entonces se abre el Rostro. Casi dos kilómetros de arena y un ruido de mar que obliga a levantar la voz. Al principio es un regalo. A la mitad los gemelos empiezan a opinar.
+Entonces se abre el Rostro. Dos kilómetros de arena y un ruido de mar que obliga a levantar la voz. Al principio es un regalo. A la mitad los gemelos empiezan a opinar.
 
 ## Lo que pasó con el Cason
 

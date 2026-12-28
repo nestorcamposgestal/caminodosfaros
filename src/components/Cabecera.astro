@@ -51,7 +51,7 @@ const aqui = (k: string) => (k === seccion ? 'page' : undefined);
   .ancha:lang(de) a { padding-inline: 0.65em; }
   @media (max-width: 82rem) { .ancha:lang(de) { display: none; } .ancha:lang(de) ~ .abrir { display: inline-flex; } }
   /* En el móvil no caben palabra e icono: cerrado, la palabra; abierto, el aspa */
-  @media (max-width: 27.5rem) {
+  @media (max-width: 29.5rem) {
     .barra { gap: 0.35rem; } .inicio { font-size: clamp(1rem, 5.1vw, 1.35rem); } .idiomas summary { padding: 0 0.75rem; }
     .abrir { min-width: 4.4rem; padding: 0 0.9rem; } .abrir[aria-expanded='false'] svg { display: none; }
     .abrir[aria-expanded='true'] span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }

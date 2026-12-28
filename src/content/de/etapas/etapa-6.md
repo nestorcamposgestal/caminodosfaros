@@ -11,7 +11,7 @@ avisos:
 tramos:
   - desde: "Camariñas"
     hasta: "Tasaraño"
-    texto: "Aus dem Ort hinaus, um die Enseada da Basa herum und auf einem Feldweg zwischen Kiefern am Rand der Ría entlang. Flach und dankbar. Die richtige Pause machst du an der Praia de Ariño, mit Brunnen und Tischen; am Ende geht es über die Straße."
+    texto: "Aus dem Ort hinaus, um die Enseada da Basa herum und auf einem Feldweg zwischen Kiefern am Rand der Ría entlang. Flach und freundlich. Die richtige Pause machst du an der Praia de Ariño, mit Brunnen und Tischen; am Ende geht es über die Straße."
   - desde: "Tasaraño"
     hasta: "Cereixo"
     texto: "Dörfer im Hinterland, auf schmaler Straße und durch Wald: Dor, O Allo, Ponte do Porto. In Ponte do Porto gibt es Bars, und dort kommst du endlich über den Fluss. Von da ein Uferweg bis Cereixo."

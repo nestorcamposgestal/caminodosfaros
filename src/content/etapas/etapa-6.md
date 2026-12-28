@@ -134,7 +134,7 @@ Los demás cruzan el puente, atraviesan Merexo y aguantan kilómetro y medio de 
 
 Muxía aparece por la espalda. Se entra por el puerto, se busca la iglesia de Santa María, que tiene el campanario separado y subido a una roca, y se corona el monte Corpiño. Desde arriba ves el pueblo estrechísimo entre dos mares y, abajo, el santuario pegado a las olas.
 
-En la punta están las piedras. La de Abalar se movía cuando le daba la gana; hoy ya no abala. Por debajo de la dos Cadrís se pasa agachado para curarse los riñones, y con 31 kilómetros encima el remedio llega en su momento. El santuario ardió el día de Navidad de 2013 y volvió a levantarse. Al lado, una mole de granito partida en dos, A Ferida, recuerda a los voluntarios del Prestige.
+En la punta están las piedras. La de Abalar se movía cuando le daba la gana; hoy ya no abala. Por debajo de la dos Cadrís se pasa agachado para curarse los riñones, y con 31 kilómetros encima el remedio llega en su momento. El santuario ardió el día de Navidad de 2013 y volvió a levantarse. Al lado, una mole de granito partida en dos, A Ferida, recuerda a los voluntarios del *Prestige*.
 
 Falta un kilómetro por el paseo de fuera, el que da al oeste. O Coído fue la zona cero de aquella marea negra, en noviembre de 2002. Hoy es una cala de piedras limpias. Mójate los pies: hoy no hay nada mejor que hacer con ellos.
 

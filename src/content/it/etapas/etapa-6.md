@@ -95,7 +95,7 @@ Gli altri passano il ponte, attraversano Merexo e reggono un chilometro e mezzo 
 
 Muxía compare di spalle. Si entra dal porto, si cerca la chiesa di Santa María, che ha il campanile staccato e piantato su una roccia, e si arriva in cima al monte Corpiño. Dall’alto vedi il paese strettissimo tra due mari e, in basso, il santuario attaccato alle onde.
 
-Sulla punta ci sono le pietre. La Pedra de Abalar si muoveva quando ne aveva voglia; oggi non dondola più. Sotto la Pedra dos Cadrís si passa chini per curarsi le reni, e con 31 chilometri addosso il rimedio arriva al momento giusto. Il santuario bruciò il giorno di Natale del 2013 e si rimise in piedi. Accanto, un blocco di granito spaccato in due, A Ferida (la ferita), ricorda i volontari della Prestige.
+Sulla punta ci sono le pietre. La Pedra de Abalar si muoveva quando ne aveva voglia; oggi non dondola più. Sotto la Pedra dos Cadrís si passa chini per curarsi le reni, e con 31 chilometri addosso il rimedio arriva al momento giusto. Il santuario bruciò il giorno di Natale del 2013 e si rimise in piedi. Accanto, un blocco di granito spaccato in due, A Ferida (la ferita), ricorda i volontari della *Prestige*.
 
 Manca un chilometro sul lungomare di fuori, quello che dà a ovest. O Coído fu il punto zero di quella marea nera, nel novembre 2002. Oggi è una caletta di pietre pulite. Bagnati i piedi: per oggi non c’è niente di meglio da farci.
 

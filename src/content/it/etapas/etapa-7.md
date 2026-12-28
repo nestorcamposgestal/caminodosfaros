@@ -71,7 +71,7 @@ Si attraversa sulla sabbia bagnata, si prosegue per un sentiero tra i campi di m
 
 La spiaggia successiva si chiama Arnela e non ci si scende. Si continua nella pineta fino alla sterrata di Punta Buitra, e dalla cima si capisce quello che resta: Cuño, O Pedrouzo, Moreira e, in fondo in fondo, la lunga lingua di Touriñán.
 
-In mezzo ci sono le scogliere di Cuño, che si percorrono dall’alto. Il sentiero sale e scende senza tregua, e le gambe imparano a non fidarsi dei tratti in piano. Alla fine c’è il coído, un ammasso di massi enormi a cui l’olio combustibile della Prestige rimase attaccato per anni; qualche resto nero si vede ancora. Il ruscello lì accanto scende a cascatelle, della misura esatta di un piede. Togliti gli scarponi anche se ti fermi solo un quarto d’ora. Di tutti i consigli di questa pagina, è l’unico che nessuno ha mai contestato.
+In mezzo ci sono le scogliere di Cuño, che si percorrono dall’alto. Il sentiero sale e scende senza tregua, e le gambe imparano a non fidarsi dei tratti in piano. Alla fine c’è il coído, un ammasso di massi enormi a cui l’olio combustibile della *Prestige* rimase attaccato per anni; qualche resto nero si vede ancora. Il ruscello lì accanto scende a cascatelle, della misura esatta di un piede. Togliti gli scarponi anche se ti fermi solo un quarto d’ora. Di tutti i consigli di questa pagina, è l’unico che nessuno ha mai contestato.
 
 ## Salire per scendere
 

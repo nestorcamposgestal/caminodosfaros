@@ -20,7 +20,7 @@ tramos:
     texto: "Bolos, un sendeiro de area por punta Veo e despois as calas do Trece, unha detrás doutra. Na duna vaise en fila e sen pisar a vexetación. Andar pola area cansa: reserva a hora e media longa que pide."
   - desde: "Cemiterio dos Ingleses"
     hasta: "Faro Vilán"
-    texto: "Pista de grava co faro sempre diante, medrando moi pouco a pouco. En Reira báixase a un sendeiro que vai polas praias e vólvese á pista na Pedrosa. Aquí sopra case todos os días."
+    texto: "Pista de grava co faro sempre diante, medrando moi pouco a pouco. En Reira báixase a un sendeiro que vai polas praias e, pasada a da Balea, vólvese á pista. Aquí sopra case todos os días."
   - desde: "Faro Vilán"
     hasta: "Ermida da Virxe do Monte"
     texto: "Faro Vello, punta Esperillo e a parte de atrás da piscifactoría, coas súas tubaxes. Logo senda cómoda pola Coenda. No campo de fútbol sóbese á ermida e báixase polo mesmo sitio: non a pases por alto."

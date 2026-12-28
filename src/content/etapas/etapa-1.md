@@ -13,7 +13,7 @@ faros: [faro-sisargas, faro-punta-nariga]
 division: "Barizo (km 13): bares, casa rural y cabañas a pie de camino. Dejas para el segundo día el monte Nariga entero, con las piernas nuevas y tiempo de sobra."
 avisos:
   - tipo: rio
-    texto: "En Seiruga (km 10,2) se cruza el rego do Esteiro descalzo. Con marea baja se hace en dos minutos; con marea alta y el cauce crecido, sobre todo de enero a marzo, el agua puede pasar de la cintura. Si lo ves mal, la alternativa sale de Beo: aldea y carretera sin arcén."
+    texto: "En Seiruga (km 10,2) se cruza el rego do Esteiro descalzo. Con marea baja se hace en dos minutos; con marea alta y el cauce crecido, sobre todo de enero a marzo, el agua puede llegar al pecho. Si lo ves mal, la alternativa sale de Beo: aldea y carretera sin arcén."
   - tipo: acantilado
     texto: "Del porto de Barizo al faro de Nariga (km 14,4 a 17,6) el sendero es estrecho, irregular y con rampas fuertes. Con lluvia o viento serio, déjalo. Hay una salida de emergencia en el Alto do Cabalo, km 15,2."
   - tipo: luz

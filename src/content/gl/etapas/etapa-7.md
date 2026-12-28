@@ -17,7 +17,7 @@ tramos:
     texto: "Subida entre piñeiros á pista de Buitra, que dá un respiro, e outra máis ata o alto. De alí báixase por enriba dos cantís de Cuño, con esforzo continuo e o mar moi abaixo. En Cuño toca descanso longo."
   - desde: "Coído de Cuño"
     hasta: "Praia de Moreira"
-    texto: "Dous quilómetros ao 13 % polo bosque ata O Pedrouzo, a uns 265 metros, e todo iso perdido de golpe na baixada a Moreira. Vai cos xeonllos dobrados e sen présa. É a última costa seria do día."
+    texto: "Dous quilómetros ao 13 % polo bosque ata O Pedrouzo, a uns 265 metros, e todo iso perdido de golpe na baixada a Moreira. Vai cos xeonllos dobrados e sen présa. É a última pendente seria do día."
   - desde: "Praia de Moreira"
     hasta: "Bucle de Touriñán"
     texto: "Unha costiña para saír da praia e pista chá entre prados, con sitio para camiñar de dous en dous por primeira vez en horas. Quen vaia moi tocado pode aforrar o bucle do faro desde o cruzamento."

@@ -4,7 +4,7 @@ tipo: playa
 etapa: 8
 concello: "Fisterra"
 coords: [-9.2652, 42.9649]
-resumen: "Casi dos kilómetros de playa salvaje. Se camina por la orilla, no se toca el agua y se vigila la ola que llega más arriba que las demás."
+resumen: "Dos kilómetros de playa salvaje. Se camina por la orilla, no se toca el agua y se vigila la ola que llega más arriba que las demás."
 foto: praia-do-rostro
 destacado: true
 fuentes:
@@ -15,7 +15,7 @@ fuentes:
 urlOficial: https://www.caminodosfaros.com/playa-del-rostro/
 ---
 
-El Rostro no es una playa de toalla. Son casi dos kilómetros abiertos al oeste, sin un sitio donde esconderse del viento, con un campo de dunas detrás que ha ido levantando ese mismo viento a fuerza de insistir. El ruido no para. Al cabo de un rato has dejado de hablar y ni te has dado cuenta.
+El Rostro no es una playa de toalla. Son dos kilómetros abiertos al oeste, sin un sitio donde esconderse del viento, con un campo de dunas detrás que ha ido levantando ese mismo viento a fuerza de insistir. El ruido no para. Al cabo de un rato has dejado de hablar y ni te has dado cuenta.
 
 El mar deja cosas. Boyas, tablones, a veces un madero cubierto de unos bichos con concha blanca que se parecen al percebe: son *Lepas anatifera*, viajan pegados a cualquier cosa que flote y no se comen. También dejó un barco entero. El *Cason* embarrancó en 1987 al final de esta playa, frente a Punta do Castelo.
 

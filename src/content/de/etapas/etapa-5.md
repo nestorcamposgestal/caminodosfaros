@@ -1,11 +1,11 @@
 ---
 lema: "Hier hat sich die Costa da Morte ihren Namen verdient."
-resumen: "Offenes Meer, kein einziges Dorf und viele Schiffbrüche. Von Arou durch ein Felsenchaos nach Santa Mariña, dann die Düne von Monte Branco, die Praia do Trece, der Cemiterio dos Ingleses (Friedhof der Engländer) und Reira bis zum Leuchtturm Vilán. Hier liegt die Mitte des Camiño, und das hier fällt einem später als Erstes wieder ein."
+resumen: "Offenes Meer, kein einziges Dorf und viele Schiffbrüche. Von Arou durch ein Felsenchaos nach Santa Mariña, dann die Düne von Monte Branco, die Praia do Trece, der Cemiterio dos Ingleses (Friedhof der Engländer) und Reira bis zum Leuchtturm Vilán. Hier liegt die Mitte des Camiño, und dieses Stück fällt einem später als Erstes wieder ein."
 avisos:
   - "Zwischen dem Brunnen von Arou (km 0,5) und dem Café im Leuchtturm Vilán (km 15,9) verzeichnet die offizielle Tabelle keinen Brunnen und keine Bar. Geh mit zwei Litern pro Person los, bei Hitze mit mehr: Schatten gibt es den ganzen Tag kaum."
   - "Bei Flut musst du auf den letzten Metern vor dem Hafen Santa Mariña und am Kiesstrand gleich dahinter über die großen runden Steine. Das geht, aber langsam und mit beiden Händen frei."
   - "Felsiger Abschnitt von Lobeiras bis zum Cabo Veo, mit Stechginster und unbequemen Stellen. An der Punta Boi und in Reira bricht das Meer mit großer Wucht: Genieß es vom Pfad aus, steig nicht zu den Felsen hinunter und rechne nicht mit einem Bad."
-  - "Wer um 10:00 Uhr startet, ist um 19:00 Uhr in Camariñas. Im Winter heißt es früh raus: Es sind fünfzehn Kilometer, ohne dass du irgendwo unterkommst, und durch die Felsen kannst du nicht mit Stirnlampe gehen."
+  - "Wer um 10:00 Uhr startet, ist um 19:00 Uhr in Camariñas. Im Winter heißt es früh raus: Es sind fünfzehn Kilometer ohne jeden Unterschlupf, und durch die Felsen kannst du nicht mit Stirnlampe gehen."
   - "Praia do Trece und Düne von Monte Branco, laut dem Verein selbst das empfindlichste Gebiet der ganzen Route. Im März 2025 forderte die Xunta (die galicische Regierung) eine Alternative, wegen des Seeregenpfeifers (píllara das dunas) und zweier bedrohter Pflanzen, Linaria aguillonensis und Omphalodes. Der Verein rechnet mit 6,3 km Feldweg und Asphalt, um das Gebiet zu umgehen."
   - "Reira, Balea und Pedrosa: Die Xunta will, dass mehrere Stellen mit geschützten Pflanzen gemieden werden. Der Verein sagt, er habe die Strecke bei A Pedrosa schon auf den Feldweg verlegt, und rechnet mit 1,3 km asphaltiertem Feldweg, um den Rest zu umgehen. Gehst du auf dem Pfad an den Stränden entlang, tritt nicht daneben."
 tramos:
@@ -20,7 +20,7 @@ tramos:
     texto: "Runde Blöcke, ein Sandpfad um die Punta Veo und danach die Buchten von O Trece, eine nach der anderen. An der Düne geht man hintereinander und tritt nicht auf die Pflanzen. Sand macht müde: Nimm dir die guten anderthalb Stunden, die er verlangt."
   - desde: "Cemiterio dos Ingleses"
     hasta: "Leuchtturm Vilán"
-    texto: "Schotterweg, den Leuchtturm immer vor der Nase, und er wächst nur ganz allmählich. In Reira geht es hinunter auf einen Pfad an den Stränden und bei A Pedrosa zurück auf den Schotterweg. Hier bläst es fast jeden Tag."
+    texto: "Schotterweg, den Leuchtturm immer vor der Nase, und er wächst nur ganz allmählich. In Reira geht es hinunter auf einen Pfad an den Stränden und hinter der Praia da Balea zurück auf den Schotterweg. Hier bläst es fast jeden Tag."
   - desde: "Leuchtturm Vilán"
     hasta: "Ermida da Virxe do Monte"
     texto: "Faro Vello, Punta Esperillo und die Rückseite der Fischzucht mit ihren Rohren. Danach ein bequemer Pfad durch A Coenda. Am Fußballplatz geht es zur Kapelle hinauf und auf demselben Weg wieder hinunter: Lass sie nicht aus."
@@ -85,13 +85,13 @@ Hinter der Landspitze liegt auf einmal ganz O Trece vor dir, mit der Punta Boi i
 
 Der Cemiterio dos Ingleses ist ein kleines, niedriges Geviert aus Stein, direkt vor dem Meer, das es gefüllt hat. Die *Serpent* der britischen Marine lief in der Nacht des 10. November 1890 auf die Punta Boi. An Bord waren 175 Männer, drei überlebten. Tagelang sammelten die Leute aus Xaviña und Camariñas die Toten am Strand ein. Vorher war hier schon die *Iris Hull* untergegangen, und drei Jahre später sollte es die *Trinacria* treffen. Von da an nannten die englischen Seeleute dieses Ufer die Küste des Todes.
 
-Die Mauern halten den Wind ab, und alle essen in ihrem Schutz. Das geht, ohne jemandem den Respekt zu versagen: Man spricht leise und nimmt alles wieder mit, bis zum letzten Krümel.
+Die Mauern halten den Wind ab, und alle essen in ihrem Schutz. Das geht auch mit Respekt: leise reden und alles wieder mitnehmen, bis zum letzten Krümel.
 
 ## Der Leuchtturm, der nicht näher kommt
 
 Schon vom Friedhof aus siehst du Vilán, und das wird zwei Stunden so bleiben. Der Weg ist gut und die Landschaft riesig, der Trick ist also, woanders hinzuschauen. Bei der Siedlung von Reira liegt der Anker der *Prima*, eines Lastkahns, der 2014 strandete. Weiter vorn kommt die Pedra do Oso (Bärenstein). Sie verschwand 2002 und tauchte auf einer Baustelle in A Coruña wieder auf, wohin man sie mit einem Kran geschafft hatte.
 
-Der Leuchtturm Vilán, endlich, steht seit 1896 auf seinem Felsklotz und war der erste elektrische in Spanien. Drinnen gibt es eine Ausstellung und ein Café. Draußen Wind. Setz dich eine Weile hin: Fast acht Kilometer sind es noch, aber kein schlimmer dabei.
+Der Leuchtturm Vilán, endlich, steht seit 1896 auf seinem Felsklotz und war der erste elektrische in Spanien. Drinnen gibt es eine Ausstellung und ein Café. Draußen Wind. Setz dich eine Weile hin: Fast acht Kilometer sind es noch, aber schlimm wird es nicht mehr.
 
 An der Punta Esperillo siehst du den Leuchtturm noch einmal, diesmal von unten, und da macht er mehr Eindruck. Danach biegt die Küste in die Ría ein, das Wasser beruhigt sich, und es fehlt nur noch der Abstecher zur Virxe do Monte. Zu dieser Kapelle stiegen die Frauen der Seeleute hinauf und drehten die Dachziegel um, damit sich auch der Wind drehte und die Männer nach Hause brachte. Von dort siehst du Muxía. Sieht nah aus. Morgen wirst du merken, dass es das nicht ist.
 

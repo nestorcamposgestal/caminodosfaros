@@ -51,7 +51,7 @@ tramos:
     km: 7.4
     dificultad: 1
     peligro: 1
-    texto: "Pista de zahorra con el faro siempre delante, creciendo muy poco a poco. En Reira se baja a un sendero que va por las playas y se vuelve a la pista en A Pedrosa. Aquí sopla casi todos los días."
+    texto: "Pista de zahorra con el faro siempre delante, creciendo muy poco a poco. En Reira se baja a un sendero que va por las playas y, pasada la de Balea, se vuelve a la pista. Aquí sopla casi todos los días."
   - id: "5-5"
     desde: Faro Vilán
     hasta: Ermida da Virxe do Monte
@@ -109,7 +109,7 @@ urlOficial: https://www.caminodosfaros.com/etapa-5-arou-camarinas/
 
 ## Leche condensada en las paredes
 
-Las casas de Arou se acaban pronto y el Camiño se tira a la derecha, hacia Xan Ferreiro. Aquí embarrancó en 1927 el Nil, un vapor francés cargado de sedas, coches y champán. La tripulación se salvó entera y el cargamento acabó repartido por las casas de media comarca. Se cuenta que alguien confundió las latas de leche condensada con pintura y encaló la fachada. Con la primera visita de las moscas supo lo que había hecho.
+Las casas de Arou se acaban pronto y el Camiño se tira a la derecha, hacia Xan Ferreiro. Aquí embarrancó en 1927 el *Nil*, un vapor francés cargado de sedas, coches y champán. La tripulación se salvó entera y el cargamento acabó repartido por las casas de media comarca. Se cuenta que alguien confundió las latas de leche condensada con pintura y encaló la fachada. Con la primera visita de las moscas supo lo que había hecho.
 
 Es la historia amable del día. Las otras vienen después.
 
@@ -123,13 +123,13 @@ Al dar la vuelta a la punta sale el Trece entero, con Punta Boi al fondo. Llevas
 
 ## Ciento setenta y dos
 
-El Cemiterio dos Ingleses es un recinto de piedra pequeño y bajo, plantado frente al mar que lo llenó. El Serpent, de la armada británica, chocó con Punta Boi la noche del 10 de noviembre de 1890. Iban a bordo 175 hombres y se salvaron tres. Los vecinos de Xaviña y de Camariñas los fueron recogiendo de la playa durante días. Antes había caído allí el Iris Hull y tres años más tarde caería el Trinacria. A partir de entonces los marinos ingleses empezaron a llamar a esta orilla la costa de la muerte.
+El Cemiterio dos Ingleses es un recinto de piedra pequeño y bajo, plantado frente al mar que lo llenó. El *Serpent*, de la armada británica, chocó con Punta Boi la noche del 10 de noviembre de 1890. Iban a bordo 175 hombres y se salvaron tres. Los vecinos de Xaviña y de Camariñas los fueron recogiendo de la playa durante días. Antes había caído allí el *Iris Hull* y tres años más tarde caería el *Trinacria*. A partir de entonces los marinos ingleses empezaron a llamar a esta orilla la costa de la muerte.
 
 Los muros quitan el viento y todo el mundo come al abrigo de ellos. Se puede hacer sin faltar al respeto a nadie: se habla bajo y se recoge hasta la última miga.
 
 ## El faro que no llega
 
-Desde el cementerio ya ves Vilán, y vas a seguir viéndolo dos horas. La pista es buena y el paisaje enorme, así que el truco es mirar otra cosa. Junto a la urbanización de Reira está el ancla del Prima, una gabarra que encalló en 2014. Más adelante, la Pedra do Oso, que en 2002 desapareció y volvió a aparecer en una obra de A Coruña, adonde se la habían llevado con una grúa.
+Desde el cementerio ya ves Vilán, y vas a seguir viéndolo dos horas. La pista es buena y el paisaje enorme, así que el truco es mirar otra cosa. Junto a la urbanización de Reira está el ancla del *Prima*, una gabarra que encalló en 2014. Más adelante, la Pedra do Oso, que en 2002 desapareció y volvió a aparecer en una obra de A Coruña, adonde se la habían llevado con una grúa.
 
 El faro Vilán, por fin, se levanta sobre su peñasco desde 1896 y fue el primero eléctrico de España. Dentro hay exposición y cafetería. Fuera, viento. Siéntate un rato: quedan casi ocho kilómetros, aunque ninguno malo.
 

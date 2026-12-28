@@ -1,6 +1,6 @@
 ---
 lema: "O último faro non cho regala ninguén."
-resumen: "De Nemiña a Fisterra pola costa que non sae nas postais: ría de Lires, cantís da Mexadoira, os case dous quilómetros do Rostro, Arnela, o cabo da Nave e Mar de Fóra. E un monte máis, o Facho, antes de ver a torre desde arriba."
+resumen: "De Nemiña a Fisterra pola costa que non sae nas postais: ría de Lires, cantís da Mexadoira, os dous quilómetros do Rostro, Arnela, o cabo da Nave e Mar de Fóra. E un monte máis, o Facho, antes de ver a torre desde arriba."
 division: "Praia do Rostro (km 10,5 a 12,7). Non ten servizos: organiza a recollida ou volve durmir a Lires. Ao día seguinte quedan uns quince quilómetros e chegas ao faro con forzas para gozalo."
 avisos:
   - "A ría de Lires só se cruza a pé no verán, desde unha hora antes ata unha hora despois da baixamar. O resto do tempo é imposible e perigoso. O Camiño dá sempre a volta por Vaosilveiro, uns tres quilómetros: na dúbida, esa."
@@ -20,7 +20,7 @@ tramos:
     texto: "Dúas calas, unha subida curta e brusca e a baixada á Mexadoira, que se cruza pola metade do cantil. Non son catro quilómetros de ir de parola. Hai unha saída cara ao interior antes, no monte da Vela, km 8,7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Case dous quilómetros de area branda que pasan factura e, ao subir da praia, os cantís de Punta do Rostro. Logo o castro de Castromiñán e un bosquiño antes de Arnela, con sombra, que hoxe escasea."
+    texto: "Dous quilómetros de area branda que pasan factura e, ao subir da praia, os cantís de Punta do Rostro. Logo o castro de Castromiñán e un bosquiño antes de Arnela, con sombra, que hoxe escasea."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "A última subida grande: máis de dous quilómetros ao 11 % por unha ladeira que cae ao mar. A primeira metade esixe atención; a segunda é só pendente. Enche na fonte de Punta Longa se non a atopas seca."
@@ -70,13 +70,13 @@ puntos:
 
 Lires está aí mesmo, ao outro lado da auga. No verán e con baixamar pásase pola area coa auga nos nocellos, durante un par de horas; o resto do ano a corrente abre unha canle e non hai nada que falar. Por iso o Camiño dá o rodeo: pista sobre as dunas de Nemiña, un anaco de estrada e o bosque a carón do río Castro. No inverno o sendeiro e o río parécense bastante.
 
-Vaosilveiro ten unha casa e unha ponte nova, ao lado dos bloques de pedra polos que antes se cruzaba a choutos. Despois, Lires, con bar, camas e ambiente de peregrinos. Na ponte, eles tiran para a esquerda e ti para a dereita. Baixa pola beira da ría, mira as garzas e, se tes sitio, toma o segundo café no bar da praia. É o derradeiro en moitas horas.
+Vaosilveiro ten unha casa e unha ponte nova, ao lado dos bloques de pedra polos que antes se cruzaba a choutos. Despois, Lires, con bar, camas e ambiente de peregrinos. Na ponte de Lires, eles tiran para a esquerda e ti para a dereita. Baixa pola beira da ría, mira as garzas e, se tes sitio, toma o segundo café no bar da praia. É o derradeiro en moitas horas.
 
 ## Mexadoira
 
-Dúas calas e unha costa sóbente a cen metros sobre o mar. Punta da Lagoa mírase e non se baixa. Un pouco máis aló, o sendeiro fai o que ninguén espera e métese no medio do cantil: a un lado parede, ao outro nada, e un penedo de granito vermello abaixo recibindo os golpes. Vaise en fila e déixase a conversa para logo. Ao final, un regato precipítase sobre os bolos. A foto boa faise desde o outro lado, cando xa pasaches e podes dar a volta sen medo.
+Dúas calas e unha subida póñente a cen metros sobre o mar. Punta da Lagoa mírase e non se baixa. Un pouco máis aló, o sendeiro fai o que ninguén espera e métese no medio do cantil: a un lado parede, ao outro nada, e un penedo de granito vermello abaixo recibindo os golpes. Vaise en fila e déixase a conversa para logo. Ao final, un regato precipítase sobre os bolos. A foto boa faise desde o outro lado, cando xa pasaches e podes dar a volta sen medo.
 
-Entón ábrese o Rostro. Case dous quilómetros de area e un ruído de mar que obriga a erguer a voz. Ao principio é un regalo. Á metade os xemelgos empezan a opinar.
+Entón ábrese o Rostro. Dous quilómetros de area e un ruído de mar que obriga a erguer a voz. Ao principio é un regalo. Á metade os xemelgos empezan a opinar.
 
 ## O que pasou co Cason
 

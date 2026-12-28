@@ -65,7 +65,7 @@ puntos:
 
 ## A volta á Insua
 
-Laxe déixase por arriba, pasando por Santa María da Atalaia, que leva séculos vixiando o porto. O camiño rodea o monte da Insua sen costas dignas de mención e en media hora estás no faro, irmán do Roncudo e acendido o mesmo ano, 1920. De fronte queda a outra beira da ría, pola que ías antonte.
+Laxe déixase por arriba, pasando por Santa María da Atalaia, que leva séculos vixiando o porto. O camiño rodea o monte da Insua sen subidas dignas de mención e en media hora estás no faro, irmán do Roncudo e acendido o mesmo ano, 1920. De fronte queda a outra beira da ría, pola que ías antonte.
 
 A carón da torre, unha figura de bronce mira para o horizonte. Chámase A Espera e non fai falta que ninguén explique a quen espera. Uns metros máis aló, a furna da Espuma bota espumallos cando o mar vén de malas, e ao lado do cemiterio está a praia dos Cristais. Houbo un vertedoiro; o mar quedou co vidro e devolveuno puído, en anacos verdes, brancos e azuis. Están prohibidos os recordos. Se cada visitante leva un, en dez anos temos unha praia de pedras coma outra calquera.
 

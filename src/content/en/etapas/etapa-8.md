@@ -1,6 +1,6 @@
 ---
 lema: "Nobody’s going to hand you the last lighthouse."
-resumen: "From Nemiña to Fisterra along the coast that isn’t on the postcards: the Ría de Lires (a small sea inlet), the cliffs at A Mexadoira, almost two kilometres of O Rostro, Arnela, Cabo da Nave and Mar de Fóra. And one more hill, O Facho, before you see the tower from above."
+resumen: "From Nemiña to Fisterra along the coast that isn’t on the postcards: the Ría de Lires (a small sea inlet), the cliffs at A Mexadoira, the two kilometres of O Rostro, Arnela, Cabo da Nave and Mar de Fóra. And one more hill, O Facho, before you see the tower from above."
 division: "Praia do Rostro (km 10.5 to 12.7). It has no services: arrange to be picked up, or go back to Lires to sleep. The next day you’ve got about fifteen kilometres left, and you get to the lighthouse with the energy to enjoy it."
 avisos:
   - "The Ría de Lires can only be crossed on foot in summer, from one hour before low tide to one hour after. The rest of the time it’s impossible and dangerous. The Camiño always goes round by Vaosilveiro, about three kilometres: if in doubt, go that way."
@@ -20,7 +20,7 @@ tramos:
     texto: "Two coves, a short, sharp climb and the descent to A Mexadoira, which you cross halfway up the cliff. These aren’t four kilometres for chatting. There’s a way out inland before you get to it, at Monte da Vela, km 8.7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Nearly two kilometres of soft sand that you’ll pay for later and, once you’re up off the beach, the cliffs of Punta do Rostro. Then the castro (Iron Age hillfort) at Castromiñán and a small wood before Arnela, with a bit of shade, in short supply today."
+    texto: "Two kilometres of soft sand that you’ll pay for later and, once you’re up off the beach, the cliffs of Punta do Rostro. Then the castro (Iron Age hillfort) at Castromiñán and a small wood before Arnela, with a bit of shade, in short supply today."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "The last big climb: more than two kilometres at 11% across a slope that falls into the sea. The first half needs all your attention; the second is just steep. Fill up at Fonte de Punta Longa if you don’t find it dry."
@@ -70,13 +70,13 @@ puntos:
 
 Lires is right there, on the other side of the water. In summer, at low tide, you can cross on the sand with the water round your ankles, for a couple of hours; the rest of the year the current opens up a channel and there’s nothing to discuss. That’s why the Camiño goes the long way round: a track above the dunes at Nemiña, a bit of road and the woods beside the river Castro. In winter the path and the river look much the same.
 
-Vaosilveiro has one house and a new bridge, next to the stone blocks people used to cross by, hopping from one to the next. After that comes Lires, with a bar, beds and pilgrims all over the place. At the bridge, they go left and you go right. Follow the bank of the ría down, have a look at the herons and, if you’ve got room, have your second coffee at the bar on the beach. It’s the last one for many hours.
+Vaosilveiro has one house and a new bridge, next to the stone blocks people used to cross by, hopping from one to the next. After that comes Lires, with a bar, beds and pilgrims all over the place. At Lires bridge, they go left and you go right. Follow the bank of the ría down, have a look at the herons and, if you’ve got room, have your second coffee at the bar on the beach. It’s the last one for many hours.
 
 ## A Mexadoira
 
 Two coves and a hill take you up to a hundred metres above the sea. Punta da Lagoa is for looking at, not for going down to. A little further on, the path does what nobody expects and heads into the middle of the cliff: wall on one side, nothing on the other, and a crag of red granite down below taking the blows. You go in single file and save the conversation for later. At the end, a stream throws itself down onto the boulders. The good photo is the one from the far side, once you’re across and can turn round without being scared.
 
-Then O Rostro opens up. Nearly two kilometres of sand, and a sea so loud you have to raise your voice. At first it’s a gift. Halfway along, your calves start to have opinions.
+Then O Rostro opens up. Two kilometres of sand, and a sea so loud you have to raise your voice. At first it’s a gift. Halfway along, your calves start to have opinions.
 
 ## What happened to the *Cason*
 

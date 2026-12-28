@@ -1,7 +1,7 @@
 ---
 lema: "Trece quilómetros de cantil e despois, por fin, a ría."
 resumen: "Cantil bravo ata o faro Roncudo, coa costa da Tremosa como prato forte, e despois a ría de Corme e Laxe: calas, o balcón do monte da Facha e as dunas do Anllóns. Son 27 quilómetros que moita xente parte en Corme, e con razón."
-division: "Corme (km 16,3): fonte, bares, restaurantes e apartamentos a carón da praia do Osmo. O primeiro día despachas todo o cantil; o segundo é ría, piñeiral e area, case sen subidas a partir de Balarés."
+division: "Corme (km 16,3), con fonte, bares, restaurantes e apartamentos a carón da praia do Osmo. O primeiro día despachas todo o cantil; o segundo é ría, piñeiral e area, case sen subidas a partir de Balarés."
 avisos:
   - "Entre Niñóns e Santa Mariña non te apartes do sendeiro: hai bordos malos en canto te asomas. Pasado o porto, ao chegares á cruz, o Camiño xira á esquerda cara ao interior. Pola costa non hai paso."
   - "A costa da Tremosa (km 4,9 a 9,5) e a baixada ao Roncudo desde os eólicos son técnicas e moi expostas ao vento. Se o día está feo, a pista dos eólicos une A Barda coa aldea do Roncudo na mesma distancia e sen complicacións."
@@ -16,7 +16,7 @@ tramos:
     texto: "Dúas calas, un porto miúdo e un monte polo medio. Pasado o porto de Santa Mariña (o de Ponteceso; hai outro na etapa 5) hai uns douscentos metros de estrada marcados con perigo 3 antes de subir á Arbosa. Na Barda tes fonte e sombra."
   - desde: "Praia da Barda"
     hasta: "Aldea do Roncudo"
-    texto: "O crebapernas do día: dúas horas para menos de cinco quilómetros. Todo o desnivel forte está ao principio, ata punta Espiñeira. O final tamén sobe, porque a aldea queda por enriba do cantil."
+    texto: "O rompepernas do día: dúas horas para menos de cinco quilómetros. Todo o desnivel forte está ao principio, ata punta Espiñeira. O final tamén sobe, porque a aldea queda por enriba do cantil."
   - desde: "Aldea do Roncudo"
     hasta: "Faro Roncudo"
     texto: "Pista entre aeroxeradores ata O Tordeiro e, de aí, unha senda que cae cara ao mar entre pedras e toxo. Os bastóns axudan ao baixar e estorban nos pasos de rocha. Garda forzas para mirar: é do mellor da etapa."
@@ -94,7 +94,7 @@ O Roncudo é unha torre branca de once metros no medio do granito. Debaixo está
 
 Ao dobrar o cabo todo se abranda. En Corme hai fonte, bares, percebe se é tempada e a posibilidade, moi digna, de deixalo por hoxe.
 
-Se segues, veñen o Osmo, A Ermida e Río Covo, e despois o monte da Facha: setenta metros de rampla ao 22,7 % ata A Parede, unha rocha que fai de balcón sobre a ría completa. Á dereita, Corme; de fronte, Laxe; á esquerda, o que che queda. A baixada remata no peirao de Balarés, praia de cuxa area se sacou titanio desde os anos trinta ata os sesenta. O peirao fíxose para o mineral; esgotado o filón, aproveitouno o contrabando de tabaco.
+Se segues, veñen o Osmo, A Ermida e Río Covo, e despois o monte da Facha: setenta metros de rampla ao 22,7 % ata A Parede, unha rocha que fai de balcón sobre a ría enteira. Á dereita, Corme; de fronte, Laxe; á esquerda, o que che queda. A baixada remata no peirao de Balarés, praia de cuxa area se sacou titanio desde os anos trinta ata os sesenta. O peirao fíxose para o mineral; esgotado o filón, aproveitouno o contrabando de tabaco.
 
 A partir de aí acabáronse as subidas. Monte Branco, a illa da Tiñosa e o Anllóns dando voltas entre dunas antes de decidirse a saír. Con prismáticos e marea a medias, a caseta das aves pode atrasarte máis ca a Tremosa. O malecón do Couto é recto e longo, coa ponte ao fondo tardando en chegar. Ao seu carón naceu Eduardo Pondal, o da letra do himno, así que se oes «os rumorosos» pode que sexan os piñeiros. Ou os teus xeonllos.
 

@@ -1,6 +1,6 @@
 ---
 lema: "L’ultimo faro non te lo regala nessuno."
-resumen: "Da Nemiña a Fisterra lungo la costa che non finisce sulle cartoline: la ría de Lires, le scogliere della Mexadoira, i quasi due chilometri di O Rostro, Arnela, il Cabo da Nave e Mar de Fóra. E un altro monte ancora, il Facho, prima di vedere la torre dall’alto."
+resumen: "Da Nemiña a Fisterra lungo la costa che non finisce sulle cartoline: la ría de Lires, le scogliere della Mexadoira, i due chilometri di O Rostro, Arnela, il Cabo da Nave e Mar de Fóra. E un altro monte ancora, il Facho, prima di vedere la torre dall’alto."
 division: "Praia do Rostro (km 10,5-12,7). Non ha servizi: mettiti d’accordo con chi ti viene a prendere o torna a dormire a Lires. Il giorno dopo restano circa quindici chilometri e arrivi al faro con le forze per godertelo."
 avisos:
   - "La ría de Lires si guada solo d’estate, da un’ora prima a un’ora dopo la bassa marea. Il resto del tempo è impossibile e pericoloso. Il Camiño fa sempre il giro da Vaosilveiro, circa tre chilometri: nel dubbio, quello."
@@ -20,7 +20,7 @@ tramos:
     texto: "Due calette, una salita corta e brusca e la discesa alla Mexadoira, che si attraversa a metà della scogliera. Non sono quattro chilometri da fare chiacchierando. Prima c’è un’uscita verso l’interno, al monte da Vela, km 8,7."
   - desde: "Praia do Rostro"
     hasta: "Praia de Arnela"
-    texto: "Quasi due chilometri di sabbia molle che presentano il conto e, salendo dalla spiaggia, le scogliere di Punta do Rostro. Poi il castro (villaggio fortificato dell’età del ferro) di Castromiñán e un boschetto prima di Arnela, con un po’ d’ombra, che oggi scarseggia."
+    texto: "Due chilometri di sabbia molle che presentano il conto e, salendo dalla spiaggia, le scogliere di Punta do Rostro. Poi il castro (villaggio fortificato dell’età del ferro) di Castromiñán e un boschetto prima di Arnela, con un po’ d’ombra, che oggi scarseggia."
   - desde: "Praia de Arnela"
     hasta: "Cabo da Nave"
     texto: "L’ultima salita grande: più di due chilometri all’11% su un versante che cade in mare. La prima metà vuole attenzione; la seconda è solo pendenza. Riempi le borracce alla Fonte de Punta Longa, se non la trovi asciutta."
@@ -70,13 +70,13 @@ puntos:
 
 Lires è proprio lì, dall’altra parte dell’acqua. D’estate e con la bassa marea, per un paio d’ore, si passa sulla sabbia con l’acqua alle caviglie; il resto dell’anno la corrente apre un canale e non c’è niente da discutere. Per questo il Camiño fa il giro: sterrata sopra le dune di Nemiña, un pezzo di strada e il bosco lungo il río Castro. D’inverno il sentiero e il fiume si somigliano parecchio.
 
-Vaosilveiro ha una casa e un ponte nuovo, accanto ai blocchi di pietra su cui prima si attraversava a salti. Poi Lires, con bar, letti e aria di pellegrini. Al ponte loro prendono a sinistra e tu a destra. Scendi lungo la riva della ría, guarda gli aironi e, se ti ci sta, prenditi il secondo caffè al bar della spiaggia. È l’ultimo per molte ore.
+Vaosilveiro ha una casa e un ponte nuovo, accanto ai blocchi di pietra su cui prima si attraversava a salti. Poi Lires, con bar, letti e aria di pellegrini. Al ponte di Lires loro prendono a sinistra e tu a destra. Scendi lungo la riva della ría, guarda gli aironi e, se ti ci sta, prenditi il secondo caffè al bar della spiaggia. È l’ultimo per molte ore.
 
 ## Mexadoira
 
 Due calette e una salita ti portano a cento metri sul mare. Punta da Lagoa si guarda e non ci si scende. Un po’ più in là il sentiero fa quello che nessuno si aspetta e si infila a metà della scogliera: da un lato parete, dall’altro niente, e in basso un roccione di granito rosso che incassa i colpi. Si va in fila e la conversazione si rimanda a dopo. Alla fine, un ruscello precipita sui massi. La foto buona si fa dall’altra parte, quando hai già finito il passaggio e puoi voltarti senza paura.
 
-Allora si apre O Rostro. Quasi due chilometri di sabbia e un rumore di mare che costringe ad alzare la voce. All’inizio è un regalo. A metà i polpacci cominciano a dire la loro.
+Allora si apre O Rostro. Due chilometri di sabbia e un rumore di mare che costringe ad alzare la voce. All’inizio è un regalo. A metà i polpacci cominciano a dire la loro.
 
 ## Che cosa successe con il Cason
 

@@ -20,7 +20,7 @@ tramos:
     texto: "Massi, un sentiero di sabbia per punta Veo e poi le calette del Trece, una dopo l’altra. Sulla duna si va in fila e senza calpestare la vegetazione. Camminare sulla sabbia stanca: metti da parte l’ora e mezza abbondante che chiede."
   - desde: "Cemiterio dos Ingleses"
     hasta: "Faro Vilán"
-    texto: "Sterrata di ghiaia con il faro sempre davanti, che cresce molto poco alla volta. A Reira si scende su un sentiero che segue le spiagge e si torna sulla sterrata ad A Pedrosa. Qui tira vento quasi tutti i giorni."
+    texto: "Sterrata di ghiaia con il faro sempre davanti, che cresce molto poco alla volta. A Reira si scende su un sentiero che segue le spiagge e, dopo la Praia da Balea, si torna sulla sterrata. Qui tira vento quasi tutti i giorni."
   - desde: "Faro Vilán"
     hasta: "Ermida da Virxe do Monte"
     texto: "Faro Vello, punta Esperillo e il retro dell’allevamento ittico, con i suoi tubi. Poi sentiero comodo per A Coenda. Dal campo da calcio si sale alla cappella e si scende dalla stessa parte: non saltarla."
@@ -69,7 +69,7 @@ puntos:
 
 ## Latte condensato sui muri
 
-Le case di Arou finiscono presto e il Camiño si butta a destra, verso Xan Ferreiro. Qui nel 1927 si incagliò il Nil, un vapore francese carico di sete, automobili e champagne. L’equipaggio si salvò al completo e il carico finì distribuito nelle case di mezza zona. Si racconta che qualcuno scambiò i barattoli di latte condensato per vernice e ci imbiancò la facciata. Alla prima visita delle mosche capì che cosa aveva combinato.
+Le case di Arou finiscono presto e il Camiño si butta a destra, verso Xan Ferreiro. Qui nel 1927 si incagliò il *Nil*, un vapore francese carico di sete, automobili e champagne. L’equipaggio si salvò al completo e il carico finì distribuito nelle case di mezza zona. Si racconta che qualcuno scambiò i barattoli di latte condensato per vernice e ci imbiancò la facciata. Alla prima visita delle mosche capì che cosa aveva combinato.
 
 È la storia gentile della giornata. Le altre vengono dopo.
 
@@ -83,13 +83,13 @@ Girata la punta compare il Trece tutto intero, con Punta Boi in fondo. Da Malpic
 
 ## Centosettantadue
 
-Il Cemiterio dos Ingleses è un recinto di pietra piccolo e basso, piantato davanti al mare che lo ha riempito. Il Serpent, della marina britannica, urtò contro Punta Boi la notte del 10 novembre 1890. A bordo c’erano 175 uomini e se ne salvarono tre. La gente di Xaviña e di Camariñas li raccolse dalla spiaggia per giorni. Prima era toccato all’Iris Hull e tre anni dopo sarebbe toccato al Trinacria. Fu allora che i marinai inglesi cominciarono a chiamare questa riva la costa della morte.
+Il Cemiterio dos Ingleses è un recinto di pietra piccolo e basso, piantato davanti al mare che lo ha riempito. Il *Serpent*, della marina britannica, urtò contro Punta Boi la notte del 10 novembre 1890. A bordo c’erano 175 uomini e se ne salvarono tre. La gente di Xaviña e di Camariñas li raccolse dalla spiaggia per giorni. Prima era toccato all’*Iris Hull* e tre anni dopo sarebbe toccato al *Trinacria*. Fu allora che i marinai inglesi cominciarono a chiamare questa riva la costa della morte.
 
 I muri tagliano il vento e tutti mangiano al loro riparo. Si può fare senza mancare di rispetto a nessuno: si parla piano e si raccoglie fino all’ultima briciola.
 
 ## Il faro che non arriva mai
 
-Dal cimitero vedi già Vilán, e continuerai a vederlo per due ore. La sterrata è buona e il paesaggio enorme, quindi il trucco è guardare altro. Accanto alla lottizzazione di Reira c’è l’ancora del Prima, una chiatta che si arenò nel 2014. Più avanti, la Pedra do Oso (la pietra dell’orso), che nel 2002 sparì e ricomparve in un cantiere di A Coruña, dove l’avevano portata con una gru.
+Dal cimitero vedi già Vilán, e continuerai a vederlo per due ore. La sterrata è buona e il paesaggio enorme, quindi il trucco è guardare altro. Accanto alla lottizzazione di Reira c’è l’ancora del *Prima*, una chiatta che si arenò nel 2014. Più avanti, la Pedra do Oso (la pietra dell’orso), che nel 2002 sparì e ricomparve in un cantiere di A Coruña, dove l’avevano portata con una gru.
 
 Il faro Vilán, finalmente. Sta sul suo roccione dal 1896 e fu il primo elettrico di Spagna. Dentro ci sono una mostra e la caffetteria. Fuori, vento. Siediti un po’: mancano quasi otto chilometri, anche se nessuno è cattivo.
 

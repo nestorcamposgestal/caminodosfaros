@@ -85,7 +85,7 @@ Passato il rego da Albariza (un ruscello) entri a Vimianzo, un comune che ha cir
 
 ## Man
 
-Sul molo di Camelle, un tedesco alto, magro e in perizoma fece della sua casa un museo all’aria aperta. Manfred Gnädinger arrivò nel 1962 diretto a Muxía e non andò oltre. Intorno alla sua casupola tirò su, poco alla volta, un giardino di pietre tonde, ossa e crebas, che è come chiamiamo quello che porta il mare. L’olio combustibile della Prestige lo tinse di nero nel novembre 2002, e lui morì il 28 dicembre. Quello che resta tiene testa come può alle burrasche; in paese, un museo conserva i suoi quaderni.
+Sul molo di Camelle, un tedesco alto, magro e in perizoma fece della sua casa un museo all’aria aperta. Manfred Gnädinger arrivò nel 1962 diretto a Muxía e non andò oltre. Intorno alla sua casupola tirò su, poco alla volta, un giardino di pietre tonde, ossa e crebas, che è come chiamiamo quello che porta il mare. L’olio combustibile della *Prestige* lo tinse di nero nel novembre 2002, e lui morì il 28 dicembre. Quello che resta tiene testa come può alle burrasche; in paese, un museo conserva i suoi quaderni.
 
 Da Camelle ad Arou c’è una passeggiata tra muretti di pietra, con l’acqua a destra e poca voglia di arrivare. Arou è una spiaggia, qualche barca e due bar. Domani tocca alla parte selvaggia.
 
