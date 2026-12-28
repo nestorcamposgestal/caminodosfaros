@@ -32,4 +32,4 @@ Le cose migliorano. Nel 2026 in Galizia si sono contate **93 coppie riproduttive
 
 ## Chi manca all’appello
 
-A Vilán nidificava l’**arao** (l’uria), cugino galiziano del pinguino, almeno a vederlo. Restavano poche coppie quando arrivò la Prestige e, secondo l’associazione, da allora lo si dà per scomparso. Quando passi dal faro, guarda gli isolotti: anche quel silenzio fa parte della storia.
+A Vilán nidificava l’**arao** (l’uria), cugino galiziano del pinguino, almeno a vederlo. Restavano poche coppie quando arrivò la *Prestige* e, secondo l’associazione, da allora lo si dà per scomparso. Quando passi dal faro, guarda gli isolotti: anche quel silenzio fa parte della storia.

@@ -37,7 +37,3 @@ Y pregunta en el alojamiento: no todos los admiten.
 El sendero a pie no vale para bicicleta. Más de la mitad es roca, escalón o senda de un palmo, y los tramos de duna no aguantan una rueda. Para la BTT hay **un trazado aparte**, diseñado con la ayuda de gente del Club Ciclista de Cee. Pasa por los puntos principales y casi todo se puede pedalear.
 
 Ten en cuenta que no está marcado sobre el terreno: necesitas el track, que está en la web oficial. Las etapas salen a unas cuatro horas cada una. Las más duras son la octava y la séptima; la más suave, la cuarta.
-
-## Con silla de ruedas o movilidad reducida
-
-El camino completo no es accesible, pero hay trozos que sí funcionan con ayuda, como el de la ría de Lires o la Senda do Anllóns. En la primavera de 2016 varias asociaciones recorrieron los más llanos en el Camiño dos Faros Inclusivo. Confirma antes el estado del firme y de las pasarelas.

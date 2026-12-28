@@ -7,7 +7,7 @@ galeria:
   - "Toxo"
 ---
 
-Unha duna empeza cunha mata de herba. O vento trae area, a herba fréaa, a area entérraa e ela medra un pouco máis arriba. Así durante séculos. Esa herba é o **feo de praia** (barrón), e as súas raíces son o único que suxeita o invento. Cando a xente pasa unha e outra vez polo mesmo sitio, o feo morre, o vento atopa a porta aberta e a duna vaise por ela.
+Unha duna empeza cunha mata de herba. O vento trae area, a herba fréaa, a area entérraa e ela medra un pouco máis arriba. Así durante séculos. Esa herba é o **feo de praia**, barrón en castelán, e as súas raíces son o único que suxeita o invento. Cando a xente pasa unha e outra vez polo mesmo sitio, o feo morre, o vento atopa a porta aberta e a duna vaise por ela.
 
 Detrás desa primeira liña vén a duna gris: queda, baixa, cuberta de musgos e de plantas dun palmo. Parece un descampado. É o máis valioso da praia.
 

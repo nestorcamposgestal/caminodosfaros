@@ -11,7 +11,7 @@ In plain English: you’re on your own. And you can do very well on your own, as
 
 - **The sea.** The big waves don’t warn you. Don’t go down onto the rocks for the photo, and don’t swim at an open beach if you don’t know it.
 - **The edge.** There are sections of narrow path above the cliffs. In strong wind, rain or fog, leave them for another day.
-- **Fresh water.** At Seiruga (stage 1) you cross the river barefoot. Normally it’s knee-deep; after rain and at high tide it can come above your waist. In that case, don’t cross. In May 2026 the association reported that the Camiño do Litoral, the Galician government’s new coast trail, was getting a bridge upstream: check when you get there.
+- **Fresh water.** At Seiruga (stage 1) you cross the river barefoot. Normally it’s knee-deep; after rain and at high tide it can be chest-high. In that case, don’t cross. In May 2026 the association reported that the Camiño do Litoral, the Galician government’s new coast trail, was getting a bridge upstream: check when you get there.
 - **The dark.** The end of the first stage, between Penas do Rubio and Niñóns, runs along the cliffs. Get there while it’s light.
 
 ## Every morning, before you set off
@@ -24,6 +24,6 @@ In plain English: you’re on your own. And you can do very well on your own, as
 
 ## The state of the path changes
 
-A winter of storms shifts sand, brings down pines and covers up waymarks; in spring the gorse eats the path. The official website has a page where people say what state each section is in, and where you can report whatever you find. Have a look before you go and another when you get back: the next person will thank you for it.
+A winter of storms shifts sand, brings down pines and covers up waymarks; in spring the gorse eats the path. The official website has a page where people say what state each section is in, and where you can report whatever you find. You can also ask in [their Facebook group](https://www.facebook.com/groups/caminodosfaroslive/). Have a look before you go and another when you get back: the next person will thank you for it.
 
 None of this is meant to put you off. It’s so that you get to Fisterra in one piece.

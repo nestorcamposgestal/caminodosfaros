@@ -14,7 +14,7 @@ Im September 2016 stellte As Píllaras das Dunas, eine Gruppe freiwilliger Helfe
 ## Was du sonst noch siehst
 
 - **Afrikanische Margerite** (*Arctotheca calendula*). Gelb mit dunkler Mitte, sehr fröhlich, auf zertrampelten Sandflächen.
-- **Montbretie** (*Crocosmia x crocosmiiflora*). Orange Gartenblume, die in die feuchten Straßengräben ausgerissen ist.
+- **Montbretie** (*Crocosmia x crocosmiiflora*). Orange Gartenblume, die in die feuchten Straßengräben ausgebüxt ist.
 - **Schwarzholz-Akazie und Mimose.** Sie treiben wieder aus, nachdem man sie gefällt hat, und auch, nachdem es gebrannt hat.
 - **Eukalyptus.** Rechtlich spielt er in einer anderen Liga, aber auf manchen Etappen siehst du eine ganze Weile nichts anderes.
 

@@ -24,5 +24,5 @@ A uña de gato figura no catálogo nacional de invasoras. Iso prohibe, entre out
 
 1. **Non leves un escallo** para o testo. Nin un.
 2. **Sacode as botas** e o velcro ao rematares a etapa. As sementes viaxan gratis.
-3. **Non arrinques pola túa conta.** Coa mellor intención rompe, espállase e lévaste por diante a planta boa do lado.
+3. **Non arrinques pola túa conta.** Coa mellor intención rómpese, espállase e levas por diante a planta boa do lado.
 4. **Apúntate a unha retirada.** Organízanas concellos e asociacións, con luvas, sacos e alguén que sabe distinguir. Acábase co lombo partido e de moi bo humor.

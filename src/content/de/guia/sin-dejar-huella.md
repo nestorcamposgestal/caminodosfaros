@@ -6,7 +6,7 @@ galeria:
   - "Schwalbenschwanz"
 ---
 
-Das Gute an diesem Weg ist, dass es fast nichts gibt. Keine Strandbar in O Trece, kein Geländer in O Rostro und keinen Parkplatz, wo noch keiner hingebaut wurde. Unser Teil ist, dass es nach uns so bleibt.
+Das Gute an diesem Weg ist, dass es hier fast nichts gibt. Keine Strandbar in O Trece, kein Geländer in O Rostro und keinen Parkplatz, wo noch keiner hingebaut wurde. Unser Teil: dafür sorgen, dass es nach uns so bleibt.
 
 ## Sieben Gewohnheiten
 

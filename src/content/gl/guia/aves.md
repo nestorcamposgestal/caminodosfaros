@@ -8,7 +8,7 @@ galeria:
 
 É do tamaño dun pardal, corre coma se chegase tarde e para de golpe. Chámase **píllara das dunas** (*Charadrius alexandrinus*, chorlitejo patinegro en castelán) e ten un costume arriscado: pon os ovos na propia praia, nun buratiño, sen máis defensa ca parecerse á area.
 
-Se te achegas, érguese e deixa os ovos ao sol. Se sentas preto a comer o bocadillo, non volve. Ninguén os pisa adrede; nin falta que fai.
+Se te achegas, érguese e deixa os ovos ao sol. Se sentas preto a comer o bocadillo, non volve. Ninguén os pisa adrede, nin fai falta: con iso abonda.
 
 ## Catro meses
 

@@ -1,7 +1,7 @@
 ---
 titulo: "Si algo sale mal"
 seccion: preparar
-orden: 9
+orden: 10
 resumen: "112 primero, dónde estás después y calma todo el rato. Qué decir, cómo dar tu posición y cuándo basta con llamar a un taxi."
 fuentes:
   - titulo: "Llamar al 112 sin cobertura de tu operador (Xataka)"

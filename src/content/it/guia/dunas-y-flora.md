@@ -26,7 +26,7 @@ Tre piante sono in pericolo di estinzione nel catalogo galiziano, e tutte e tre 
 - ***Linaria aguillonensis***, os paxariños amarelos (gli uccellini gialli): da Vilán verso nord, su scogliere e distese di sabbia.
 - ***Rumex rupestris***, un’acetosa dei ruscelli che sbucano sulla spiaggia. Ci sono popolazioni di una manciata di esemplari.
 
-Alla seconda e alla terza, per giunta, è caduto addosso l’olio combustibile della Prestige.
+Alla seconda e alla terza, per giunta, è caduto addosso l’olio combustibile della *Prestige*.
 
 ## Il posto più delicato
 

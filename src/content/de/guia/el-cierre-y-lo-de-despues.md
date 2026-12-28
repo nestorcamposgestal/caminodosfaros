@@ -5,7 +5,7 @@ resumen: "Im Dezember 2022 erklärten die Trasnos (Kobolde) das Projekt für bee
 
 Am **7. Dezember 2022** war der Aufbruch in Malpica genau zehn Jahre her. An diesem Tag gaben die Trasnos bekannt, dass das Projekt zu Ende war. Der Titel des Eintrags lässt keine Zweifel: „10 Jahre und keine Minute länger“. Seitdem trennen sie zwei Dinge: das Projekt, das abgeschlossen ist, und den Verein, der mit seinen Mitgliedern und seinen Wanderungen weitermacht.
 
-Der Weg hat davon natürlich nichts mitbekommen. Die Leute kamen einfach weiter.
+Der Weg hat davon natürlich nichts mitbekommen. Es kamen weiter Leute vorbei.
 
 ## Was danach kam
 

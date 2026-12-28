@@ -17,6 +17,8 @@ The trail’s language has two words. The **green arrow** tells you which way. T
 
 Marks get old. Gorse covers them, salt wears them away or they go in a storm, and nobody’s obliged to repaint them. The official website publishes the route on Google Maps and on Wikiloc; download it at home, on the wifi, and test it with flight mode on. On this website you can also see every stage in 3D, which gives you an idea of the hills. For walking, take the official track.
 
+Want to see a junction before you go? The trasnos walked the two hundred kilometres with Google’s camera on their backs, and since 2016 [the trail has been on Street View](https://www.caminodosfaros.com/2016/03/o-camino-dos-faros-ya-esta-en-google-street-view/). The landscape is the same; the undergrowth isn’t.
+
 ## The new neighbour
 
 Since August 2026 the Galician government’s own coast trail, the **Camiño do Litoral**, has been waymarked from end to end, from Ribadeo to Tui. On the Costa da Morte it sometimes coincides with O Camiño dos Faros and sometimes goes its own way, further inland. They’re two different routes. If at a junction you see an official sign pointing one way and a painted green arrow pointing another, it’s not a mistake: you have to know which of the two you’ve come to walk.

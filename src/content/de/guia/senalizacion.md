@@ -17,6 +17,8 @@ Die Sprache des Weges hat zwei Wörter. Der **grüne Pfeil** sagt, wohin. Der **
 
 Die Zeichen altern. Der Stechginster wächst darüber, das Salz wäscht sie weg, oder der Sturm nimmt sie mit, und niemand ist verpflichtet, sie nachzumalen. Die offizielle Website veröffentlicht die Strecke auf Google Maps und auf Wikiloc. Lade sie zu Hause im WLAN herunter und probier im Flugmodus aus, ob sie sich öffnen lässt. Auf dieser Website kannst du dir jede Etappe auch in 3D ansehen, das hilft, um die Steigungen einzuschätzen. Zum Gehen nimm den offiziellen Track.
 
+Du willst eine Kreuzung vorher sehen? Die Trasnos sind die zweihundert Kilometer mit der Google-Kamera auf dem Rücken gelaufen, und seit 2016 [gibt es den Weg auf Street View](https://www.caminodosfaros.com/2016/03/o-camino-dos-faros-ya-esta-en-google-street-view/). Die Landschaft ist dieselbe, das Gestrüpp nicht.
+
 ## Der neue Nachbar
 
 Seit August 2026 ist der **Camiño do Litoral** (Küstenweg) der Xunta, der galicischen Regierung, von einem Ende bis zum anderen markiert, von Ribadeo bis Tui. An der Costa da Morte läuft er mal gemeinsam mit O Camiño dos Faros und mal ganz woanders, weiter im Landesinneren. Es sind zwei verschiedene Routen. Zeigt an einer Kreuzung ein amtliches Schild in die eine Richtung und ein aufgemalter grüner Pfeil in die andere, dann ist das kein Fehler: Du musst wissen, welchen der beiden du gehen willst.

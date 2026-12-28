@@ -1,6 +1,6 @@
 ---
 titulo: "Die Wochenenden, an denen der Weg entstand"
-resumen: "Dezember 2012: Sechs Freunde und zwei Hunde gehen in Malpica los, ohne zu wissen, wo man durchkommt. Im Januar sind sie in Fisterra. Danach hieß es noch mal hin, mit der Motorsense."
+resumen: "Dezember 2012: Sechs Freunde und zwei Hunde gehen in Malpica los, ohne zu wissen, wo man durchkommt. Im Januar sind sie in Fisterra. Danach mussten sie noch einmal zurück, mit der Motorsense."
 ---
 
 **Freitag, 7. Dezember 2012.** Langes Wochenende um den spanischen Verfassungstag, mit den kürzesten Tagen des Jahres. Sechs Trasnos (Kobolde) und zwei Hunde brechen am Hafen von Malpica auf, mit einem Plan, der in einen Satz passt: nach Fisterra kommen, ohne vom Wasser zu weichen.

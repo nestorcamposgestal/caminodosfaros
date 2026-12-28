@@ -9,7 +9,7 @@ O camiño, claro, nin se decatou. Seguiu pasando xente.
 
 ## O que veu despois
 
-**Marzo de 2025.** A Consellería de Medio Ambiente contesta ao documento ambiental entregado en maio de 2019. Pide buscar outro paso en máis dunha ducia de puntos sensibles, case todos praias e dunas. A asociación publica a resposta en xuño, cun mapa das alternativas, e conta que aplicalas sería, para eles, quedar sen o camiño que coñecen.
+**Marzo de 2025.** A Consellería de Medio Ambiente contesta ao documento ambiental entregado en maio de 2019. Pide buscar outro paso en máis dunha ducia de puntos sensibles, case todos eles praias e dunas. A asociación publica a resposta en xuño, cun mapa das alternativas, e conta que aplicalas sería, para eles, quedar sen o camiño que coñecen.
 
 **Abril de 2026.** A Xunta presenta o **Camiño do Litoral**, que baixa de Ribadeo a Tui sen saír de Galicia: uns 1.300 quilómetros en 52 etapas. A sinalización remátase en agosto.
 

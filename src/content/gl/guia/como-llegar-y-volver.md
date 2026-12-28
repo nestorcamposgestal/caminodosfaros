@@ -22,7 +22,9 @@ Desde Fisterra e desde Muxía hai autobús a Santiago. Se acabas a última etapa
 
 Non contes co autobús para volver polo coche. Existen algunhas liñas que tocan Corme, Laxe ou Camariñas, con poucos servizos e paradas que ás veces só funcionan se avisas antes. Compróbao no buscador da Xunta para o teu día concreto.
 
-O que funciona é o **taxi**. Os de cada vila coñecen o camiño, saben en que pista te poden recoller e sácante dun apuro. A web oficial ten teléfonos e prezos orientativos por traxecto, sen data: confirma o prezo ao chamares e reserva a véspera se sodes varios. As paradas que coñecemos están en [Durmir, comer e mercar](../servizos/?ver=taxi).
+O que funciona é o **taxi**. Os de cada vila coñecen o camiño, saben en que pista te poden recoller e sácante dun apuro. Telos [etapa a etapa, con nome, teléfono e prezo aproximado](../servizos/?ver=taxi). Reserva a véspera e confirma o prezo ao chamares.
+
+Para un grupo, **Autocares Pedro Pombo** ([981 27 00 15](tel:+34981270015)) fai traslados e excursións.
 
 ## Se traedes dous coches
 

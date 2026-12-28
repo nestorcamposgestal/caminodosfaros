@@ -13,9 +13,9 @@ Hinter dieser ersten Reihe kommt die Graudüne: ruhig, niedrig, bedeckt von Moos
 
 ## Was du sehen wirst
 
-- **Camariña** (*Corema album*). Ein Strauch, der im Spätsommer weiße Kügelchen trägt. Von ihm hat Camariñas seinen Namen. An der galicischen Küste gibt es nur noch sehr wenig davon, und hier wächst er in O Trece und auf der Düne von Monte Branco.
+- **Camariña** (*Corema album*). Ein Strauch, der im Spätsommer weiße Kügelchen trägt. Von ihm hat Camariñas seinen Namen. An der galicischen Küste gibt es nur noch sehr wenige davon, und hier stehen sie in O Trece und auf der Düne von Monte Branco.
 - **Herba de namorar** (*Armeria pubigera*). Grüne Polster mit rosa Pompons, die dort hängen, wo die Gischt noch hinkommt.
-- **Cebola das gaivotas** (Strandlilie, *Pancratium maritimum*). Eine große weiße Blüte, die mitten im Juli aus dem Sand kommt. Sie duftet sehr gut, und die Zwiebel ist giftig: Anschauen reicht.
+- **Cebola das gaivotas** (Strandlilie, *Pancratium maritimum*). Eine große weiße Blüte, die mitten im Juli aus dem Sand kommt. Sie duftet sehr gut, aber die Zwiebel ist giftig: Anschauen reicht.
 - **Stechginster und Heide.** Gelb und violett. Damit sind die Berge von Nariga und Touriñán angemalt.
 
 ## Worauf du vielleicht trittst, ohne es zu sehen

@@ -14,7 +14,7 @@ const ROMANOS = { I: 1, V: 5, X: 10, L: 50 };
 const romano = (r) => [...r].reduce((a, c, i, l) => a + (ROMANOS[c] < (ROMANOS[l[i + 1]] ?? 0) ? -ROMANOS[c] : ROMANOS[c]), 0);
 function cifras(t, l) {
   const [dec, mil] = l === 'en' ? ['.', ','] : [',', '.'];
-  return (t.replace(/https?:\S+|\]\([^)]*\)|\{\w+\}|<\/?\d>|(?:ODbL|BY(?:-SA)?) \d\.\d/g, ' ').match(/\d+(?:[.,:]\d+)*/g) ?? []).flatMap((n) => {
+  return (t.replace(/\+34 |https?:\S+|\]\([^)]*\)|\{\w+\}|<\/?\d>|(?:ODbL|BY(?:-SA)?) \d\.\d/g, ' ').match(/\d+(?:[.,:]\d+)*/g) ?? []).flatMap((n) => {
     if (n.includes(':')) return [n.replace(dec, '.')];
     const s = n.replace(new RegExp(`\\${mil}(?=\\d{3}(?!\\d))`, 'g'), '');
     return s.includes(mil) ? s.split(mil) : [s.replace(dec, '.')];
@@ -36,7 +36,7 @@ const RESTOS = {
 };
 const resto = new RegExp(`(?<![\\p{L}’'])(${RESTOS[idioma]})(?![\\p{L}’'])`, 'giu');
 function restos(f, t) {
-  const limpio = t.replace(/https?:\S+|\]\([^)]*\)|\{\w+\}|\*[^*]+\*|[«“„][^»”“]*[»”“]/g, ' ');
+  const limpio = t.replace(/\+34 |https?:\S+|\]\([^)]*\)|\{\w+\}|\*[^*]+\*|[«“„][^»”“]*[»”“]/g, ' ');
   // Dentro de un nombre propio puede haber artículos («Praia del…»): solo cuentan en minúscula
   const v = [...limpio.matchAll(resto)].map((m) => m[0]).filter((x) => x === x.toLowerCase());
   if (v.length > (idioma === 'gl' ? 0 : 1)) ojo(f, `¿español sin traducir? ${[...new Set(v)].slice(0, 8).join(', ')}`);

@@ -22,7 +22,9 @@ Von Fisterra und von Muxía fährt ein Bus nach Santiago. Wenn du die letzte Eta
 
 Rechne nicht mit dem Bus, um dein Auto zu holen. Ein paar Linien halten in Corme, Laxe oder Camariñas, aber sie fahren selten, und manche Haltestellen funktionieren nur, wenn du dich vorher meldest. Prüf das für deinen Tag in der Bussuche der Xunta, der galicischen Regierung.
 
-Was funktioniert, ist das **Taxi**. Die Fahrer aus den Orten kennen den Weg, wissen, auf welchem Feldweg sie dich abholen können, und helfen dir aus der Klemme. Auf der offiziellen Website stehen Telefonnummern und ungefähre Preise pro Strecke, ohne Datum: Lass dir den Preis am Telefon bestätigen und bestell am Vortag, wenn ihr mehrere seid. Die Taxistände, die wir kennen, stehen unter [Schlafen, essen, einkaufen](../versorgung/?ver=taxi).
+Was funktioniert, ist das **Taxi**. Die Fahrer aus den Orten kennen den Weg, wissen, auf welchem Feldweg sie dich abholen können, und helfen dir aus der Klemme. Du findest sie [Etappe für Etappe, mit Name, Telefonnummer und Richtpreis](../versorgung/?ver=taxi). Bestell am Vorabend und lass dir den Preis am Telefon bestätigen.
+
+Für Gruppen gibt es **Autocares Pedro Pombo** ([+34 981 27 00 15](tel:+34981270015)): Transfers und Ausflüge im Reisebus.
 
 ## Wenn ihr mit zwei Autos kommt
 

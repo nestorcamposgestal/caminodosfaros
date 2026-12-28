@@ -31,7 +31,7 @@ Hay etapas con bar a mitad de camino y etapas en las que entre un sitio abierto 
 ## Para no perderte ni asustar a nadie
 
 - Track descargado en el teléfono, para usarlo sin datos.
-- Batería externa: buscar cobertura donde no la hay gasta mucho.
+- Batería externa, y los datos apagados mientras andas: buscar cobertura donde no la hay gasta mucho.
 - Frontal, aunque pienses llegar de día. Sobre todo si piensas llegar de día.
 - Botiquín corto: ampollas, vendaje, manta térmica y tu medicación.
 - Silbato. No pesa nada y se oye donde la voz no llega.

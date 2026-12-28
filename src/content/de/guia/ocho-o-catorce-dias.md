@@ -20,13 +20,13 @@ Es sind rund zweihundert Kilometer und knapp fünftausend Höhenmeter hinauf, da
 
 Sechs geteilte Etappen und zwei ganze: vierzehn Tage.
 
-## Acht Tage, wenn …
+## Acht Tage, wenn …
 
 - du oft wanderst und schon mehrere Tage hintereinander sieben oder acht Stunden gegangen bist;
 - du zwischen April und September gehst, mit reichlich Tageslicht;
 - es dir egal ist, mit zitternden Beinen zum Abendessen zu kommen.
 
-## Vierzehn, wenn …
+## Vierzehn, wenn …
 
 - du baden, im Sitzen essen und Dombate besuchen willst, ohne auf die Uhr zu schauen;
 - du im Winter gehst, wenn Etappe sechs nicht zwischen Tagesanbruch und Dunkelheit passt;

@@ -11,7 +11,7 @@ Dito en claro: vas pola túa conta. E pódese ir moi ben pola túa conta se leva
 
 - **O mar.** As ondas boas non avisan. Non baixes ás rochas a facer a foto e non te bañes en praia aberta se non a coñeces.
 - **O bordo.** Hai tramos de senda estreita sobre o cantil. Con vento forte, chuvia ou néboa, déixaos para outro día.
-- **A auga doce.** En Seiruga (etapa 1) o río crúzase descalzo. O normal é polo xeonllo; con chuvias e marea alta pode pasar da cintura. Nese caso non se cruza. A asociación contaba en maio de 2026 que o novo Camiño do Litoral fai unha ponte río arriba: compróbao ao chegares.
+- **A auga doce.** En Seiruga (etapa 1) o río crúzase descalzo. O normal é polo xeonllo; con chuvias e marea alta pode chegar ao peito. Nese caso non se cruza. A asociación contaba en maio de 2026 que o novo Camiño do Litoral fai unha ponte río arriba: compróbao ao chegares.
 - **A noite.** O final da primeira etapa, entre Penas do Rubio e Niñóns, vai por zona de cantís. Chega con luz.
 
 ## Antes de saíres, cada mañá
@@ -24,6 +24,6 @@ Dito en claro: vas pola túa conta. E pódese ir moi ben pola túa conta se leva
 
 ## O estado do camiño cambia
 
-Un inverno de temporais move area, tomba piñeiros e tapa marcas; na primavera o toxo come a senda. A web oficial ten unha páxina onde a xente conta como está cada tramo e onde podes avisar do que atopes. Bótalle un ollo antes de ires e outro ao volveres, que o seguinte hacho agradecer.
+Un inverno de temporais move area, tomba piñeiros e tapa marcas; na primavera o toxo come a senda. A web oficial ten unha páxina onde a xente conta como está cada tramo e onde podes avisar do que atopes. Tamén podes preguntar no [seu grupo de Facebook](https://www.facebook.com/groups/caminodosfaroslive/). Bótalle un ollo antes de ires e outro ao volveres, que o seguinte hacho agradecer.
 
 Nada disto é para quitarche as ganas. É para que chegues a Fisterra enteiro.

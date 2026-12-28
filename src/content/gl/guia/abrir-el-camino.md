@@ -3,7 +3,7 @@ titulo: "As fins de semana en que se abriu o camiño"
 resumen: "Decembro de 2012: seis amigos e dous cans saen de Malpica sen saber por onde se pasa. En xaneiro chegan a Fisterra. Logo houbo que volver coa máquina de rozar."
 ---
 
-**Venres 7 de decembro de 2012.** A longa fin de semana da Constitución, cos días máis curtos do ano. Seis trasnos e dous cans saen do porto de Malpica cun plan que cabe nunha frase: chegar a Fisterra sen separarse da auga.
+**Venres 7 de decembro de 2012.** A fin de semana longa da Constitución, cos días máis curtos do ano. Seis trasnos e dous cans saen do porto de Malpica cun plan que cabe nunha frase: chegar a Fisterra sen separarse da auga.
 
 Non duraron seis moito tempo. Camiño do faro de Nariga un mancouse e deixouno aí. Os demais seguiron, e a Niñóns chegaron xa de noite, cun par de lanternas e por enriba do cantil. De aí vén un consello que esta web che repite ata aburrir: o final da primeira etapa faise de día.
 

@@ -23,7 +23,7 @@ Auf manchen Etappen kommt auf halber Strecke eine Bar, auf anderen vergehen Stun
 ## Damit du dich nicht verläufst und keinen erschreckst
 
 - GPX-Track auf dem Handy, heruntergeladen, damit er auch ohne Internet läuft.
-- Powerbank: Empfang zu suchen, wo es keinen gibt, frisst viel Akku.
+- Powerbank, und unterwegs die mobilen Daten aus: Empfang zu suchen, wo es keinen gibt, frisst viel Akku.
 - Stirnlampe, auch wenn du bei Tageslicht ankommen willst. Vor allem, wenn du bei Tageslicht ankommen willst.
 - Kleine Apotheke: Blasenpflaster, Verband, Rettungsdecke und deine Medikamente.
 - Trillerpfeife. Sie wiegt nichts, und man hört sie dort, wo die Stimme nicht mehr hinkommt.

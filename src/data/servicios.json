@@ -2710,7 +2710,7 @@
 "km": 24.4,
 "d": 50,
 "p": "laxe",
-"of": "https://www.caminodosfaros.com/alojamientos/apartamentos-vida-mar-laxe/"
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-vida-mar-laxe/"
 },
 {
 "id": "t36000",
@@ -4555,7 +4555,8 @@
 "e": 6,
 "km": 1.6,
 "d": 140,
-"p": "camarinas"
+"p": "camarinas",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-vida-devalar-do-mar-camarinas/"
 },
 {
 "id": "t261233867",
@@ -9753,6 +9754,108 @@
 "t": "dormir",
 "p": "nemina",
 "of": "https://www.caminodosfaros.com/alojamientos/casa-castineira/"
+},
+{
+"n": "Casa de Verdes (Cundíns)",
+"t": "dormir",
+"p": "neano",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-de-verdes-cundins/"
+},
+{
+"n": "Casa de Lema (Morpeguite)",
+"t": "dormir",
+"p": "tourinan",
+"of": "https://www.caminodosfaros.com/alojamientos/casa-de-lema/"
+},
+{
+"n": "Hotel Insua (Cee)",
+"t": "dormir",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/alojamientos/hotel-insua-cee/"
+},
+{
+"n": "Casa Mosqueira (Pazos)",
+"t": "comer",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/restaurantes/casa-mosqueira-pazos/"
+},
+{
+"n": "Bar Josefa (A Mata)",
+"t": "comer",
+"p": "canduas",
+"of": "https://www.caminodosfaros.com/restaurantes/bar-josefa-a-mata/"
+},
+{
+"n": "Parrillada O Cruceiro (Pereiriña)",
+"t": "comer",
+"p": "lires",
+"of": "https://www.caminodosfaros.com/restaurantes/parrillada-o-cruceiro-pereirina/"
+},
+{
+"n": "Casa Lestón (Sardiñeiro)",
+"t": "comer",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/casa-leston-sardineiro/"
+},
+{
+"n": "Codium (Corcubión)",
+"t": "comer",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/restaurante-codium-corcubion/"
+},
+{
+"n": "Mercamaris (Corcubión)",
+"t": "comer",
+"p": "fisterra",
+"of": "https://www.caminodosfaros.com/restaurantes/mercamaris-degustacion-marisco/"
+},
+{
+"n": "Forno Novo",
+"t": "pan",
+"p": "malpica",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería Artesa",
+"t": "pan",
+"p": "corme",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería Pazos (Pazos)",
+"t": "pan",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería Forniños (A Trabe)",
+"t": "pan",
+"p": "ponteceso",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería O Ben me Sabe",
+"t": "pan",
+"p": "laxe",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería Perla",
+"t": "pan",
+"p": "camelle",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Panadería Perla",
+"t": "pan",
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/panaderias/"
+},
+{
+"n": "Pan Ignacio",
+"t": "pan",
+"p": "ponte-do-porto",
+"of": "https://www.caminodosfaros.com/panaderias/"
 }
 ]
 }

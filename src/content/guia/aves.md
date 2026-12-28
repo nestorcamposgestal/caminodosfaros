@@ -22,7 +22,7 @@ urlOficial: "https://www.caminodosfaros.com/ornitologia/"
 
 Es del tamaño de un gorrión, corre como si llegara tarde y para de golpe. Se llama **píllara das dunas** (*Charadrius alexandrinus*, chorlitejo patinegro) y tiene una costumbre arriesgada: pone los huevos en la propia playa, en un hoyito, sin más defensa que parecerse a la arena.
 
-Si te acercas, se levanta y deja los huevos al sol. Si te sientas cerca a comer el bocadillo, no vuelve. Nadie los pisa a propósito; con eso basta.
+Si te acercas, se levanta y deja los huevos al sol. Si te sientas cerca a comer el bocadillo, no vuelve. Nadie los pisa a propósito: con sentarse cerca ya basta.
 
 ## Cuatro meses
 
@@ -46,4 +46,4 @@ Va mejorando. En 2026 se contaron en Galicia **93 parejas reproductoras**, la ci
 
 ## La que falta
 
-En Vilán criaba el **arao**, primo gallego del pingüino en hechuras. Quedaban pocas parejas cuando llegó el Prestige y, según la asociación, desde entonces se da por desaparecido. Cuando pases por el faro, mira los islotes: ese silencio también es parte de la historia.
+En Vilán criaba el **arao**, primo gallego del pingüino en hechuras. Quedaban pocas parejas cuando llegó el *Prestige* y, según la asociación, desde entonces se da por desaparecido. Cuando pases por el faro, mira los islotes: ese silencio también es parte de la historia.

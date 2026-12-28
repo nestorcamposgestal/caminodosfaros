@@ -23,9 +23,9 @@ Hai etapas con bar a medio camiño e etapas nas que entre un sitio aberto e o se
 ## Para non te perderes nin asustares ninguén
 
 - Track descargado no teléfono, para usalo sen datos.
-- Batería externa: buscar cobertura onde non a hai gasta moito.
+- Batería externa, e os datos apagados mentres andas: buscar cobertura onde non a hai gasta moito.
 - Frontal, aínda que penses chegar de día. Sobre todo se pensas chegar de día.
-- Caixa de primeiros auxilios pequena: para as bochas, vendaxe, manta térmica e a túa medicación.
+- Unha caixa pequena de primeiros auxilios: para as bochas, vendaxe, manta térmica e a túa medicación.
 - Asubío. Non pesa nada e óese onde a voz non chega.
 
 ## O que queda na casa

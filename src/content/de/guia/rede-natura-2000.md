@@ -3,7 +3,7 @@ titulo: "Du gehst durch Natura 2000"
 resumen: "Fast der ganze Weg führt durch europäische Schutzgebiete. Was das für deine Schuhe heißt und warum über einige Stellen noch gestritten wird."
 ---
 
-Natura 2000 ist die Liste der Orte, die Europa nicht kaputtzumachen versprochen hat. Das ist kein Park mit Zaun und Kasse: Es gibt darin Dörfer, Häfen, Felder und Leute, die von der Küste leben. Verlangt wird, dass das, was man dort tut, nicht zerstört, was den Ort besonders macht.
+Natura 2000 ist die Liste der Orte, bei denen Europa versprochen hat, sie nicht kaputtzumachen. Das ist kein Park mit Zaun und Kasse: Es gibt darin Dörfer, Häfen, Felder und Leute, die von der Küste leben. Verlangt wird nur, dass man dabei nicht zerstört, was den Ort besonders macht.
 
 An der Costa da Morte liegen zwei Schutzgebiete übereinander. Das eine schützt Lebensräume wie Dünen, Klippen und Heide: die **ZEC Costa da Morte** (FFH-Gebiet). Das andere schützt Vögel: die **ZEPA Costa da Morte (Norte)** (Vogelschutzgebiet). Der Weg führt fast von Anfang bis Ende hindurch.
 

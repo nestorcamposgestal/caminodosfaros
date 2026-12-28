@@ -17,6 +17,8 @@ La lingua del cammino ha due parole. La **freccia verde** dice da che parte. Il 
 
 I segni invecchiano. Li copre il ginestrone, li cancella il sale o se ne vanno con la burrasca, e nessuno è obbligato a ridipingerli. Il sito ufficiale pubblica il percorso su Google Maps e su Wikiloc; scaricalo a casa, con il wifi, e provalo in modalità aereo. Su questo sito puoi anche vedere ogni tappa in 3D, che serve a farsi un’idea delle salite. Per camminare, porta quello ufficiale.
 
+Vuoi vedere un incrocio prima di andare? I trasnos hanno fatto i duecento chilometri con la telecamera di Google sulle spalle, e dal 2016 [il cammino è su Street View](https://www.caminodosfaros.com/2016/03/o-camino-dos-faros-ya-esta-en-google-street-view/). Il paesaggio è lo stesso; le erbacce no.
+
 ## Il vicino nuovo
 
 Da agosto 2026 è segnalato da un capo all’altro il **Camiño do Litoral** della Xunta (il governo galiziano), che va da Ribadeo a Tui. Sulla Costa da Morte a tratti coincide con O Camiño dos Faros e a tratti se ne va da un’altra parte, più all’interno. Sono percorsi diversi. Se a un incrocio vedi un segnale istituzionale che indica da una parte e una freccia verde dipinta che indica dall’altra, non è un errore: devi sapere quale dei due vuoi fare.

@@ -21,7 +21,7 @@ Eran amigos de la comarca y tenían una idea simple: tenía que haber una forma 
 
 A partir de abril de 2013 se les fue sumando gente, y la palabra dejó de ser un apodo de cuadrilla. Quien termina una etapa ya puede decir que es trasno. No hay carné.
 
-## El de la gorra
+## El del gorro
 
 El trasno verde que ves en la web oficial, con gorro, bastón y una espiral en la barriga, se llama **Traski**. Lo dibujó el diseñador Alberto Gende antes de que existiera el camino. Él proponía un percebe; los amigos querían un duende. Ganó el duende, y ha acabado en camisetas, pancartas y charlas de colegio.
 

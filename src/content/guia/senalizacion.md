@@ -29,6 +29,8 @@ El idioma del camino tiene dos palabras. La **flecha verde** dice hacia dónde. 
 
 Las marcas envejecen. Las tapa el toxo, las borra la sal o se van con el temporal, y no hay nadie obligado a repintarlas. La web oficial publica el recorrido en Google Maps y en Wikiloc; descárgalo en casa, con wifi, y compruébalo con el modo avión puesto. En esta web también puedes ver cada etapa en 3D, que sirve para hacerse una idea de las cuestas. Para caminar, lleva el oficial.
 
+¿Quieres ver un cruce antes de ir? Los trasnos hicieron los doscientos kilómetros con la cámara de Google a la espalda, y desde 2016 [el camino está en Street View](https://www.caminodosfaros.com/2016/03/o-camino-dos-faros-ya-esta-en-google-street-view/). El paisaje es el mismo; la maleza, no.
+
 ## El vecino nuevo
 
 Desde agosto de 2026 está señalizado de punta a punta el **Camiño do Litoral** de la Xunta, que va de Ribadeo a Tui. En la Costa da Morte coincide a ratos con O Camiño dos Faros y a ratos se va por otro lado, más al interior. Son rutas distintas. Si en un cruce ves una señal institucional que apunta a un sitio y una flecha verde pintada que apunta a otro, no es un error: tienes que saber cuál de las dos has venido a hacer.

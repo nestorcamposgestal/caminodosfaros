@@ -22,7 +22,9 @@ There are buses to Santiago from both Fisterra and Muxía. If you finish the las
 
 Don’t count on the bus to get back to your car. There are a few lines that call at Corme, Laxe or Camariñas, with not many services and with stops that sometimes only work if you let them know beforehand. Check your exact day on the bus search page run by the Xunta (the Galician government).
 
-What does work is a **taxi**. The drivers in each town know the trail, know which track they can pick you up on and will get you out of a tight spot. The official website has phone numbers and approximate prices for each trip, with no date on them: confirm the price when you ring, and book the day before if there are several of you. The taxi ranks we know about are in [Sleep, eat and shop](../services/?ver=taxi).
+What does work is a **taxi**. The drivers in each town know the trail, know which track they can pick you up on and will get you out of a tight spot. You’ll find them [stage by stage, with name, phone number and approximate price](../services/?ver=taxi). Book the day before and confirm the price when you ring.
+
+For a group, **Autocares Pedro Pombo** ([+34 981 27 00 15](tel:+34981270015)) does transfers and outings by coach.
 
 ## If you’ve got two cars
 

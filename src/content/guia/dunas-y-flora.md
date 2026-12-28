@@ -38,7 +38,7 @@ Tres plantas figuran en peligro de extinción en el catálogo gallego, y las tre
 - ***Linaria aguillonensis***, os paxariños amarelos: de Vilán hacia el norte, en cantiles y arenales.
 - ***Rumex rupestris***, una acedera de regatos que salen a la playa. Hay poblaciones de un puñado de ejemplares.
 
-A la segunda y a la tercera, además, les cayó encima el fuel del Prestige.
+A la segunda y a la tercera, además, les cayó encima el fuel del *Prestige*.
 
 ## El sitio más delicado
 

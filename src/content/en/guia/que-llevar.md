@@ -23,7 +23,7 @@ There are stages with a bar halfway, and stages where it’s hours between one p
 ## So you don’t get lost or frighten anyone
 
 - The GPX track, downloaded to your phone so you can use it without data.
-- A power bank: looking for a signal where there isn’t one eats up the battery.
+- A power bank, and mobile data off while you walk: looking for a signal where there isn’t one eats up the battery.
 - A head torch, even if you’re planning to arrive in daylight. Especially if you’re planning to arrive in daylight.
 - A small first-aid kit: something for blisters, a bandage, a foil blanket and your own medication.
 - A whistle. It weighs nothing, and it carries where your voice doesn’t.

@@ -25,7 +25,3 @@ And ask at your accommodation: not all of them take dogs.
 The walking route is no good for a bike. More than half of it is rock, steps or a path no wider than your hand, and the dune sections can’t take a wheel. For mountain bikes there’s **a separate route**, designed with help from people at the Club Ciclista de Cee, the cycling club in Cee. It takes in the main sights and nearly all of it can be ridden.
 
 Bear in mind that it isn’t marked on the ground: you need the GPX track, which is on the official website. The stages work out at about four hours each. The hardest are the eighth and the seventh; the gentlest, the fourth.
-
-## In a wheelchair or with reduced mobility
-
-The trail as a whole isn’t accessible, but there are bits that do work with some help, such as the one along the Ría de Lires or the Senda do Anllóns. In the spring of 2016 several associations did the flattest ones in the Camiño dos Faros Inclusivo (an inclusive edition of the walk). Check the state of the surface and the boardwalks beforehand.

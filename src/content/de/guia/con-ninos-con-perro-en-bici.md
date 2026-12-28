@@ -25,7 +25,3 @@ Und frag in der Unterkunft nach: Nicht alle nehmen Hunde auf.
 Der Wanderpfad ist nichts für Fahrräder. Mehr als die Hälfte ist Fels, Stufe oder ein Pfad, so breit wie eine Hand, und die Dünen halten keinen Reifen aus. Für Mountainbikes gibt es **eine eigene Strecke**, entworfen mit Hilfe von Leuten vom Club Ciclista de Cee. Sie führt an den wichtigsten Punkten vorbei, und fast alles davon ist fahrbar.
 
 Denk daran, dass sie im Gelände nicht markiert ist: Du brauchst den GPX-Track, und der liegt auf der offiziellen Website. Jede Etappe dauert etwa vier Stunden. Am härtesten sind die achte und die siebte, am sanftesten die vierte.
-
-## Mit Rollstuhl oder eingeschränkter Mobilität
-
-Der ganze Weg ist nicht barrierefrei, aber einige Stücke gehen mit Hilfe durchaus, etwa das an der Ría de Lires oder die Senda do Anllóns. Im Frühjahr 2016 machten mehrere Vereine die flachsten beim Camiño dos Faros Inclusivo (dem inklusiven Camiño). Erkundige dich vorher, in welchem Zustand Boden und Stege sind.
