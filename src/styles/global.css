@@ -45,6 +45,16 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; scroll-padding-top: 5.5rem; -webkit-text-size-adjust: 100%; }
 body { margin: 0; background: var(--granito); color: var(--tinta); font: 400 var(--t-0)/1.62 var(--texto); overflow-x: clip; overflow-wrap: break-word; }
+/* Todo menos la barra */
+.hoja { display: flow-root; min-height: calc(100dvh - 4.4rem); background: var(--granito); }
+/* Con la página arriba del todo, el iPhone rellena la franja de la hora con el fondo del body: ahí, el color de la barra.
+   En cuanto se baja vuelve al de la página, que es el que asoma al pasarse del final. Con el móvil tumbado no se hace,
+   porque ese fondo también rellena los lados. Propiedades por separado: al minificar, «animation» se come la línea de
+   tiempo y los navegadores descartan la regla. */
+@supports (-webkit-touch-callout: none) and (animation-timeline: scroll()) {
+  @media (min-height: 30rem) { body { animation-name: franja; animation-timing-function: step-end; animation-fill-mode: backwards; animation-timeline: scroll(root); animation-range: 0 12rem; } }
+  @keyframes franja { from { background: var(--lima); } }
+}
 img, svg, video { max-width: 100%; height: auto; }
 img { display: block; }
 h1, h2, h3, h4 { font-family: var(--rotulo); font-weight: 400; line-height: 1.02; margin: 0; text-wrap: balance; }
@@ -139,6 +149,6 @@ a.boton:hover::after { translate: 0.25em 0; }
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
   html { scroll-behavior: auto; }
-  *, *::before, *::after { animation: none !important; transition: none !important; }
+  :not(body), ::before, ::after { animation: none !important; transition: none !important; }
 }
-@media print { .cabecera, .pie, .boton { display: none; } body { background: #fff; } }
+@media print { .cabecera, .pie, .boton { display: none; } body, .hoja { min-height: 0; background: #fff; } }

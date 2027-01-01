@@ -24,6 +24,10 @@ const aqui = (k: string) => (k === seccion ? 'page' : undefined);
 </header>
 <style>
   .cabecera { position: sticky; top: 0; z-index: 50; background: var(--lima); }
+  /* En el iPhone la página se ve también por detrás de la hora y de la Dynamic Island, por encima de la barra. Safari
+     debería teñir esa franja con el color de la barra, pero no siempre lo hace: la barra lo lleva puesto.
+     Con la página arriba del todo manda el fondo del body (global.css). */
+  .cabecera::before { content: ''; position: absolute; inset: auto 0 calc(100% - 1px); height: 5.5rem; background: inherit; }
   .barra { display: flex; align-items: center; gap: 0.5rem; min-height: 4.4rem; }
   .inicio { margin-right: auto; display: flex; align-items: center; line-height: 1; color: var(--tinta); text-decoration: none; font-size: clamp(1.4rem, 1.1rem + 1.1vw, 1.75rem); }
   .ancha ul { display: flex; gap: 0.2rem; }

@@ -36,8 +36,10 @@ const indexar = import.meta.env.PUBLIC_INDEXAR === '1';
     <a class="salto" href="#contenido">{t.comun.saltar}</a>
     {traducida && <Sugerencia />}
     <Cabecera />
-    <main id="contenido"><slot /></main>
-    <Pie />
+    <div class="hoja">
+      <main id="contenido"><slot /></main>
+      <Pie />
+    </div>
     <script>
       import { partes } from '../i18n/idiomas';
       // Marca la foto de la tarjeta pulsada para que viaje a la página siguiente. Sin soporte, no pasa nada.
